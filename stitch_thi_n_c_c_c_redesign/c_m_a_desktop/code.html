@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cấm Địa (Desktop) — Thiên Cơ Các</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ombre-jade': '#0B2E22',
+        'ombre-smoky-violet': '#251E35',
+        'smoky-surface': '#15121C',
+        'smoky-container': '#1E1928',
+        'smoky-border': '#3D3452',
+        'ombre-crimson': '#2E0B0E',
+        'crimson-surface': '#12090B',
+        'crimson-container': '#1C1013',
+        'crimson-border': '#4F2328',
+        'crimson-accent': '#E56B6F',
+        'ombre-ocean': '#082A3E',
+        'ocean-surface': '#0B1722',
+        'ocean-container': '#112233',
+        'ocean-container-high': '#172E44',
+        'ocean-border': '#254663',
+        'ocean-orange': '#F59E42',
+        'silver-ink': '#D6DCE2',
+        'silver-muted': '#9FB3C8',
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#554300',
+        'secondary': '#FFB4AC',
+        'on-secondary': '#670509',
+        'secondary-container': '#871F1D',
+        'on-secondary-container': '#FF9990',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'success': '#86D680',
+        'on-success': '#0D290C',
+        'success-container': '#183617',
+        'on-success-container': '#A7F3A0',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0E1512',
+        'on-background': '#DDE4DF',
+        'surface': '#0E1512',
+        'surface-dim': '#0E1512',
+        'surface-bright': '#333B37',
+        'surface-container-lowest': '#09100D',
+        'surface-container-low': '#161D1A',
+        'surface-container': '#1A211E',
+        'surface-container-high': '#242C28',
+        'surface-container-highest': '#2F3633',
+        'on-surface': '#DDE4DF',
+        'surface-variant': '#384B42',
+        'on-surface-variant': '#B6CBC0',
+        'outline': '#81958B',
+        'outline-variant': '#384B42',
+        'inverse-surface': '#DDE4DF',
+        'inverse-on-surface': '#2B322F',
+        'inverse-primary': '#735C00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Noto Serif"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Noto+Serif:wght@600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-crimson-surface text-silver-ink font-body antialiased">
+  <div class="min-h-[1024px] flex bg-gradient-to-br from-ombre-crimson via-crimson-surface to-surface-container-lowest" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Persistent Left Navigation Rail -->
+    <aside class="w-60 shrink-0 min-h-[1024px] bg-crimson-surface border-r border-crimson-border p-gutter-lg flex flex-col justify-between gap-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <header class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-crimson-border">
+          <span class="self-start px-gutter-sm py-gutter-xs rounded-sm bg-secondary-container text-on-secondary-container inline-flex items-center justify-center" aria-hidden="true"><span class="material-symbols-outlined text-title-md">account_balance</span></span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-headline-lg text-primary">Thiên Cơ Các</h1>
+          <p class="font-label text-label-md text-silver-ink" data-design-text-token="label-md">Bản tin tình báo công khai</p>
+        </header>
+
+        <nav aria-label="Điều hướng chính" class="flex flex-col gap-gutter-sm">
+          <a href="../dai-sanh-desktop/DaiSanhDesktop.html" class="w-full flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-silver-ink hover:bg-crimson-container hover:text-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">public</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Ngoại Các</span>
+          </a>
+          <a href="../noi-cac-desktop/NoiCacDesktop.html" class="w-full flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-silver-ink hover:bg-crimson-container hover:text-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Nội Các</span>
+          </a>
+          <button type="button" aria-current="page" class="w-full flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-crimson-container text-primary border border-crimson-border">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">security</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Cấm Địa</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-crimson-border flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span data-component-id="badge-dot-crimson" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Hoạt động bình thường" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+          <span class="font-label text-label-md text-silver-ink" data-design-text-token="label-md">Trận Nhãn ổn định</span>
+        </div>
+        <span class="font-mono text-mono-sm text-silver-ink tabular-nums" data-design-text-token="mono-sm">14:30</span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Bar -->
+      <div class="sticky top-0 z-20 bg-crimson-surface border-b border-crimson-border px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Cấm Địa</span>
+          <span class="font-body text-body-md text-silver-ink" data-design-text-token="body-md">Giám sát nguồn tin &amp; không gian riêng tư</span>
+        </div>
+        <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">Lần chạy cuối: 14:30 · 08/12</span>
+      </div>
+
+      <!-- Content Area -->
+      <main class="flex-1 p-gutter-xl max-w-6xl w-full mx-auto grid grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left 7 Columns: Thiên Cơ Trận Nhãn -->
+        <section aria-labelledby="tran-nhan-desk-title" class="col-span-7">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-crimson-container border border-crimson-border rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-crimson-border">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-crimson-accent text-headline-md" aria-hidden="true">visibility</span>
+                <h2 id="tran-nhan-desk-title" class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Thiên Cơ Trận Nhãn</h2>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Ổn định</span>
+            </header>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between py-gutter-sm border-b border-crimson-border">
+                <span class="font-body text-body-md text-silver-ink" data-design-text-token="body-md">VnExpress</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">18 tin</span>
+              </div>
+              <div class="flex items-center justify-between py-gutter-sm border-b border-crimson-border">
+                <span class="font-body text-body-md text-silver-ink" data-design-text-token="body-md">Reuters</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">8 tin</span>
+              </div>
+              <div class="flex items-center justify-between py-gutter-sm border-b border-crimson-border">
+                <span class="font-body text-body-md text-silver-ink" data-design-text-token="body-md">Thư Viện Pháp Luật</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">7 tin</span>
+              </div>
+              <div class="flex items-center justify-between py-gutter-sm border-b border-crimson-border">
+                <span class="font-body text-body-md text-silver-ink" data-design-text-token="body-md">CafeF</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">4 tin</span>
+              </div>
+              <div class="flex items-center justify-between py-gutter-sm">
+                <span class="font-body text-body-md text-silver-ink" data-design-text-token="body-md">Giá vàng SJC</span>
+                <span class="font-label text-label-md text-crimson-accent" data-design-text-token="label-md">Ngủ đông</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Right 5 Columns: Bế Quan Thất -->
+        <aside class="col-span-5">
+          <article data-component-id="card-crimson-interactive" data-component-type="card" data-component-variant="interactive" class="bg-crimson-container border border-crimson-border rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-crimson-border">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">lock</span>
+                <h2 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Bế Quan Thất</h2>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-crimson-surface border border-crimson-border text-silver-ink font-label text-label-sm" data-design-text-token="label-sm">Chưa mở</span>
+            </header>
+            <p class="font-body text-body-md text-silver-ink text-pretty" data-design-text-token="body-md">
+              Không gian riêng tư: ghi chú và kế hoạch, chỉ lưu trên máy bạn.
+            </p>
+          </article>
+        </aside>
+
+      </main>
+    </div>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Đại Sảnh — Thiên Cơ Các</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ombre-jade': '#0B2E22',
+        'ombre-smoky-violet': '#251E35',
+        'smoky-surface': '#15121C',
+        'smoky-container': '#1E1928',
+        'smoky-border': '#3D3452',
+        'ombre-crimson': '#2E0B0E',
+        'crimson-surface': '#12090B',
+        'crimson-container': '#1C1013',
+        'crimson-border': '#4F2328',
+        'crimson-accent': '#E56B6F',
+        'ombre-ocean': '#082A3E',
+        'ocean-surface': '#0B1722',
+        'ocean-container': '#112233',
+        'ocean-container-high': '#172E44',
+        'ocean-border': '#254663',
+        'ocean-orange': '#F59E42',
+        'silver-ink': '#D6DCE2',
+        'silver-muted': '#9FB3C8',
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#554300',
+        'secondary': '#FFB4AC',
+        'on-secondary': '#670509',
+        'secondary-container': '#871F1D',
+        'on-secondary-container': '#FF9990',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'success': '#86D680',
+        'on-success': '#0D290C',
+        'success-container': '#183617',
+        'on-success-container': '#A7F3A0',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0E1512',
+        'on-background': '#DDE4DF',
+        'surface': '#0E1512',
+        'surface-dim': '#0E1512',
+        'surface-bright': '#333B37',
+        'surface-container-lowest': '#09100D',
+        'surface-container-low': '#161D1A',
+        'surface-container': '#1A211E',
+        'surface-container-high': '#242C28',
+        'surface-container-highest': '#2F3633',
+        'on-surface': '#DDE4DF',
+        'surface-variant': '#384B42',
+        'on-surface-variant': '#B6CBC0',
+        'outline': '#81958B',
+        'outline-variant': '#384B42',
+        'inverse-surface': '#DDE4DF',
+        'inverse-on-surface': '#2B322F',
+        'inverse-primary': '#735C00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Noto Serif"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Noto+Serif:wght@600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-gradient-to-br from-ombre-jade via-surface to-surface-container-lowest" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Masthead -->
+    <header class="sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="px-gutter-sm py-gutter-xs rounded-sm bg-secondary-container text-on-secondary-container inline-flex items-center justify-center" aria-hidden="true"><span class="material-symbols-outlined text-title-md">account_balance</span></span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-primary">Thiên Cơ Các</h1>
+      </div>
+      <div class="flex items-center gap-gutter-xs">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Dữ liệu mới" class="inline-block w-2 h-2 rounded-full bg-success"></span>
+        <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">14:30</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-md pt-gutter-md pb-24 flex flex-col gap-gutter-lg">
+
+      <!-- Segmented Sub-navigation (Ngoại Các) -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="Phân khu Ngoại Các" class="grid grid-cols-2 p-gutter-xs rounded bg-surface-container border border-outline-variant gap-gutter-xs">
+          <button role="tab" id="tab-sanh" aria-selected="true" aria-controls="panel-sanh" tabindex="0" class="px-gutter-md py-gutter-sm rounded-sm bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Đại Sảnh</span>
+          </button>
+          <a href="../thien-co-bang-mobile/ThienCoBangMobile.html" role="tab" id="tab-bang" aria-selected="false" tabindex="-1" class="px-gutter-md py-gutter-sm rounded-sm text-on-surface-variant font-label text-label-lg text-center hover:text-on-surface hover:bg-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Thiên Cơ Bảng</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mật Báo Summary Card -->
+      <section aria-labelledby="mat-bao-title">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">shield</span>
+              <h2 id="mat-bao-title" class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Mật báo</h2>
+            </div>
+            <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">14:30 · 08/12</span>
+          </header>
+
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <div class="bg-surface-container-low rounded p-gutter-sm border border-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Thiên Hạ</span>
+              <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">18</span>
+            </div>
+            <div class="bg-surface-container-low rounded p-gutter-sm border border-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Pháp Lệnh</span>
+              <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">7</span>
+            </div>
+            <div class="bg-surface-container-low rounded p-gutter-sm border border-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Phong Văn</span>
+              <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">12</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Năm tin nóng mới nhất -->
+      <section aria-labelledby="breaking-title" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 id="breaking-title" class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">Năm tin nóng mới nhất</h2>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">5 tin</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- News Card 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm hover:bg-surface-container transition-colors duration-state-change ease-state-change">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">VnExpress · 18 phút trước</span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Chính thức</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                <a href="#news-1" class="hover:text-primary transition-colors duration-state-change">Ngân hàng Nhà nước điều chỉnh cơ chế điều hành tỷ giá trung tâm trong quý IV</a>
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Biên độ dao động mới nhằm ổn định thanh khoản ngoại tệ liên ngân hàng trước áp lực cuối năm.
+            </p>
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Tóm tắt AI · Ảnh hưởng: Cao</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_outward</span>
+            </footer>
+          </article>
+
+          <!-- News Card 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm hover:bg-surface-container transition-colors duration-state-change ease-state-change">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Reuters · 42 phút trước</span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Đã xác nhận</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                <a href="#news-2" class="hover:text-primary transition-colors duration-state-change">Chuỗi cung ứng bán dẫn Đông Nam Á mở rộng công suất đóng gói chip AI</a>
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Ba tập đoàn lớn công bố kế hoạch đầu tư thêm dây chuyền kiểm thử và đóng gói tiên tiến trong năm tới.
+            </p>
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Tiếng Anh, chưa dịch · Cũng đăng: Nikkei</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_outward</span>
+            </footer>
+          </article>
+
+          <!-- News Card 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm hover:bg-surface-container transition-colors duration-state-change ease-state-change">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Tuổi Trẻ · 1 giờ trước</span>
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Tin đồn</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                <a href="#news-3" class="hover:text-primary transition-colors duration-state-change">Đề xuất điều chỉnh khung giờ cao điểm thu phí nội đô tại TP.HCM</a>
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Phương án thử nghiệm đang được lấy ý kiến nội bộ trước khi trình hội đồng thẩm định vào tháng sau.
+            </p>
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Tóm tắt AI · Ảnh hưởng: Trung bình</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_outward</span>
+            </footer>
+          </article>
+
+          <!-- News Card 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm hover:bg-surface-container transition-colors duration-state-change ease-state-change">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">CafeF · 2 giờ trước</span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Chính thức</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                <a href="#news-4" class="hover:text-primary transition-colors duration-state-change">Cục Hàng không phê duyệt tăng tần suất bay đêm dịp cận Tết</a>
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Các cảng hàng không trọng điểm được cấp thêm slot hạ cất cánh khung giờ từ 23h đến 5h sáng.
+            </p>
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Tóm tắt AI · Ảnh hưởng: Trung bình</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_outward</span>
+            </footer>
+          </article>
+
+          <!-- News Card 5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm hover:bg-surface-container transition-colors duration-state-change ease-state-change">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Cổng TTĐT · 3 giờ trước</span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Chính thức</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">
+                <a href="#news-5" class="hover:text-primary transition-colors duration-state-change">Khởi công tuyến cao tốc kết nối cảng biển khu vực duyên hải</a>
+              </h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Dự án dài 64 km kỳ vọng rút ngắn một nửa thời gian vận chuyển hàng hóa xuất khẩu ra cảng nước sâu.
+            </p>
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-outline-variant">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Tóm tắt AI · Ảnh hưởng: Cao</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_outward</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Navigation (3 Zones) -->
+    <nav aria-label="Điều hướng chính" class="fixed bottom-0 inset-x-0 z-30 bg-surface-container-lowest border-t border-outline-variant grid grid-cols-3">
+      <button type="button" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm border-t-2 border-primary text-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Ngoại Các</span>
+      </button>
+      <a href="../noi-cac-mobile/NoiCacMobile.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm border-t-2 border-transparent text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Nội Các</span>
+      </a>
+      <a href="../cam-dia-mobile/CamDiaMobile.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm border-t-2 border-transparent text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">security</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Cấm Địa</span>
+      </a>
+    </nav>
+
+  </div>
+
+
+</body></html>
