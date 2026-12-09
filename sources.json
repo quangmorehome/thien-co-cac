@@ -1,0 +1,15 @@
+{
+  "_ghi_chu": "Nguồn tạm cho MVP, URL viết theo trí nhớ, chưa kiểm tra. Lần chạy đầu sẽ báo từng nguồn ok hoặc lỗi trong data/health.json. Nguồn lỗi thì sửa hoặc xóa. Trạng thái thu-nghiem theo quy tắc 01.",
+  "sources": [
+    {"id":"vnexpress-thoisu","name":"VnExpress - Thời sự","url":"https://vnexpress.net/rss/thoi-su.rss","tier":"B","type":1,"lang":"vi","status":"thu-nghiem"},
+    {"id":"vnexpress-thegioi","name":"VnExpress - Thế giới","url":"https://vnexpress.net/rss/the-gioi.rss","tier":"B","type":1,"lang":"vi","status":"thu-nghiem"},
+    {"id":"vnexpress-sohoa","name":"VnExpress - Số hóa","url":"https://vnexpress.net/rss/so-hoa.rss","tier":"B","type":1,"lang":"vi","status":"thu-nghiem"},
+    {"id":"tuoitre-thoisu","name":"Tuổi Trẻ - Thời sự","url":"https://tuoitre.vn/rss/thoi-su.rss","tier":"B","type":1,"lang":"vi","status":"thu-nghiem"},
+    {"id":"tuoitre-thegioi","name":"Tuổi Trẻ - Thế giới","url":"https://tuoitre.vn/rss/the-gioi.rss","tier":"B","type":1,"lang":"vi","status":"thu-nghiem"},
+    {"id":"bbc-world","name":"BBC - World","url":"https://feeds.bbci.co.uk/news/world/rss.xml","tier":"B","type":1,"lang":"en","status":"thu-nghiem"},
+    {"id":"vnexpress-phapluat","name":"VnExpress - Pháp luật","url":"https://vnexpress.net/rss/phap-luat.rss","tier":"B","type":2,"lang":"vi","status":"thu-nghiem"},
+    {"id":"tuoitre-phapluat","name":"Tuổi Trẻ - Pháp luật","url":"https://tuoitre.vn/rss/phap-luat.rss","tier":"B","type":2,"lang":"vi","status":"thu-nghiem"},
+    {"id":"vnexpress-giaitri","name":"VnExpress - Giải trí","url":"https://vnexpress.net/rss/giai-tri.rss","tier":"B","type":3,"lang":"vi","status":"thu-nghiem"},
+    {"id":"tuoitre-giaitri","name":"Tuổi Trẻ - Giải trí","url":"https://tuoitre.vn/rss/giai-tri.rss","tier":"B","type":3,"lang":"vi","status":"thu-nghiem"}
+  ]
+}

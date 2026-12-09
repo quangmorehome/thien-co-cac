@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Thiên Cơ Các</title>
+<meta name="claude:search" content="Thiên Cơ Các là ứng dụng web cá nhân thu thập tin tức theo ba loại: tin nóng, luật và quy định, tin nhẹ. Người dùng chuyển giữa các khu Ngoại Các, Nội Các, Cấm Địa và đọc thẻ tin có nguồn, nhãn độ chắc chắn. Giao diện nền tối, điểm nhấn vàng đồng, phong cách cổ phong. Cũng có thể gọi là app đọc tin, bản tin tình báo công khai.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0c0a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Thiên Cơ Các">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+:root{--bg:#0e0c0a;--panel:#171410;--line:#4a3d22;--gold:#c9a24a;--gold2:#e6c67a;--ink:#e8dfcc;--dim:#9a8f78;--red:#b5413a;--green:#5f8a5a;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Serif","Songti SC","Source Han Serif",Georgia,"Times New Roman",serif;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+header{text-align:center;padding:10px 12px 8px;border-bottom:1px solid var(--line)}
+header .han{color:var(--red);letter-spacing:.5em;font-size:12px;padding-left:.5em}
+header h1{margin:2px 0 0;font-size:22px;letter-spacing:.12em;color:var(--gold2);font-weight:600}
+#stale{display:none;background:#3a2214;color:#f0c89a;font-size:13px;padding:6px 12px;text-align:center}
+main{flex:1;overflow-y:auto;padding:12px 12px 20px;max-width:720px;width:100%;margin:0 auto}
+.seg{display:flex;gap:6px;margin-bottom:12px}
+.seg button{flex:1;background:none;border:1px solid var(--line);color:var(--dim);padding:9px 4px;border-radius:2px;font:inherit;font-size:14px}
+.seg button.on{color:var(--bg);background:var(--gold);border-color:var(--gold);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:12px;margin-bottom:10px;box-shadow:inset 0 0 0 3px var(--panel),inset 0 0 0 4px #2b2314}
+.card h3{margin:0 0 6px;font-size:16px;line-height:1.35;color:var(--ink)}
+.card h3 a{color:inherit;text-decoration:none}
+.meta{font-size:12px;color:var(--dim);display:flex;flex-wrap:wrap;gap:4px 10px;margin-bottom:6px}
+.sum{font-size:14px;line-height:1.5;color:#cfc5ae;margin:0 0 8px}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border:1px solid var(--line);border-radius:10px;color:var(--gold)}
+.tag.cc{color:var(--green);border-color:var(--green)}.tag.td{color:var(--red);border-color:var(--red)}.tag.ai{color:var(--dim)}
+.room{display:flex;justify-content:space-between;align-items:center}
+.room b{color:var(--gold2);font-weight:600}.room small{color:var(--dim)}
+.empty{color:var(--dim);text-align:center;padding:30px 10px;line-height:1.7}
+.row{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;border-bottom:1px dashed #2b2314}
+.ok{color:var(--green)}.bad{color:var(--red)}
+nav{display:flex;border-top:1px solid var(--line);background:var(--panel);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;background:none;border:0;color:var(--dim);padding:9px 0 8px;font:inherit}
+nav button .h{display:block;font-size:20px;color:inherit}
+nav button .v{font-size:12px}
+nav button.on{color:var(--gold2);box-shadow:inset 0 2px 0 var(--gold)}
+.note{font-size:12px;color:var(--dim);margin-top:14px;line-height:1.6}
+</style>
+</head>
+<body>
+<header><div class="han">天機閣</div><h1>Thiên Cơ Các</h1></header>
+<div id="stale"></div>
+<main id="main"></main>
+<nav id="nav"></nav>
+<script>
+const S={khu:'ngoai',sub:'sanh',tab:1,news:{items:[]},health:null};
+const TABS={1:'Thiên Hạ',2:'Pháp Lệnh',3:'Phong Văn'};
+const KHU=[['ngoai','外','Ngoại Các'],['noi','內','Nội Các'],['cam','禁','Cấm Địa']];
+const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const fmt=iso=>iso?new Date(iso).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'}):'chưa có';
+function ago(iso){const m=Math.round((Date.now()-new Date(iso))/6e4);if(m<60)return Math.max(m,1)+' phút trước';if(m<1440)return Math.floor(m/60)+' giờ trước';return Math.floor(m/1440)+' ngày trước'}
+async function j(p){const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw 0;return r.json()}
+async function load(){
+  try{S.news=await j('data/news.json')}catch(e){}
+  try{S.health=await j('data/health.json')}catch(e){}
+  const u=S.health&&S.health.updated,st=document.getElementById('stale');
+  if(!u){st.style.display='block';st.textContent='Chưa có dữ liệu. Hãy chạy workflow "Thu thập tin" trên GitHub lần đầu.'}
+  else if(Date.now()-new Date(u)>3*36e5){st.style.display='block';st.textContent='Dữ liệu cũ: cập nhật lần cuối lúc '+fmt(u)}
+  else st.style.display='none';
+  render();
+}
+function card(it){
+  const c=$('div','card'),h=$('h3'),a=$('a',null,it.title);
+  if(/^https?:\/\//.test(it.url)){a.href=it.url;a.target='_blank';a.rel='noopener noreferrer'}
+  h.append(a);c.append(h);
+  const m=$('div','meta');m.append($('span',null,it.source),$('span',null,ago(it.published)));
+  if(it.lang&&it.lang!=='vi')m.append($('span',null,'Tiếng Anh, chưa dịch'));
+  c.append(m);
+  if(it.summary)c.append($('p','sum',it.summary));
+  const t=$('div','meta');
+  t.append($('span','tag '+(it.certainty==='Chính thức'||it.certainty==='Đã xác nhận'?'cc':it.certainty==='Tin đồn'?'td':''),it.certainty));
+  t.append($('span','tag ai',it.summary_by==='nguồn'?'Chưa có tóm tắt AI':'Tóm tắt AI'));
+  t.append($('span','tag ai',it.impact?('Ảnh hưởng: '+it.impact):'Chưa chấm ảnh hưởng'));
+  if(it.also&&it.also.length)t.append($('span','tag ai','Cũng đăng: '+it.also.join(', ')));
+  c.append(t);return c;
+}
+function seg(opts,cur,fn){const d=$('div','seg');opts.forEach(([k,l])=>{const b=$('button',k===cur?'on':'',l);b.onclick=()=>fn(k);d.append(b)});return d}
+function list(type){
+  const w=$('div'),its=(S.news.items||[]).filter(i=>i.type===type).slice(0,60);
+  if(!its.length){w.append($('div','empty','Chưa có tin loại này.'));return w}
+  its.forEach(i=>w.append(card(i)));return w;
+}
+function sanh(){
+  const w=$('div'),h=S.health,cn=(h&&h.counts)||{};
+  const c=$('div','card');c.append($('h3',null,'Mật báo'));
+  c.append($('p','sum','Cập nhật lúc: '+fmt(h&&h.updated)));
+  [1,2,3].forEach(t=>{const r=$('div','row');r.append($('span',null,TABS[t]),$('span',null,(cn[t]||0)+' tin'));c.append(r)});
+  w.append(c);
+  const top=(S.news.items||[]).filter(i=>i.type===1).slice(0,5);
+  if(top.length){w.append($('div','note','Năm tin nóng mới nhất'));top.forEach(i=>w.append(card(i)))}
+  return w;
+}
+function phong(room,note){const c=$('div','card room');const l=$('div');l.append($('b',null,room),$('br'),$('small',null,note));c.append(l,$('span','tag','Chưa mở'));return c}
+function tran(){
+  const w=$('div'),h=S.health;
+  const c=$('div','card');c.append($('h3',null,'Thiên Cơ Trận Nhãn'));
+  if(!h||!h.updated){c.append($('p','sum','Chưa có báo cáo sức khỏe.'))}
+  else{
+    c.append($('p','sum','Lần chạy cuối: '+fmt(h.updated)+(h.run_ok?'':' (thất bại)')));
+    (h.warnings||[]).forEach(x=>c.append($('p','sum bad',x)));
+    h.sources.forEach(s=>{const r=$('div','row');r.append($('span',null,s.name),$('span',s.status==='ok'?'ok':'bad',s.status==='ok'?s.items+' tin':(s.status==='ngu_dong'?'ngủ đông':'lỗi')));c.append(r)});
+  }
+  w.append(c,phong('Bế Quan Thất','Không gian riêng tư: ghi chú và kế hoạch, chỉ lưu trên máy bạn'));return w;
+}
+function render(){
+  const m=document.getElementById('main');m.replaceChildren();
+  if(S.khu==='ngoai'){
+    m.append(seg([['sanh','Đại Sảnh'],['bang','Thiên Cơ Bảng']],S.sub,k=>{S.sub=k;render()}));
+    if(S.sub==='sanh')m.append(sanh());
+    else{
+      m.append(seg(Object.entries(TABS),String(S.tab),k=>{S.tab=+k;render()}));
+      if(S.tab===3){m.append($('div','note','Giá vàng SJC: chưa cấu hình nguồn.'))}
+      m.append(list(S.tab));
+    }
+  }else if(S.khu==='noi'){
+    m.append(phong('Tàng Thư Lâu','Kho lưu trữ: sự kiện đã ghim, nhật ký dự đoán'),phong('Thiên Công Phường','Xưởng: kịch bản, kế hoạch, bộ lọc khu vực và chủ đề'),phong('Diễn Toán Đài','Phân tích và dự đoán: kịch bản, tín hiệu'));
+  }else m.append(tran());
+  const n=document.getElementById('nav');n.replaceChildren();
+  KHU.forEach(([k,h,v])=>{const b=$('button',k===S.khu?'on':'');b.append($('span','h',h),$('span','v',v));b.onclick=()=>{S.khu=k;render();m.scrollTop=0};n.append(b)});
+}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+load();
+</script>
+</body>
+</html>
