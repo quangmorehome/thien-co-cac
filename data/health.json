@@ -1,1 +1,92 @@
-{"updated":null,"run_ok":null,"sources":[],"counts":{},"warnings":[]}
+{
+ "updated": "2026-12-09T04:19:54.085311+00:00",
+ "run_ok": true,
+ "sources": [
+  {
+   "id": "vnexpress-thoisu",
+   "name": "VnExpress - Thời sự",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "vnexpress-thegioi",
+   "name": "VnExpress - Thế giới",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "vnexpress-sohoa",
+   "name": "VnExpress - Số hóa",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "tuoitre-thoisu",
+   "name": "Tuổi Trẻ - Thời sự",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "tuoitre-thegioi",
+   "name": "Tuổi Trẻ - Thế giới",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "bbc-world",
+   "name": "BBC - World",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "vnexpress-phapluat",
+   "name": "VnExpress - Pháp luật",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "tuoitre-phapluat",
+   "name": "Tuổi Trẻ - Pháp luật",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "vnexpress-giaitri",
+   "name": "VnExpress - Giải trí",
+   "status": "ok",
+   "items": 30,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  },
+  {
+   "id": "tuoitre-giaitri",
+   "name": "Tuổi Trẻ - Giải trí",
+   "status": "ok",
+   "items": 0,
+   "error": null,
+   "last_ok": "2026-12-09T04:19:54.085311+00:00"
+  }
+ ],
+ "counts": {
+  "1": 120,
+  "2": 30,
+  "3": 30
+ },
+ "warnings": []
+}
