@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:51:07.589421+00:00",
+ "updated": "2026-12-10T09:14:46.189660+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,15 +16,16 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00"
   },
   {
    "id": "vnexpress-sohoa",
    "name": "VnExpress - Số hóa",
    "status": "ok",
-   "items": 30,
+   "items": 20,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00",
+   "filtered": 10
   },
   {
    "id": "tuoitre-thoisu",
@@ -32,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -40,23 +41,25 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 30,
+   "items": 10,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00",
+   "filtered": 20
   },
   {
    "id": "vnexpress-phapluat",
    "name": "VnExpress - Pháp luật",
    "status": "ok",
-   "items": 30,
+   "items": 2,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00",
+   "filtered": 28
   },
   {
    "id": "tuoitre-phapluat",
@@ -64,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -72,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -80,13 +83,13 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-10T06:51:07.589421+00:00"
+   "last_ok": "2026-12-10T09:14:46.189660+00:00"
   }
  ],
  "counts": {
-  "1": 224,
-  "2": 47,
-  "3": 52
+  "1": 177,
+  "2": 3,
+  "3": 54
  },
  "warnings": []
 }
