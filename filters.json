@@ -1,0 +1,22 @@
+{
+  "_ghi_chu": "Bộ lọc tin rác bằng từ khóa (quy tắc 01). Sửa file này để thêm hoặc bớt từ, không cần sửa code. Từ viết thường, khớp nguyên từ hoặc cụm từ.",
+  "block_all": ["khuyến mãi","giảm giá","ưu đãi","mã giảm","voucher","flash sale","bảng giá","review","trên tay","mở hộp","tử vi","xổ số","kqxs","quảng cáo","tài trợ","trắc nghiệm","quiz"],
+  "block_by_type": {
+    "1": ["mẹo","bí quyết","bóng đá","ngoại hạng anh"],
+    "2": ["khởi tố","bắt tạm giam","truy nã","án mạng","vụ án","xét xử","tử vong","tai nạn","bị bắt","lừa đảo","bắt giữ","hành hung","cướp","trộm","ma túy"],
+    "3": []
+  },
+  "law_words": ["nghị định","thông tư","nghị quyết","luật","bộ luật","dự thảo","quy định","quy chuẩn","hiệu lực","sửa đổi","bổ sung","bãi bỏ","thay thế","chính sách","mức phạt","xử phạt","quyết định","chỉ thị","ban hành","áp dụng từ"],
+  "topics_1": {
+    "chinh-tri": ["chính trị","ngoại giao","tổng bí thư","chủ tịch nước","thủ tướng","quốc hội","bộ chính trị","đại hội","bầu cử","tổng thống","thượng đỉnh","hội nghị","đối ngoại","chính phủ","hiệp định","trừng phạt","liên hợp quốc","nato","asean","eu"],
+    "chien-su": ["chiến sự","xung đột","tấn công","không kích","tên lửa","quân đội","chiến tranh","ngừng bắn","biển đông","ukraine","gaza","israel","iran","triều tiên","đài loan","nga","quân sự","vũ khí","hạt nhân"],
+    "cong-nghe": ["trí tuệ nhân tạo","chip","bán dẫn","openai","chatgpt","gemini","nvidia","apple","google","microsoft","samsung","an ninh mạng","dữ liệu","robot","blockchain","tiền số","tiền mã hóa","bitcoin","5g","vệ tinh","tự lái","phần mềm","chatbot"],
+    "kinh-te": ["kinh tế","lạm phát","lãi suất","giá xăng","giá vàng","giá điện","giá gạo","thuế quan","gdp","xuất khẩu","nhập khẩu","thị trường","ngân hàng","tỷ giá","tăng trưởng","thất nghiệp","lương","việc làm","giá nhà","bất động sản"]
+  },
+  "topics_2": {
+    "thue-tai-chinh": ["thuế","lệ phí","phí","ngân hàng","tài chính","hóa đơn","kê khai","ngân sách","trái phiếu"],
+    "giao-thong": ["giao thông","xử phạt","mức phạt","giấy phép lái xe","bằng lái","đăng kiểm","nồng độ cồn","phương tiện","biển số","đường bộ","tốc độ"],
+    "lao-dong": ["lao động","bảo hiểm","bhxh","bhyt","tiền lương","lương tối thiểu","hợp đồng lao động","nghỉ hưu","thất nghiệp","trợ cấp","thai sản"],
+    "dat-dai-nha-o": ["đất đai","nhà ở","xây dựng","sổ đỏ","bất động sản","quy hoạch","chung cư","giá đất","thuê nhà"]
+  }
+}

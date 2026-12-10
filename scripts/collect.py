@@ -70,6 +70,10 @@ def parse_feed(data):
         f = {}
         for c in el:
             t = local(c.tag)
+            if t in ("enclosure", "content", "thumbnail") and "img" not in f:
+                u, ty = c.get("url") or "", (c.get("type") or c.get("medium") or "").lower()
+                if u.startswith(("http://", "https://")) and (t == "thumbnail" or ty.startswith("image")):
+                    f["img"] = u
             if t == "link":
                 href = c.get("href")
                 if href and c.get("rel", "alternate") == "alternate":
@@ -78,13 +82,40 @@ def parse_feed(data):
                     f["link"] = c.text
             elif t in ("title", "pubdate", "published", "updated", "date", "description", "summary") and t not in f:
                 f[t] = c.text or ""
+        raw = f.get("description") or f.get("summary") or ""
+        if "img" not in f:  # ảnh nằm trong phần mô tả của bài (cách hầu hết báo Việt Nam dùng)
+            m = re.search(r"<img[^>]+src=[\"']([^\"']+)", raw)
+            if m and m.group(1).startswith(("http://", "https://")):
+                f["img"] = m.group(1)
         out.append({"title": strip(f.get("title")), "link": (f.get("link") or "").strip(),
                     "date": pdate(f.get("pubdate") or f.get("published") or f.get("date") or f.get("updated")),
-                    "desc": strip(f.get("description") or f.get("summary"))})
+                    "desc": strip(raw), "image": f.get("img")})
     return out
 
 def norm_title(t):
     return re.sub(r"\W+", " ", t.lower()).strip()
+
+FILT = json.load(open(os.path.join(ROOT, "filters.json"), encoding="utf-8"))
+
+def has(text, words):
+    return [w for w in words if re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", text)]
+
+def screen(it, s):
+    """Lọc tin rác và gán chủ đề bằng từ khóa (quy tắc 01, mục 2 và 3). Trả về (giữ?, chủ đề)."""
+    raw = it["title"] + " " + it["desc"]
+    text = raw.lower().replace("luật sư", " ")
+    if has(it["title"].lower(), FILT["block_all"] + FILT["block_by_type"].get(str(s["type"]), [])):
+        return False, []
+    if s["type"] == 1:
+        tp = [t for t, w in FILT["topics_1"].items() if has(text, w)]
+        if re.search(r"(?<!\w)AI(?!\w)", raw) and "cong-nghe" not in tp:
+            tp.append("cong-nghe")
+        return (bool(tp) or not s.get("require_topic")), tp
+    if s["type"] == 2:
+        if not has(text, FILT["law_words"]):
+            return False, []
+        return True, [t for t, w in FILT["topics_2"].items() if has(text, w)]
+    return True, []
 
 def main():
     cfg = json.load(open(os.path.join(ROOT, "sources.json"), encoding="utf-8"))["sources"]
@@ -103,6 +134,10 @@ def main():
                     continue
                 if it["date"] > NOW + timedelta(hours=1) or it["date"] < cutoff:
                     continue
+                keep, topics = screen(it, s)
+                if not keep:
+                    rec["filtered"] = rec.get("filtered", 0) + 1
+                    continue
                 new_items.append({
                     "id": __import__("hashlib").sha1(canon(it["link"]).encode()).hexdigest()[:12],
                     "title": it["title"], "url": it["link"], "source": s["name"], "source_id": s["id"],
@@ -111,7 +146,8 @@ def main():
                     "fetched": NOW.isoformat(),
                     "certainty": CERT[s["tier"]],
                     "summary": it["desc"][:240] or None,  # tóm tắt dự phòng từ chính nguồn, chưa có AI
-                    "summary_by": "nguồn", "impact": None, "also": []})
+                    "summary_by": "nguồn", "impact": None, "also": [],
+                    "topics": topics, "image": it["image"]})
                 rec["items"] += 1
             rec["last_ok"] = NOW.isoformat()
         except Exception as e:
@@ -122,7 +158,14 @@ def main():
         report.append(rec)
 
     ok = sum(1 for r in report if r["status"] == "ok")
-    merged = {i["id"]: i for i in prev_news.get("items", [])}
+    cmap, merged = {x["id"]: x for x in cfg}, {}
+    for i in prev_news.get("items", []):  # lọc lại cả tin cũ bằng bộ lọc mới
+        sc = cmap.get(i.get("source_id"))
+        if sc:
+            keep, tp = screen({"title": i["title"], "desc": i.get("summary") or ""}, sc)
+            if keep:
+                i["topics"] = tp
+                merged[i["id"]] = i
     merged.update({i["id"]: i for i in new_items})  # giữ tin cũ của nguồn đang lỗi (TĐ-06)
     items = [i for i in merged.values() if pdate(i["published"]) and pdate(i["published"]) >= cutoff]
     items.sort(key=lambda i: i["published"], reverse=True)

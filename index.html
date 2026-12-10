@@ -1443,7 +1443,7 @@ function switchDeskCat(idx) {
 (function () {
   'use strict';
   const TZ = 'Asia/Ho_Chi_Minh';
-  const S = { tab: 1, en: false, topic: { 1: 'all', 2: 'all' }, news: { items: [] }, health: null, loaded: false };
+  const S = { tab: 1, en: false, kw: false, topic: { 1: 'all', 2: 'all' }, news: { items: [] }, health: null, loaded: false };
   const TOPIC = { 'chinh-tri': 'Chính trị - ngoại giao', 'chien-su': 'Chiến sự - an ninh', 'cong-nghe': 'Công nghệ - AI', 'kinh-te': 'Kinh tế - đời sống', 'thue-tai-chinh': 'Thuế - tài chính', 'giao-thong': 'Giao thông - xử phạt', 'lao-dong': 'Lao động - bảo hiểm - lương', 'dat-dai-nha-o': 'Đất đai - nhà ở' };
   const TOPICS = { 1: ['chinh-tri', 'chien-su', 'cong-nghe', 'kinh-te'], 2: ['thue-tai-chinh', 'giao-thong', 'lao-dong', 'dat-dai-nha-o'] };
   const NAMES = ['Thiên Hạ', 'Pháp Lệnh', 'Phong Văn'];
@@ -1455,7 +1455,7 @@ function switchDeskCat(idx) {
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const fmt = (iso, o) => iso ? new Intl.DateTimeFormat('vi-VN', Object.assign({ timeZone: TZ }, o)).format(new Date(iso)) : null;
   const hm = iso => fmt(iso, { hour: '2-digit', minute: '2-digit', hour12: false }) || '--:--';
-  const dm = iso => fmt(iso, { day: '2-digit', month: '2-digit' }) || '--/--';
+  const dm = iso => { if (!iso) return '--/--'; const q = new Intl.DateTimeFormat('vi-VN', { timeZone: TZ, day: '2-digit', month: '2-digit' }).formatToParts(new Date(iso)); const g = t => q.find(x => x.type === t).value; return g('day') + '/' + g('month'); };
   const isHttp = u => /^https?:\/\//i.test(u || '');
   function ago(iso) {
     const m = Math.round((Date.now() - new Date(iso)) / 6e4);
@@ -1473,12 +1473,15 @@ function switchDeskCat(idx) {
   }
 
   /* ---------- Dữ liệu ---------- */
+  const kwList = () => { try { return JSON.parse(localStorage.getItem('tcc.tukhoa') || '[]').filter(x => typeof x === 'string' && x); } catch (e) { return []; } };
+  const pinned = id => { try { return JSON.parse(localStorage.getItem('tcc.ghim') || '[]').some(x => x.id === id); } catch (e) { return false; } };
   const tot = t => (S.news.items || []).filter(i => i.type === t).length;
   function items(type) {
     let a = (S.news.items || []).filter(i => i.type === type);
     if (type === 1 && !S.en) a = a.filter(i => !i.lang || i.lang === 'vi');
     const tp = S.topic[type];
     if (tp && tp !== 'all') a = a.filter(i => (i.topics || []).includes(tp));
+    if (S.kw) { const k = kwList().map(x => x.toLowerCase()); a = a.filter(i => k.some(w => (i.title + ' ' + (i.summary || '')).toLowerCase().includes(w))); }
     return a.sort((x, y) => String(y.published).localeCompare(String(x.published)));
   }
   const health = () => {
@@ -1494,7 +1497,6 @@ function switchDeskCat(idx) {
   const PAN = [];
   function initPanels() {
     [1, 2, 3].forEach(t => ['panel-', 'desk-panel-'].forEach(p => reg(document.getElementById(p + t), t)));
-    $$('section[aria-labelledby^="breaking"]').forEach(s => reg(s, 'top'));
   }
   function reg(root, type) {
     const art = root && root.querySelector('article');
@@ -1527,6 +1529,19 @@ function switchDeskCat(idx) {
       im.src = it.image; im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer';
       im.onerror = () => im.remove();
       c.prepend(im);
+    }
+    const ft = c.querySelector('footer');
+    if (ft) {
+      const pb = document.createElement('button');
+      pb.type = 'button'; pb.textContent = 'Chọn làm tin của ngày';
+      pb.className = 'font-label text-label-md text-primary hover:underline';
+      pb.onclick = () => window.dispatchEvent(new CustomEvent('tcc:pick', { detail: { title: it.title, url: it.url, source: it.source } }));
+      const gb = document.createElement('button');
+      gb.type = 'button'; gb.className = 'font-label text-label-md text-primary hover:underline';
+      const done = () => { gb.textContent = 'Đã ghim'; gb.disabled = true; gb.className = 'font-label text-label-md text-on-surface-variant'; };
+      gb.textContent = 'Ghim'; if (pinned(it.id)) done();
+      gb.onclick = () => { window.dispatchEvent(new CustomEvent('tcc:pin', { detail: { id: it.id, title: it.title, url: it.url, source: it.source } })); done(); };
+      ft.insertBefore(pb, ft.lastElementChild); ft.insertBefore(gb, ft.lastElementChild);
     }
     return c;
   }
@@ -1583,13 +1598,14 @@ function switchDeskCat(idx) {
     return b;
   }
   function renderBars() {
+    const kws = kwList();
     BARS.forEach(bar => {
       bar.replaceChildren();
       const t = S.tab, list = TOPICS[t];
-      bar.style.display = list ? '' : 'none';
-      if (!list) return;
-      [['all', 'Tất cả']].concat(list.map(k => [k, TOPIC[k]])).forEach(([k, l]) =>
+      bar.style.display = list || kws.length ? '' : 'none';
+      if (list) [['all', 'Tất cả']].concat(list.map(k => [k, TOPIC[k]])).forEach(([k, l]) =>
         bar.append(chip(l, S.topic[t] === k, () => { S.topic[t] = k; renderAll(); })));
+      if (kws.length) bar.append(chip('Từ khóa của tôi', S.kw, () => { S.kw = !S.kw; renderAll(); }));
       if (t === 1) bar.append(chip('Hiện tin tiếng Anh (chưa dịch)', S.en, () => { S.en = !S.en; renderAll(); }));
     });
   }
@@ -1661,7 +1677,9 @@ function switchDeskCat(idx) {
     });
   }
 
-  function renderAll() { renderBars(); renderPanels(); bindSanh(); bindStatus(); bindCam(); }
+  window.TCC = { S, hm, dm, $$, TZ };
+  setTimeout(() => { window.TCC.refresh = renderAll; });
+  function renderAll() { renderBars(); renderPanels(); bindStatus(); if (window.TCC.render) window.TCC.render(); }
   async function j(p) { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return r.json(); }
   async function load() {
     try { S.news = await j('data/news.json'); } catch (e) { }
@@ -1675,6 +1693,376 @@ function switchDeskCat(idx) {
   window.addEventListener('hashchange', route);
   route(); renderAll(); load();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { });
+})();
+
+</script>
+<script>
+/* Phòng làm việc riêng: Thu (3 tín hiệu) - Ngẫm (1 tin + 3 dòng) - Quyết (1 câu) - Nhật ký.
+   Dữ liệu cá nhân chỉ lưu trên máy (localStorage), không gửi đi đâu (quy tắc TĐ-09). Mọi chữ hiển thị đặt bằng textContent. */
+(function () {
+  'use strict';
+  const T = window.TCC, $$ = T.$$, TZ = T.TZ;
+  const KEY = { ngay: 'tcc.ngay', tuan: 'tcc.tuan', dang: 'tcc.dang', ghim: 'tcc.ghim', tk: 'tcc.tukhoa', bqt: 'tcc.bqt' };
+  let failed = false;
+  const get = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+  const set = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { failed = true; warn(); return false; } };
+  const parts = (iso, o) => new Intl.DateTimeFormat('vi-VN', Object.assign({ timeZone: TZ }, o)).formatToParts(new Date(iso));
+  const dmy = iso => { const q = parts(iso, { day: '2-digit', month: '2-digit' }); const g = t => q.find(x => x.type === t).value; return g('day') + '/' + g('month'); };
+  const hmv = iso => new Intl.DateTimeFormat('vi-VN', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(iso));
+  const dayKey = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d || new Date());
+  const keyToDM = k => k.slice(8, 10) + '/' + k.slice(5, 7);
+  const weekKey = () => { const [y, m, d] = dayKey().split('-').map(Number), t = new Date(Date.UTC(y, m - 1, d)); t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7)); return t.toISOString().slice(0, 10); };
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const isHttp = u => /^https?:\/\//i.test(u || '');
+  const warn = () => $$('[data-warn]').forEach(e => { e.textContent = failed ? 'Trình duyệt này không cho lưu dữ liệu, nội dung sẽ mất khi đóng trang.' : ''; });
+
+  const FIELD = 'w-full rounded px-gutter-md py-gutter-sm font-body text-body-md bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary';
+  const BTN = 'inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change ease-state-change';
+  const BADGE = 'px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm ';
+  const LV = { 'Chính thức': 'bg-success-container text-on-success-container', 'Tin đồn': 'bg-secondary-container text-on-secondary-container', 'Cảm giác': 'bg-surface-container-highest text-on-surface-variant border border-outline-variant' };
+  const LEVELS = ['Chính thức', 'Tin đồn', 'Cảm giác'];
+
+  /* ---------- Bản ghi của một ngày ---------- */
+  const empty = () => ({ s: [0, 1, 2].map(() => ({ t: '', w: '', m: 'Cảm giác' })), tin: { title: '', url: '', source: '', a: '', b: '', c: '' }, q: '', note: '' });
+  const norm = r => { const e = empty(); if (!r) return e; e.s = e.s.map((x, i) => Object.assign(x, (r.s && r.s[i]) || {})); e.tin = Object.assign(e.tin, r.tin); e.q = r.q || ''; e.note = r.note || ''; if (r.ts) e.ts = r.ts; return e; };
+  const blank = r => !(r.q || r.note || r.tin.title || r.tin.a || r.tin.b || r.tin.c || r.s.some(x => x.t || x.w));
+  let cur = norm(get(KEY.ngay, {})[dayKey()]);
+  const pget = (o, p) => p.split('.').reduce((a, k) => a[k], o);
+  const pset = (o, p, v) => { const k = p.split('.'), last = k.pop(); k.reduce((a, x) => a[x], o)[last] = v; };
+  let tm;
+  function save() {
+    clearTimeout(tm);
+    const d = get(KEY.ngay, {}), key = dayKey();
+    if (blank(cur)) delete d[key]; else { cur.ts = new Date().toISOString(); d[key] = cur; }
+    set(KEY.ngay, d); renderStatus(); renderTimeline(); renderRooms();
+  }
+  const later = () => { clearTimeout(tm); tm = setTimeout(save, 500); };
+
+  /* ---------- Giao diện Hôm nay ---------- */
+  function field(path, kind, ph, rows) {
+    const e = el(kind, FIELD); if (kind === 'textarea') e.rows = rows || 2; e.placeholder = ph || ''; e.dataset.f = path;
+    e.addEventListener('input', () => { pset(cur, path, e.value); $$('[data-f="' + path + '"]').forEach(o => { if (o !== e) o.value = e.value; }); later(); });
+    return e;
+  }
+  const lab = (txt, cls) => el('label', cls || 'font-label text-label-lg text-primary', txt);
+  function buildToday(v) {
+    const sec = v.querySelector('section[aria-labelledby^="breaking"]');
+    if (!sec) return;
+    const desk = v.classList.contains('v-d'), pad = desk ? 'p-gutter-lg' : 'p-gutter-md';
+    const card = () => el('div', 'bg-surface-container-low border border-outline-variant rounded-md flex flex-col gap-gutter-md ' + pad);
+    sec.replaceChildren(); sec.dataset.tcc = 'today';
+    const head = el('div', 'flex flex-col gap-gutter-xs');
+    head.append(el('h2', 'font-headline ' + (desk ? 'text-headline-lg' : 'text-headline-md') + ' text-on-surface text-balance', 'Hôm nay Thiên Cơ Các thấy gì?'),
+      el('p', 'font-body text-body-md text-on-surface-variant', '3 tín hiệu đáng chú ý nhất hôm nay, theo góc nhìn của mình.'));
+    // THU: 3 tín hiệu
+    const thu = card(); thu.append(el('span', 'font-label text-label-md text-on-surface-variant', 'MẬT BÁO · ba tín hiệu của ngày'));
+    [0, 1, 2].forEach(i => {
+      const row = el('div', 'flex gap-gutter-md'), num = el('span', 'flex-none w-6 h-6 mt-1 rounded-full bg-primary text-on-primary font-mono text-mono-sm flex items-center justify-center', String(i + 1));
+      const col = el('div', 'flex-1 min-w-0 flex flex-col gap-gutter-sm'), chips = el('div', 'flex flex-wrap gap-gutter-xs'); chips.dataset.role = 'chips'; chips.dataset.i = i;
+      col.append(field('s.' + i + '.t', 'input', 'Tín hiệu ' + (i + 1) + ' là gì? (một dòng)'), field('s.' + i + '.w', 'textarea', 'Vì sao mình thấy nó quan trọng? (1-2 câu)', 2), chips);
+      row.append(num, col); thu.append(row);
+    });
+    // NGẪM: 1 tin + 3 dòng
+    const ngam = card(); ngam.append(el('span', 'font-label text-label-md text-on-surface-variant', 'NGẪM · tin của ngày'));
+    const src = el('p', 'font-label text-label-md text-primary'); src.dataset.role = 'tsrc';
+    ngam.append(src, field('tin.title', 'input', 'Tiêu đề tin (chọn từ Nguyên liệu hoặc tự gõ)'));
+    [['a', 'Tin này nói gì?'], ['b', 'Nó liên quan gì tới những gì mình đang quan tâm?'], ['c', 'Nếu nó đúng, mình nên làm gì tiếp theo?']].forEach(([k, q]) => ngam.append(lab(q), field('tin.' + k, 'textarea', '', 2)));
+    // QUYẾT
+    const quyet = card(); quyet.append(el('span', 'font-label text-label-md text-on-surface-variant', 'QUYẾT · một câu cho hôm nay'),
+      lab('Hôm nay mình sẽ…'), field('q', 'textarea', 'làm gì, đợi gì, hỏi ai, tránh gì', 2),
+      lab('Hôm nay mình để ý thấy… (một dòng nhật ký, không bắt buộc)', 'font-label text-label-md text-on-surface-variant'), field('note', 'input', ''));
+    const row = el('div', 'flex items-center justify-between gap-gutter-md'), st = el('span', 'font-mono text-mono-sm text-on-surface-variant tabular-nums'), w = el('span', 'font-label text-label-md text-error');
+    st.dataset.role = 'status'; w.dataset.warn = ''; row.append(st, w);
+    sec.append(head, thu, buildDang(desk), ngam, quyet, row);
+    // Nhật ký: thay khung Mật báo
+    const hd = $$('article header', v).find(h => /Mật báo/.test(h.textContent)), art = hd && hd.closest('article');
+    if (!art) return;
+    const t = hd.querySelector('h2'); if (t) t.textContent = 'Nhật ký';
+    const mono = hd.querySelector('.font-mono'); if (mono) mono.textContent = 'Dòng thời gian';
+    Array.from(art.children).forEach(c => { if (c !== hd) c.remove(); });
+    const nk = el('div', 'flex flex-col'); nk.dataset.role = 'nk';
+    const wk = el('details', 'border-t border-outline-variant pt-gutter-md'); wk.dataset.role = 'wk';
+    art.append(nk, wk);
+    if (!desk) { const host = art.closest('section'); if (host && sec.nextElementSibling !== host) sec.after(host); }
+  }
+  function renderChips() {
+    $$('[data-role="chips"]').forEach(c => {
+      const i = +c.dataset.i; c.replaceChildren();
+      LEVELS.forEach(m => { const on = cur.s[i].m === m;
+        const b = el('button', 'px-gutter-sm py-gutter-xs rounded-full border font-label text-label-sm transition-colors ' + (on ? 'bg-primary text-on-primary border-primary' : 'border-outline-variant text-on-surface-variant hover:text-on-surface'), m);
+        b.type = 'button'; b.setAttribute('aria-pressed', String(on)); b.onclick = () => { cur.s[i].m = m; renderChips(); save(); }; c.append(b); });
+    });
+  }
+  function renderToday() {
+    $$('[data-f]').forEach(e => { if (document.activeElement !== e) e.value = pget(cur, e.dataset.f) || ''; });
+    renderChips();
+    $$('[data-role="tsrc"]').forEach(p => {
+      p.replaceChildren(); const t = cur.tin;
+      if (!t.source) return;
+      p.append(document.createTextNode('Từ: ' + t.source + ' '));
+      if (isHttp(t.url)) { const a = el('a', 'underline', 'đọc bài gốc'); a.href = t.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; p.append(a); }
+    });
+    renderStatus();
+  }
+  function renderStatus() { $$('[data-role="status"]').forEach(s => { s.textContent = cur.ts && !blank(cur) ? 'Đã lưu lúc ' + hmv(cur.ts) : 'Chưa ghi gì cho hôm nay'; }); }
+
+  /* ---------- Nhật ký và nhìn lại tuần ---------- */
+  const gist = r => r.note || (r.s.find(x => x.t) || {}).t || r.tin.title || r.q || '';
+  function dayBody(r) {
+    const b = el('div', 'flex flex-col gap-gutter-xs pt-gutter-xs');
+    r.s.forEach((x, i) => { if (!x.t && !x.w) return; const p = el('p', 'font-body text-body-md text-on-surface');
+      p.append(el('span', BADGE + LV[x.m], x.m), document.createTextNode(' ' + (x.t || '') + (x.w ? ' - ' + x.w : ''))); b.append(p); });
+    if (r.tin.title) { const p = el('p', 'font-body text-body-md text-on-surface'); p.append(el('span', 'font-label text-label-md text-primary', 'Tin: '), document.createTextNode(r.tin.title)); b.append(p); }
+    [['a', 'Nói gì'], ['b', 'Liên quan'], ['c', 'Làm gì tiếp']].forEach(([k, l]) => { if (r.tin[k]) { const p = el('p', 'font-body text-body-md text-on-surface-variant'); p.append(el('span', 'font-label text-label-md', l + ': '), document.createTextNode(r.tin[k])); b.append(p); } });
+    if (r.q) { const p = el('p', 'font-body text-body-md text-on-surface'); p.append(el('span', 'font-label text-label-md text-primary', 'Quyết: '), document.createTextNode(r.q)); b.append(p); }
+    return b;
+  }
+  function renderTimeline() {
+    const d = get(KEY.ngay, {}), keys = Object.keys(d).sort().reverse().slice(0, 60), today = dayKey();
+    $$('[data-role="nk"]').forEach(nk => {
+      nk.replaceChildren();
+      if (!keys.length) { nk.append(el('p', 'font-body text-body-md text-on-surface-variant', 'Chưa có ngày nào được ghi. Bắt đầu bằng ba tín hiệu ở phần Thu.')); return; }
+      keys.forEach(k => {
+        const r = norm(d[k]), it = el('div', 'flex gap-gutter-md'), rail = el('div', 'flex flex-col items-center');
+        rail.append(el('span', 'w-2.5 h-2.5 mt-1.5 rounded-full bg-primary flex-none'), el('span', 'flex-1 w-px mt-1 bg-outline-variant'));
+        const det = el('details', 'flex-1 min-w-0 pb-gutter-md'), sm = el('summary', 'cursor-pointer font-body text-body-md text-on-surface');
+        sm.append(el('span', 'font-mono text-mono-sm text-primary tabular-nums', (k === today ? 'Hôm nay ' : '') + keyToDM(k) + ': '), document.createTextNode(gist(r) || '(chưa có dòng nào)'));
+        det.append(sm, dayBody(r)); it.append(rail, det); nk.append(it);
+      });
+    });
+    renderWeek();
+  }
+  const STOP = new Set('và của là có không được cho một những này khi để với các mình đang thấy nhưng rất cũng thì như nên sẽ đã vì nếu hay hoặc trong ra vào lên xuống đó nào gì ai tôi bạn họ nó đây kia còn chỉ rồi lại nữa mà bị từ tại theo về trên dưới sau trước hơn nhất nhiều ít đều vẫn cần phải muốn biết làm hôm nay ngày mai việc người chưa sao thế vậy tin nói liên quan'.split(' '));
+  function week() {
+    const d = get(KEY.ngay, {}), now = new Date(), days = [];
+    for (let i = 0; i < 7; i++) { const t = new Date(now.getTime() - i * 864e5), k = dayKey(t); if (d[k]) days.push([k, norm(d[k])]); }
+    const lv = { 'Chính thức': 0, 'Tin đồn': 0, 'Cảm giác': 0 }, seen = {};
+    days.forEach(([k, r]) => {
+      const text = [...r.s.flatMap(x => [x.t, x.w]), r.tin.title, r.tin.a, r.tin.b, r.tin.c, r.q, r.note].join(' ').toLowerCase();
+      r.s.forEach(x => { if (x.t && lv[x.m] != null) lv[x.m]++; });
+      const w = (text.match(/\p{L}+/gu) || []).filter(x => x.length >= 2), grams = new Set();
+      w.forEach((x, i) => { if (!STOP.has(x) && x.length >= 4) grams.add(x); if (i && !STOP.has(x) && !STOP.has(w[i - 1])) grams.add(w[i - 1] + ' ' + x); });
+      grams.forEach(g => { (seen[g] = seen[g] || new Set()).add(k); });
+    });
+    const rep = Object.entries(seen).filter(([g, s]) => s.size >= 2).sort((a, b) => b[1].size - a[1].size || b[0].length - a[0].length).slice(0, 8);
+    return { n: days.length, lv, rep };
+  }
+  function renderWeek() {
+    const w = week(), wk = get(KEY.tuan, {})[weekKey()] || '';
+    $$('[data-role="wk"]').forEach(d => {
+      const open = d.open; d.replaceChildren();
+      d.append(el('summary', 'cursor-pointer font-label text-label-lg text-primary', 'Nhìn lại 7 ngày qua'));
+      const b = el('div', 'flex flex-col gap-gutter-sm pt-gutter-sm');
+      b.append(el('p', 'font-body text-body-md text-on-surface', 'Bạn đã ghi ' + w.n + '/7 ngày. Tín hiệu: ' + w.lv['Chính thức'] + ' chính thức, ' + w.lv['Tin đồn'] + ' tin đồn, ' + w.lv['Cảm giác'] + ' cảm giác.'));
+      b.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Cái gì đang lặp lại?'));
+      b.append(el('p', 'font-body text-body-md text-on-surface', w.rep.length ? w.rep.map(([g, s]) => g + ' (' + s.size + ' ngày)').join(', ') : 'Chưa đủ dữ liệu: cần ít nhất 2 ngày có chữ giống nhau.'));
+      b.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Chỉ đếm chữ trong ghi chú của bạn, không phải phân tích của AI.'));
+      const l = el('label', 'font-label text-label-lg text-primary', 'Mình đang bỏ lỡ cái gì?'), ta = el('textarea', FIELD); ta.rows = 3; l.htmlFor = ta.id = 'wk-' + Math.random().toString(36).slice(2, 7); ta.value = wk;
+      ta.addEventListener('input', () => { const o = get(KEY.tuan, {}); if (ta.value.trim()) o[weekKey()] = ta.value; else delete o[weekKey()]; set(KEY.tuan, o); });
+      b.append(l, ta); d.append(b); d.open = open;
+    });
+  }
+
+  /* ---------- Cấm Địa: tình trạng hệ thống, sao lưu ---------- */
+  function buildCam(v) {
+    const arts = $$('article', v), art = arts[0];
+    if (!art) return;
+    const hdr = art.querySelector('header');
+    Array.from(art.children).forEach(c => { if (c !== hdr) c.remove(); });
+    const body = el('div', 'flex flex-col gap-gutter-sm'); body.dataset.role = 'src'; art.append(body);
+    const bq = arts[1];
+    if (bq) {
+      const hh = bq.querySelector('header'), tag = hh && hh.lastElementChild;
+      if (tag && /Chưa mở/.test(tag.textContent)) { tag.textContent = 'Hoạt động'; tag.className = BADGE + 'bg-success-container text-on-success-container'; }
+      const p = bq.querySelector('p'); if (p) p.textContent = 'Ghi chú riêng cho bạn. Mọi thứ bạn ghi chỉ nằm trên máy này, hãy tải bản sao lưu thỉnh thoảng vì xóa dữ liệu trình duyệt là mất hẳn.';
+      const nl = el('label', 'font-label text-label-lg text-primary', 'Ghi chú riêng của bạn'), nt = el('textarea', FIELD.replace('bg-surface-container-lowest border-outline-variant', 'bg-crimson-surface border-crimson-border').replace('text-on-surface', 'text-silver-ink'));
+      nt.rows = 4; nt.dataset.role = 'bqt'; nt.value = get(KEY.bqt, ''); nl.htmlFor = nt.id = 'bqt-' + Math.random().toString(36).slice(2, 7);
+      let tb; nt.addEventListener('input', () => { clearTimeout(tb); tb = setTimeout(() => { set(KEY.bqt, nt.value); $$('[data-role="bqt"]').forEach(o => { if (o !== nt) o.value = nt.value; }); }, 500); });
+      bq.append(nl, nt);
+      const r = el('div', 'flex flex-wrap gap-gutter-sm'), ex = el('button', BTN, 'Tải bản sao lưu'); ex.type = 'button'; ex.onclick = exportData;
+      const im = el('button', 'inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded border border-crimson-border text-silver-ink font-label text-label-lg hover:text-primary', 'Khôi phục từ file'); im.type = 'button';
+      const fi = el('input'); fi.type = 'file'; fi.accept = 'application/json'; fi.hidden = true; fi.onchange = () => importData(fi);
+      im.onclick = () => fi.click(); r.append(ex, im, fi); bq.append(r);
+    }
+  }
+  function renderSources() {
+    const h = T.S.health, old = !h || !h.updated || Date.now() - new Date(h.updated) > 3 * 36e5, bad = h && (h.sources || []).some(s => s.status !== 'ok');
+    const txt = !h || !h.updated ? 'Chưa có dữ liệu' : old ? 'Dữ liệu cũ' : bad || !h.run_ok ? 'Có nguồn lỗi' : 'Ổn định';
+    $$('.view[data-view="cam"]').forEach(v => { const a = $$('article', v)[0], bd = a && a.querySelector('header').lastElementChild;
+      if (bd) { bd.textContent = txt; bd.className = BADGE + (txt === 'Ổn định' ? 'bg-success-container text-on-success-container' : 'bg-secondary-container text-on-secondary-container'); } });
+    $$('[data-role="src"]').forEach(d => {
+      d.replaceChildren();
+      if (!h || !h.updated) { d.append(el('p', 'font-body text-body-md text-silver-ink', 'Chưa có báo cáo từ bộ thu thập.')); return; }
+      d.append(el('p', 'font-mono text-mono-sm text-on-surface-variant', 'Lần chạy cuối: ' + hmv(h.updated) + ' · ' + dmy(h.updated)));
+      (h.sources || []).forEach(s => { const r = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+        r.append(el('span', 'font-body text-body-md text-silver-ink', s.name), el('span', 'font-mono text-mono-sm ' + (s.status === 'ok' ? 'text-primary' : 'text-crimson-accent'),
+          s.status === 'ok' ? s.items + ' tin' + (s.filtered ? ', bỏ ' + s.filtered : '') : s.status === 'ngu_dong' ? 'Ngủ đông' : 'Lỗi')); d.append(r); });
+    });
+  }
+  function exportData() {
+    const o = { v: 3, ngay: new Date().toISOString(), nhatky: get(KEY.ngay, {}), tuan: get(KEY.tuan, {}), dang: get(KEY.dang, []), ghim: get(KEY.ghim, []), tukhoa: get(KEY.tk, []), bqt: get(KEY.bqt, '') };
+    const a = el('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(o, null, 1)], { type: 'application/json' }));
+    a.download = 'thien-co-cac-sao-luu-' + dayKey() + '.json'; document.body.append(a); a.click(); a.remove();
+  }
+  function importData(fi) {
+    const file = fi.files[0]; fi.value = ''; if (!file) return;
+    const r = new FileReader();
+    r.onload = () => { try {
+      const o = JSON.parse(r.result);
+      if (!o || ![2, 3].includes(o.v) || typeof o.nhatky !== 'object' || Array.isArray(o.nhatky) || typeof o.tuan !== 'object') throw 0;
+      const ok = (x, t) => x === undefined || (t === 'a' ? Array.isArray(x) : typeof x === 'string');
+      if (!ok(o.dang, 'a') || !ok(o.ghim, 'a') || !ok(o.tukhoa, 'a') || !ok(o.bqt, 's')) throw 0;
+      if (!confirm('Khôi phục sẽ thay toàn bộ nhật ký hiện có trên máy này. Tiếp tục?')) return;
+      set(KEY.ngay, o.nhatky); set(KEY.tuan, o.tuan); set(KEY.dang, o.dang || []); set(KEY.ghim, o.ghim || []); set(KEY.tk, o.tukhoa || []); set(KEY.bqt, o.bqt || ''); cur = norm(o.nhatky[dayKey()]); $$('[data-role="bqt"]').forEach(x => { x.value = o.bqt || ''; }); renderAll(); if (T.refresh) T.refresh();
+    } catch (e) { alert('File không đúng định dạng bản sao lưu của Thiên Cơ Các.'); } };
+    r.readAsText(file);
+  }
+
+  /* ---------- Đổi tên mục, ẩn phòng thừa ---------- */
+  function relabel() {
+    const REN = { 'Đại Sảnh': 'Hôm nay', 'Thiên Cơ Bảng': 'Nguyên liệu', 'Bản tin tình báo công khai': 'Phòng làm việc riêng' };
+    $$('.view span, .view p').forEach(e => {
+      if (e.children.length) return;
+      const t = e.textContent.trim();
+      if (REN[t]) e.textContent = REN[t];
+    });
+    $$('.view[data-view="bang"]').forEach(v => { const m = v.querySelector('main');
+      if (m) m.prepend(el('p', 'font-body text-body-md text-on-surface-variant', 'Tin tự động thu thập mỗi giờ. Thấy tin đáng nghĩ thì bấm "Chọn làm tin của ngày".')); });
+    document.title = 'Thiên Cơ Các · Phòng làm việc riêng';
+  }
+
+  window.addEventListener('tcc:pick', e => {
+    const d = e.detail || {};
+    cur.tin.title = String(d.title || ''); cur.tin.source = String(d.source || ''); cur.tin.url = isHttp(d.url) ? d.url : '';
+    save(); renderToday(); location.hash = '#sanh';
+    setTimeout(() => { const f = $$('.view.on [data-f="tin.a"]').find(x => x.offsetParent); if (f) f.focus(); }, 80);
+  });
+
+  /* ---------- Dâng Tin / Hỏi Cơ (ngay dưới Mật Báo) ---------- */
+  const dang = () => get(KEY.dang, []), ghim = () => get(KEY.ghim, []);
+  let dmode = 'tin', dlevel = 'Tin đồn', CFG = {}, F = null;
+  const chipCls = on => 'px-gutter-sm py-gutter-xs rounded-full border font-label text-label-sm transition-colors ' + (on ? 'bg-primary text-on-primary border-primary' : 'border-outline-variant text-on-surface-variant hover:text-on-surface');
+  const GH = 'font-label text-label-md text-on-surface-variant hover:text-primary transition-colors';
+  fetch('config.json', { cache: 'no-cache' }).then(r => r.json()).then(j => { CFG = j || {}; renderDang(); }).catch(() => { });
+  fetch('filters.json', { cache: 'no-cache' }).then(r => r.json()).then(j => { F = j; renderRooms(); }).catch(() => { });
+  function buildDang(desk) {
+    const c = el('div', 'bg-surface-container-low border border-outline-variant rounded-md flex flex-col gap-gutter-md ' + (desk ? 'p-gutter-lg' : 'p-gutter-md')); c.dataset.role = 'dang';
+    const modes = el('div', 'flex gap-gutter-xs'); modes.dataset.role = 'dmodes';
+    const from = el('input', FIELD); from.placeholder = 'Người gửi (không bắt buộc)'; from.setAttribute('aria-label', 'Người gửi');
+    const text = el('textarea', FIELD); text.rows = 3; text.setAttribute('aria-label', 'Nội dung');
+    const url = el('input', FIELD); url.placeholder = 'Link (nếu có)'; url.setAttribute('aria-label', 'Link');
+    const lv = el('div', 'flex flex-wrap gap-gutter-xs'); lv.dataset.role = 'dlevels';
+    const row = el('div', 'flex items-center justify-between gap-gutter-md'), w = el('span', 'font-label text-label-md text-error'); w.dataset.warn = '';
+    const btn = el('button', BTN, 'Ghi'); btn.type = 'button';
+    btn.onclick = () => {
+      const tx = text.value.trim(); if (!tx) { text.focus(); return; }
+      const a = dang(); a.unshift({ id: 'd' + Date.now(), t: new Date().toISOString(), kind: dmode, from: from.value.trim(), text: tx, url: isHttp(url.value.trim()) ? url.value.trim() : '', muc: dmode === 'tin' ? dlevel : '' });
+      if (set(KEY.dang, a)) { text.value = ''; url.value = ''; from.value = ''; }
+      renderDang(); renderRooms();
+    };
+    row.append(w, btn);
+    const hint = el('p', 'font-label text-label-md text-on-surface-variant'); hint.dataset.role = 'dhint';
+    const list = el('div', 'flex flex-col gap-gutter-sm'); list.dataset.role = 'dlist';
+    c.append(el('span', 'font-label text-label-md text-on-surface-variant', 'DÂNG TIN / HỎI CƠ · người quanh bạn gửi'), modes, from, text, url, lv, row, hint, list);
+    return c;
+  }
+  function dangCard(x) {
+    const c = el('div', 'border border-outline-variant rounded p-gutter-sm flex flex-col gap-gutter-xs'), h = el('div', 'flex items-center justify-between gap-gutter-sm');
+    h.append(el('span', 'font-label text-label-md text-primary', (x.from || 'Ẩn danh') + ' · ' + dmy(x.t)), x.muc ? el('span', BADGE + LV[x.muc], x.muc) : el('span'));
+    c.append(h, el('p', 'font-body text-body-md text-on-surface text-pretty', x.text));
+    if (isHttp(x.url)) { const a = el('a', 'font-label text-label-md text-primary underline', 'Mở link'); a.href = x.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; c.append(a); }
+    const r = el('div', 'flex flex-wrap gap-gutter-md');
+    const use = el('button', GH, 'Dùng làm tín hiệu hôm nay'), pin = el('button', GH, 'Ghim vào Tàng Thư Lâu'), del = el('button', GH, 'Xóa');
+    [use, pin, del].forEach(b => { b.type = 'button'; });
+    use.onclick = () => { const i = cur.s.findIndex(q => !q.t); if (i < 0) { alert('Cả ba ô tín hiệu hôm nay đã có chữ.'); return; }
+      cur.s[i] = { t: x.text.slice(0, 160), w: 'Do ' + (x.from || 'người quanh mình') + ' dâng', m: x.muc || 'Tin đồn' }; save(); renderToday(); };
+    pin.onclick = () => pinAdd({ id: x.id, title: x.text, url: x.url, source: 'Do ' + (x.from || 'người quanh mình') + ' dâng' });
+    del.onclick = () => { if (confirm('Xóa mục này?')) { set(KEY.dang, dang().filter(y => y.id !== x.id)); renderDang(); renderRooms(); } };
+    r.append(use, pin, del); c.append(r); return c;
+  }
+  function renderDang() {
+    const a = dang().filter(x => x.kind === 'tin');
+    $$('[data-role="dang"]').forEach(c => {
+      const modes = c.querySelector('[data-role="dmodes"]'); modes.replaceChildren();
+      [['tin', 'Dâng tin'], ['hoi', 'Hỏi cơ']].forEach(([k, l]) => { const b = el('button', chipCls(dmode === k), l); b.type = 'button'; b.onclick = () => { dmode = k; renderDang(); }; modes.append(b); });
+      c.querySelector('textarea').placeholder = dmode === 'tin' ? 'Tin họ đưa cho bạn…' : 'Câu hỏi họ đang kẹt…';
+      c.querySelector('input[placeholder^="Link"]').style.display = dmode === 'tin' ? '' : 'none';
+      const lv = c.querySelector('[data-role="dlevels"]'); lv.style.display = dmode === 'tin' ? '' : 'none'; lv.replaceChildren();
+      LEVELS.forEach(m => { const b = el('button', chipCls(dlevel === m), m); b.type = 'button'; b.onclick = () => { dlevel = m; renderDang(); }; lv.append(b); });
+      const hint = c.querySelector('[data-role="dhint"]');
+      hint.textContent = (dmode === 'tin' ? 'Tin dâng vào Mật Báo ngay bên dưới. ' : 'Câu hỏi vào Tàng Thư Lâu (Nội Các). ') + (isHttp(CFG.form_url) ? 'Để người khác tự gửi: ' : 'Hiện bạn ghi hộ người gửi. Muốn họ tự gửi từ điện thoại của họ, cần thêm một nơi nhận (ví dụ Google Form miễn phí).');
+      if (isHttp(CFG.form_url)) { const b = el('button', 'underline', 'sao chép link nhận tin'); b.type = 'button'; b.onclick = () => { if (navigator.clipboard) navigator.clipboard.writeText(CFG.form_url); b.textContent = 'đã sao chép'; }; hint.append(b); }
+      const list = c.querySelector('[data-role="dlist"]'); list.replaceChildren();
+      if (a.length) list.append(el('span', 'font-label text-label-md text-on-surface-variant', 'Đã vào Mật Báo (' + a.length + ')'));
+      a.slice(0, 8).forEach(x => list.append(dangCard(x)));
+    });
+  }
+  function pinAdd(p) {
+    const g = ghim(); if (g.some(x => x.id === p.id)) return;
+    g.unshift({ id: String(p.id), t: new Date().toISOString(), title: String(p.title || '').slice(0, 300), url: isHttp(p.url) ? p.url : '', source: String(p.source || '') });
+    set(KEY.ghim, g); renderRooms();
+  }
+  window.addEventListener('tcc:pin', e => { if (e.detail) pinAdd(e.detail); });
+
+  /* ---------- Nội Các: ba phòng đang hoạt động ---------- */
+  function buildNoi(v) {
+    const intro = v.querySelector('main > header p, main > div p'); if (intro) intro.textContent = 'Các phòng đang hoạt động, lấy dữ liệu từ chính những gì bạn ghim, ghi và theo dõi.';
+    const KEYS = { 'Tàng Thư Lâu': 'tang', 'Thiên Công Phường': 'cong', 'Diễn Toán Đài': 'dien' };
+    $$('article', v).forEach(a => {
+      const h = a.querySelector('h3'), k = h && KEYS[h.textContent.trim()]; if (!k) return;
+      const tag = $$('span', a).find(x => /Chưa mở/.test(x.textContent)); if (tag) { tag.textContent = 'Hoạt động'; tag.className = BADGE + 'bg-success-container text-on-success-container'; }
+      $$('.material-symbols-outlined', a).forEach(i => { if (i.textContent.trim() === 'lock') i.textContent = 'check_circle'; });
+      const live = el('div', 'flex flex-col gap-gutter-sm'); live.dataset.room = k;
+      const p = a.querySelector('p'); (p || a).after(live);
+    });
+  }
+  const st = t => el('span', 'font-label text-label-lg text-primary', t);
+  const rowLine = 'flex items-start justify-between gap-gutter-sm py-gutter-xs border-b border-smoky-border';
+  const link = (txt, url) => { if (!isHttp(url)) return el('span', 'font-body text-body-md text-silver-ink', txt); const a = el('a', 'font-body text-body-md text-silver-ink underline', txt); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
+  const mini = (t, fn) => { const b = el('button', GH, t); b.type = 'button'; b.onclick = fn; return b; };
+  function renderRooms() {
+    const g = ghim(), h = dang().filter(x => x.kind === 'hoi'), kw = get(KEY.tk, []);
+    $$('[data-room="tang"]').forEach(d => {
+      d.replaceChildren(st('Đang lưu ' + g.length + ' sự kiện đã ghim'));
+      g.slice(0, 8).forEach(x => { const r = el('div', rowLine), l = el('div', 'min-w-0 flex flex-col'); l.append(link(x.title, x.url), el('span', 'font-label text-label-md text-on-surface-variant', (x.source || '') + ' · ' + dmy(x.t)));
+        r.append(l, mini('Bỏ ghim', () => { set(KEY.ghim, ghim().filter(y => y.id !== x.id)); renderRooms(); if (T.refresh) T.refresh(); })); d.append(r); });
+      d.append(st(h.length + ' câu hỏi đang kẹt (Hỏi Cơ)'));
+      h.slice(0, 8).forEach(x => { const r = el('div', rowLine), l = el('div', 'min-w-0 flex flex-col'); l.append(el('span', 'font-body text-body-md text-silver-ink', x.text), el('span', 'font-label text-label-md text-on-surface-variant', (x.from || 'Ẩn danh') + ' · ' + dmy(x.t)));
+        r.append(l, mini('Xong', () => { set(KEY.dang, dang().filter(y => y.id !== x.id)); renderDang(); renderRooms(); })); d.append(r); });
+    });
+    $$('[data-room="cong"]').forEach(d => {
+      d.replaceChildren();
+      if (F) {
+        const n1 = Object.keys(F.topics_1 || {}).length, n2 = Object.keys(F.topics_2 || {}).length, bl = (F.block_all || []).length + Object.values(F.block_by_type || {}).reduce((a, x) => a + x.length, 0);
+        d.append(st('Đang theo dõi ' + (n1 + n2 + (kw.length ? 1 : 0)) + ' bộ lọc'), el('p', 'font-body text-body-md text-silver-ink', n1 + ' chủ đề tin nóng, ' + n2 + ' lĩnh vực luật, chặn ' + bl + ' từ khóa rác.'));
+      } else d.append(st('Đang theo dõi bộ lọc'), el('p', 'font-body text-body-md text-silver-ink', 'Chưa đọc được filters.json.'));
+      const chips = el('div', 'flex flex-wrap gap-gutter-xs');
+      kw.forEach(k => { const b = el('button', 'px-gutter-sm py-gutter-xs rounded-full border border-smoky-border text-silver-ink font-label text-label-sm', k + ' ×'); b.type = 'button'; b.onclick = () => { set(KEY.tk, get(KEY.tk, []).filter(x => x !== k)); renderRooms(); if (T.refresh) T.refresh(); }; chips.append(b); });
+      const inp = el('input', FIELD.replace('bg-surface-container-lowest border-outline-variant', 'bg-smoky-surface border-smoky-border').replace('text-on-surface', 'text-silver-ink')); inp.placeholder = 'Thêm từ khóa của bạn (ví dụ: xăng)'; inp.setAttribute('aria-label', 'Từ khóa theo dõi');
+      const add = el('button', BTN, 'Thêm'); add.type = 'button';
+      const go = () => { const v = inp.value.trim().toLowerCase(); if (!v) return; const a = get(KEY.tk, []); if (!a.includes(v)) a.push(v); set(KEY.tk, a); renderRooms(); if (T.refresh) T.refresh(); };
+      add.onclick = go; inp.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+      const r = el('div', 'flex gap-gutter-sm'); r.append(inp, add);
+      d.append(el('span', 'font-label text-label-md text-on-surface-variant', 'Từ khóa của bạn (hiện thành nút lọc "Từ khóa của tôi" trong Nguyên liệu)'), chips, r);
+    });
+    const days = Object.entries(get(KEY.ngay, {})).filter(([, r]) => r && r.tin && r.tin.title).sort().reverse();
+    $$('[data-room="dien"]').forEach(d => {
+      d.replaceChildren(st(days.length ? 'Đang có ' + days.length + ' kịch bản phân tích' : 'Chưa có kịch bản nào'));
+      if (days.length) { const [k, r] = days[0], b = norm(r);
+        d.append(el('span', 'font-label text-label-md text-on-surface-variant', 'Mới nhất · ' + keyToDM(k)), el('p', 'font-body text-body-md text-silver-ink', b.tin.title));
+        [['a', 'Tin nói gì?'], ['b', 'Liên quan gì tới mình?'], ['c', 'Ngày mai làm gì?']].forEach(([f, l]) => { if (!b.tin[f]) return; const p = el('p', 'font-body text-body-md text-silver-ink'); p.append(el('span', 'font-label text-label-md text-on-surface-variant', l + ' '), document.createTextNode(b.tin[f])); d.append(p); });
+      } else d.append(el('p', 'font-body text-body-md text-silver-ink', 'Chọn một tin ở Nguyên liệu rồi viết 3 dòng ở phòng Hôm nay.'));
+      const a = el('a', 'font-label text-label-md text-primary underline', 'Viết thêm ở phòng Hôm nay'); a.href = '#sanh'; d.append(a);
+    });
+  }
+
+  function renderAll() { renderToday(); renderTimeline(); renderSources(); renderDang(); renderRooms(); warn(); }
+  relabel();
+  $$('.view[data-view="sanh"]').forEach(buildToday);
+  $$('.view[data-view="noi"]').forEach(buildNoi);
+  $$('.view[data-view="cam"]').forEach(buildCam);
+  T.render = renderSources;
+  renderAll();
 })();
 
 </script>
