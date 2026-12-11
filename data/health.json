@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:51:04.346178+00:00",
+ "updated": "2026-12-11T09:52:58.588457+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00"
+   "last_ok": "2026-12-11T09:52:58.588457+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,16 +16,16 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00"
+   "last_ok": "2026-12-11T09:52:58.588457+00:00"
   },
   {
    "id": "vnexpress-sohoa",
    "name": "VnExpress - Số hóa",
    "status": "ok",
-   "items": 24,
+   "items": 25,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00",
-   "filtered": 6
+   "last_ok": "2026-12-11T09:52:58.588457+00:00",
+   "filtered": 5
   },
   {
    "id": "tuoitre-thoisu",
@@ -33,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00"
+   "last_ok": "2026-12-11T09:52:58.588457+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,7 +41,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00"
+   "last_ok": "2026-12-11T09:52:58.588457+00:00"
   },
   {
    "id": "bbc-world",
@@ -49,7 +49,7 @@
    "status": "ok",
    "items": 16,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00",
+   "last_ok": "2026-12-11T09:52:58.588457+00:00",
    "filtered": 14
   },
   {
@@ -58,7 +58,7 @@
    "status": "ok",
    "items": 2,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00",
+   "last_ok": "2026-12-11T09:52:58.588457+00:00",
    "filtered": 28
   },
   {
@@ -67,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00"
+   "last_ok": "2026-12-11T09:52:58.588457+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00"
+   "last_ok": "2026-12-11T09:52:58.588457+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,13 +83,13 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-11T07:51:04.346178+00:00"
+   "last_ok": "2026-12-11T09:52:58.588457+00:00"
   }
  ],
  "counts": {
-  "1": 259,
+  "1": 271,
   "2": 3,
-  "3": 71
+  "3": 75
  },
  "warnings": [],
  "ai": {
@@ -107,6 +107,12 @@
    "note": "Chưa có khóa GEMINI_API_KEY",
    "requests": 0,
    "model": null
+  },
+  "bantin": {
+   "status": "ok",
+   "stories": 38,
+   "n_items": 60,
+   "note": ""
   }
  }
 }
