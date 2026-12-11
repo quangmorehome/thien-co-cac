@@ -43,3 +43,9 @@ Mỗi lần chạy chỉ gửi AI tối đa N tin đã qua lọc (N đặt trong
    - AI chỉ phân tích đúng nội dung được dán, không tự truy cập link.
    - Nội dung dán vào **chỉ lưu trên máy người dùng** (TĐ-09), không đưa lên repo công khai và không gửi AI trừ khi người dùng bấm yêu cầu phân tích (file 03, mục 6).
    - Hệ thống không lưu toàn văn nội dung của bên thứ ba lâu dài, chỉ lưu bản tóm tắt tự viết và link (TĐ-08).
+
+## 7. Mỗi tin chỉ nằm ở một mục, gộp tin cùng một chuyện (cập nhật 2026-12-11)
+- Một tin xuất hiện ở nhiều nguồn hoặc nhiều mục thì chỉ giữ **một thẻ**. Thứ tự ưu tiên khi trùng: Pháp Lệnh, rồi Thiên Hạ, rồi Phong Văn.
+- Các tin cùng một chuyện do các báo khác nhau đưa trong vòng 36 giờ được gộp thành một thẻ, ghi "Cũng đăng: tên các báo". Tin của cùng một báo không bị gộp (có thể là bài cập nhật).
+- Gộp chỉ ghi nhận số báo cùng đưa, **không tự nâng nhãn độ chắc chắn** (cần nguồn độc lập thật sự, quy tắc 02).
+- Mỗi tin có điểm quan trọng theo bốn tiêu chí của chủ trang: nhiều báo cùng đưa; chính trị, chiến sự, kinh tế lớn; tiền bạc, giao thông, lương, nhà đất; luật sắp có hiệu lực. Trong từng mục, tin được xếp theo điểm rồi theo giờ đăng, tin điểm cao có nhãn "Quan trọng".

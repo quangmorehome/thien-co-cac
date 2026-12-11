@@ -9,6 +9,7 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 import xml.etree.ElementTree as ET
 import ai
 import digest
+import digest_local
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -180,20 +181,29 @@ def main():
     items = [i for i in merged.values() if pdate(i["published"]) and pdate(i["published"]) >= cutoff]
     items.sort(key=lambda i: i["published"], reverse=True)
 
-    kept = []  # khử trùng lặp theo tiêu đề tương tự trong cùng loại tin (quy tắc 01, mục 3)
-    for i in items:
+    kept = []  # khử trùng lặp: mỗi tin chỉ nằm ở MỘT mục (ưu tiên Pháp Lệnh, rồi Thiên Hạ, rồi Phong Văn)
+    prio = {2: 0, 1: 1, 3: 2}
+    order = sorted(items, key=lambda i: i["published"], reverse=True)
+    order.sort(key=lambda i: prio.get(i["type"], 3))
+    for i in order:
         nt = norm_title(i["title"])
-        dup = next((k for k in kept if k["type"] == i["type"] and k["source_id"] != i["source_id"]
+        dup = next((k for k in kept if k["source_id"] != i["source_id"]
                     and difflib.SequenceMatcher(None, nt, norm_title(k["title"])).ratio() >= 0.88), None)
         if dup:
             if i["source"] not in dup["also"]:
                 dup["also"].append(i["source"])  # ghi nhận, KHÔNG tự nâng nhãn (cần xác minh độc lập)
+                dup.setdefault("also_items", []).append({"source": i["source"], "title": i.get("title_vi") or i["title"], "url": i["url"], "t": i["published"]})
         else:
             kept.append(i)
+    kept = digest_local.merge_events(kept, prio)
+    kept.sort(key=lambda i: i["published"], reverse=True)
+    digest_local.annotate(kept, NOW)
 
     air = ai.enrich(kept, ROOT, NOW) if ok else {"enabled": True, "key": False, "requests": 0, "done": 0, "failed": 0, "note": "Không chạy vì mọi nguồn lỗi"}
     if ok:
         air["digest"] = digest.build(kept, ROOT, NOW)
+        if air["digest"]["status"] not in ("ok", "reused"):
+            air["bantin"] = digest_local.build(kept, ROOT, NOW)  # chưa có AI thì máy tự gom bằng quy tắc
     if ok == 0:
         warnings.append("Mọi nguồn đều lỗi: giữ nguyên news.json cũ, không ghi đè.")
     else:

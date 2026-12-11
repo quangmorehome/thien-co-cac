@@ -1482,7 +1482,7 @@ function switchDeskCat(idx) {
     const tp = S.topic[type];
     if (tp && tp !== 'all') a = a.filter(i => (i.topics || []).includes(tp));
     if (S.kw) { const k = kwList().map(x => x.toLowerCase()); a = a.filter(i => k.some(w => (i.title + ' ' + (i.summary || '')).toLowerCase().includes(w))); }
-    return a.sort((x, y) => String(y.published).localeCompare(String(x.published)));
+    return a.sort((x, y) => (y.score || 0) - (x.score || 0) || String(y.published).localeCompare(String(x.published)));
   }
   const health = () => {
     const h = S.health;
@@ -1519,7 +1519,7 @@ function switchDeskCat(idx) {
     if (isHttp(it.url)) { a.href = it.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; } else a.removeAttribute('href');
     const p = c.querySelector('p');
     if (it.summary) p.textContent = it.summary; else p.remove();
-    const meta = [it.summary_by === 'nguồn' ? 'Chưa có tóm tắt AI' : 'Tóm tắt AI', it.impact ? 'Ảnh hưởng: ' + it.impact + (it.impact_reason ? ' (' + it.impact_reason + ')' : '') : 'Chưa chấm ảnh hưởng'];
+    const meta = [].concat(it.imp ? ['Quan trọng'] : [], it.summary_by === 'AI' ? ['Tóm tắt AI'] : [], it.impact ? ['Ảnh hưởng: ' + it.impact + (it.impact_reason ? ' (' + it.impact_reason + ')' : '')] : []);
     if (it.title_vi) meta.push('Dịch bằng AI từ tiếng Anh'); else if (it.lang && it.lang !== 'vi') meta.push('Tiếng Anh, chưa dịch');
     if (it.also && it.also.length) meta.push('Cũng đăng: ' + it.also.join(', '));
     c.querySelector('footer span').textContent = meta.join(' · ');
@@ -1754,7 +1754,7 @@ function switchDeskCat(idx) {
     sec.replaceChildren(); sec.dataset.tcc = 'today';
     const head = el('div', 'flex flex-col gap-gutter-xs');
     head.append(el('h2', 'font-headline ' + (desk ? 'text-headline-lg' : 'text-headline-md') + ' text-on-surface text-balance', 'Hôm nay Thiên Cơ Các thấy gì?'),
-      el('p', 'font-body text-body-md text-on-surface-variant', 'AI đã đọc báo thay bạn ngay bên dưới. Phần của bạn nằm tiếp theo: 3 tín hiệu, 1 tin, 1 quyết định.'));
+      el('p', 'font-body text-body-md text-on-surface-variant', 'Tin đã được gom sẵn ngay bên dưới, bấm Nghe nếu muốn máy đọc. Phần của bạn nằm tiếp theo: 3 tín hiệu, 1 tin, 1 quyết định.'));
     const gs = el('p', 'font-body text-body-md text-primary'); gs.dataset.role = 'goiy'; gs.textContent = 'Gợi ý hôm nay: ' + promptToday();
     const sk = el('p', 'font-mono text-mono-sm text-on-surface-variant tabular-nums'); sk.dataset.role = 'streak';
     const ics = el('button', 'self-start font-label text-label-md text-on-surface-variant hover:text-primary underline', 'Nhắc tôi lúc 7:00 mỗi sáng (thêm vào Lịch)'); ics.type = 'button'; ics.onclick = downloadIcs;
@@ -1926,9 +1926,10 @@ function switchDeskCat(idx) {
         const r = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
         r.append(el('span', 'font-body text-body-md text-silver-ink', 'AI Gemini'), el('span', 'font-mono text-mono-sm ' + (okAi ? 'text-primary' : 'text-crimson-accent'), !a.enabled ? 'Tắt' : !a.key ? 'Chưa có khóa' : a.done + ' tin, ' + a.failed + ' lỗi')); d.append(r);
         if (a.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', a.note));
-        if (a.digest) { const g = a.digest, okG = g.status === 'ok' || g.status === 'reused', r2 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+        const g0 = (a.digest && (a.digest.status === 'ok' || a.digest.status === 'reused')) ? a.digest : (a.bantin || a.digest); const how = a.digest && (a.digest.status === 'ok' || a.digest.status === 'reused') ? 'AI' : 'Máy gom';
+        if (g0) { const g = g0, okG = g.status === 'ok' || g.status === 'reused', r2 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
           r2.append(el('span', 'font-body text-body-md text-silver-ink', 'Bản tin AI'), el('span', 'font-mono text-mono-sm ' + (okG ? 'text-primary' : 'text-crimson-accent'),
-            g.status === 'ok' ? g.stories + ' diễn biến' : g.status === 'reused' ? 'giữ bản cũ' : g.status === 'failed' ? 'lỗi' : 'chưa chạy')); d.append(r2);
+            g.status === 'ok' ? how + ': ' + g.stories + ' diễn biến' : g.status === 'reused' ? 'giữ bản cũ' : g.status === 'failed' ? 'lỗi' : 'chưa chạy')); d.append(r2);
           if (g.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', g.note)); } }
       (h.sources || []).forEach(s => { const r = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
         r.append(el('span', 'font-body text-body-md text-silver-ink', s.name), el('span', 'font-mono text-mono-sm ' + (s.status === 'ok' ? 'text-primary' : 'text-crimson-accent'),
@@ -2092,8 +2093,9 @@ function switchDeskCat(idx) {
     });
   }
 
-  /* ---------- Bản tin AI: diễn biến trong ngày (đọc từ data/digest.json, không cần bấm gì) ---------- */
+  /* ---------- Bản tin tổng hợp: diễn biến trong ngày (đọc từ data/digest.json, không cần bấm gì) + bộ đọc thành tiếng ---------- */
   const IMPACT_CLS = { 'Cần hành động': 'bg-primary text-on-primary', 'Nên biết': 'bg-secondary-container text-on-secondary-container', 'Tham khảo': 'bg-surface-container-highest text-on-surface-variant border border-outline-variant' };
+  let showAll = false;
   function buildDigest(desk) {
     const c = el('div', 'bg-surface-container-low border border-outline-variant rounded-md flex flex-col gap-gutter-md ' + (desk ? 'p-gutter-lg' : 'p-gutter-md')); c.dataset.role = 'digest';
     return c;
@@ -2108,31 +2110,100 @@ function switchDeskCat(idx) {
     if (isHttp(x.url)) { a.href = x.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     w.append(a, el('span', 'font-label text-label-md text-on-surface-variant', ' · ' + x.source)); return w;
   }
+  const TTS = { q: [], pos: 0, playing: false, rate: 1, voice: null, gen: 0, lock: null, d: null };
+  const hasTTS = () => 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+  function pickVoice() { if (!hasTTS()) return; TTS.voice = speechSynthesis.getVoices().find(v => /^vi([-_]|$)/i.test(v.lang)) || null; }
+  if (hasTTS()) { pickVoice(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { pickVoice(); renderPlayers(); }); }
+  const say = (n, w) => n + ' ' + w;
+  function script(d) {
+    const q = [], push = (story, text) => text.split(/(?<=[.!?;:])\s+/).reduce((a, x) => { const l = a[a.length - 1]; if (l && (l + ' ' + x).length < 170) a[a.length - 1] = l + ' ' + x; else a.push(x); return a; }, []).forEach(t => { if (t.trim()) q.push({ story, text: t.trim() }); });
+    const u = new Date(d.updated), hh = +hmv(d.updated).split(':')[0], mm = +hmv(d.updated).split(':')[1];
+    push(-1, 'Bản tin tổng hợp của Thiên Cơ Các, cập nhật lúc ' + say(hh, 'giờ') + (mm ? ' ' + say(mm, 'phút') : '') + '. ' + (d.headline || '') );
+    d.stories.forEach((s, i) => push(i, 'Diễn biến thứ ' + (i + 1) + (s.important ? ', tin quan trọng' : '') + '. ' + s.title.replace(/[.]+$/, '') + '. ' + s.summary + ' ' + (s.outlets && s.outlets.length ? 'Các báo đưa tin: ' + s.outlets.join(', ') + '.' : '')));
+    push(d.stories.length, 'Hết bản tin. Chi tiết từng diễn biến có link bài gốc trên trang.');
+    return q;
+  }
+  const estMin = () => { const w = TTS.q.reduce((n, x) => n + x.text.split(/\s+/).length, 0); return Math.max(1, Math.round(w / (150 * TTS.rate))); };
+  function stopAudio(keep) {
+    TTS.playing = false; TTS.gen++;
+    if (hasTTS()) speechSynthesis.cancel();
+    if (TTS.lock) { try { TTS.lock.release(); } catch (e) { } TTS.lock = null; }
+    if (!keep) TTS.pos = 0;
+    renderPlayers();
+  }
+  function speakAt(pos) {
+    if (!hasTTS()) return;
+    TTS.gen++; const my = TTS.gen; speechSynthesis.cancel();
+    if (pos >= TTS.q.length) { stopAudio(false); return; }
+    const was = TTS.playing; TTS.pos = pos; TTS.playing = true;
+    const u = new SpeechSynthesisUtterance(TTS.q[pos].text); u.lang = 'vi-VN'; if (TTS.voice) u.voice = TTS.voice; u.rate = TTS.rate;
+    u.onend = () => { if (my === TTS.gen && TTS.playing) speakAt(pos + 1); };
+    u.onerror = () => { if (my === TTS.gen && TTS.playing) speakAt(pos + 1); };
+    speechSynthesis.speak(u);
+    if (!TTS.lock && navigator.wakeLock) navigator.wakeLock.request('screen').then(l => { TTS.lock = l; }).catch(() => { });
+    if (was) renderStat(); else renderPlayers();
+  }
+  const storyStart = i => { const k = TTS.q.findIndex(x => x.story === i); return k < 0 ? TTS.q.length : k; };
+  function jump(dir) { const cur = TTS.q[Math.min(TTS.pos, TTS.q.length - 1)]; const st = cur ? cur.story : -1; speakAt(storyStart(Math.max(-1, st + dir))); }
+  function play() {
+    const d = T.S.digest; if (!d || !d.stories || !d.stories.length) return;
+    if (TTS.d !== d.updated) { TTS.d = d.updated; TTS.q = script(d); TTS.pos = 0; }
+    speakAt(TTS.pos);
+  }
+  function statText() {
+    const cur = TTS.q[TTS.pos], d = T.S.digest, n = d && d.stories ? d.stories.length : 0;
+    if (TTS.playing && cur) return cur.story < 0 ? 'Đang đọc phần mở đầu' : cur.story >= n ? 'Sắp hết bản tin' : 'Đang đọc diễn biến ' + (cur.story + 1) + '/' + n + ': ' + d.stories[cur.story].title;
+    return 'Bản tin dài khoảng ' + (TTS.q.length ? estMin() : Math.max(1, Math.round(((d && d.est_words) || 0) / (150 * TTS.rate)))) + ' phút ở tốc độ này. Bạn cần chạm một lần để bắt đầu (trình duyệt không cho tự phát tiếng).';
+  }
+  function renderStat() { $$('[data-role="pstat"]').forEach(e => { e.textContent = statText(); }); }
+  function renderPlayers() {
+    $$('[data-role="player"]').forEach(p => {
+      p.replaceChildren();
+      if (!hasTTS()) { p.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Trình duyệt này không hỗ trợ đọc thành tiếng. Hãy thử Safari trên iPhone hoặc Microsoft Edge trên máy tính.')); return; }
+      if (!TTS.voice) { p.append(el('p', 'font-label text-label-md text-error', 'Thiết bị này chưa có giọng đọc tiếng Việt. iPhone: vào Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, thêm Tiếng Việt. Máy tính: dùng Microsoft Edge (có giọng tiếng Việt), hoặc thêm giọng tiếng Việt trong Cài đặt Windows, mục Giọng nói. Sau đó tải lại trang.')); return; }
+      const bar = el('div', 'flex flex-wrap items-center gap-gutter-sm');
+      const main = el('button', BTN, TTS.playing ? 'Tạm dừng' : TTS.pos > 0 ? 'Tiếp tục nghe' : 'Nghe bản tin'); main.type = 'button'; main.onclick = () => { if (TTS.playing) stopAudio(true); else play(); };
+      const mk = (t, f) => { const b = el('button', chipCls(false), t); b.type = 'button'; b.onclick = f; return b; };
+      bar.append(main, mk('Tin trước', () => { if (TTS.q.length) jump(-1); }), mk('Tin kế', () => { if (TTS.q.length) jump(1); }));
+      if (TTS.playing || TTS.pos > 0) bar.append(mk('Dừng hẳn', () => stopAudio(false)));
+      p.append(bar);
+      const sp = el('div', 'flex flex-wrap items-center gap-gutter-xs'); sp.append(el('span', 'font-label text-label-md text-on-surface-variant', 'Tốc độ:'));
+      [1, 1.25, 1.5, 2].forEach(r => { const b = el('button', chipCls(TTS.rate === r), (r === 1 ? '1' : String(r).replace('.', ',')) + 'x'); b.type = 'button'; b.setAttribute('aria-pressed', String(TTS.rate === r));
+        b.onclick = () => { TTS.rate = r; if (TTS.playing) speakAt(TTS.pos); renderPlayers(); }; sp.append(b); });
+      p.append(sp);
+      const ps = el('p', 'font-label text-label-md text-on-surface-variant', statText()); ps.dataset.role = 'pstat'; p.append(ps);
+    });
+  }
   function renderDigest() {
-    const d = T.S.digest, news = T.S.news || { items: [] };
+    const d = T.S.digest, news = T.S.news || { items: [] }, ai = d && d.method !== 'rule';
     $$('[data-role="digest"]').forEach(c => {
       c.replaceChildren();
       const head = el('div', 'flex items-center justify-between gap-gutter-sm');
-      head.append(el('span', 'font-label text-label-md text-on-surface-variant', d ? 'BẢN TIN AI · ' + (d.window_hours || 24) + ' giờ qua' : 'TIN MỚI NHẤT'),
+      head.append(el('span', 'font-label text-label-md text-on-surface-variant', d ? (ai ? 'BẢN TIN AI' : 'BẢN TIN TỔNG HỢP') + ' · ' + (d.window_hours || 24) + ' giờ qua' : 'TIN MỚI NHẤT'),
         el('span', 'font-mono text-mono-sm text-on-surface-variant tabular-nums', d ? 'cập nhật ' + hmv(d.updated) + ' · ' + dmy(d.updated) : ''));
       c.append(head);
       if (d && Date.now() - new Date(d.updated) > 3 * 36e5) c.append(el('p', 'font-label text-label-md text-error', 'Bản tin đã cũ (lần cuối lúc ' + hmv(d.updated) + ' · ' + dmy(d.updated) + '). Bộ thu thập có thể đang gặp lỗi, xem Cấm Địa.'));
       if (d && d.stories && d.stories.length) {
         if (d.headline) c.append(el('p', 'font-headline text-headline-md text-on-surface text-balance', d.headline));
-        d.stories.forEach((s, i) => {
+        const pl = el('div', 'flex flex-col gap-gutter-sm'); pl.dataset.role = 'player'; c.append(pl);
+        const shown = showAll ? d.stories : d.stories.slice(0, 10);
+        shown.forEach((s, i) => {
           const det = el('details', 'border-t border-outline-variant pt-gutter-sm'); if (i === 0) det.open = true;
-          const sm = el('summary', 'cursor-pointer flex items-start gap-gutter-sm');
+          const sm = el('summary', 'cursor-pointer flex flex-wrap items-start gap-gutter-sm');
+          if (s.important) sm.append(el('span', BADGE + 'flex-none bg-primary text-on-primary', 'Quan trọng'));
           sm.append(el('span', BADGE + 'flex-none ' + (IMPACT_CLS[s.impact] || IMPACT_CLS['Tham khảo']), s.impact), el('span', 'font-body text-body-md text-on-surface font-semibold', s.title));
           const body = el('div', 'flex flex-col gap-gutter-sm pt-gutter-sm');
-          body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', s.summary), el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + s.impact_reason));
+          body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', s.summary), el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + s.impact_reason + (s.outlets && s.outlets.length > 1 ? ' · Báo đưa: ' + s.outlets.join(', ') : '')));
           (s.items || []).forEach(x => body.append(tline(x.t, itemLink(x))));
           det.append(sm, body); c.append(det);
         });
-        c.append(el('p', 'font-label text-label-md text-on-surface-variant', 'AI tổng hợp từ ' + d.n_items + ' tin và có thể sai. Dòng thời gian và link do máy lấy từ bài gốc, hãy mở bài gốc khi cần chắc chắn.'));
+        if (d.stories.length > 10) { const m = el('button', 'self-start font-label text-label-lg text-primary underline', showAll ? 'Thu gọn' : 'Hiện thêm ' + (d.stories.length - 10) + ' diễn biến'); m.type = 'button'; m.onclick = () => { showAll = !showAll; renderDigest(); }; c.append(m); }
+        c.append(el('p', 'font-label text-label-md text-on-surface-variant', (ai ? 'AI tổng hợp từ ' : 'Máy tự gom và chọn từ ') + d.n_items + ' tin theo tiêu chí của bạn' + (ai ? ' và có thể sai.' : ' (chưa dùng AI), chữ lấy nguyên từ các báo.') + ' Mức ảnh hưởng' + (ai ? ' do AI chấm.' : ' do máy chấm theo quy tắc: ngày hiệu lực, mức phạt, chủ đề, số báo cùng đưa.') + ' Mở bài gốc khi cần chắc chắn.'));
+        renderPlayers();
         return;
       }
       const list = (news.items || []).filter(i => (i.type === 1 || i.type === 2) && (!i.lang || i.lang === 'vi' || i.title_vi)).sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 8);
-      c.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Chưa có bản tin AI. Khi khóa Gemini được cất vào GitHub, AI sẽ tự đọc báo và tổng hợp diễn biến ở đây.'));
+      c.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Chưa có bản tin tổng hợp. Bộ thu thập sẽ tạo bản tin ở lần chạy kế tiếp (mỗi giờ một lần).'));
       if (!list.length) c.append(el('p', 'font-body text-body-md text-on-surface-variant', T.S.loaded ? 'Chưa có tin nào.' : 'Đang tải dữ liệu...'));
       list.forEach(i => c.append(tline(i.published, itemLink({ title: i.title_vi || i.title, url: i.url, source: i.source }))));
     });

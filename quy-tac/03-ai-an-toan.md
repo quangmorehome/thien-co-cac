@@ -47,3 +47,9 @@ AI được suy luận về tương lai nhưng kết quả bắt buộc mang nh�
 - Không gọi lại khi không có tin mới trong 3 giờ (`refresh_hours`), để tiết kiệm hạn mức miễn phí.
 - Hiển thị: luôn ghi rõ "AI tổng hợp từ N tin và có thể sai", kèm giờ cập nhật; quá 3 giờ thì cảnh báo bản tin đã cũ.
 - Hậu kiểm không chứng minh được việc gom nhóm và nhận định có đúng ý. Vì vậy mọi diễn biến đều kèm link bài gốc.
+
+## 10. Bản tin tổng hợp bằng quy tắc, không cần AI (cập nhật 2026-12-11)
+- Mã nằm ở `scripts/digest_local.py`. Dùng khi chưa có khóa AI hoặc AI không tạo được bản tin. Có AI thì bản tin AI (mục 9) ghi đè.
+- Máy chỉ **chọn, gom và sắp xếp**: chữ trong bản tin là tiêu đề và đoạn mô tả nguyên văn của các báo, nên không thể bịa. Mức ảnh hưởng do máy chấm theo quy tắc (ngày hiệu lực, mức phạt, chủ đề, số báo cùng đưa) và trang ghi rõ như vậy.
+- Độ dài bản tin theo `target_minutes` trong `ai.json` (mặc định 15 phút, tính 150 chữ mỗi phút ở tốc độ 1x).
+- Đọc thành tiếng chạy hoàn toàn trên máy người dùng bằng giọng có sẵn của trình duyệt, không gửi dữ liệu đi đâu. Cần chạm một lần để bắt đầu vì trình duyệt không cho tự phát tiếng.

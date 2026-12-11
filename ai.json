@@ -16,6 +16,8 @@
     "min_items": 5,
     "max_items": 70,
     "max_stories": 8,
-    "refresh_hours": 3
+    "refresh_hours": 3,
+    "target_minutes": 15,
+    "local_max_stories": 40
   }
 }
