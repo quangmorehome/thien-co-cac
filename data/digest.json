@@ -1,11 +1,11 @@
 {
  "method": "rule",
- "updated": "2026-12-11T09:52:58.588457+00:00",
+ "updated": "2026-12-11T11:37:06.763725+00:00",
  "window_hours": 24,
  "n_items": 60,
  "target_minutes": 15,
- "est_words": 2221,
- "headline": "38 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Thủ tướng muốn Nhà nước là khách hàng đầu tiên của startup công nghệ; Tân Thủ tướng Israel điện đàm với ông Trump ngay sau khi nhậm chức; Khoảnh khắc hỗn loạn khi ông Netanyahu quyết không rời bục phát biểu.",
+ "est_words": 2188,
+ "headline": "38 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Thủ tướng muốn Nhà nước là khách hàng đầu tiên của startup công nghệ; Ông Netanyahu: Tôi sẽ giành lại ghế Thủ tướng; Khoảnh khắc hỗn loạn khi ông Netanyahu quyết không rời bục phát biểu.",
  "stories": [
   {
    "title": "Thủ tướng muốn Nhà nước là khách hàng đầu tiên của startup công nghệ",
@@ -16,13 +16,6 @@
     "VnExpress"
    ],
    "items": [
-    {
-     "id": "1f9bb4e93bd8",
-     "t": "2026-12-10T10:00:00+00:00",
-     "title": "Diễn giả quốc tế sẽ chia sẻ kinh nghiệm tạo 'kỳ lân' tại Techfest 2026",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/dien-gia-quoc-te-se-chia-se-kinh-nghiem-tao-ky-lan-tai-techfest-2026-5154131.html"
-    },
     {
      "id": "bfcde7f96e96",
      "t": "2026-12-11T03:23:44+00:00",
@@ -50,13 +43,20 @@
      "title": "Thủ tướng muốn Nhà nước là khách hàng đầu tiên của startup công nghệ",
      "source": "VnExpress - Số hóa",
      "url": "https://vnexpress.net/thu-tuong-muon-nha-nuoc-la-khach-hang-dau-tien-cua-startup-cong-nghe-5155118.html"
+    },
+    {
+     "id": "93a9d8fc581b",
+     "t": "2026-12-11T10:32:08+00:00",
+     "title": "Ba đột phá phát triển hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/ba-dot-pha-phat-trien-he-sinh-thai-khoi-nghiep-doi-moi-sang-tao-viet-nam-5155127.html"
     }
    ],
    "important": true
   },
   {
-   "title": "Tân Thủ tướng Israel điện đàm với ông Trump ngay sau khi nhậm chức",
-   "summary": "Tân Thủ tướng Israel Eisenkot, người thay thế ông Netanyahu lãnh đạo chính phủ, điện đàm cho Tổng thống Trump về tăng cường hợp tác ngay sau khi nhậm chức.",
+   "title": "Ông Netanyahu: Tôi sẽ giành lại ghế Thủ tướng",
+   "summary": "Ông Netanyahu lần đầu lên tiếng sau khi mất ghế Thủ tướng Israel, tuyên bố với những người trung thành rằng ông quyết tâm trở lại nắm quyền.",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -173,6 +173,25 @@
    "important": true
   },
   {
+   "title": "Lập cơ sở dữ liệu quốc gia chống tham nhũng, lãng phí",
+   "summary": "Bộ Chính trị phê duyệt đề án xây dựng Cơ sở dữ liệu quốc gia về phòng chống tham nhũng, lãng phí, tiêu cực, yêu cầu hoàn thành trong quý III/2027.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ec86df3c2338",
+     "t": "2026-12-11T10:17:45+00:00",
+     "title": "Lập cơ sở dữ liệu quốc gia chống tham nhũng, lãng phí",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/lap-co-so-du-lieu-quoc-gia-chong-tham-nhung-lang-phi-5155128.html"
+    }
+   ],
+   "important": true
+  },
+  {
    "title": "Cải tiến giúp tiêm kích Mỹ có thể chặn hơn 70 UAV trong một lần xuất kích",
    "summary": "Mỹ khoe bộ chuyển đổi để gắn bệ rocket lên giá phóng tên lửa của tiêm kích F-15, giúp phi cơ mang thêm hàng chục rocket chống UAV.",
    "impact": "Tham khảo",
@@ -209,63 +228,6 @@
     }
    ],
    "important": true
-  },
-  {
-   "title": "Mỹ lập hạm đội chuyên răn đe hạt nhân",
-   "summary": "Hải quân Mỹ thành lập Hạm đội 9, với nhiệm vụ vận hành tàu ngầm hạt nhân chiến lược, máy bay \"ngày tận thế\" và lực lượng hỗ trợ.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "6950c78a3b92",
-     "t": "2026-12-11T04:10:10+00:00",
-     "title": "Mỹ lập hạm đội chuyên răn đe hạt nhân",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Nỗi lo 'bức tường lửa' suy yếu trước sóng cực hữu ở Đức",
-   "summary": "Đảng AfD có thủ hiến bang đầu tiên từ sau Thế chiến II, làm dấy lên nỗi lo \"bức tường lửa\" ngăn làn sóng chính trị cực đoan ở Đức sụp đổ.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "189d3fa1ea24",
-     "t": "2026-12-11T04:01:59+00:00",
-     "title": "Nỗi lo 'bức tường lửa' suy yếu trước sóng cực hữu ở Đức",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/noi-lo-buc-tuong-lua-suy-yeu-truoc-song-cuc-huu-o-duc-5154436.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Việt Nam sẽ tháo gỡ vướng mắc về thuế cho kiều bào về ăn Tết",
-   "summary": "Bộ Ngoại giao cho hay cơ quan chức năng Việt Nam sẽ hỗ trợ, xử lý các vướng mắc về thuế, tạo thuận lợi cho kiều bào về nước đón Tết.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "ac4c3a896268",
-     "t": "2026-12-10T10:10:17+00:00",
-     "title": "Việt Nam sẽ tháo gỡ vướng mắc về thuế cho kiều bào về ăn Tết",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/viet-nam-se-thao-go-vuong-mac-ve-thue-cho-kieu-bao-ve-an-tet-5154744.html"
-    }
-   ],
-   "important": false
   },
   {
    "title": "'Giấc mơ Mỹ' dang dở của đầu bếp gốc Hoa bị nhóm thiếu niên đánh chết",
@@ -317,6 +279,51 @@
      "title": "Mẹ đầu bếp gốc Hoa 'vẫn đợi con về'",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/me-dau-bep-goc-hoa-van-doi-con-ve-5155062.html"
+    },
+    {
+     "id": "c26c42462e25",
+     "t": "2026-12-11T08:46:39+00:00",
+     "title": "Mẹ đầu bếp gốc Hoa chưa biết con bị đánh chết ở Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/me-dau-bep-goc-hoa-chua-biet-con-bi-danh-chet-o-my-5155062.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Mỹ lập hạm đội chuyên răn đe hạt nhân",
+   "summary": "Hải quân Mỹ thành lập Hạm đội 9, với nhiệm vụ vận hành tàu ngầm hạt nhân chiến lược, máy bay \"ngày tận thế\" và lực lượng hỗ trợ.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "6950c78a3b92",
+     "t": "2026-12-11T04:10:10+00:00",
+     "title": "Mỹ lập hạm đội chuyên răn đe hạt nhân",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nỗi lo 'bức tường lửa' suy yếu trước sóng cực hữu ở Đức",
+   "summary": "Đảng AfD có thủ hiến bang đầu tiên từ sau Thế chiến II, làm dấy lên nỗi lo \"bức tường lửa\" ngăn làn sóng chính trị cực đoan ở Đức sụp đổ.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "189d3fa1ea24",
+     "t": "2026-12-11T04:01:59+00:00",
+     "title": "Nỗi lo 'bức tường lửa' suy yếu trước sóng cực hữu ở Đức",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/noi-lo-buc-tuong-lua-suy-yeu-truoc-song-cuc-huu-o-duc-5154436.html"
     }
    ],
    "important": false
@@ -431,6 +438,25 @@
      "title": "Ông Putin tuyên bố tăng cường phòng thủ Kaliningrad trong họp báo cuối năm",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/ong-putin-tuyen-bo-tang-cuong-phong-thu-kaliningrad-trong-hop-bao-cuoi-nam-5154780.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "'Khỉ con ôm thú bông' chết tại vườn thú",
+   "summary": "Punch, con khỉ nổi tiếng khắp thế giới với hình ảnh ôm đười ươi nhồi bông, đã chết trong vườn thú tại tỉnh Chiba.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a96bd0850135",
+     "t": "2026-12-11T10:48:33+00:00",
+     "title": "'Khỉ con ôm thú bông' chết tại vườn thú",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/khi-con-om-thu-bong-chet-tai-vuon-thu-5155146.html"
     }
    ],
    "important": false
@@ -782,6 +808,13 @@
      "title": "Nhiều hạng mục liên quan dự án sân bay Gia Bình chậm tiến độ",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/nhieu-hang-muc-lien-quan-du-an-san-bay-gia-binh-cham-tien-do-5154821.html"
+    },
+    {
+     "id": "b401d5361863",
+     "t": "2026-12-10T15:55:37+00:00",
+     "title": "Một số hạng mục liên quan dự án sân bay Gia Bình chậm tiến độ",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/mot-so-hang-muc-lien-quan-du-an-san-bay-gia-binh-cham-tien-do-5154821.html"
     }
    ],
    "important": false
@@ -839,25 +872,6 @@
      "title": "Trâu xổng chuồng lao vào trường học",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/trau-xong-chuong-lao-vao-truong-hoc-5154803.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Kỷ luật 5 cán bộ phường Hòa Khánh liên quan vụ 'bảo kê' xây nhà trái phép",
-   "summary": "Đảng ủy phường Hòa Khánh kỷ luật 5 cán bộ và tập thể chi ủy, chi bộ do thiếu trách nhiệm để xảy ra sai phạm trật tự xây dựng tại Trung tâm Cung ứng dịch vụ sự nghiệp công.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "2cb7ff9a5c3f",
-     "t": "2026-12-10T11:54:25+00:00",
-     "title": "Kỷ luật 5 cán bộ phường Hòa Khánh liên quan vụ 'bảo kê' xây nhà trái phép",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/ky-luat-5-can-bo-phuong-hoa-khanh-lien-quan-vu-bao-ke-xay-nha-trai-phep-5154771.html"
     }
    ],
    "important": false
