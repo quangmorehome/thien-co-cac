@@ -1443,7 +1443,7 @@ function switchDeskCat(idx) {
 (function () {
   'use strict';
   const TZ = 'Asia/Ho_Chi_Minh';
-  const S = { tab: 1, en: false, kw: false, topic: { 1: 'all', 2: 'all' }, news: { items: [] }, health: null, loaded: false };
+  const S = { tab: 1, en: false, kw: false, topic: { 1: 'all', 2: 'all' }, news: { items: [] }, health: null, digest: null, loaded: false };
   const TOPIC = { 'chinh-tri': 'Chính trị - ngoại giao', 'chien-su': 'Chiến sự - an ninh', 'cong-nghe': 'Công nghệ - AI', 'kinh-te': 'Kinh tế - đời sống', 'thue-tai-chinh': 'Thuế - tài chính', 'giao-thong': 'Giao thông - xử phạt', 'lao-dong': 'Lao động - bảo hiểm - lương', 'dat-dai-nha-o': 'Đất đai - nhà ở' };
   const TOPICS = { 1: ['chinh-tri', 'chien-su', 'cong-nghe', 'kinh-te'], 2: ['thue-tai-chinh', 'giao-thong', 'lao-dong', 'dat-dai-nha-o'] };
   const NAMES = ['Thiên Hạ', 'Pháp Lệnh', 'Phong Văn'];
@@ -1684,6 +1684,7 @@ function switchDeskCat(idx) {
   async function load() {
     try { S.news = await j('data/news.json'); } catch (e) { }
     try { S.health = await j('data/health.json'); } catch (e) { }
+    try { S.digest = await j('data/digest.json'); } catch (e) { S.digest = null; }
     S.loaded = true;
     renderAll();
   }
@@ -1753,7 +1754,7 @@ function switchDeskCat(idx) {
     sec.replaceChildren(); sec.dataset.tcc = 'today';
     const head = el('div', 'flex flex-col gap-gutter-xs');
     head.append(el('h2', 'font-headline ' + (desk ? 'text-headline-lg' : 'text-headline-md') + ' text-on-surface text-balance', 'Hôm nay Thiên Cơ Các thấy gì?'),
-      el('p', 'font-body text-body-md text-on-surface-variant', '3 tín hiệu đáng chú ý nhất hôm nay, theo góc nhìn của mình.'));
+      el('p', 'font-body text-body-md text-on-surface-variant', 'AI đã đọc báo thay bạn ngay bên dưới. Phần của bạn nằm tiếp theo: 3 tín hiệu, 1 tin, 1 quyết định.'));
     const gs = el('p', 'font-body text-body-md text-primary'); gs.dataset.role = 'goiy'; gs.textContent = 'Gợi ý hôm nay: ' + promptToday();
     const sk = el('p', 'font-mono text-mono-sm text-on-surface-variant tabular-nums'); sk.dataset.role = 'streak';
     const ics = el('button', 'self-start font-label text-label-md text-on-surface-variant hover:text-primary underline', 'Nhắc tôi lúc 7:00 mỗi sáng (thêm vào Lịch)'); ics.type = 'button'; ics.onclick = downloadIcs;
@@ -1777,7 +1778,7 @@ function switchDeskCat(idx) {
       lab('Hôm nay mình để ý thấy… (một dòng nhật ký, không bắt buộc)', 'font-label text-label-md text-on-surface-variant'), field('note', 'input', ''));
     const row = el('div', 'flex items-center justify-between gap-gutter-md'), st = el('span', 'font-mono text-mono-sm text-on-surface-variant tabular-nums'), w = el('span', 'font-label text-label-md text-error');
     st.dataset.role = 'status'; w.dataset.warn = ''; row.append(st, w);
-    sec.append(head, thu, buildDang(desk), ngam, quyet, row);
+    sec.append(head, buildDigest(desk), thu, buildDang(desk), ngam, quyet, row);
     // Nhật ký: thay khung Mật báo
     const hd = $$('article header', v).find(h => /Mật báo/.test(h.textContent)), art = hd && hd.closest('article');
     if (!art) return;
@@ -1924,7 +1925,11 @@ function switchDeskCat(idx) {
       if (h.ai) { const a = h.ai, okAi = a.enabled && a.key && !a.failed && !a.note;
         const r = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
         r.append(el('span', 'font-body text-body-md text-silver-ink', 'AI Gemini'), el('span', 'font-mono text-mono-sm ' + (okAi ? 'text-primary' : 'text-crimson-accent'), !a.enabled ? 'Tắt' : !a.key ? 'Chưa có khóa' : a.done + ' tin, ' + a.failed + ' lỗi')); d.append(r);
-        if (a.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', a.note)); }
+        if (a.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', a.note));
+        if (a.digest) { const g = a.digest, okG = g.status === 'ok' || g.status === 'reused', r2 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+          r2.append(el('span', 'font-body text-body-md text-silver-ink', 'Bản tin AI'), el('span', 'font-mono text-mono-sm ' + (okG ? 'text-primary' : 'text-crimson-accent'),
+            g.status === 'ok' ? g.stories + ' diễn biến' : g.status === 'reused' ? 'giữ bản cũ' : g.status === 'failed' ? 'lỗi' : 'chưa chạy')); d.append(r2);
+          if (g.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', g.note)); } }
       (h.sources || []).forEach(s => { const r = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
         r.append(el('span', 'font-body text-body-md text-silver-ink', s.name), el('span', 'font-mono text-mono-sm ' + (s.status === 'ok' ? 'text-primary' : 'text-crimson-accent'),
           s.status === 'ok' ? s.items + ' tin' + (s.filtered ? ', bỏ ' + s.filtered : '') : s.status === 'ngu_dong' ? 'Ngủ đông' : 'Lỗi')); d.append(r); });
@@ -2087,12 +2092,58 @@ function switchDeskCat(idx) {
     });
   }
 
-  function renderAll() { renderToday(); renderTimeline(); renderSources(); renderDang(); renderRooms(); warn(); }
+  /* ---------- Bản tin AI: diễn biến trong ngày (đọc từ data/digest.json, không cần bấm gì) ---------- */
+  const IMPACT_CLS = { 'Cần hành động': 'bg-primary text-on-primary', 'Nên biết': 'bg-secondary-container text-on-secondary-container', 'Tham khảo': 'bg-surface-container-highest text-on-surface-variant border border-outline-variant' };
+  function buildDigest(desk) {
+    const c = el('div', 'bg-surface-container-low border border-outline-variant rounded-md flex flex-col gap-gutter-md ' + (desk ? 'p-gutter-lg' : 'p-gutter-md')); c.dataset.role = 'digest';
+    return c;
+  }
+  function tline(t, extra) {
+    const same = dayKey(new Date(t)) === dayKey(), r = el('div', 'flex gap-gutter-sm items-baseline');
+    r.append(el('span', 'flex-none font-mono text-mono-sm text-on-surface-variant tabular-nums', (same ? '' : dmy(t) + ' ') + hmv(t)), extra);
+    return r;
+  }
+  function itemLink(x) {
+    const w = el('span', 'min-w-0 font-body text-body-md text-on-surface'), a = isHttp(x.url) ? el('a', 'underline', x.title) : el('span', null, x.title);
+    if (isHttp(x.url)) { a.href = x.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+    w.append(a, el('span', 'font-label text-label-md text-on-surface-variant', ' · ' + x.source)); return w;
+  }
+  function renderDigest() {
+    const d = T.S.digest, news = T.S.news || { items: [] };
+    $$('[data-role="digest"]').forEach(c => {
+      c.replaceChildren();
+      const head = el('div', 'flex items-center justify-between gap-gutter-sm');
+      head.append(el('span', 'font-label text-label-md text-on-surface-variant', d ? 'BẢN TIN AI · ' + (d.window_hours || 24) + ' giờ qua' : 'TIN MỚI NHẤT'),
+        el('span', 'font-mono text-mono-sm text-on-surface-variant tabular-nums', d ? 'cập nhật ' + hmv(d.updated) + ' · ' + dmy(d.updated) : ''));
+      c.append(head);
+      if (d && Date.now() - new Date(d.updated) > 3 * 36e5) c.append(el('p', 'font-label text-label-md text-error', 'Bản tin đã cũ (lần cuối lúc ' + hmv(d.updated) + ' · ' + dmy(d.updated) + '). Bộ thu thập có thể đang gặp lỗi, xem Cấm Địa.'));
+      if (d && d.stories && d.stories.length) {
+        if (d.headline) c.append(el('p', 'font-headline text-headline-md text-on-surface text-balance', d.headline));
+        d.stories.forEach((s, i) => {
+          const det = el('details', 'border-t border-outline-variant pt-gutter-sm'); if (i === 0) det.open = true;
+          const sm = el('summary', 'cursor-pointer flex items-start gap-gutter-sm');
+          sm.append(el('span', BADGE + 'flex-none ' + (IMPACT_CLS[s.impact] || IMPACT_CLS['Tham khảo']), s.impact), el('span', 'font-body text-body-md text-on-surface font-semibold', s.title));
+          const body = el('div', 'flex flex-col gap-gutter-sm pt-gutter-sm');
+          body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', s.summary), el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + s.impact_reason));
+          (s.items || []).forEach(x => body.append(tline(x.t, itemLink(x))));
+          det.append(sm, body); c.append(det);
+        });
+        c.append(el('p', 'font-label text-label-md text-on-surface-variant', 'AI tổng hợp từ ' + d.n_items + ' tin và có thể sai. Dòng thời gian và link do máy lấy từ bài gốc, hãy mở bài gốc khi cần chắc chắn.'));
+        return;
+      }
+      const list = (news.items || []).filter(i => (i.type === 1 || i.type === 2) && (!i.lang || i.lang === 'vi' || i.title_vi)).sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 8);
+      c.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Chưa có bản tin AI. Khi khóa Gemini được cất vào GitHub, AI sẽ tự đọc báo và tổng hợp diễn biến ở đây.'));
+      if (!list.length) c.append(el('p', 'font-body text-body-md text-on-surface-variant', T.S.loaded ? 'Chưa có tin nào.' : 'Đang tải dữ liệu...'));
+      list.forEach(i => c.append(tline(i.published, itemLink({ title: i.title_vi || i.title, url: i.url, source: i.source }))));
+    });
+  }
+
+  function renderAll() { renderToday(); renderTimeline(); renderSources(); renderDigest(); renderDang(); renderRooms(); warn(); }
   relabel();
   $$('.view[data-view="sanh"]').forEach(buildToday);
   $$('.view[data-view="noi"]').forEach(buildNoi);
   $$('.view[data-view="cam"]').forEach(buildCam);
-  T.render = renderSources;
+  T.render = () => { renderSources(); renderDigest(); };
   renderAll();
 })();
 

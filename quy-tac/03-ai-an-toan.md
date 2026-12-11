@@ -38,3 +38,12 @@ AI được suy luận về tương lai nhưng kết quả bắt buộc mang nh�
 - Kết quả AI được giữ qua các lượt chạy, không gọi lại cho tin đã xử lý.
 - Báo cáo nằm trong `data/health.json` (mục `ai`) và hiện ở Cấm Địa.
 - Chưa làm: AI đọc nhật ký cá nhân. Vì nhật ký là riêng tư, chỉ làm khi chủ trang đồng ý rõ ràng (quy tắc mục 6).
+
+## 9. Bản tin AI: diễn biến trong ngày (cập nhật 2026-12-10)
+- Mã nằm ở `scripts/digest.py`. Chạy mỗi giờ sau bước dịch và tóm tắt từng tin, ghi ra `data/digest.json`. Trang chỉ việc đọc file này nên mở vào là thấy ngay, không cần bấm nút.
+- Đầu vào: tin loại 1 và 2 trong 24 giờ qua (tin tiếng Anh chỉ dùng khi đã có bản dịch), tối đa 70 tin. Cần ít nhất 5 tin. Tin loại 3 không đưa vào bản tin.
+- AI chỉ làm hai việc: gom tin thành diễn biến và viết lời tổng hợp. **Dòng thời gian, giờ đăng, nguồn, link do mã tạo từ dữ liệu thật**, AI không được tự viết.
+- Hậu kiểm từng diễn biến: id phải có thật, mỗi tin chỉ thuộc một diễn biến, mọi con số phải có trong các tin của diễn biến đó, tên riêng phải có trong nguồn, không có link, "Cần hành động" phải có căn cứ trong nguồn. Diễn biến sai thì bỏ riêng diễn biến đó. Không còn diễn biến nào đạt thì giữ nguyên bản tin cũ, không ghi đè (TĐ-06).
+- Không gọi lại khi không có tin mới trong 3 giờ (`refresh_hours`), để tiết kiệm hạn mức miễn phí.
+- Hiển thị: luôn ghi rõ "AI tổng hợp từ N tin và có thể sai", kèm giờ cập nhật; quá 3 giờ thì cảnh báo bản tin đã cũ.
+- Hậu kiểm không chứng minh được việc gom nhóm và nhận định có đúng ý. Vì vậy mọi diễn biến đều kèm link bài gốc.

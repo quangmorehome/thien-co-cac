@@ -8,6 +8,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 import xml.etree.ElementTree as ET
 import ai
+import digest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -191,6 +192,8 @@ def main():
             kept.append(i)
 
     air = ai.enrich(kept, ROOT, NOW) if ok else {"enabled": True, "key": False, "requests": 0, "done": 0, "failed": 0, "note": "Không chạy vì mọi nguồn lỗi"}
+    if ok:
+        air["digest"] = digest.build(kept, ROOT, NOW)
     if ok == 0:
         warnings.append("Mọi nguồn đều lỗi: giữ nguyên news.json cũ, không ghi đè.")
     else:
