@@ -28,3 +28,13 @@ Mỗi lần gọi AI trả JSON theo schema cố định (tóm tắt, loại tin
 
 ## 7. Dự đoán
 AI được suy luận về tương lai nhưng kết quả bắt buộc mang nhãn **Dự đoán**, kèm giả định và mức khả năng (xem file 04).
+
+## 8. Cách thực hiện hiện tại (Gemini, cập nhật 2026-12-10)
+- Mã nằm ở `scripts/ai.py`, cấu hình ở `ai.json` (danh sách mô hình, cỡ lô, số lần gọi tối đa mỗi lượt chạy, hạn mức ngày tự đặt).
+- Chạy trong GitHub Actions mỗi giờ, khóa lấy từ GitHub Secrets (`GEMINI_API_KEY`). Không có khóa thì tự chạy chế độ không-AI.
+- Chỉ gửi tiêu đề và đoạn mô tả RSS của tin công khai. Không gửi nhật ký, tín hiệu, ghi chú hay bất kỳ dữ liệu cá nhân nào.
+- Hậu kiểm tự động: đúng định dạng JSON, đúng id, mức ảnh hưởng hợp lệ, mọi con số phải có trong nguồn, tin tiếng Việt thì tên riêng phải có trong nguồn, không chứa đường link, tin loại 3 luôn là "Tham khảo", "Cần hành động" phải có căn cứ trong nguồn (hiệu lực, mức phạt, thuế, hạn...). Sai thì giữ bản dự phòng và tăng `ai_fail`; sai 2 lần thì thôi, không gọi lại.
+- Hết hạn mức ngày hoặc mô hình không tồn tại: tự chuyển sang mô hình kế tiếp trong `ai.json`. Hạn mức theo phút: dừng, thử lại ở lượt sau.
+- Kết quả AI được giữ qua các lượt chạy, không gọi lại cho tin đã xử lý.
+- Báo cáo nằm trong `data/health.json` (mục `ai`) và hiện ở Cấm Địa.
+- Chưa làm: AI đọc nhật ký cá nhân. Vì nhật ký là riêng tư, chỉ làm khi chủ trang đồng ý rõ ràng (quy tắc mục 6).

@@ -1478,7 +1478,7 @@ function switchDeskCat(idx) {
   const tot = t => (S.news.items || []).filter(i => i.type === t).length;
   function items(type) {
     let a = (S.news.items || []).filter(i => i.type === type);
-    if (type === 1 && !S.en) a = a.filter(i => !i.lang || i.lang === 'vi');
+    if (type === 1 && !S.en) a = a.filter(i => !i.lang || i.lang === 'vi' || i.title_vi);
     const tp = S.topic[type];
     if (tp && tp !== 'all') a = a.filter(i => (i.topics || []).includes(tp));
     if (S.kw) { const k = kwList().map(x => x.toLowerCase()); a = a.filter(i => k.some(w => (i.title + ' ' + (i.summary || '')).toLowerCase().includes(w))); }
@@ -1515,12 +1515,12 @@ function switchDeskCat(idx) {
     const h3 = c.querySelector('h3');
     let a = h3.querySelector('a');
     if (!a) { a = document.createElement('a'); a.className = 'hover:underline'; h3.textContent = ''; h3.append(a); }
-    a.textContent = it.title;
+    a.textContent = it.title_vi || it.title;
     if (isHttp(it.url)) { a.href = it.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; } else a.removeAttribute('href');
     const p = c.querySelector('p');
     if (it.summary) p.textContent = it.summary; else p.remove();
-    const meta = [it.summary_by === 'nguồn' ? 'Chưa có tóm tắt AI' : 'Tóm tắt AI', it.impact ? 'Ảnh hưởng: ' + it.impact : 'Chưa chấm ảnh hưởng'];
-    if (it.lang && it.lang !== 'vi') meta.push('Tiếng Anh, chưa dịch');
+    const meta = [it.summary_by === 'nguồn' ? 'Chưa có tóm tắt AI' : 'Tóm tắt AI', it.impact ? 'Ảnh hưởng: ' + it.impact + (it.impact_reason ? ' (' + it.impact_reason + ')' : '') : 'Chưa chấm ảnh hưởng'];
+    if (it.title_vi) meta.push('Dịch bằng AI từ tiếng Anh'); else if (it.lang && it.lang !== 'vi') meta.push('Tiếng Anh, chưa dịch');
     if (it.also && it.also.length) meta.push('Cũng đăng: ' + it.also.join(', '));
     c.querySelector('footer span').textContent = meta.join(' · ');
     if (isHttp(it.image)) {
@@ -1535,12 +1535,12 @@ function switchDeskCat(idx) {
       const pb = document.createElement('button');
       pb.type = 'button'; pb.textContent = 'Chọn làm tin của ngày';
       pb.className = 'font-label text-label-md text-primary hover:underline';
-      pb.onclick = () => window.dispatchEvent(new CustomEvent('tcc:pick', { detail: { title: it.title, url: it.url, source: it.source } }));
+      pb.onclick = () => window.dispatchEvent(new CustomEvent('tcc:pick', { detail: { title: it.title_vi || it.title, url: it.url, source: it.source } }));
       const gb = document.createElement('button');
       gb.type = 'button'; gb.className = 'font-label text-label-md text-primary hover:underline';
       const done = () => { gb.textContent = 'Đã ghim'; gb.disabled = true; gb.className = 'font-label text-label-md text-on-surface-variant'; };
       gb.textContent = 'Ghim'; if (pinned(it.id)) done();
-      gb.onclick = () => { window.dispatchEvent(new CustomEvent('tcc:pin', { detail: { id: it.id, title: it.title, url: it.url, source: it.source } })); done(); };
+      gb.onclick = () => { window.dispatchEvent(new CustomEvent('tcc:pin', { detail: { id: it.id, title: it.title_vi || it.title, url: it.url, source: it.source } })); done(); };
       ft.insertBefore(pb, ft.lastElementChild); ft.insertBefore(gb, ft.lastElementChild);
     }
     return c;
@@ -1606,7 +1606,7 @@ function switchDeskCat(idx) {
       if (list) [['all', 'Tất cả']].concat(list.map(k => [k, TOPIC[k]])).forEach(([k, l]) =>
         bar.append(chip(l, S.topic[t] === k, () => { S.topic[t] = k; renderAll(); })));
       if (kws.length) bar.append(chip('Từ khóa của tôi', S.kw, () => { S.kw = !S.kw; renderAll(); }));
-      if (t === 1) bar.append(chip('Hiện tin tiếng Anh (chưa dịch)', S.en, () => { S.en = !S.en; renderAll(); }));
+      if (t === 1) bar.append(chip('Hiện cả tin tiếng Anh chưa dịch', S.en, () => { S.en = !S.en; renderAll(); }));
     });
   }
 
@@ -1754,6 +1754,10 @@ function switchDeskCat(idx) {
     const head = el('div', 'flex flex-col gap-gutter-xs');
     head.append(el('h2', 'font-headline ' + (desk ? 'text-headline-lg' : 'text-headline-md') + ' text-on-surface text-balance', 'Hôm nay Thiên Cơ Các thấy gì?'),
       el('p', 'font-body text-body-md text-on-surface-variant', '3 tín hiệu đáng chú ý nhất hôm nay, theo góc nhìn của mình.'));
+    const gs = el('p', 'font-body text-body-md text-primary'); gs.dataset.role = 'goiy'; gs.textContent = 'Gợi ý hôm nay: ' + promptToday();
+    const sk = el('p', 'font-mono text-mono-sm text-on-surface-variant tabular-nums'); sk.dataset.role = 'streak';
+    const ics = el('button', 'self-start font-label text-label-md text-on-surface-variant hover:text-primary underline', 'Nhắc tôi lúc 7:00 mỗi sáng (thêm vào Lịch)'); ics.type = 'button'; ics.onclick = downloadIcs;
+    head.append(gs, sk, ics, el('p', 'font-label text-label-md text-on-surface-variant', 'Trên iPhone: mở file vừa tải rồi bấm Thêm vào Lịch.'));
     // THU: 3 tín hiệu
     const thu = card(); thu.append(el('span', 'font-label text-label-md text-on-surface-variant', 'MẬT BÁO · ba tín hiệu của ngày'));
     [0, 1, 2].forEach(i => {
@@ -1804,7 +1808,30 @@ function switchDeskCat(idx) {
     });
     renderStatus();
   }
-  function renderStatus() { $$('[data-role="status"]').forEach(s => { s.textContent = cur.ts && !blank(cur) ? 'Đã lưu lúc ' + hmv(cur.ts) : 'Chưa ghi gì cho hôm nay'; }); }
+  const PROMPTS = ['Hôm nay mình nghe hoặc thấy điều gì khiến mình ngạc nhiên?', 'Có chuyện gì lặp lại quanh mình trong tuần này?', 'Mình vừa gặp ai hoặc nghe về ngành nghề nào lạ?', 'Điều gì mình đã đoán sai gần đây, và vì sao?', 'Tin nào hôm nay có thể chạm tới túi tiền của mình?', 'Ai quanh mình đang gặp khó, và mình có thể giúp gì?', 'Nếu chỉ được theo dõi một việc trong tuần, mình chọn việc nào?', 'Mình đang bỏ lỡ điều gì mà người khác đã nhìn thấy?', 'Điều gì sắp thay đổi mà chưa ai nói thẳng ra?', 'Mình nên hỏi ai một câu hỏi hôm nay?', 'Tin đồn nào mình nghe được cần kiểm chứng?', 'Quyết định nào mình đang trì hoãn, và cái giá của việc chờ là gì?', 'Hôm nay mình học được gì mới từ một người mình mới gặp?', 'Nếu ngày mai mọi thứ khác đi, mình sẽ ước đã chuẩn bị điều gì hôm nay?'];
+  function promptToday() { const [y, m, d] = dayKey().split('-').map(Number); return PROMPTS[Math.floor(Date.UTC(y, m - 1, d) / 864e5) % PROMPTS.length]; }
+  function streak() {
+    const d = get(KEY.ngay, {}), has = t => { const r = d[dayKey(t)]; return !!r && !blank(norm(r)); };
+    const today = has(new Date()); let n = 0, t = new Date(today ? Date.now() : Date.now() - 864e5);
+    while (has(t)) { n++; t = new Date(t.getTime() - 864e5); }
+    return { n, today };
+  }
+  function renderStreak() {
+    const s = streak(), txt = s.n ? 'Chuỗi: ' + s.n + ' ngày liên tiếp' + (s.today ? ' · hôm nay đã ghi' : ' · hôm nay chưa ghi, ghi ngay để giữ chuỗi') : 'Chưa có chuỗi. Ghi hôm nay để bắt đầu.';
+    $$('[data-role="streak"]').forEach(e => { e.textContent = txt; });
+    $$('[data-role="goiy"]').forEach(e => { e.textContent = 'Gợi ý hôm nay: ' + promptToday(); });
+  }
+  function downloadIcs() {
+    const url = location.href.split('#')[0], z = n => String(n).padStart(2, '0'), n = new Date();
+    const stamp = n.getUTCFullYear() + z(n.getUTCMonth() + 1) + z(n.getUTCDate()) + 'T' + z(n.getUTCHours()) + z(n.getUTCMinutes()) + '00Z';
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Thien Co Cac//VI', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT', 'UID:mat-bao-sang@thien-co-cac', 'DTSTAMP:' + stamp,
+      'DTSTART:' + dayKey().replace(/-/g, '') + 'T000000Z', 'DURATION:PT15M', 'RRULE:FREQ=DAILY', 'SUMMARY:Mật báo sáng - Hôm nay Thiên Cơ Các thấy gì?', 'DESCRIPTION:Mở phòng làm việc: ' + url, 'URL:' + url,
+      'BEGIN:VALARM', 'TRIGGER:PT0M', 'ACTION:DISPLAY', 'DESCRIPTION:Mật báo sáng', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'];
+    const a = el('a'); a.href = URL.createObjectURL(new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' }));
+    a.download = 'thien-co-cac-nhac-7h.ics'; document.body.append(a); a.click(); a.remove();
+  }
+  function renderStatus() {
+    renderStreak(); $$('[data-role="status"]').forEach(s => { s.textContent = cur.ts && !blank(cur) ? 'Đã lưu lúc ' + hmv(cur.ts) : 'Chưa ghi gì cho hôm nay'; }); }
 
   /* ---------- Nhật ký và nhìn lại tuần ---------- */
   const gist = r => r.note || (r.s.find(x => x.t) || {}).t || r.tin.title || r.q || '';
@@ -1894,6 +1921,10 @@ function switchDeskCat(idx) {
       d.replaceChildren();
       if (!h || !h.updated) { d.append(el('p', 'font-body text-body-md text-silver-ink', 'Chưa có báo cáo từ bộ thu thập.')); return; }
       d.append(el('p', 'font-mono text-mono-sm text-on-surface-variant', 'Lần chạy cuối: ' + hmv(h.updated) + ' · ' + dmy(h.updated)));
+      if (h.ai) { const a = h.ai, okAi = a.enabled && a.key && !a.failed && !a.note;
+        const r = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+        r.append(el('span', 'font-body text-body-md text-silver-ink', 'AI Gemini'), el('span', 'font-mono text-mono-sm ' + (okAi ? 'text-primary' : 'text-crimson-accent'), !a.enabled ? 'Tắt' : !a.key ? 'Chưa có khóa' : a.done + ' tin, ' + a.failed + ' lỗi')); d.append(r);
+        if (a.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', a.note)); }
       (h.sources || []).forEach(s => { const r = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
         r.append(el('span', 'font-body text-body-md text-silver-ink', s.name), el('span', 'font-mono text-mono-sm ' + (s.status === 'ok' ? 'text-primary' : 'text-crimson-accent'),
           s.status === 'ok' ? s.items + ' tin' + (s.filtered ? ', bỏ ' + s.filtered : '') : s.status === 'ngu_dong' ? 'Ngủ đông' : 'Lỗi')); d.append(r); });

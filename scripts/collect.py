@@ -7,6 +7,7 @@ from email.utils import parsedate_to_datetime
 from urllib.request import Request, urlopen
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 import xml.etree.ElementTree as ET
+import ai
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -147,7 +148,7 @@ def main():
                     "certainty": CERT[s["tier"]],
                     "summary": it["desc"][:240] or None,  # tóm tắt dự phòng từ chính nguồn, chưa có AI
                     "summary_by": "nguồn", "impact": None, "also": [],
-                    "topics": topics, "image": it["image"]})
+                    "topics": topics, "image": it["image"], "src": it["desc"][:500]})
                 rec["items"] += 1
             rec["last_ok"] = NOW.isoformat()
         except Exception as e:
@@ -166,7 +167,15 @@ def main():
             if keep:
                 i["topics"] = tp
                 merged[i["id"]] = i
-    merged.update({i["id"]: i for i in new_items})  # giữ tin cũ của nguồn đang lỗi (TĐ-06)
+    AIK = ("title_vi", "summary", "summary_by", "impact", "impact_reason", "ai_model", "ai_done", "ai_fail")
+    for i in new_items:  # giữ tin cũ của nguồn đang lỗi (TĐ-06) và giữ kết quả AI đã có
+        old = merged.get(i["id"])
+        if old and (old.get("ai_done") or old.get("ai_fail")):
+            for k in AIK:
+                if k in old:
+                    i[k] = old[k]
+            i.pop("src", None) if old.get("ai_done") else None
+        merged[i["id"]] = i
     items = [i for i in merged.values() if pdate(i["published"]) and pdate(i["published"]) >= cutoff]
     items.sort(key=lambda i: i["published"], reverse=True)
 
@@ -181,13 +190,14 @@ def main():
         else:
             kept.append(i)
 
+    air = ai.enrich(kept, ROOT, NOW) if ok else {"enabled": True, "key": False, "requests": 0, "done": 0, "failed": 0, "note": "Không chạy vì mọi nguồn lỗi"}
     if ok == 0:
         warnings.append("Mọi nguồn đều lỗi: giữ nguyên news.json cũ, không ghi đè.")
     else:
         save("news.json", {"updated": NOW.isoformat(), "items": kept})
     counts = {str(t): sum(1 for i in kept if i["type"] == t) for t in (1, 2, 3)}
     save("health.json", {"updated": NOW.isoformat(), "run_ok": ok > 0, "sources": report,
-                         "counts": counts, "warnings": warnings})
+                         "counts": counts, "warnings": warnings, "ai": air})
     print(f"{ok}/{len(report)} nguồn ok, {len(kept)} tin", counts)
 
 if __name__ == "__main__":
