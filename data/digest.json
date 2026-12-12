@@ -1,15 +1,15 @@
 {
  "method": "rule",
- "updated": "2026-12-11T15:39:05.371447+00:00",
+ "updated": "2026-12-12T08:10:18.593954+00:00",
  "window_hours": 24,
- "n_items": 62,
+ "n_items": 52,
  "target_minutes": 15,
- "est_words": 2063,
- "headline": "35 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Thủ tướng thăm các gian trưng bày vũ khí quốc phòng; Đối thủ của ông Netanyahu trở thành tân Thủ tướng Israel; Khoảnh khắc hỗn loạn khi ông Netanyahu quyết không rời bục phát biểu.",
+ "est_words": 1490,
+ "headline": "26 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Tổng thống Trump: Đã đến lúc ông Netanyahu rời đi; Vòng xoáy pháp lý cản trở ông Netanyahu giành lại ghế thủ tướng Israel; Thủ tướng muốn Nhà nước là khách hàng đầu tiên của startup công nghệ.",
  "stories": [
   {
-   "title": "Thủ tướng thăm các gian trưng bày vũ khí quốc phòng",
-   "summary": "Thủ tướng Lê Minh Hưng chiều 11/12 thăm quan các gian trưng bày vũ khí, khí tài quân sự tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, tổ chức ở sân bay Gia Lâm, Hà Nội.",
+   "title": "Tổng thống Trump: Đã đến lúc ông Netanyahu rời đi",
+   "summary": "Tổng thống Trump hoan nghênh ông Eisenkot thay thế ông Netanyahu, cho rằng tân Thủ tướng sẽ giúp quan hệ của Israel với thế giới trở nên tốt hơn.",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -17,33 +17,64 @@
    ],
    "items": [
     {
-     "id": "6acbb9e33f61",
-     "t": "2026-12-10T23:00:00+00:00",
-     "title": "Dàn súng bộ binh hiện đại tại Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/dan-sung-bo-binh-hien-dai-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-5154752.html"
-    },
-    {
-     "id": "bfcde7f96e96",
-     "t": "2026-12-11T03:23:44+00:00",
-     "title": "Nhà nước và cộng đồng 'xây cầu để startup vượt qua thung lũng chết'",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/nha-nuoc-va-cong-dong-xay-cau-de-startup-vuot-qua-thung-lung-chet-5154952.html"
-    },
-    {
-     "id": "5ce9795185c9",
-     "t": "2026-12-11T03:33:45+00:00",
-     "title": "Đại sứ Pháp: Việt Nam đã thành nước có tiềm năng xuất khẩu quốc phòng",
+     "id": "63edda38b02f",
+     "t": "2026-12-12T07:11:00+00:00",
+     "title": "Tổng thống Trump: Đã đến lúc ông Netanyahu rời đi",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/dai-su-phap-viet-nam-da-thanh-nuoc-co-tiem-nang-xuat-khau-quoc-phong-5154890.html"
+     "url": "https://vnexpress.net/tong-thong-trump-da-den-luc-ong-netanyahu-roi-di-5155280.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Vòng xoáy pháp lý cản trở ông Netanyahu giành lại ghế thủ tướng Israel",
+   "summary": "Cựu thủ tướng Netanyahu đang đối mặt hàng loạt thách thức pháp lý và chính trị, phủ bóng đen lên tham vọng tái xuất chính trường của ông.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1758c3a7e9fb",
+     "t": "2026-12-11T08:12:48+00:00",
+     "title": "Ông Netanyahu: Tôi sẽ giành lại ghế Thủ tướng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-netanyahu-toi-se-gianh-lai-ghe-thu-tuong-5155049.html"
     },
     {
-     "id": "cd83e5b635f0",
-     "t": "2026-12-11T05:28:00+00:00",
-     "title": "Mời startup công nghệ đến Phú Quốc xây hệ sinh thái đổi mới sáng tạo",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/moi-startup-cong-nghe-den-phu-quoc-xay-he-sinh-thai-doi-moi-sang-tao-5155010.html"
+     "id": "7c9497cec226",
+     "t": "2026-12-11T22:00:00+00:00",
+     "title": "Nỗ lực níu giữ quyền lực không thành của ông Netanyahu",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/no-luc-niu-giu-quyen-luc-khong-thanh-cua-ong-netanyahu-5154857.html"
     },
+    {
+     "id": "d24b3a903297",
+     "t": "2026-12-12T00:25:39+00:00",
+     "title": "Ông Netanyahu tự nhận 'là thủ tướng tiếp theo của Israel'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-netanyahu-tu-nhan-la-thu-tuong-tiep-theo-cua-israel-5155253.html"
+    },
+    {
+     "id": "01e6dad42d0a",
+     "t": "2026-12-12T05:15:48+00:00",
+     "title": "Vòng xoáy pháp lý cản trở ông Netanyahu giành lại ghế thủ tướng Israel",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/vong-xoay-phap-ly-can-tro-ong-netanyahu-gianh-lai-ghe-thu-tuong-israel-5155276.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Thủ tướng muốn Nhà nước là khách hàng đầu tiên của startup công nghệ",
+   "summary": "Thủ tướng Lê Minh Hưng đề nghị các bộ, ngành chủ động đặt hàng, tạo lập thị trường và trở thành khách hàng đầu tiên của sản phẩm, dịch vụ công nghệ, chấp nhận rủi ro hợp lý.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
      "id": "0ba8f5d00c34",
      "t": "2026-12-11T08:45:13+00:00",
@@ -73,105 +104,6 @@
      "url": "https://vnexpress.net/thu-tuong-tham-cac-gian-trung-bay-vu-khi-quoc-phong-5155145.html"
     },
     {
-     "id": "638d83af6677",
-     "t": "2026-12-11T13:48:18+00:00",
-     "title": "Việt Nam muốn tự sản xuất ray đường sắt tốc độ cao",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/viet-nam-muon-tu-san-xuat-ray-duong-sat-toc-do-cao-5155184.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Đối thủ của ông Netanyahu trở thành tân Thủ tướng Israel",
-   "summary": "Ông Eisenkot trở thành Thủ tướng Israel mới thay ông Netanyahu, sau khi chính phủ của ông vượt qua cuộc bỏ phiếu tín nhiệm ở quốc hội.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "8d0fc5363168",
-     "t": "2026-12-10T23:05:05+00:00",
-     "title": "Đối thủ của ông Netanyahu trở thành tân Thủ tướng Israel",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/doi-thu-cua-ong-netanyahu-tro-thanh-tan-thu-tuong-israel-5154847.html"
-    },
-    {
-     "id": "4e80b131d1c8",
-     "t": "2026-12-11T04:21:46+00:00",
-     "title": "Tân Thủ tướng Israel điện đàm với ông Trump ngay sau khi nhậm chức",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tan-thu-tuong-israel-dien-dam-voi-ong-trump-ngay-sau-khi-nham-chuc-5154963.html"
-    },
-    {
-     "id": "7861f89d0ba4",
-     "t": "2026-12-11T04:34:30+00:00",
-     "title": "Ba quân bài ông Eisenkot tung ra để lật đổ ông Netanyahu",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ba-quan-bai-ong-eisenkot-tung-ra-de-lat-do-ong-netanyahu-5154885.html"
-    },
-    {
-     "id": "1758c3a7e9fb",
-     "t": "2026-12-11T08:12:48+00:00",
-     "title": "Ông Netanyahu: Tôi sẽ giành lại ghế Thủ tướng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-netanyahu-toi-se-gianh-lai-ghe-thu-tuong-5155049.html"
-    },
-    {
-     "id": "7d0487033753",
-     "t": "2026-12-11T08:36:03+00:00",
-     "title": "Thủ tướng Thái Lan xin lỗi khi lỡ tay bỏ phiếu tín nhiệm cho mình",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/thu-tuong-thai-lan-xin-loi-khi-lo-tay-bo-phieu-tin-nhiem-cho-minh-5155074.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Khoảnh khắc hỗn loạn khi ông Netanyahu quyết không rời bục phát biểu",
-   "summary": "Ông Netanyahu từ chối kết thúc bài phát biểu dù đã hết thời gian quy định, dẫn đến tranh cãi tại quốc hội Israel, buộc lực lượng an ninh phải can thiệp.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "3c4ae262d380",
-     "t": "2026-12-11T05:04:38+00:00",
-     "title": "Khoảnh khắc hỗn loạn khi ông Netanyahu quyết không rời bục phát biểu",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/khoanh-khac-hon-loan-khi-ong-netanyahu-quyet-khong-roi-buc-phat-bieu-5154961.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Việt Nam muốn có dự án lượng tử chung với Nga trong năm 2027",
-   "summary": "Thứ trưởng Lê Xuân Định cho biết lượng tử là một trong những lĩnh vực công nghệ Việt Nam ưu tiên, mong muốn có dự án bắt đầu trong năm 2027 với đối tác Nga.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "19fe87ca78c6",
-     "t": "2026-12-10T22:00:00+00:00",
-     "title": "Startup từ chối mức định giá 10 tỷ USD để phát triển AI an toàn",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html"
-    },
-    {
-     "id": "cf56ee8ef359",
-     "t": "2026-12-11T07:19:27+00:00",
-     "title": "Kỹ sư Google từ chức do lo ngại về an toàn AI",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html"
-    },
-    {
      "id": "d41b26718211",
      "t": "2026-12-11T12:43:05+00:00",
      "title": "Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam",
@@ -179,63 +111,119 @@
      "url": "https://vnexpress.net/ba-startup-ky-lan-tren-1-ty-usd-cua-viet-nam-5155182.html"
     },
     {
+     "id": "638d83af6677",
+     "t": "2026-12-11T13:48:18+00:00",
+     "title": "Việt Nam muốn tự sản xuất ray đường sắt tốc độ cao",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/viet-nam-muon-tu-san-xuat-ray-duong-sat-toc-do-cao-5155184.html"
+    },
+    {
      "id": "e12d55302719",
      "t": "2026-12-11T14:43:30+00:00",
      "title": "Việt Nam muốn có dự án lượng tử chung với Nga trong năm 2027",
      "source": "VnExpress - Số hóa",
      "url": "https://vnexpress.net/viet-nam-muon-co-du-an-luong-tu-chung-voi-nga-trong-nam-2027-5155201.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Nổ bom xe ở Kiev, tướng hàng đầu Ukraine có thể đã thiệt mạng",
-   "summary": "Bom cài trên ôtô phát nổ ở trung tâm Kiev khiến 4 người thiệt mạng, tướng quân sự hàng đầu Ukraine được cho là nằm trong số các nạn nhân.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a1746b03c84f",
-     "t": "2026-12-11T14:09:54+00:00",
-     "title": "Nổ bom xe ở Kiev, tướng hàng đầu Ukraine có thể đã thiệt mạng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/no-bom-xe-o-kiev-tuong-hang-dau-ukraine-co-the-da-thiet-mang-5155193.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Lập cơ sở dữ liệu quốc gia chống tham nhũng, lãng phí",
-   "summary": "Bộ Chính trị phê duyệt đề án xây dựng Cơ sở dữ liệu quốc gia về phòng chống tham nhũng, lãng phí, tiêu cực, yêu cầu hoàn thành trong quý III/2027.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "ec86df3c2338",
-     "t": "2026-12-11T10:17:45+00:00",
-     "title": "Lập cơ sở dữ liệu quốc gia chống tham nhũng, lãng phí",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/lap-co-so-du-lieu-quoc-gia-chong-tham-nhung-lang-phi-5155128.html"
     },
     {
-     "id": "0d0d7768d64e",
-     "t": "2026-12-11T14:03:57+00:00",
-     "title": "Bộ Chính trị: Không dồn giảm biên chế vào cuối giai đoạn",
+     "id": "20862c63e6a6",
+     "t": "2026-12-11T17:00:00+00:00",
+     "title": "UAV cảm tử cấp chiến dịch do Việt Nam sản xuất",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/bo-chinh-tri-khong-don-giam-bien-che-vao-cuoi-giai-doan-5155196.html"
+     "url": "https://vnexpress.net/uav-cam-tu-cap-chien-dich-do-viet-nam-san-xuat-5154818.html"
+    },
+    {
+     "id": "0b01d9289023",
+     "t": "2026-12-11T23:00:00+00:00",
+     "title": "Nga muốn đồng hành cùng Việt Nam trong phát triển công nghệ quốc phòng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nga-muon-dong-hanh-cung-viet-nam-trong-phat-trien-cong-nghe-quoc-phong-5155006.html"
+    },
+    {
+     "id": "f6f2a5ee7349",
+     "t": "2026-12-12T00:00:00+00:00",
+     "title": "CEO Anthropic: 'Huang, Zuckerberg không hiểu bản chất AI'",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/ceo-anthropic-huang-zuckerberg-khong-hieu-ban-chat-ai-5155136.html"
+    },
+    {
+     "id": "9932fecdf446",
+     "t": "2026-12-12T01:00:00+00:00",
+     "title": "'Hỏa thần' HIMARS lần đầu xuất hiện tại Việt Nam",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/hoa-than-himars-lan-dau-xuat-hien-tai-viet-nam-5154375.html"
+    },
+    {
+     "id": "031df3436099",
+     "t": "2026-12-12T03:00:00+00:00",
+     "title": "Dàn xe bọc thép, robot AI tại triển lãm quốc phòng 2026",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/dan-xe-boc-thep-robot-ai-tai-trien-lam-quoc-phong-2026-5153843.html"
+    },
+    {
+     "id": "2921efc61b97",
+     "t": "2026-12-12T06:52:27+00:00",
+     "title": "Người dân chen chân khám phá khí tài quân sự",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nguoi-dan-chen-chan-kham-pha-khi-tai-quan-su-5155381.html"
+    },
+    {
+     "id": "0cd5511a7c4d",
+     "t": "2026-12-12T07:35:09+00:00",
+     "title": "Đường dẫn về triển lãm Quốc phòng quốc tế tắc nhiều km",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/duong-dan-ve-trien-lam-quoc-phong-quoc-te-tac-nhieu-km-5155404.html"
     }
    ],
    "important": true
   },
   {
-   "title": "'Chuyến công tác Mỹ dự G20 của Tổng Bí thư, Chủ tịch nước sẽ nâng tầm vị thế Việt Nam'",
-   "summary": "Thứ trưởng Ngoại giao cho hay việc Tổng Bí thư, Chủ tịch nước Tô Lâm dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Mỹ sẽ góp phần nâng tầm vị thế Việt Nam và thúc đẩy hợp tác quốc tế.",
+   "title": "Việt - Nga thúc đẩy tháo gỡ điểm nghẽn cho các lĩnh vực hợp tác ưu tiên",
+   "summary": "Chủ tịch Quốc hội Trần Thanh Mẫn và Chủ tịch Duma Quốc gia Nga Vyacheslav Volodin nhất trí hai nước cần đẩy mạnh hơn nữa việc khơi thông các điểm nghẽn hợp tác.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "e2e80862752a",
+     "t": "2026-12-11T17:50:08+00:00",
+     "title": "Việt - Nga thúc đẩy tháo gỡ điểm nghẽn cho các lĩnh vực hợp tác ưu tiên",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/viet-nga-thuc-day-thao-go-diem-nghen-cho-cac-linh-vuc-hop-tac-uu-tien-5155236.html"
+    },
+    {
+     "id": "d62627c1801f",
+     "t": "2026-12-11T23:51:27+00:00",
+     "title": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Putin",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-putin-5155250.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Arab Saudi 'vét sạch đạn pháo trên toàn cầu'",
+   "summary": "Arab Saudi dường như đang nỗ lực gom toàn bộ đạn pháo trên thị trường, giữa lúc giao tranh với nhóm Houthi ở Yemen leo thang.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "84d08601c398",
+     "t": "2026-12-12T03:47:03+00:00",
+     "title": "Arab Saudi 'vét sạch đạn pháo trên toàn cầu'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/arab-saudi-vet-sach-dan-phao-tren-toan-cau-5155307.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Tổng Bí thư, Chủ tịch nước lên đường dự hội nghị G20 ở Mỹ",
+   "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm rời Hà Nội, lên đường dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Mỹ.",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -248,54 +236,26 @@
      "title": "'Chuyến công tác Mỹ dự G20 của Tổng Bí thư, Chủ tịch nước sẽ nâng tầm vị thế Việt Nam'",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/chuyen-cong-tac-my-du-g20-cua-tong-bi-thu-chu-tich-nuoc-se-nang-tam-vi-the-viet-nam-5155167.html"
+    },
+    {
+     "id": "f5586171a278",
+     "t": "2026-12-12T02:20:08+00:00",
+     "title": "Tổng Bí thư, Chủ tịch nước lên đường dự hội nghị G20 ở Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-len-duong-du-hoi-nghi-g20-o-my-5155278.html"
     }
    ],
    "important": true
   },
   {
-   "title": "'Giấc mơ Mỹ' dang dở của đầu bếp gốc Hoa bị nhóm thiếu niên đánh chết",
-   "summary": "Trước khi bị nhóm thiếu niên tấn công dẫn đến tử vong, Jie Cai Liang gây ấn tượng với bạn bè và đồng nghiệp vì luôn nỗ lực để mở nhà hàng ở Mỹ.",
+   "title": "Thêm vụ nhóm thiếu niên tấn công người ở ga tàu điện ngầm New York",
+   "summary": "Một hành khách bị nhóm ba thiếu niên tấn công trên sân ga tàu điện ngầm ở New York, gây liên tưởng đến vụ hành hung đầu bếp gốc Hoa Jacky Liang.",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
    "items": [
-    {
-     "id": "4e74987c5ef8",
-     "t": "2026-12-11T00:58:20+00:00",
-     "title": "Ông Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa phải ngồi tù chung thân",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-muon-thieu-nien-13-tuoi-danh-chet-dau-bep-goc-hoa-phai-ngoi-tu-chung-than-5154849.html"
-    },
-    {
-     "id": "607f4072317d",
-     "t": "2026-12-11T01:00:00+00:00",
-     "title": "'Giấc mơ Mỹ' dang dở của đầu bếp gốc Hoa bị nhóm thiếu niên đánh chết",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/giac-mo-my-dang-do-cua-dau-bep-goc-hoa-bi-nhom-thieu-nien-danh-chet-5154714.html"
-    },
-    {
-     "id": "2e6b50d89884",
-     "t": "2026-12-11T02:43:47+00:00",
-     "title": "Người Mỹ quyên góp cao kỷ lục cho gia đình đầu bếp gốc Hoa",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nguoi-my-quyen-gop-cao-ky-luc-cho-gia-dinh-dau-bep-goc-hoa-5154880.html"
-    },
-    {
-     "id": "bf2fae7a4267",
-     "t": "2026-12-11T04:25:13+00:00",
-     "title": "Lý do hai nghi phạm đánh chết đầu bếp gốc Hoa đối mặt mức án khác biệt",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ly-do-hai-nghi-pham-danh-chet-dau-bep-goc-hoa-doi-mat-muc-an-khac-biet-5154303.html"
-    },
-    {
-     "id": "0b6b3d8e4611",
-     "t": "2026-12-11T07:43:42+00:00",
-     "title": "Mẹ của nghi phạm 15 tuổi quát tháo phóng viên tại tòa án New York",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/me-cua-nghi-pham-15-tuoi-quat-thao-phong-vien-tai-toa-an-new-york-5154940.html"
-    },
     {
      "id": "2ae43d4d786d",
      "t": "2026-12-11T08:46:39+00:00",
@@ -323,6 +283,98 @@
      "title": "Nghi phạm 13 tuổi đánh chết đầu bếp gốc Hoa xin lỗi từ trại giam",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/nghi-pham-13-tuoi-danh-chet-dau-bep-goc-hoa-xin-loi-tu-trai-giam-5155176.html"
+    },
+    {
+     "id": "c6c946fec2c9",
+     "t": "2026-12-11T15:43:11+00:00",
+     "title": "Thêm vụ nhóm thiếu niên tấn công người ở ga tàu điện ngầm New York",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/them-vu-nhom-thieu-nien-tan-cong-nguoi-o-ga-tau-dien-ngam-new-york-5155163.html"
+    },
+    {
+     "id": "fd9bd25f1c3d",
+     "t": "2026-12-12T00:35:00+00:00",
+     "title": "Thẩm phán Mỹ hứng chỉ trích khi nói nghi phạm 13 tuổi là 'cư dân gương mẫu'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tham-phan-my-hung-chi-trich-khi-noi-nghi-pham-13-tuoi-la-cu-dan-guong-mau-5155107.html"
+    },
+    {
+     "id": "c3c0d3efa6a8",
+     "t": "2026-12-12T03:55:41+00:00",
+     "title": "Tạp chí Mỹ gây phẫn nộ vì bình luận 'thứ bậc chủng tộc' trong vụ đầu bếp gốc Hoa",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tap-chi-my-gay-phan-no-vi-binh-luan-thu-bac-chung-toc-trong-vu-dau-bep-goc-hoa-5155261.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Lập cơ sở dữ liệu quốc gia chống tham nhũng, lãng phí",
+   "summary": "Bộ Chính trị phê duyệt đề án xây dựng Cơ sở dữ liệu quốc gia về phòng chống tham nhũng, lãng phí, tiêu cực, yêu cầu hoàn thành trong quý III/2027.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ec86df3c2338",
+     "t": "2026-12-11T10:17:45+00:00",
+     "title": "Lập cơ sở dữ liệu quốc gia chống tham nhũng, lãng phí",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/lap-co-so-du-lieu-quoc-gia-chong-tham-nhung-lang-phi-5155128.html"
+    },
+    {
+     "id": "0d0d7768d64e",
+     "t": "2026-12-11T14:03:57+00:00",
+     "title": "Bộ Chính trị: Không dồn giảm biên chế vào cuối giai đoạn",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/bo-chinh-tri-khong-don-giam-bien-che-vao-cuoi-giai-doan-5155196.html"
+    },
+    {
+     "id": "6da936ed02de",
+     "t": "2026-12-12T02:00:00+00:00",
+     "title": "Trung ương và địa phương đề xuất tăng, giảm biên chế thế nào?",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/trung-uong-va-dia-phuong-de-xuat-tang-giam-bien-che-the-nao-5154152.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Xe bếp 'vừa đi vừa nấu' của bộ đội",
+   "summary": "Hệ thống bếp dã chiến tích hợp trên xe quân sự cho phép các chiến sĩ nuôi quân vừa hành quân vừa chế biến 250 suất cơm trong 90 phút.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ca2abfeead70",
+     "t": "2026-12-11T23:00:00+00:00",
+     "title": "Xe bếp 'vừa đi vừa nấu' của bộ đội",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/xe-bep-vua-di-vua-nau-cua-bo-doi-5155037.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nổ bom xe ở Kiev, tướng hàng đầu Ukraine có thể đã thiệt mạng",
+   "summary": "Bom cài trên ôtô phát nổ ở trung tâm Kiev khiến 4 người thiệt mạng, tướng quân sự hàng đầu Ukraine được cho là nằm trong số các nạn nhân.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a1746b03c84f",
+     "t": "2026-12-11T14:09:54+00:00",
+     "title": "Nổ bom xe ở Kiev, tướng hàng đầu Ukraine có thể đã thiệt mạng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/no-bom-xe-o-kiev-tuong-hang-dau-ukraine-co-the-da-thiet-mang-5155193.html"
     }
    ],
    "important": false
@@ -366,8 +418,8 @@
    "important": false
   },
   {
-   "title": "Mỹ lập hạm đội chuyên răn đe hạt nhân",
-   "summary": "Hải quân Mỹ thành lập Hạm đội 9, với nhiệm vụ vận hành tàu ngầm hạt nhân chiến lược, máy bay \"ngày tận thế\" và lực lượng hỗ trợ.",
+   "title": "Thủ tướng Thái Lan xin lỗi khi lỡ tay bỏ phiếu tín nhiệm cho mình",
+   "summary": "Thủ tướng Thái Lan Anutin Charnvirakul xin lỗi hạ viện sau khi lỡ tay bỏ phiếu tín nhiệm cho bản thân \"vì quá phấn khích\".",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -375,18 +427,18 @@
    ],
    "items": [
     {
-     "id": "6950c78a3b92",
-     "t": "2026-12-11T04:10:10+00:00",
-     "title": "Mỹ lập hạm đội chuyên răn đe hạt nhân",
+     "id": "7d0487033753",
+     "t": "2026-12-11T08:36:03+00:00",
+     "title": "Thủ tướng Thái Lan xin lỗi khi lỡ tay bỏ phiếu tín nhiệm cho mình",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html"
+     "url": "https://vnexpress.net/thu-tuong-thai-lan-xin-loi-khi-lo-tay-bo-phieu-tin-nhiem-cho-minh-5155074.html"
     }
    ],
    "important": false
   },
   {
-   "title": "Nỗi lo 'bức tường lửa' suy yếu trước sóng cực hữu ở Đức",
-   "summary": "Đảng AfD có thủ hiến bang đầu tiên từ sau Thế chiến II, làm dấy lên nỗi lo \"bức tường lửa\" ngăn làn sóng chính trị cực đoan ở Đức sụp đổ.",
+   "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
+   "summary": "Voyager 1 bắt đầu chuyển dữ liệu về Trái Đất sau gần một tháng mất kết nối do sự cố bắt nguồn từ lỗi máy tính.",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -394,18 +446,18 @@
    ],
    "items": [
     {
-     "id": "189d3fa1ea24",
-     "t": "2026-12-11T04:01:59+00:00",
-     "title": "Nỗi lo 'bức tường lửa' suy yếu trước sóng cực hữu ở Đức",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/noi-lo-buc-tuong-lua-suy-yeu-truoc-song-cuc-huu-o-duc-5154436.html"
+     "id": "ce629b97c92a",
+     "t": "2026-12-12T06:42:19+00:00",
+     "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/tau-voyager-1-noi-lai-lien-lac-voi-trai-dat-sau-4-tuan-im-lang-5155352.html"
     }
    ],
    "important": false
   },
   {
-   "title": "Tổng thống Trump trở thành 'đặc vụ FBI'",
-   "summary": "Giám đốc FBI Kash Patel trao danh hiệu đặc vụ danh dự cho Tổng thống Donald Trump tại lễ tốt nghiệp của các đặc vụ mới ở Virginia.",
+   "title": "Trung Quốc khoe nhà bảo vệ tiêm kích J-20 khỏi bom xuyên phá",
+   "summary": "Trung Quốc giới thiệu nhà chứa máy bay kiên cố, được thiết kế để bảo vệ tiêm kích khỏi các loại bom xuyên phá nặng đến 2,3 tấn.",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -413,18 +465,18 @@
    ],
    "items": [
     {
-     "id": "6d0d5107689a",
-     "t": "2026-12-11T01:39:16+00:00",
-     "title": "Tổng thống Trump trở thành 'đặc vụ FBI'",
+     "id": "a3564337a09f",
+     "t": "2026-12-12T04:06:51+00:00",
+     "title": "Trung Quốc khoe nhà bảo vệ tiêm kích J-20 khỏi bom xuyên phá",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tong-thong-trump-tro-thanh-dac-vu-fbi-5154865.html"
+     "url": "https://vnexpress.net/trung-quoc-khoe-nha-bao-ve-tiem-kich-j-20-khoi-bom-xuyen-pha-5155285.html"
     }
    ],
    "important": false
   },
   {
-   "title": "Ứng viên dẫn đầu cuộc đua tổng thống Pháp từ bỏ học tiếng Anh",
-   "summary": "Bà Le Pen, người dẫn đầu cuộc đua vào ghế tổng thống Pháp, hứng chỉ trích sau khi tiết lộ đã gác lại nỗ lực học tiếng Anh.",
+   "title": "Bán đấu giá bảo kiếm của Napoleon kèm điều kiện cấm rời Pháp",
+   "summary": "Thanh kiếm Napoleon Bonaparte mang theo trong trận Marengo năm 1800 được bán với giá 3,4 triệu USD kèm điều kiện không được mang ra khỏi Pháp.",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -432,18 +484,18 @@
    ],
    "items": [
     {
-     "id": "381876a74bfe",
-     "t": "2026-12-11T00:46:16+00:00",
-     "title": "Ứng viên dẫn đầu cuộc đua tổng thống Pháp từ bỏ học tiếng Anh",
+     "id": "5996b29e8c06",
+     "t": "2026-12-12T04:05:28+00:00",
+     "title": "Bán đấu giá bảo kiếm của Napoleon kèm điều kiện cấm rời Pháp",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ung-vien-dan-dau-cuoc-dua-tong-thong-phap-tu-bo-hoc-tieng-anh-5154823.html"
+     "url": "https://vnexpress.net/ban-dau-gia-bao-kiem-cua-napoleon-kem-dieu-kien-cam-roi-phap-5155336.html"
     }
    ],
    "important": false
   },
   {
-   "title": "Tính năng hộ vệ hạm tên lửa Nga thăm Đà Nẵng",
-   "summary": "Chiến hạm Nguyên soái Shaposhnikov, tàu hộ vệ đang thăm Đà Nẵng, từng trải qua đợt nâng cấp lớn, trang bị cụm ống phóng thẳng đứng có thể mang tên lửa siêu vượt âm Zircon.",
+   "title": "Di dời hơn 200 trụ điện chắn giữa đường ở cửa ngõ TP HCM",
+   "summary": "Hơn 200 trụ điện án ngữ giữa đường Nguyễn Thị Định nối nút giao An Phú suốt 8 tháng, gây mất an toàn giao thông, bắt đầu được di dời sáng 12/12.",
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -451,49 +503,163 @@
    ],
    "items": [
     {
-     "id": "c5e0daeee891",
-     "t": "2026-12-10T23:00:00+00:00",
-     "title": "Tính năng hộ vệ hạm tên lửa Nga thăm Đà Nẵng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tinh-nang-ho-ve-ham-ten-lua-nga-tham-da-nang-5154148.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Hamas tìm cách khẳng định quyền lực ở Gaza",
-   "summary": "Dù suy yếu đáng kể sau cuộc chiến với Israel, Hamas vẫn duy trì quyền lực tại Gaza bằng hàng loạt biện pháp cứng rắn.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "99b0c58efb4d",
-     "t": "2026-12-10T22:00:00+00:00",
-     "title": "Hamas tìm cách khẳng định quyền lực ở Gaza",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/hamas-tim-cach-khang-dinh-quyen-luc-o-gaza-5154427.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thiết bị nâng cấp bom thông thường thành bom thông minh",
-   "summary": "Bộ KIT-250 khi gắn vào bom nguyên bản giúp phi công tăng tầm thả từ cự ly 30- 50 km so với mục tiêu mà không cần đổi góc cũng như hệ thống vũ khí.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "24e4e2794c91",
-     "t": "2026-12-10T17:00:00+00:00",
-     "title": "Thiết bị nâng cấp bom thông thường thành bom thông minh",
+     "id": "7ced61196290",
+     "t": "2026-12-12T03:10:34+00:00",
+     "title": "Di dời hơn 200 trụ điện chắn giữa đường ở cửa ngõ TP HCM",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thiet-bi-nang-cap-bom-thong-thuong-thanh-bom-thong-minh-5154376.html"
+     "url": "https://vnexpress.net/di-doi-hon-200-tru-dien-chan-giua-duong-o-cua-ngo-tp-hcm-5155315.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "iPhone Duo vẫn hoạt động sau một triệu lần gập mở",
+   "summary": "iPhone Duo, điện thoại màn hình gập của Apple, hoạt động ổn định sau hơn một triệu lần gập thử nghiệm, tương đương 27 năm sử dụng thực tế.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "dc3a0c55e4d5",
+     "t": "2026-12-12T03:00:00+00:00",
+     "title": "iPhone Duo vẫn hoạt động sau một triệu lần gập mở",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/iphone-duo-van-hoat-dong-sau-mot-trieu-lan-gap-mo-5154390.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Người cao tuổi nhất thế giới qua đời",
+   "summary": "Cụ bà Ethel Caterham, người cao tuổi nhất thế giới, qua đời ở tuổi 117.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "e94357ae3add",
+     "t": "2026-12-12T01:11:35+00:00",
+     "title": "Người cao tuổi nhất thế giới qua đời",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nguoi-cao-tuoi-nhat-the-gioi-qua-doi-5155266.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Rừng dẻ được gìn giữ suốt trăm năm",
+   "summary": "Rừng dẻ Vân Tiền rộng 171 ha, được chính quyền và người dân xã Trung Thuần bảo vệ qua nhiều thế hệ, vừa giữ màu xanh sinh thái, vừa tạo nguồn thu từ hạt.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "3af63b975fd7",
+     "t": "2026-12-11T23:00:00+00:00",
+     "title": "Rừng dẻ được gìn giữ suốt trăm năm",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/rung-de-duoc-gin-giu-suot-tram-nam-5154384.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cán bộ TP HCM canh 3h sáng để minh chứng KPI",
+   "summary": "Hệ thống đánh giá KPI quý 4 mở cửa, chị Thu đăng nhập nhiều lần không được, phải chờ đến 3h sáng. Khi vào lại, chị vẫn thấy hàng nghìn tài khoản đang trực tuyến.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f78333349e78",
+     "t": "2026-12-11T22:00:00+00:00",
+     "title": "Cán bộ TP HCM canh 3h sáng để minh chứng KPI",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/can-bo-tp-hcm-canh-3h-sang-de-minh-chung-kpi-5155216.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "TP HCM dự kiến khởi công 7 dự án hơn 246.000 tỷ đồng cuối tháng 12",
+   "summary": "Đường liên cảng Cát Lái, mở rộng quốc lộ 22, trục Bắc - Nam… thuộc nhóm 7 dự án có tổng vốn hơn 246.000 tỷ đồng dự kiến được TP HCM khởi công cuối tháng 12.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "0d28e6b6d5e6",
+     "t": "2026-12-11T17:00:00+00:00",
+     "title": "TP HCM dự kiến khởi công 7 dự án hơn 246.000 tỷ đồng cuối tháng 12",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-7-du-an-hon-246-000-ty-dong-cuoi-thang-12-5155177.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ba thiên tài bị bỏ quên trong nỗ lực phá 'siêu mật mã' Enigma",
+   "summary": "Suốt nhiều thập kỷ, lịch sử đã bỏ quên 3 nhà toán học Ba Lan, những người từng góp sức phá cỗ máy mật mã Enigma của Hitler trước cả tình báo Anh.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "b10429fe654b",
+     "t": "2026-12-11T17:00:00+00:00",
+     "title": "Ba thiên tài bị bỏ quên trong nỗ lực phá 'siêu mật mã' Enigma",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ba-thien-tai-bi-bo-quen-trong-no-luc-pha-sieu-mat-ma-enigma-5154665.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Các game cài sẵn trên máy tính Windows có tác dụng gì?",
+   "summary": "Cựu lập trình viên Microsoft tiết lộ, các game như Solitaire hay Minesweeper không đơn thuần mang tính giải trí hay chỉ lấp chỗ trống.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "cc850dd6379c",
+     "t": "2026-12-11T17:00:00+00:00",
+     "title": "Các game cài sẵn trên máy tính Windows có tác dụng gì?",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/cac-game-cai-san-tren-may-tinh-windows-co-tac-dung-gi-5154767.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Phát hiện hố chôn tập thể liệt sĩ trong rẫy keo",
+   "summary": "Lực lượng tìm kiếm, quy tập hài cốt liệt sĩ phát hiện hố chôn tập thể tại rẫy keo ở xã Tây Hồ, nơi được cho là chôn cất 10-12 liệt sĩ.",
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a4bde660039d",
+     "t": "2026-12-11T15:25:13+00:00",
+     "title": "Phát hiện hố chôn tập thể liệt sĩ trong rẫy keo",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/phat-hien-ho-chon-tap-the-liet-si-trong-ray-keo-5155204.html"
     }
    ],
    "important": false
@@ -513,350 +679,6 @@
      "title": "'Khỉ con ôm thú bông' chết tại vườn thú",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/khi-con-om-thu-bong-chet-tai-vuon-thu-5155146.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Bà Bành Lệ Viên gây chú ý khi mặc quân phục cấp tướng",
-   "summary": "Bà Bành Lệ Viên khiến truyền thông chú ý trong lần hiếm hoi mặc quân phục thiếu tướng, thay vì diện đồ theo phong cách thời trang sang trọng thường thấy.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "9edf0e522252",
-     "t": "2026-12-11T08:07:09+00:00",
-     "title": "Bà Bành Lệ Viên gây chú ý khi mặc quân phục cấp tướng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ba-banh-le-vien-gay-chu-y-khi-mac-quan-phuc-cap-tuong-5155008.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thanh Hóa tính xây khu liên hợp thể thao hơn 2.100 tỷ đồng",
-   "summary": "Khu liên hợp thể thao rộng 152 ha, với sân vận động sức chứa 30.000 chỗ ngồi, tổng vốn dự kiến 2.100 tỷ đồng sau khi hoàn thành sẽ giúp địa phương đăng cai các sự kiện tầm cỡ quốc gia và quốc tế.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "b41521b0f549",
-     "t": "2026-12-11T07:44:49+00:00",
-     "title": "Thanh Hóa tính xây khu liên hợp thể thao hơn 2.100 tỷ đồng",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thanh-hoa-tinh-xay-khu-lien-hop-the-thao-hon-2-100-ty-dong-5155053.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Xe khách tông chết hai cô gái khi vượt ôtô tải",
-   "summary": "Ôtô giường nằm vượt xe tải trên quốc lộ 20 qua xã Hòa Ninh, tông xe máy chạy từ chiều ngược lại khiến hai cô gái tử vong, sáng 11/12.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "091eaa87b868",
-     "t": "2026-12-11T06:13:05+00:00",
-     "title": "Xe khách tông chết hai cô gái khi vượt ôtô tải",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/xe-khach-tong-xe-may-quoc-lo-20-hai-co-gai-tu-vong-5155040.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Bảo vệ bị thương khi chữa cháy, nghi nổ bình cứu hỏa",
-   "summary": "Trong lúc tham gia dập lửa tại kho tạm dưới chân chung cư Rice City Linh Đàm, một nhân viên bảo vệ bị vỏ bình chữa cháy văng trúng chân, phải nhập viện.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "9616a88af25b",
-     "t": "2026-12-11T05:12:22+00:00",
-     "title": "Bảo vệ bị thương khi chữa cháy, nghi nổ bình cứu hỏa",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/bao-ve-bi-thuong-khi-chua-chay-nghi-no-binh-cuu-hoa-5154997.html"
-    },
-    {
-     "id": "5b6e650f353f",
-     "t": "2026-12-11T05:12:22+00:00",
-     "title": "Một người bị thương khi chữa cháy, nghi nổ bình cứu hỏa",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/mot-nguoi-bi-thuong-khi-chua-chay-nghi-no-binh-cuu-hoa-5154997.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Tìm thấy hai bé trai đi lạc hơn 50 km trong bụi chuối",
-   "summary": "Hai bé trai 6 và 13 tuổi ở xã Thượng Hà đi bộ hơn 50 km đường đồi núi, trải qua hai đêm ngủ trong bụi chuối trước khi được công an tìm thấy tối 10/12.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "8b4f7c87d476",
-     "t": "2026-12-11T03:25:14+00:00",
-     "title": "Tìm thấy hai bé trai đi lạc hơn 50 km trong bụi chuối",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tim-thay-hai-be-trai-di-lac-hon-50-km-trong-bui-chuoi-5154902.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Robot hình người tỷ thí tại cơ sở SpaceX",
-   "summary": "Hai robot hình người T800 so tài với nhiều cú ra đòn hiểm hóc trước hàng nghìn nhân viên SpaceX ở cơ sở Starbase.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "31e216b88573",
-     "t": "2026-12-11T03:00:00+00:00",
-     "title": "Robot hình người tỷ thí tại cơ sở SpaceX",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/robot-hinh-nguoi-ty-thi-tai-co-so-spacex-5154763.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Cách thiết bị gia dụng AI của Samsung hỗ trợ chăm sóc nhà cửa",
-   "summary": "Từ điều chỉnh nhiệt độ phòng theo trạng thái giấc ngủ đến nhận diện thực phẩm và tối ưu chu trình giặt, AI tự động hóa một số thao tác trong sinh hoạt hằng ngày.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "7f1780721c5b",
-     "t": "2026-12-11T02:00:00+00:00",
-     "title": "Cách thiết bị gia dụng AI của Samsung hỗ trợ chăm sóc nhà cửa",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Synology DS925neo+ - máy chủ nhỏ gọn cho gia đình",
-   "summary": "Synology DS925neo+ nhỏ gọn, trang bị nhiều tính năng lưu trữ và bảo mật dữ liệu, hệ điều hành DSM dễ sử dụng nhưng cấu hình không quá mới.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "21825c401753",
-     "t": "2026-12-11T01:04:42+00:00",
-     "title": "Synology DS925neo+ - máy chủ nhỏ gọn cho gia đình",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/synology-ds925neo-may-chu-nho-gon-cho-gia-dinh-5154811.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Chuyên gia FPT dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận",
-   "summary": "Microsoft phát hành bản vá cho ba lỗ hổng bảo mật trên Microsoft Office và ASP.NET Core, ghi nhận đóng góp phát hiện của FPT Smart Cloud, tập đoàn FPT, ngày 8/12.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "e9222c9e46d2",
-     "t": "2026-12-11T01:00:00+00:00",
-     "title": "Chuyên gia FPT dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nghị sĩ Mỹ chỉ trích 'thảm họa phản gián' sau phiên điều trần kín với Jensen Huang",
-   "summary": "Nhiều thành viên Ủy ban Tình báo Hạ viện bày tỏ thất vọng sau gần ba giờ chất vấn CEO Nvidia, cho rằng ông thiếu nhận thức về an ninh quốc gia.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d653602b59c3",
-     "t": "2026-12-11T00:23:46+00:00",
-     "title": "Nghị sĩ Mỹ chỉ trích 'thảm họa phản gián' sau phiên điều trần kín với Jensen Huang",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nghi-si-my-chi-trich-tham-hoa-phan-gian-sau-phien-dieu-tran-kin-voi-jensen-huang-5154848.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Bắt chước con người - hướng phát triển robot sai lầm?",
-   "summary": "Nhiều chuyên gia cho rằng thiết kế robot hai chân, hai tay với bàn tay 5 ngón có thể gây ra nhiều rắc rối thay vì giúp tăng hiệu quả.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "9df8db5ac9cd",
-     "t": "2026-12-11T00:00:00+00:00",
-     "title": "Bắt chước con người - hướng phát triển robot sai lầm?",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/bat-chuoc-con-nguoi-huong-phat-trien-robot-sai-lam-5154350.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nhà máy giấy 3.400 tỷ đồng hoang phế sau hai thập kỷ",
-   "summary": "Tháp hóa chất hoen gỉ, dây chuyền phủ bụi, cây dại bao trùm Nhà máy bột giấy Phương Nam sau hơn 20 năm đầu tư bất thành.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d9d7a350e894",
-     "t": "2026-12-10T23:00:00+00:00",
-     "title": "Nhà máy giấy 3.400 tỷ đồng hoang phế sau hai thập kỷ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/nha-may-giay-3-400-ty-dong-hoang-phe-sau-hai-thap-ky-5154369.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Hệ thống giúp hạn chế nguy cơ tiêm kích bắn nhầm đồng đội",
-   "summary": "Hệ thống nhận diện địch - ta giúp xác định lực lượng đồng minh, song vẫn có hạn chế và cần phương thức khác để tránh bắn nhầm đồng đội.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d1bf79b71b26",
-     "t": "2026-12-10T18:00:00+00:00",
-     "title": "Hệ thống giúp hạn chế nguy cơ tiêm kích bắn nhầm đồng đội",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/he-thong-giup-han-che-nguy-co-tiem-kich-ban-nham-dong-doi-5153350.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Vỉa hè Hà Nội bị đào xới ngổn ngang",
-   "summary": "Cuối năm, nhiều tuyến phố tại Hà Nội được chỉnh trang, hạ ngầm kỹ thuật, đất đá bị đào xới, vật liệu xây dựng tràn ra đường gây mất mỹ quan, ảnh hưởng tới việc đi lại của người dân.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "47ea4823610b",
-     "t": "2026-12-10T17:00:00+00:00",
-     "title": "Vỉa hè Hà Nội bị đào xới ngổn ngang",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/via-he-ha-noi-bi-dao-xoi-ngon-ngang-5154747.html"
-    },
-    {
-     "id": "1fb001551a50",
-     "t": "2026-12-10T17:00:00+00:00",
-     "title": "Vỉa hè Hà Nội lại bị đào xới ngổn ngang",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/via-he-ha-noi-lai-bi-dao-xoi-ngon-ngang-5154747.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Startup Mỹ muốn 'biến đêm thành ngày' nhận bão chỉ trích",
-   "summary": "Kế hoạch sử dụng gương không gian để chiếu sáng Trái Đất vào ban đêm của công ty Reflect Orbital hứng làn sóng phản đối mạnh mẽ từ giới chuyên gia.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "b6676d17986d",
-     "t": "2026-12-10T17:00:00+00:00",
-     "title": "Startup Mỹ muốn 'biến đêm thành ngày' nhận bão chỉ trích",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/startup-my-muon-bien-dem-thanh-ngay-nhan-bao-chi-trich-5153866.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nhiều hạng mục liên quan dự án sân bay Gia Bình chậm tiến độ",
-   "summary": "Một số hạng mục liên quan dự án sân bay Gia Bình như cảng hàng không, đường kết nối và đường song hành vành đai 4 vùng Thủ đô đoạn qua Bắc Ninh đang chậm tiến độ so với yêu cầu.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "3140ceada9be",
-     "t": "2026-12-10T15:55:37+00:00",
-     "title": "Nhiều hạng mục liên quan dự án sân bay Gia Bình chậm tiến độ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/nhieu-hang-muc-lien-quan-du-an-san-bay-gia-binh-cham-tien-do-5154821.html"
-    },
-    {
-     "id": "b401d5361863",
-     "t": "2026-12-10T15:55:37+00:00",
-     "title": "Một số hạng mục liên quan dự án sân bay Gia Bình chậm tiến độ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/mot-so-hang-muc-lien-quan-du-an-san-bay-gia-binh-cham-tien-do-5154821.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Cháy quán ăn 4 tầng trước chợ Gò Vấp",
-   "summary": "Hỏa hoạn bùng lên tại quán cơm tấm trên đường Nguyễn Văn Nghi, trước chợ Gò Vấp, khiến hơn chục nhân viên, thực khách hoảng loạn tháo chạy, tối 10/12.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d31a0204a4e1",
-     "t": "2026-12-10T15:50:01+00:00",
-     "title": "Cháy quán ăn 4 tầng trước chợ Gò Vấp",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/chay-quan-an-4-tang-truoc-cho-go-vap-5154828.html"
     }
    ],
    "important": false
