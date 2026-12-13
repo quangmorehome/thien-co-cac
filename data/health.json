@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:10:18.593954+00:00",
+ "updated": "2026-12-13T01:06:32.478207+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00"
+   "last_ok": "2026-12-13T01:06:32.478207+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,16 +16,16 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00"
+   "last_ok": "2026-12-13T01:06:32.478207+00:00"
   },
   {
    "id": "vnexpress-sohoa",
    "name": "VnExpress - Số hóa",
    "status": "ok",
-   "items": 24,
+   "items": 21,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00",
-   "filtered": 6
+   "last_ok": "2026-12-13T01:06:32.478207+00:00",
+   "filtered": 9
   },
   {
    "id": "tuoitre-thoisu",
@@ -33,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00"
+   "last_ok": "2026-12-13T01:06:32.478207+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,25 +41,25 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00"
+   "last_ok": "2026-12-13T01:06:32.478207+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 12,
+   "items": 13,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00",
-   "filtered": 14
+   "last_ok": "2026-12-13T01:06:32.478207+00:00",
+   "filtered": 17
   },
   {
    "id": "vnexpress-phapluat",
    "name": "VnExpress - Pháp luật",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00",
-   "filtered": 29
+   "last_ok": "2026-12-13T01:06:32.478207+00:00",
+   "filtered": 30
   },
   {
    "id": "tuoitre-phapluat",
@@ -67,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00"
+   "last_ok": "2026-12-13T01:06:32.478207+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00"
+   "last_ok": "2026-12-13T01:06:32.478207+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,13 +83,13 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-12T08:10:18.593954+00:00"
+   "last_ok": "2026-12-13T01:06:32.478207+00:00"
   }
  ],
  "counts": {
-  "1": 325,
+  "1": 354,
   "2": 3,
-  "3": 93
+  "3": 100
  },
  "warnings": [],
  "ai": {
@@ -110,8 +110,8 @@
   },
   "bantin": {
    "status": "ok",
-   "stories": 26,
-   "n_items": 52,
+   "stories": 27,
+   "n_items": 37,
    "note": ""
   }
  }
