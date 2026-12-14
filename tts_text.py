@@ -24,7 +24,9 @@ def speakable(s):
         t = re.sub(r"(?<![\w])" + re.escape(k) + r"(?![\wÀ-ỹ])", v, t)
     # ngày tháng: 1/1/2027, 15/12
     t = re.sub(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", lambda m: f"ngày {int(m[1])} tháng {int(m[2])} năm {m[3]}", t)
-    t = re.sub(r"\b(\d{1,2})/(\d{1,2})\b(?!/)", lambda m: f"ngày {int(m[1])} tháng {int(m[2])}" if 1 <= int(m[1]) <= 31 and 1 <= int(m[2]) <= 12 else m[0], t)
+    # ngày tháng không có năm: chỉ đổi khi đứng sau từ báo hiệu ngày (tránh nhầm tỷ số, phân số như 3/4)
+    t = re.sub(r"\b(ngày|từ|đến|hết|trước|sau|vào|hạn|kể từ|đầu|cuối)\s+(\d{1,2})/(\d{1,2})\b(?!/)",
+               lambda m: ((m[1] + " " if m[1].lower() != "ngày" else "") + f"ngày {int(m[2])} tháng {int(m[3])}") if 1 <= int(m[2]) <= 31 and 1 <= int(m[3]) <= 12 else m[0], t, flags=re.I)
     # giờ: 15h30, 15h, 14:30
     t = re.sub(r"\b(\d{1,2})h(\d{2})\b", lambda m: f"{int(m[1])} giờ {int(m[2])} phút", t)
     t = re.sub(r"\b(\d{1,2})h\b", lambda m: f"{int(m[1])} giờ", t)
