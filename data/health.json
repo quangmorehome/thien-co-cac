@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:24:40.236254+00:00",
+ "updated": "2026-12-14T05:37:41.845024+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00"
+   "last_ok": "2026-12-14T05:37:41.845024+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,16 +16,16 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00"
+   "last_ok": "2026-12-14T05:37:41.845024+00:00"
   },
   {
    "id": "vnexpress-sohoa",
    "name": "VnExpress - Số hóa",
    "status": "ok",
-   "items": 17,
+   "items": 19,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00",
-   "filtered": 13
+   "last_ok": "2026-12-14T05:37:41.845024+00:00",
+   "filtered": 11
   },
   {
    "id": "tuoitre-thoisu",
@@ -33,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00"
+   "last_ok": "2026-12-14T05:37:41.845024+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,25 +41,25 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00"
+   "last_ok": "2026-12-14T05:37:41.845024+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 11,
+   "items": 14,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00",
-   "filtered": 18
+   "last_ok": "2026-12-14T05:37:41.845024+00:00",
+   "filtered": 16
   },
   {
    "id": "vnexpress-phapluat",
    "name": "VnExpress - Pháp luật",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00",
-   "filtered": 30
+   "last_ok": "2026-12-14T05:37:41.845024+00:00",
+   "filtered": 29
   },
   {
    "id": "tuoitre-phapluat",
@@ -67,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00"
+   "last_ok": "2026-12-14T05:37:41.845024+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00"
+   "last_ok": "2026-12-14T05:37:41.845024+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,13 +83,13 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-13T14:24:40.236254+00:00"
+   "last_ok": "2026-12-14T05:37:41.845024+00:00"
   }
  ],
  "counts": {
-  "1": 371,
-  "2": 3,
-  "3": 108
+  "1": 402,
+  "2": 4,
+  "3": 110
  },
  "warnings": [],
  "ai": {
@@ -110,9 +110,18 @@
   },
   "bantin": {
    "status": "ok",
-   "stories": 22,
-   "n_items": 25,
+   "stories": 40,
+   "n_items": 50,
    "note": ""
+  },
+  "long": {
+   "enabled": true,
+   "done": 0,
+   "failed": 0,
+   "pending": 0,
+   "requests": 0,
+   "model": null,
+   "note": "Chưa có khóa GEMINI_API_KEY, chưa tóm tắt dài được"
   }
  }
 }
