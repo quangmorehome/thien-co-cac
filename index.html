@@ -1930,7 +1930,11 @@ function switchDeskCat(idx) {
         if (g0) { const g = g0, okG = g.status === 'ok' || g.status === 'reused', r2 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
           r2.append(el('span', 'font-body text-body-md text-silver-ink', 'Bản tin AI'), el('span', 'font-mono text-mono-sm ' + (okG ? 'text-primary' : 'text-crimson-accent'),
             g.status === 'ok' ? how + ': ' + g.stories + ' diễn biến' : g.status === 'reused' ? 'giữ bản cũ' : g.status === 'failed' ? 'lỗi' : 'chưa chạy')); d.append(r2);
-          if (g.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', g.note)); } }
+          if (g.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', g.note)); }
+        if (a.audio) { const u = a.audio, okU = u.status === 'ok', r3 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+          r3.append(el('span', 'font-body text-body-md text-silver-ink', 'Giọng AI tạo sẵn'), el('span', 'font-mono text-mono-sm ' + (okU ? 'text-primary' : 'text-crimson-accent'),
+            u.status === 'ok' ? u.have + ' đoạn' : u.status === 'partial' ? 'một phần (' + u.have + ' đoạn)' : u.status === 'failed' ? 'lỗi, dùng giọng trong máy' : 'chưa chạy')); d.append(r3);
+          if (u.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', u.note)); } }
       (h.sources || []).forEach(s => { const r = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
         r.append(el('span', 'font-body text-body-md text-silver-ink', s.name), el('span', 'font-mono text-mono-sm ' + (s.status === 'ok' ? 'text-primary' : 'text-crimson-accent'),
           s.status === 'ok' ? s.items + ' tin' + (s.filtered ? ', bỏ ' + s.filtered : '') : s.status === 'ngu_dong' ? 'Ngủ đông' : 'Lỗi')); d.append(r); });
@@ -2110,67 +2114,115 @@ function switchDeskCat(idx) {
     if (isHttp(x.url)) { a.href = x.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     w.append(a, el('span', 'font-label text-label-md text-on-surface-variant', ' · ' + x.source)); return w;
   }
-  const TTS = { q: [], pos: 0, playing: false, rate: 1, voice: null, gen: 0, lock: null, d: null };
+  /* ---------- Nghe bản tin: giọng AI tạo sẵn (file mp3) hoặc giọng trong máy; chọn độ dài, mục, giọng, tốc độ ---------- */
+  const FIXED_TXT = { intro: 'Đây là bản tin tổng hợp của Thiên Cơ Các.', sec1: 'Mục Thiên Hạ: tin nóng trong nước và thế giới.', sec2: 'Mục Pháp Lệnh: luật và quy định mới.', sec3: 'Mục Phong Văn: tin nhẹ và chuyện được nhiều người quan tâm.', imp: 'Tin quan trọng.', outro: 'Hết bản tin. Chi tiết từng tin và đường dẫn bài gốc có trên trang.' };
+  const LENS = { 3: 450, 7: 1050, 15: 2250 };   // số chữ của từng độ dài (150 chữ mỗi phút ở tốc độ 1x)
+  const SECS = [['all', 'Tất cả'], [1, 'Thiên Hạ'], [2, 'Pháp Lệnh'], [3, 'Phong Văn']];
+  const SECNAME = { 1: 'Thiên Hạ', 2: 'Pháp Lệnh', 3: 'Phong Văn' };
+  const P = Object.assign({ len: 15, sec: 'all', voice: 'auto', rate: 1 }, get('tcc.nghe', {}));
+  const TTS = { q: [], stories: [], pos: 0, playing: false, gen: 0, lock: null, voice: null, key: '' };
+  const AU = typeof Audio !== 'undefined' ? new Audio() : null;
   const hasTTS = () => 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
-  function pickVoice() { if (!hasTTS()) return; TTS.voice = speechSynthesis.getVoices().find(v => /^vi([-_]|$)/i.test(v.lang)) || null; }
+  function pickVoice() { if (hasTTS()) TTS.voice = speechSynthesis.getVoices().find(v => /^vi([-_]|$)/i.test(v.lang)) || null; }
   if (hasTTS()) { pickVoice(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { pickVoice(); renderPlayers(); }); }
-  const say = (n, w) => n + ' ' + w;
-  function script(d) {
-    const q = [], push = (story, text) => text.split(/(?<=[.!?;:])\s+/).reduce((a, x) => { const l = a[a.length - 1]; if (l && (l + ' ' + x).length < 170) a[a.length - 1] = l + ' ' + x; else a.push(x); return a; }, []).forEach(t => { if (t.trim()) q.push({ story, text: t.trim() }); });
-    const u = new Date(d.updated), hh = +hmv(d.updated).split(':')[0], mm = +hmv(d.updated).split(':')[1];
-    push(-1, 'Bản tin tổng hợp của Thiên Cơ Các, cập nhật lúc ' + say(hh, 'giờ') + (mm ? ' ' + say(mm, 'phút') : '') + '. ' + (d.headline || '') );
-    d.stories.forEach((s, i) => push(i, 'Diễn biến thứ ' + (i + 1) + (s.important ? ', tin quan trọng' : '') + '. ' + s.title.replace(/[.]+$/, '') + '. ' + s.summary + ' ' + (s.outlets && s.outlets.length ? 'Các báo đưa tin: ' + s.outlets.join(', ') + '.' : '')));
-    push(d.stories.length, 'Hết bản tin. Chi tiết từng diễn biến có link bài gốc trên trang.');
-    return q;
+  const savePrefs = () => { try { localStorage.setItem('tcc.nghe', JSON.stringify(P)); } catch (e) { } };
+  const sayOf = st => st.say || (st.title.replace(/[.]+$/, '') + '. ' + st.summary);
+  const secOf = st => st.section || 1;
+  const wordsOf = st => st.words || sayOf(st).split(/\s+/).length;
+  function resolveVoice(d) {   // 'nu' | 'nam' (giọng AI tạo sẵn) | 'may' (giọng trong máy)
+    const vs = (d && d.audio && d.audio.voices) || {};
+    if (P.voice === 'may') return 'may';
+    if (P.voice !== 'auto' && vs[P.voice]) return P.voice;
+    return vs.nu ? 'nu' : vs.nam ? 'nam' : 'may';
   }
-  const estMin = () => { const w = TTS.q.reduce((n, x) => n + x.text.split(/\s+/).length, 0); return Math.max(1, Math.round(w / (150 * TTS.rate))); };
+  function choose(d) {   // chọn các tin theo mục và độ dài
+    const pool = ((d && d.stories) || []).filter(st => P.sec === 'all' || secOf(st) === P.sec), out = []; let w = 0;
+    for (const st of pool) { if (out.length && w >= LENS[P.len]) break; out.push(st); w += wordsOf(st); }
+    return { stories: out, words: w + 40 };
+  }
+  function buildQueue(d) {
+    const kind = resolveVoice(d), A = d.audio, plan = choose(d), q = [];
+    const fixedFile = k => kind !== 'may' && A && A.fixed && (A.fixed_ok || []).includes(kind) ? A.base + kind + '/' + A.fixed[k] + '.mp3' : null;
+    q.push({ text: FIXED_TXT.intro, file: fixedFile('intro'), story: -1 });
+    if (P.sec !== 'all') q.push({ text: FIXED_TXT['sec' + P.sec], file: fixedFile('sec' + P.sec), story: -1 });
+    plan.stories.forEach((st, i) => {
+      if (st.important) q.push({ text: FIXED_TXT.imp, file: fixedFile('imp'), story: i });
+      q.push({ text: sayOf(st), file: kind !== 'may' && A && st.aid && (st.audio || []).includes(kind) ? A.base + kind + '/' + st.aid + '.mp3' : null, story: i });
+    });
+    q.push({ text: FIXED_TXT.outro, file: fixedFile('outro'), story: plan.stories.length });
+    TTS.q = q; TTS.stories = plan.stories; TTS.pos = 0; TTS.key = d.updated + '|' + P.len + '|' + P.sec + '|' + kind;
+  }
   function stopAudio(keep) {
     TTS.playing = false; TTS.gen++;
+    if (AU) { try { AU.pause(); } catch (e) { } }
     if (hasTTS()) speechSynthesis.cancel();
     if (TTS.lock) { try { TTS.lock.release(); } catch (e) { } TTS.lock = null; }
     if (!keep) TTS.pos = 0;
     renderPlayers();
   }
-  function speakAt(pos) {
-    if (!hasTTS()) return;
-    TTS.gen++; const my = TTS.gen; speechSynthesis.cancel();
+  function playSeg(pos) {
+    TTS.gen++; const my = TTS.gen;
+    if (AU) { try { AU.pause(); } catch (e) { } }
+    if (hasTTS()) speechSynthesis.cancel();
     if (pos >= TTS.q.length) { stopAudio(false); return; }
     const was = TTS.playing; TTS.pos = pos; TTS.playing = true;
-    const u = new SpeechSynthesisUtterance(TTS.q[pos].text); u.lang = 'vi-VN'; if (TTS.voice) u.voice = TTS.voice; u.rate = TTS.rate;
-    u.onend = () => { if (my === TTS.gen && TTS.playing) speakAt(pos + 1); };
-    u.onerror = () => { if (my === TTS.gen && TTS.playing) speakAt(pos + 1); };
-    speechSynthesis.speak(u);
+    const seg = TTS.q[pos], next = () => { if (my === TTS.gen && TTS.playing) playSeg(pos + 1); };
+    let fell = false;
+    const viaSpeech = () => {
+      if (fell || my !== TTS.gen) return; fell = true;
+      if (!hasTTS() || !TTS.voice) { next(); return; }
+      const u = new SpeechSynthesisUtterance(seg.text); u.lang = 'vi-VN'; u.voice = TTS.voice; u.rate = P.rate;
+      u.onend = next; u.onerror = next; speechSynthesis.speak(u);
+    };
+    if (seg.file && AU) {
+      AU.onended = next; AU.onerror = viaSpeech; AU.src = seg.file; AU.playbackRate = P.rate; AU.preservesPitch = true; AU.webkitPreservesPitch = true;
+      const pr = AU.play(); if (pr && pr.catch) pr.catch(viaSpeech);
+    } else viaSpeech();
     if (!TTS.lock && navigator.wakeLock) navigator.wakeLock.request('screen').then(l => { TTS.lock = l; }).catch(() => { });
+    if ('mediaSession' in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: 'Bản tin Thiên Cơ Các', artist: 'Thiên Cơ Các' }); navigator.mediaSession.setActionHandler('play', play); navigator.mediaSession.setActionHandler('pause', () => stopAudio(true)); navigator.mediaSession.setActionHandler('nexttrack', () => jump(1)); navigator.mediaSession.setActionHandler('previoustrack', () => jump(-1)); } catch (e) { } }
     if (was) renderStat(); else renderPlayers();
   }
-  const storyStart = i => { const k = TTS.q.findIndex(x => x.story === i); return k < 0 ? TTS.q.length : k; };
-  function jump(dir) { const cur = TTS.q[Math.min(TTS.pos, TTS.q.length - 1)]; const st = cur ? cur.story : -1; speakAt(storyStart(Math.max(-1, st + dir))); }
+  const storyStart = i => { const k = TTS.q.findIndex(x => x.story === i); return k < 0 ? TTS.q.length - 1 : k; };
+  function jump(dir) {
+    if (!TTS.q.length) return;
+    const c = TTS.q[Math.min(TTS.pos, TTS.q.length - 1)].story, n = TTS.stories.length;
+    const target = dir > 0 ? (c < 0 ? 0 : Math.min(c + 1, n)) : (c <= 0 ? -1 : c - 1);
+    playSeg(target < 0 ? 0 : storyStart(target));
+  }
   function play() {
     const d = T.S.digest; if (!d || !d.stories || !d.stories.length) return;
-    if (TTS.d !== d.updated) { TTS.d = d.updated; TTS.q = script(d); TTS.pos = 0; }
-    speakAt(TTS.pos);
+    const kind = resolveVoice(d);
+    if (!TTS.q.length || TTS.key !== d.updated + '|' + P.len + '|' + P.sec + '|' + kind) buildQueue(d);
+    playSeg(TTS.pos);
   }
   function statText() {
-    const cur = TTS.q[TTS.pos], d = T.S.digest, n = d && d.stories ? d.stories.length : 0;
-    if (TTS.playing && cur) return cur.story < 0 ? 'Đang đọc phần mở đầu' : cur.story >= n ? 'Sắp hết bản tin' : 'Đang đọc diễn biến ' + (cur.story + 1) + '/' + n + ': ' + d.stories[cur.story].title;
-    return 'Bản tin dài khoảng ' + (TTS.q.length ? estMin() : Math.max(1, Math.round(((d && d.est_words) || 0) / (150 * TTS.rate)))) + ' phút ở tốc độ này. Bạn cần chạm một lần để bắt đầu (trình duyệt không cho tự phát tiếng).';
+    const d = T.S.digest, cur = TTS.q[TTS.pos], plan = choose(d), n = TTS.stories.length;
+    if (TTS.playing && cur) return cur.story < 0 ? 'Đang đọc phần mở đầu' : cur.story >= n ? 'Sắp hết bản tin' : 'Đang đọc tin ' + (cur.story + 1) + '/' + n + ': ' + TTS.stories[cur.story].title;
+    return 'Sẽ đọc ' + plan.stories.length + ' tin, khoảng ' + Math.max(1, Math.round(plan.words / (150 * P.rate))) + ' phút ở tốc độ này. Bạn cần chạm một lần để bắt đầu (trình duyệt không cho tự phát tiếng).';
   }
   function renderStat() { $$('[data-role="pstat"]').forEach(e => { e.textContent = statText(); }); }
   function renderPlayers() {
+    const d = T.S.digest; if (!d) return;
     $$('[data-role="player"]').forEach(p => {
       p.replaceChildren();
-      if (!hasTTS()) { p.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Trình duyệt này không hỗ trợ đọc thành tiếng. Hãy thử Safari trên iPhone hoặc Microsoft Edge trên máy tính.')); return; }
-      if (!TTS.voice) { p.append(el('p', 'font-label text-label-md text-error', 'Thiết bị này chưa có giọng đọc tiếng Việt. iPhone: vào Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, thêm Tiếng Việt. Máy tính: dùng Microsoft Edge (có giọng tiếng Việt), hoặc thêm giọng tiếng Việt trong Cài đặt Windows, mục Giọng nói. Sau đó tải lại trang.')); return; }
+      const kind = resolveVoice(d), vs = (d.audio && d.audio.voices) || {}, mk = (t, f, on, dis) => { const b = el('button', chipCls(!!on) + (dis ? ' opacity-40' : ''), t); b.type = 'button'; b.disabled = !!dis; b.setAttribute('aria-pressed', String(!!on)); b.onclick = f; return b; };
+      const row = (label, kids) => { const r = el('div', 'flex flex-wrap items-center gap-gutter-xs'); r.append(el('span', 'font-label text-label-md text-on-surface-variant', label)); kids.forEach(k => r.append(k)); return r; };
       const bar = el('div', 'flex flex-wrap items-center gap-gutter-sm');
       const main = el('button', BTN, TTS.playing ? 'Tạm dừng' : TTS.pos > 0 ? 'Tiếp tục nghe' : 'Nghe bản tin'); main.type = 'button'; main.onclick = () => { if (TTS.playing) stopAudio(true); else play(); };
-      const mk = (t, f) => { const b = el('button', chipCls(false), t); b.type = 'button'; b.onclick = f; return b; };
-      bar.append(main, mk('Tin trước', () => { if (TTS.q.length) jump(-1); }), mk('Tin kế', () => { if (TTS.q.length) jump(1); }));
+      bar.append(main, mk('Tin trước', () => jump(-1)), mk('Tin kế', () => jump(1)));
       if (TTS.playing || TTS.pos > 0) bar.append(mk('Dừng hẳn', () => stopAudio(false)));
       p.append(bar);
-      const sp = el('div', 'flex flex-wrap items-center gap-gutter-xs'); sp.append(el('span', 'font-label text-label-md text-on-surface-variant', 'Tốc độ:'));
-      [1, 1.25, 1.5, 2].forEach(r => { const b = el('button', chipCls(TTS.rate === r), (r === 1 ? '1' : String(r).replace('.', ',')) + 'x'); b.type = 'button'; b.setAttribute('aria-pressed', String(TTS.rate === r));
-        b.onclick = () => { TTS.rate = r; if (TTS.playing) speakAt(TTS.pos); renderPlayers(); }; sp.append(b); });
-      p.append(sp);
+      const reset = () => { stopAudio(false); TTS.q = []; savePrefs(); renderPlayers(); };
+      p.append(row('Độ dài:', [3, 7, 15].map(m => mk(m + ' phút', () => { P.len = m; reset(); }, P.len === m))));
+      p.append(row('Mục:', SECS.map(([k, l]) => { const n = (d.stories || []).filter(st => k === 'all' || secOf(st) === k).length; return mk(l + (k === 'all' ? '' : ' (' + n + ')'), () => { P.sec = k; reset(); }, P.sec === k, !n); })));
+      const vch = [];
+      if (vs.nu) vch.push(mk('Nữ (AI)', () => { P.voice = 'nu'; reset(); }, kind === 'nu'));
+      if (vs.nam) vch.push(mk('Nam (AI)', () => { P.voice = 'nam'; reset(); }, kind === 'nam'));
+      vch.push(mk('Giọng trong máy', () => { P.voice = 'may'; reset(); }, kind === 'may'));
+      p.append(row('Giọng:', vch));
+      p.append(row('Tốc độ:', [1, 1.25, 1.5, 2].map(r => mk((r === 1 ? '1' : String(r).replace('.', ',')) + 'x', () => { P.rate = r; savePrefs(); if (TTS.playing) { const sg = TTS.q[TTS.pos]; if (sg && sg.file && AU && !AU.error) AU.playbackRate = r; else playSeg(TTS.pos); } renderPlayers(); }, P.rate === r))));
+      if (!vs.nu && !vs.nam) p.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Giọng AI chưa sẵn sàng, đang dùng giọng trong máy. Giọng AI cần bước bật thêm (xem Cấm Địa).'));
+      if (kind === 'may' && (!hasTTS() || !TTS.voice)) p.append(el('p', 'font-label text-label-md text-error', !hasTTS() ? 'Trình duyệt này không hỗ trợ đọc thành tiếng.' : 'Thiết bị này chưa có giọng đọc tiếng Việt. iPhone: Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, thêm Tiếng Việt. Máy tính: dùng Microsoft Edge, hoặc thêm giọng tiếng Việt trong Cài đặt Windows, mục Giọng nói. Sau đó tải lại trang.'));
       const ps = el('p', 'font-label text-label-md text-on-surface-variant', statText()); ps.dataset.role = 'pstat'; p.append(ps);
     });
   }
@@ -2191,6 +2243,7 @@ function switchDeskCat(idx) {
           const det = el('details', 'border-t border-outline-variant pt-gutter-sm'); if (i === 0) det.open = true;
           const sm = el('summary', 'cursor-pointer flex flex-wrap items-start gap-gutter-sm');
           if (s.important) sm.append(el('span', BADGE + 'flex-none bg-primary text-on-primary', 'Quan trọng'));
+          sm.append(el('span', 'flex-none font-label text-label-sm text-on-surface-variant', SECNAME[s.section || 1]));
           sm.append(el('span', BADGE + 'flex-none ' + (IMPACT_CLS[s.impact] || IMPACT_CLS['Tham khảo']), s.impact), el('span', 'font-body text-body-md text-on-surface font-semibold', s.title));
           const body = el('div', 'flex flex-col gap-gutter-sm pt-gutter-sm');
           body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', s.summary), el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + s.impact_reason + (s.outlets && s.outlets.length > 1 ? ' · Báo đưa: ' + s.outlets.join(', ') : '')));

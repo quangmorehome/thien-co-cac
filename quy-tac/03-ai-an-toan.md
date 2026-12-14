@@ -53,3 +53,12 @@ AI được suy luận về tương lai nhưng kết quả bắt buộc mang nh�
 - Máy chỉ **chọn, gom và sắp xếp**: chữ trong bản tin là tiêu đề và đoạn mô tả nguyên văn của các báo, nên không thể bịa. Mức ảnh hưởng do máy chấm theo quy tắc (ngày hiệu lực, mức phạt, chủ đề, số báo cùng đưa) và trang ghi rõ như vậy.
 - Độ dài bản tin theo `target_minutes` trong `ai.json` (mặc định 15 phút, tính 150 chữ mỗi phút ở tốc độ 1x).
 - Đọc thành tiếng chạy hoàn toàn trên máy người dùng bằng giọng có sẵn của trình duyệt, không gửi dữ liệu đi đâu. Cần chạm một lần để bắt đầu vì trình duyệt không cho tự phát tiếng.
+
+## 11. Giọng AI tạo sẵn (THỬ NGHIỆM, cập nhật 2026-12-11)
+- Mã nằm ở `scripts/tts.py`, chuẩn hóa chữ ở `scripts/tts_text.py` và `scripts/tts_dict.json` (thêm chữ viết tắt vào file này, không cần sửa code).
+- Dùng thư viện mã nguồn mở `edge-tts` để gọi giọng thần kinh tiếng Việt của Microsoft (HoaiMy nữ, NamMinh nam). **Đây là cách dùng không chính thức**, dịch vụ có thể chặn máy chủ GitHub, đổi cách gọi hoặc ngừng bất cứ lúc nào, và điều khoản sử dụng có thể không cho phép. Chỉ dùng cá nhân. Hỏng thì trang tự quay về giọng trong máy (bản tin vẫn đọc được), không ảnh hưởng gì khác.
+- Chỉ gửi chữ của tin công khai (đã chuẩn hóa), không gửi dữ liệu cá nhân.
+- Âm thanh không đưa vào git (tránh phình kho mã): lưu trong bộ nhớ đệm của Actions và đăng cùng trang web bằng GitHub Pages kiểu "GitHub Actions". Mỗi đoạn đặt tên theo mã băm của chữ nên chỉ tạo lại khi chữ đổi. File không còn dùng được dọn sau mỗi lượt.
+- Mỗi lượt tạo tối đa `max_new_per_run` đoạn (mặc định 80), giọng nữ trước, giọng nam sau. Lỗi liên tiếp 3 lần thì dừng lượt đó.
+- Trang chỉ phát file khi `digest.json` ghi rõ đoạn đó có file; file không tải được thì đoạn đó đọc bằng giọng trong máy.
+- Kiểm tra bắt buộc sau khi bật: nghe thử vài tin để chắc chữ đọc đúng, và xem Cấm Địa, dòng "Giọng AI tạo sẵn".

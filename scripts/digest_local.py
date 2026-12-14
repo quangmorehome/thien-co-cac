@@ -3,6 +3,7 @@ Gom các tin cùng một chuyện từ nhiều báo, chấm độ quan trọng t
 Chữ trong bản tin đều lấy nguyên từ tiêu đề và đoạn mô tả của chính các báo, máy chỉ chọn và sắp xếp (nên không thể bịa).
 Chạy mỗi giờ trong GitHub Actions. Khi AI chạy được (digest.py) thì AI ghi đè bằng bản tin viết lại thông minh hơn."""
 import json, os, re
+from tts_text import speakable
 from datetime import datetime, timedelta, timezone
 
 STOP = set('và của là có không được cho một những này khi để với các mình đang thấy nhưng rất cũng thì như nên sẽ đã vì nếu hay hoặc trong ra vào lên xuống đó nào gì ai tôi bạn họ nó đây kia còn chỉ rồi lại nữa mà bị từ tại theo về trên dưới sau trước hơn nhất nhiều ít đều vẫn cần phải muốn biết làm hôm nay ngày mai việc người chưa sao thế vậy tin nói liên quan'.split())
@@ -116,13 +117,16 @@ def story_of(g, now):
         ent[i["url"]] = {"id": i["id"], "t": i["published"], "title": i.get("title_vi") or i["title"], "source": i["source"], "url": i["url"]}
         for a in i.get("also_items", []):
             ent.setdefault(a["url"], {"id": i["id"] + "-" + str(len(ent)), "t": a["t"], "title": a["title"], "source": a["source"], "url": a["url"]})
-    return {"title": title[:120], "summary": summ, "impact": imp, "impact_reason": why, "outlets": outs, "score": max(i.get("score", 0) + 1.5 * (len(outs) - 1) for i in g),
+    sec = min((i["type"] for i in g), key=lambda x: {2: 0, 1: 1, 3: 2}.get(x, 3))
+    who = ("Các báo đưa tin: " + ", ".join(outs) + ".") if len(outs) >= 2 else ("Theo " + outs[0] + ".") if outs else ""
+    say = speakable(title.rstrip(".") + ". " + summ + " " + who)
+    return {"title": title[:120], "summary": summ, "section": sec, "say": say, "words": words(say), "impact": imp, "impact_reason": why, "outlets": outs, "score": max(i.get("score", 0) + 1.5 * (len(outs) - 1) for i in g),
             "items": sorted(ent.values(), key=lambda x: x["t"])}
 
 
 def build(items, root, now):
     """Ghi data/digest.json bằng quy tắc. Trả về báo cáo ngắn cho health.json."""
-    c = {"window_hours": 24, "local_min_items": 2, "target_minutes": 15, "local_max_stories": 40}
+    c = {"window_hours": 24, "local_min_items": 2, "pool_minutes": 30, "local_max_stories": 60, "per_section_min": 8}
     try:
         with open(os.path.join(root, "ai.json"), encoding="utf-8") as f:
             c.update(json.load(f).get("digest", {}))
@@ -130,23 +134,29 @@ def build(items, root, now):
         pass
     rep = {"status": "skipped", "stories": 0, "n_items": 0, "note": ""}
     since = now - timedelta(hours=c["window_hours"])
-    pool = [i for i in items if (pdate(i["published"]) or since) >= since and i["type"] in (1, 2) and (i.get("lang", "vi") == "vi" or i.get("title_vi"))]
+    pool = [i for i in items if (pdate(i["published"]) or since) >= since and i["type"] in (1, 2, 3) and (i.get("lang", "vi") == "vi" or i.get("title_vi"))]
     rep["n_items"] = len(pool)
     if len(pool) < int(c["local_min_items"]):
         rep["note"] = "Chưa đủ tin để tổng hợp"; return rep
     stories = sorted((story_of(g, now) for g in cluster(pool)), key=lambda s: -s["score"])
-    budget, used, out = int(c["target_minutes"]) * 150, 80, []   # 150 chữ mỗi phút ở tốc độ 1x; 80 chữ cho phần mở đầu và kết
-    for s in stories:
-        w = words(s["title"] + " " + s["summary"]) + 12
-        if out and (used + w > budget or len(out) >= int(c["local_max_stories"])):
+    budget, used, out = int(c["pool_minutes"]) * 150, 80, []   # kho tin đủ cho bản dài nhất; 150 chữ mỗi phút ở tốc độ 1x
+    for st in stories:
+        if out and (used + st["words"] > budget or len(out) >= int(c["local_max_stories"])):
             continue
-        used += w; out.append(s)
-    for k, s in enumerate(out):
-        s["important"] = (k < 8 and s["score"] >= 5) or s["impact"] == "Cần hành động"
-        s.pop("score", None)
+        used += st["words"]; out.append(st)
+    for sec in (1, 2, 3):  # mỗi mục luôn có đủ tin để nghe riêng
+        have = sum(1 for x in out if x["section"] == sec)
+        for st in stories:
+            if have >= int(c["per_section_min"]): break
+            if st["section"] == sec and st not in out:
+                out.append(st); used += st["words"]; have += 1
+    out.sort(key=lambda x: -x["score"])
+    for k, st in enumerate(out):
+        st["important"] = (k < 8 and st["score"] >= 5) or st["impact"] == "Cần hành động"
+        st.pop("score", None)
     tops = "; ".join(s["title"].rstrip(".")[:90] for s in out[:3])
     head = "%d diễn biến chính trong %d giờ qua, đáng chú ý nhất: %s." % (len(out), c["window_hours"], tops)
-    digest = {"method": "rule", "updated": now.isoformat(), "window_hours": c["window_hours"], "n_items": len(pool), "target_minutes": c["target_minutes"], "est_words": used,
+    digest = {"method": "rule", "updated": now.isoformat(), "window_hours": c["window_hours"], "n_items": len(pool), "est_words": used,
               "headline": head, "stories": out}
     p = os.path.join(root, "data", "digest.json")
     with open(p + ".tmp", "w", encoding="utf-8") as f:
