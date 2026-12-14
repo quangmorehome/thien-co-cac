@@ -1518,8 +1518,13 @@ function switchDeskCat(idx) {
     a.textContent = it.title_vi || it.title;
     if (isHttp(it.url)) { a.href = it.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; } else a.removeAttribute('href');
     const p = c.querySelector('p');
-    if (it.summary) p.textContent = it.summary; else p.remove();
+    if (it.long && it.long.length) {  // tóm tắt dài 7-10 dòng do AI viết lại, để đọc lướt mà không cần mở báo
+      const box = document.createElement('div'); box.className = 'flex flex-col gap-gutter-xs';
+      it.long.forEach(t => { const r = document.createElement('p'); r.className = p.className.replace(/line-clamp-\d+/g, ''); r.textContent = '• ' + t; box.append(r); });
+      p.replaceWith(box);
+    } else if (it.summary) p.textContent = it.summary; else p.remove();
     const meta = [].concat(it.imp ? ['Quan trọng'] : [], it.summary_by === 'AI' ? ['Tóm tắt AI'] : [], it.impact ? ['Ảnh hưởng: ' + it.impact + (it.impact_reason ? ' (' + it.impact_reason + ')' : '')] : []);
+    if (it.long && it.long.length) meta.push('Tóm tắt dài (AI)');
     if (it.title_vi) meta.push('Dịch bằng AI từ tiếng Anh'); else if (it.lang && it.lang !== 'vi') meta.push('Tiếng Anh, chưa dịch');
     if (it.also && it.also.length) meta.push('Cũng đăng: ' + it.also.join(', '));
     c.querySelector('footer span').textContent = meta.join(' · ');
@@ -1914,6 +1919,10 @@ function switchDeskCat(idx) {
     }
   }
   function renderSources() {
+    const hh = T.S.health, lg = hh && hh.ai && hh.ai.long;
+    $$('[data-role="bangnote"]').forEach(e => {
+      e.textContent = 'Tin tự động thu thập mỗi giờ. Thấy tin đáng nghĩ thì bấm "Chọn làm tin của ngày".' + (lg && lg.enabled ? (!hh.ai.key ? ' Tóm tắt 7-10 dòng mỗi bài cần khóa AI Gemini (xem Cấm Địa).' : lg.pending > 0 ? ' Đang tóm tắt dần, còn ' + lg.pending + ' bài đang chờ.' : '') : '');
+    });
     const h = T.S.health, old = !h || !h.updated || Date.now() - new Date(h.updated) > 3 * 36e5, bad = h && (h.sources || []).some(s => s.status !== 'ok');
     const txt = !h || !h.updated ? 'Chưa có dữ liệu' : old ? 'Dữ liệu cũ' : bad || !h.run_ok ? 'Có nguồn lỗi' : 'Ổn định';
     $$('.view[data-view="cam"]').forEach(v => { const a = $$('article', v)[0], bd = a && a.querySelector('header').lastElementChild;
@@ -1931,6 +1940,9 @@ function switchDeskCat(idx) {
           r2.append(el('span', 'font-body text-body-md text-silver-ink', 'Bản tin AI'), el('span', 'font-mono text-mono-sm ' + (okG ? 'text-primary' : 'text-crimson-accent'),
             g.status === 'ok' ? how + ': ' + g.stories + ' diễn biến' : g.status === 'reused' ? 'giữ bản cũ' : g.status === 'failed' ? 'lỗi' : 'chưa chạy')); d.append(r2);
           if (g.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', g.note)); }
+        if (a.long) { const g2 = a.long, r4 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+          r4.append(el('span', 'font-body text-body-md text-silver-ink', 'Tóm tắt dài 7-10 dòng'), el('span', 'font-mono text-mono-sm ' + (g2.enabled && a.key && !g2.failed ? 'text-primary' : 'text-crimson-accent'), !g2.enabled ? 'Tắt' : !a.key ? 'Chưa có khóa AI' : g2.done + ' bài mới, ' + g2.failed + ' lỗi, ' + g2.pending + ' chờ')); d.append(r4);
+          if (g2.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', g2.note)); }
         if (a.audio) { const u = a.audio, okU = u.status === 'ok', r3 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
           r3.append(el('span', 'font-body text-body-md text-silver-ink', 'Giọng AI tạo sẵn'), el('span', 'font-mono text-mono-sm ' + (okU ? 'text-primary' : 'text-crimson-accent'),
             u.status === 'ok' ? u.have + ' đoạn' : u.status === 'partial' ? 'một phần (' + u.have + ' đoạn)' : u.status === 'failed' ? 'lỗi, dùng giọng trong máy' : 'chưa chạy')); d.append(r3);
@@ -1968,7 +1980,7 @@ function switchDeskCat(idx) {
       if (REN[t]) e.textContent = REN[t];
     });
     $$('.view[data-view="bang"]').forEach(v => { const m = v.querySelector('main');
-      if (m) m.prepend(el('p', 'font-body text-body-md text-on-surface-variant', 'Tin tự động thu thập mỗi giờ. Thấy tin đáng nghĩ thì bấm "Chọn làm tin của ngày".')); });
+      if (m) { const np = el('p', 'font-body text-body-md text-on-surface-variant', 'Tin tự động thu thập mỗi giờ. Thấy tin đáng nghĩ thì bấm "Chọn làm tin của ngày".'); np.dataset.role = 'bangnote'; m.prepend(np); } });
     document.title = 'Thiên Cơ Các · Phòng làm việc riêng';
   }
 

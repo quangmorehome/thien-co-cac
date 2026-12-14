@@ -4,6 +4,7 @@ AI không được tự viết. Chỉ gửi tin công khai. Chạy mỗi giờ t
 import hashlib, json, os, re, time
 from datetime import datetime, timedelta, timezone
 import ai
+from tts_text import speakable
 
 SYSTEM = """Bạn là biên tập viên bản tin của Thiên Cơ Các. Bạn nhận danh sách tin của 24 giờ qua (mỗi tin có id, giờ đăng, nguồn, loại, tiêu đề, tóm tắt). Hãy gom chúng thành các diễn biến và viết bản tin tổng hợp bằng tiếng Việt cho một người bận rộn.
 QUY TẮC TUYỆT ĐỐI:
@@ -114,6 +115,11 @@ def build(items, root, now, sleep=time.sleep):
         rep["status"], rep["note"] = "failed", "AI trả về bản tin không đạt kiểm tra, giữ bản tin cũ"; return rep
     for s in stories:  # dòng thời gian do mã tạo từ dữ liệu thật
         its = sorted((by_id[i] for i in s.pop("ids")), key=lambda i: i["published"])
+        s["section"] = min((i["type"] for i in its), key=lambda x: {2: 0, 1: 1, 3: 2}.get(x, 3))
+        outs = sorted({i["source"].split(" - ")[0] for i in its})
+        s["outlets"] = outs; s["important"] = s["impact"] != "Tham khảo"
+        s["say"] = speakable(s["title"].rstrip(".") + ". " + s["summary"] + " " + (("Các báo đưa tin: " + ", ".join(outs) + ".") if len(outs) >= 2 else "Theo " + outs[0] + "."))
+        s["words"] = len(s["say"].split())
         s["items"] = [{"id": i["id"], "t": i["published"], "title": i.get("title_vi") or i["title"], "source": i["source"], "url": i["url"]} for i in its]
     digest = {"updated": now.isoformat(), "window_hours": dc["window_hours"], "n_items": len(pool), "sig": sig, "model": rep["model"], "headline": head, "stories": stories}
     with open(path + ".tmp", "w", encoding="utf-8") as f:

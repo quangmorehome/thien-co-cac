@@ -8,7 +8,7 @@
   ],
   "batch": 8,
   "max_requests_per_run": 3,
-  "daily_cap": 150,
+  "daily_cap": 240,
   "pause_seconds": 6,
   "digest": {
     "enabled": true,
@@ -27,5 +27,17 @@
     ],
     "max_new_per_run": 80,
     "rate": "+0%"
+  },
+  "long": {
+    "enabled": true,
+    "per_batch": 3,
+    "max_requests_per_run": 3,
+    "max_pages_per_run": 9,
+    "min_lines": 3,
+    "max_lines": 10,
+    "max_chars": 4500,
+    "verbatim_words": 10,
+    "top_per_type": 40,
+    "max_age_hours": 48
   }
 }

@@ -120,8 +120,7 @@ def story_of(g, now):
     sec = min((i["type"] for i in g), key=lambda x: {2: 0, 1: 1, 3: 2}.get(x, 3))
     who = ("Các báo đưa tin: " + ", ".join(outs) + ".") if len(outs) >= 2 else ("Theo " + outs[0] + ".") if outs else ""
     say = speakable(title.rstrip(".") + ". " + summ + " " + who)
-    sector = next((x for i in g for x in (i.get("sectors") or [])), "tin-khac")
-    return {"title": title[:120], "summary": summ, "section": sec, "sector": sector, "say": say, "words": words(say), "impact": imp, "impact_reason": why, "outlets": outs, "score": max(i.get("score", 0) + 1.5 * (len(outs) - 1) for i in g),
+    return {"title": title[:120], "summary": summ, "section": sec, "say": say, "words": words(say), "impact": imp, "impact_reason": why, "outlets": outs, "score": max(i.get("score", 0) + 1.5 * (len(outs) - 1) for i in g),
             "items": sorted(ent.values(), key=lambda x: x["t"])}
 
 
@@ -157,13 +156,7 @@ def build(items, root, now):
         st.pop("score", None)
     tops = "; ".join(s["title"].rstrip(".")[:90] for s in out[:3])
     head = "%d diễn biến chính trong %d giờ qua, đáng chú ý nhất: %s." % (len(out), c["window_hours"], tops)
-    names = {}
-    try:
-        with open(os.path.join(root, "filters.json"), encoding="utf-8") as f:
-            names = {d["id"]: d["name"] for d in json.load(f).get("sectors", [])}
-    except Exception:
-        pass
-    digest = {"method": "rule", "sectors": [{"id": k, "name": v} for k, v in names.items()], "updated": now.isoformat(), "window_hours": c["window_hours"], "n_items": len(pool), "est_words": used,
+    digest = {"method": "rule", "updated": now.isoformat(), "window_hours": c["window_hours"], "n_items": len(pool), "est_words": used,
               "headline": head, "stories": out}
     p = os.path.join(root, "data", "digest.json")
     with open(p + ".tmp", "w", encoding="utf-8") as f:

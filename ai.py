@@ -42,8 +42,8 @@ def load_cfg(root):
     return cfg
 
 
-def call(model, key, payload, timeout=60):
-    body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
+def call(model, key, payload, timeout=60, system=None):
+    body = {"systemInstruction": {"parts": [{"text": system or SYSTEM}]},
             "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}
     req = Request(API.format(model=model), data=json.dumps(body).encode("utf-8"),
@@ -81,6 +81,14 @@ def parse(text):
         data = data.get("items") or data.get("results") or []
     if not isinstance(data, list):
         raise ValueError("không phải mảng")
+    return data
+
+
+def parse_obj(text):
+    t = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
+    data = json.loads(t)
+    if not isinstance(data, dict):
+        raise ValueError("không phải đối tượng")
     return data
 
 
@@ -145,6 +153,31 @@ def _save_state(root, st):
     os.replace(p + ".tmp", p)
 
 
+def request(cfg, key, st, payload, system, rep, sleep):
+    """Gọi AI, tự thử các mô hình trong ai.json. Trả về văn bản hoặc None. Cập nhật st (hạn mức) và rep (báo cáo)."""
+    for model in [m for m in cfg["models"] if m not in st["exhausted"]]:
+        try:
+            st["used"] += 1; rep["requests"] += 1
+            text = call(model, key, payload, system=system); rep["model"] = model
+            return text
+        except (DailyLimit, ModelGone):
+            st["exhausted"].append(model)
+        except RateLimit:
+            sleep(20)
+            try:
+                text = call(model, key, payload, system=system); rep["model"] = model
+                return text
+            except Exception:
+                rep["note"] = "Chạm giới hạn số lần gọi mỗi phút, thử lại ở lần sau"; rep["_stop"] = True; return None
+        except Fatal:
+            rep["note"] = "Khóa API bị từ chối (sai khóa hoặc chưa bật quyền)"; rep["_stop"] = True; return None
+        except Transient as e:
+            rep["note"] = "Lỗi tạm thời khi gọi AI: %s" % e; rep["_stop"] = True; return None
+    if not rep.get("note"):
+        rep["note"] = "Mọi mô hình trong ai.json đều hết hạn mức hoặc không dùng được"
+    return None
+
+
 def enrich(items, root, now, sleep=time.sleep):
     """Bổ sung AI cho các tin chưa xử lý. Sửa trực tiếp trên danh sách items. Trả về báo cáo cho health.json."""
     cfg = load_cfg(root)
@@ -159,42 +192,21 @@ def enrich(items, root, now, sleep=time.sleep):
         return rep
     st = _load_state(root, now.strftime("%Y-%m-%d"))
     order = {2: 0, 1: 1, 3: 2}
-    todo = sorted([i for i in items if not i.get("ai_done") and i.get("ai_fail", 0) < 2],
-                  key=lambda i: (order.get(i["type"], 3), -now.timestamp() if False else 0, i["published"]), reverse=False)
+    todo = [i for i in items if not i.get("ai_done") and i.get("ai_fail", 0) < 2]
     todo.sort(key=lambda i: i["published"], reverse=True)
     todo.sort(key=lambda i: order.get(i["type"], 3))
     size = max(1, int(cfg["batch"]))
-    stop = False
     for b in range(int(cfg["max_requests_per_run"])):
         batch = todo[b * size:(b + 1) * size]
-        if not batch or stop or st["used"] >= int(cfg["daily_cap"]):
-            if st["used"] >= int(cfg["daily_cap"]):
-                rep["note"] = "Đã chạm hạn mức trong ngày do mình đặt (daily_cap)"
+        if not batch or rep.get("_stop"):
+            break
+        if st["used"] >= int(cfg["daily_cap"]):
+            rep["note"] = "Đã chạm hạn mức trong ngày do mình đặt (daily_cap)"
             break
         payload = [{"id": i["id"], "lang": i.get("lang", "vi"), "type": i["type"], "title": i["title"],
                     "text": (i.get("src") or i.get("summary") or "")[:600]} for i in batch]
-        text = None
-        for model in [m for m in cfg["models"] if m not in st["exhausted"]]:
-            try:
-                st["used"] += 1; rep["requests"] += 1
-                text = call(model, key, payload); rep["model"] = model
-                break
-            except (DailyLimit, ModelGone):
-                st["exhausted"].append(model)
-            except RateLimit:
-                sleep(20)
-                try:
-                    text = call(model, key, payload); rep["model"] = model
-                    break
-                except Exception:
-                    rep["note"] = "Chạm giới hạn số lần gọi mỗi phút, thử lại ở lần sau"; stop = True; break
-            except Fatal:
-                rep["note"] = "Khóa API bị từ chối (sai khóa hoặc chưa bật quyền)"; stop = True; break
-            except Transient as e:
-                rep["note"] = "Lỗi tạm thời khi gọi AI: %s" % e; stop = True; break
+        text = request(cfg, key, st, payload, SYSTEM, rep, sleep)
         if text is None:
-            if not stop and not rep["note"]:
-                rep["note"] = "Mọi mô hình trong ai.json đều hết hạn mức hoặc không dùng được"
             break
         try:
             results = {r.get("id"): r for r in parse(text) if isinstance(r, dict)}
@@ -213,4 +225,5 @@ def enrich(items, root, now, sleep=time.sleep):
             it.pop("src", None); rep["done"] += 1
         sleep(float(cfg["pause_seconds"]))
     _save_state(root, st)
+    rep.pop("_stop", None)
     return rep
