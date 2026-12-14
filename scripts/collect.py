@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 import ai
 import digest
 import digest_local
+import longsum
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -169,12 +170,12 @@ def main():
             if keep:
                 i["topics"] = tp
                 merged[i["id"]] = i
-    AIK = ("title_vi", "summary", "summary_by", "impact", "impact_reason", "ai_model", "ai_done", "ai_fail")
+    AIK = ("title_vi", "summary", "summary_by", "impact", "impact_reason", "ai_model", "ai_done", "ai_fail", "long", "long_by", "long_fail", "image")
     for i in new_items:  # giữ tin cũ của nguồn đang lỗi (TĐ-06) và giữ kết quả AI đã có
         old = merged.get(i["id"])
-        if old and (old.get("ai_done") or old.get("ai_fail")):
+        if old and (old.get("ai_done") or old.get("ai_fail") or old.get("long") or old.get("long_fail") or old.get("image")):
             for k in AIK:
-                if k in old:
+                if k in old and (k != "image" or old[k]):
                     i[k] = old[k]
             i.pop("src", None) if old.get("ai_done") else None
         merged[i["id"]] = i
@@ -204,6 +205,7 @@ def main():
         air["digest"] = digest.build(kept, ROOT, NOW)
         if air["digest"]["status"] not in ("ok", "reused"):
             air["bantin"] = digest_local.build(kept, ROOT, NOW)  # chưa có AI thì máy tự gom bằng quy tắc
+        air["long"] = longsum.run(kept, ROOT, NOW)  # tóm tắt dài 7-10 dòng (cần khóa AI), làm sau cùng để không chiếm hạn mức của các bước chính
     if ok == 0:
         warnings.append("Mọi nguồn đều lỗi: giữ nguyên news.json cũ, không ghi đè.")
     else:

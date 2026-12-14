@@ -37,3 +37,6 @@ Nội dung về luật, tài chính, sức khỏe luôn kèm dòng "tham khảo,
 
 **TĐ-11. Mọi thay đổi quy tắc phải được ghi lại.**
 Ghi vào `CHANGELOG.md`: ngày, nội dung, lý do.
+
+**Bổ sung cho TĐ-08 (2026-12-11): tóm tắt dài của từng bài.**
+Máy được tải trang bài báo để AI đọc và viết lại bản tóm tắt 7 đến 10 dòng **bằng lời của AI**, với bốn điều kiện: (1) tôn trọng robots.txt, tải chậm và ít; (2) toàn văn bài chỉ nằm trong bộ nhớ lúc xử lý, không lưu, không đăng; (3) chặn mọi dòng có từ 10 từ liên tiếp trùng bài gốc; (4) luôn kèm link bài gốc. Không có khóa AI thì không làm, không dùng cách trích câu từ bài để thay thế.

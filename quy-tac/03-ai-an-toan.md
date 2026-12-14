@@ -62,3 +62,11 @@ AI được suy luận về tương lai nhưng kết quả bắt buộc mang nh�
 - Mỗi lượt tạo tối đa `max_new_per_run` đoạn (mặc định 80), giọng nữ trước, giọng nam sau. Lỗi liên tiếp 3 lần thì dừng lượt đó.
 - Trang chỉ phát file khi `digest.json` ghi rõ đoạn đó có file; file không tải được thì đoạn đó đọc bằng giọng trong máy.
 - Kiểm tra bắt buộc sau khi bật: nghe thử vài tin để chắc chữ đọc đúng, và xem Cấm Địa, dòng "Giọng AI tạo sẵn".
+
+## 12. Tóm tắt dài 7-10 dòng cho từng bài (cập nhật 2026-12-11)
+- Mã nằm ở `scripts/longsum.py`, cấu hình ở mục `long` trong `ai.json`. Chạy sau cùng mỗi lượt để không chiếm hạn mức của các bước chính. Chỉ xử lý các tin xếp cao nhất mỗi mục (`top_per_type`), trong 48 giờ, ưu tiên Pháp Lệnh, rồi Thiên Hạ, rồi Phong Văn.
+- Tải trang bài: kiểm tra robots.txt (cấm hoặc không đọc được thì bỏ qua), tối đa 9 trang mỗi lượt, cách nhau 1 giây, giữ tối đa 4500 ký tự đầu của phần nội dung. Lấy thêm ảnh `og:image` khi RSS không có ảnh.
+- AI viết từ 7 đến 10 dòng (bài ngắn thì ít hơn, tối thiểu 3), mỗi dòng một ý. Hậu kiểm: số liệu phải có trong bài, tên riêng phải có trong bài (tin tiếng Việt), không có link, **không có dòng nào trùng bài gốc từ 10 từ liên tiếp trở lên**. Sai thì ghi `long_fail`, sai 2 lần thì thôi.
+- Kết quả lưu trong `news.json` (trường `long`), giữ qua các lượt chạy, không gọi lại cho bài đã có. Không lưu toàn văn.
+- Hiển thị trong ba mục: tiêu đề và ảnh của báo giữ nguyên, thay đoạn tóm tắt ngắn bằng các dòng gạch đầu dòng, kèm nhãn "Tóm tắt dài (AI)". Chưa có thì hiện tóm tắt ngắn của báo.
+- Cần khóa `GEMINI_API_KEY`. Hạn mức miễn phí có thể không đủ cho mọi bài, các bài còn lại được làm dần ở các lượt sau. Tiến độ hiện ở Cấm Địa, dòng "Tóm tắt dài 7-10 dòng".
