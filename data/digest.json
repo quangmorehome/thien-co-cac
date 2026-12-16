@@ -1,11 +1,106 @@
 {
  "method": "rule",
- "updated": "2026-12-16T09:46:59.541788+00:00",
+ "updated": "2026-12-16T19:53:45.872877+00:00",
  "window_hours": 24,
- "n_items": 57,
- "est_words": 1911,
- "headline": "40 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: 6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu; Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine; Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027.",
+ "n_items": 61,
+ "est_words": 2053,
+ "headline": "42 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế; Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng; Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027.",
  "stories": [
+  {
+   "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
+   "summary": "Tôi sắp về nước và mua quà tặng, mang đồ cá nhân nên đang băn khoăn trước thông tin hành lý của người nhập cảnh có định mức miễn thuế với tổng trị giá không quá 10 triệu đồng.",
+   "section": 2,
+   "say": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế. Tôi sắp về nước và mua quà tặng, mang đồ cá nhân nên đang băn khoăn trước thông tin hành lý của người nhập cảnh có định mức miễn thuế với tổng trị giá không quá 10 triệu đồng. Theo VnExpress.",
+   "words": 57,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "49dc893ca89f",
+     "t": "2026-12-16T17:00:00+00:00",
+     "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
+     "source": "VnExpress - Pháp luật",
+     "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
+   "summary": "Đạn pháo Israel rơi trúng cơ sở gìn giữ hòa bình Liên Hợp Quốc, khiến ba binh sĩ Nepal thiệt mạng, 15 người bị thương.",
+   "section": 1,
+   "say": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng. Đạn pháo Israel rơi trúng cơ sở gìn giữ hòa bình Liên Hợp Quốc, khiến ba binh sĩ Nepal thiệt mạng, 15 người bị thương. Theo VnExpress.",
+   "words": 42,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7b0323976fe6",
+     "t": "2026-12-16T16:43:49+00:00",
+     "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027",
+   "summary": "Bộ Nội vụ đề xuất từ 1/1/2027, việc tuyển dụng, bố trí, sử dụng và quản lý công chức căn cứ vào vị trí việc làm và mức độ phức tạp của công việc, thay cho cơ chế quản lý theo ngạch hiện nay.",
+   "section": 1,
+   "say": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ ngày 1 tháng 1 năm 2027. Bộ Nội vụ đề xuất từ ngày 1 tháng 1 năm 2027, việc tuyển dụng, bố trí, sử dụng và quản lý công chức căn cứ vào vị trí việc làm và mức độ phức tạp của công việc, thay cho cơ chế quản lý theo ngạch hiện nay. Theo VnExpress.",
+   "words": 70,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "cb718bc2b8f0",
+     "t": "2026-12-16T02:00:05+00:00",
+     "title": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/cong-chuc-du-kien-duoc-sap-xep-theo-vi-tri-viec-lam-tu-1-1-2027-5156235.html"
+    },
+    {
+     "id": "f76b728c7a22",
+     "t": "2026-12-16T13:27:22+00:00",
+     "title": "Nghiên cứu điều chỉnh trợ cấp người có công dịp 80 năm Ngày Thương binh - Liệt sĩ",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nghien-cuu-dieu-chinh-tro-cap-nguoi-co-cong-dip-80-nam-ngay-thuong-binh-liet-si-5156848.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ",
+   "summary": "Tổng thống Trump gặp Tổng Bí thư, Chủ tịch nước Tô Lâm, đánh giá cao nỗ lực của Việt Nam trong thúc đẩy quan hệ kinh tế, thương mại song phương.",
+   "section": 1,
+   "say": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt, Mỹ. Tổng thống Trump gặp Tổng Bí thư, Chủ tịch nước Tô Lâm, đánh giá cao nỗ lực của Việt Nam trong thúc đẩy quan hệ kinh tế, thương mại song phương. Theo VnExpress.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "278d08025abe",
+     "t": "2026-12-16T11:46:06+00:00",
+     "title": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tong-thong-trump-hoan-nghenh-cac-thoa-thuan-lon-viet-my-5156922.html"
+    }
+   ],
+   "important": true
+  },
   {
    "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
    "summary": "Sau cuộc bầu cử cuối tháng 10, ông Eisenkot đã trải qua 6 tuần đấu trí nghẹt thở để lật đổ ông Netanyahu, giành ghế Thủ tướng Israel.",
@@ -46,64 +141,6 @@
      "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027",
-   "summary": "Bộ Nội vụ đề xuất từ 1/1/2027, việc tuyển dụng, bố trí, sử dụng và quản lý công chức căn cứ vào vị trí việc làm và mức độ phức tạp của công việc, thay cho cơ chế quản lý theo ngạch hiện nay.",
-   "section": 1,
-   "say": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ ngày 1 tháng 1 năm 2027. Bộ Nội vụ đề xuất từ ngày 1 tháng 1 năm 2027, việc tuyển dụng, bố trí, sử dụng và quản lý công chức căn cứ vào vị trí việc làm và mức độ phức tạp của công việc, thay cho cơ chế quản lý theo ngạch hiện nay. Theo VnExpress.",
-   "words": 70,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "cb718bc2b8f0",
-     "t": "2026-12-16T02:00:05+00:00",
-     "title": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/cong-chuc-du-kien-duoc-sap-xep-theo-vi-tri-viec-lam-tu-1-1-2027-5156235.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng",
-   "summary": "Tổng thống Belarus Lukashenko bày tỏ quan tâm đến kinh nghiệm quân sự của Triều Tiên và mong muốn nước này chia sẻ công nghệ quốc phòng.",
-   "section": 1,
-   "say": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng. Tổng thống Belarus Lukashenko bày tỏ quan tâm đến kinh nghiệm quân sự của Triều Tiên và mong muốn nước này chia sẻ công nghệ quốc phòng. Theo VnExpress.",
-   "words": 39,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "f31973b8157f",
-     "t": "2026-12-15T15:54:09+00:00",
-     "title": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/belarus-muon-trieu-tien-chia-se-cong-nghe-quoc-phong-5156559.html"
-    },
-    {
-     "id": "e1d50c0c3fbb",
-     "t": "2026-12-15T17:00:00+00:00",
-     "title": "Tàu hộ vệ tên lửa chống ngầm đa năng hiện đại nhất Việt Nam",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tau-ho-ve-ten-lua-chong-ngam-da-nang-hien-dai-nhat-viet-nam-5156056.html"
-    },
-    {
-     "id": "e5a3c6040b00",
-     "t": "2026-12-16T06:30:00+00:00",
-     "title": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/buoc-tien-cong-nghe-quoc-phong-qua-ba-ky-trien-lam-5155782.html"
     }
    ],
    "important": true
@@ -172,14 +209,14 @@
      "url": "https://vnexpress.net/thong-diep-cua-ong-putin-khi-dua-sieu-ten-lua-sarmat-vao-truc-chien-5156178.html"
     }
    ],
-   "important": true
+   "important": false
   },
   {
-   "title": "Nỗ lực đoạn tuyệt với di sản thời Netanyahu của tân Thủ tướng Israel",
-   "summary": "Thủ tướng Eisenkot triển khai loạt thay đổi chính sách nhằm tạo khác biệt với người tiền nhiệm Netanyahu, trong nỗ lực đưa Israel bước sang chương mới.",
+   "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
+   "summary": "Trần Anh Lan Như, 25 tuổi, bỏ việc ở ngân hàng, về quê làm trưởng thôn quản lý hơn 1.000 hộ dân, cùng em gái song sinh gánh vác việc làng.",
    "section": 1,
-   "say": "Nỗ lực đoạn tuyệt với di sản thời Netanyahu của tân Thủ tướng Israel. Thủ tướng Eisenkot triển khai loạt thay đổi chính sách nhằm tạo khác biệt với người tiền nhiệm Netanyahu, trong nỗ lực đưa Israel bước sang chương mới. Theo VnExpress.",
-   "words": 44,
+   "say": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn. Trần Anh Lan Như, 25 tuổi, bỏ việc ở ngân hàng, về quê làm trưởng thôn quản lý hơn 1000 hộ dân, cùng em gái song sinh gánh vác việc làng. Theo VnExpress.",
+   "words": 45,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -187,14 +224,153 @@
    ],
    "items": [
     {
-     "id": "85a1f2d32d03",
-     "t": "2026-12-15T12:00:00+00:00",
-     "title": "Nỗ lực đoạn tuyệt với di sản thời Netanyahu của tân Thủ tướng Israel",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/no-luc-doan-tuyet-voi-di-san-thoi-netanyahu-cua-tan-thu-tuong-israel-5156224.html"
+     "id": "edd87bff99b7",
+     "t": "2026-12-16T17:23:39+00:00",
+     "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
     }
    ],
-   "important": true
+   "important": false
+  },
+  {
+   "title": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship",
+   "summary": "SpaceX dự kiến thu hồi cả hai bộ phận tên lửa, gồm tầng đẩy Super Heavy và tàu vũ trụ, trong cùng một chuyến bay.",
+   "section": 1,
+   "say": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship. SpaceX dự kiến thu hồi cả hai bộ phận tên lửa, gồm tầng đẩy Super Heavy và tàu vũ trụ, trong cùng một chuyến bay. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "cb5a07b598ac",
+     "t": "2026-12-16T17:00:00+00:00",
+     "title": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/spacex-se-thu-lai-viec-thu-hoi-ca-hai-tang-ten-lua-starship-5156671.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine",
+   "summary": "Nga - Ukraine tiếp tục trao đổi hơn 3.400 tù binh, quy mô lớn nhất từ khi nổ ra xung đột, dưới sự giám sát của hai đặc phái viên Mỹ.",
+   "section": 1,
+   "say": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga, Ukraine. Nga, Ukraine tiếp tục trao đổi hơn 3400 tù binh, quy mô lớn nhất từ khi nổ ra xung đột, dưới sự giám sát của hai đặc phái viên Mỹ. Theo VnExpress.",
+   "words": 46,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "6a099065e0d7",
+     "t": "2026-12-16T06:47:17+00:00",
+     "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
+    },
+    {
+     "id": "d16950784b96",
+     "t": "2026-12-16T14:12:48+00:00",
+     "title": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên",
+   "summary": "Sau khi quay lại xét hỏi một bị cáo về thời gian làm việc tại công ty làm giả hàng trăm nghìn lon sữa Ensure, Glucerna, tòa quyết định trả hồ sơ điều tra bổ sung.",
+   "section": 2,
+   "say": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên. Sau khi quay lại xét hỏi một bị cáo về thời gian làm việc tại công ty làm giả hàng trăm nghìn lon sữa Ensure, Glucerna, tòa quyết định trả hồ sơ điều tra bổ sung. Theo VnExpress.",
+   "words": 57,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "178d008a3ede",
+     "t": "2026-12-16T13:20:36+00:00",
+     "title": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên",
+     "source": "VnExpress - Pháp luật",
+     "url": "https://vnexpress.net/vu-lam-gia-hang-tram-nghin-lon-sua-ensure-glucerna-tra-ho-so-sau-loi-khai-cua-nhan-vien-5156924.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thành lập Hội đồng điều phối vùng Thủ đô",
+   "summary": "Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch, có nhiệm vụ thúc đẩy liên kết phát triển, giải quyết các vấn đề liên tỉnh giữa Hà Nội và 5 địa phương giáp ranh.",
+   "section": 1,
+   "say": "Thành lập Hội đồng điều phối vùng Thủ đô. Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch, có nhiệm vụ thúc đẩy liên kết phát triển, giải quyết các vấn đề liên tỉnh giữa Hà Nội và 5 địa phương giáp ranh. Theo VnExpress.",
+   "words": 53,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "44c4125036fa",
+     "t": "2026-12-16T12:55:19+00:00",
+     "title": "Thành lập Hội đồng điều phối vùng Thủ đô",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/thanh-lap-hoi-dong-dieu-phoi-vung-thu-do-5156928.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027",
+   "summary": "Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình trường học xã hội chủ nghĩa từ năm học 2027-2028, trong đó Hà Nội và TP HCM phấn đấu mỗi nơi ít nhất 10 trường.",
+   "section": 1,
+   "say": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027. Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình trường học xã hội chủ nghĩa từ năm học 2027-2028, trong đó Hà Nội và Thành phố Hồ Chí Minh phấn đấu mỗi nơi ít nhất 10 trường. Theo VnExpress.",
+   "words": 57,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "96f1aabcb0bb",
+     "t": "2026-12-16T12:07:11+00:00",
+     "title": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/thi-diem-truong-hoc-xa-hoi-chu-nghia-tren-ca-nuoc-tu-nam-2027-5156920.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "UAV Geran 'chuyên phá cầu' thử nghiệm thực chiến ở Ukraine",
+   "summary": "Nga dường như đang thử nghiệm phiên bản Geran-5K mang đầu đạn 200 kg, chuẩn bị cho đòn tập kích những cây cầu kiên cố.",
+   "section": 1,
+   "say": "UAV Geran 'chuyên phá cầu' thử nghiệm thực chiến ở Ukraine. Nga dường như đang thử nghiệm phiên bản Geran-5K mang đầu đạn 200 ki lô gam, chuẩn bị cho đòn tập kích những cây cầu kiên cố. Theo VnExpress.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f28e628d3f30",
+     "t": "2026-12-16T09:41:51+00:00",
+     "title": "UAV Geran 'chuyên phá cầu' thử nghiệm thực chiến ở Ukraine",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/uav-geran-chuyen-pha-cau-thu-nghiem-thuc-chien-o-ukraine-5156754.html"
+    }
+   ],
+   "important": false
   },
   {
    "title": "Ái nữ mê K-pop của Thủ tướng Italy vẽ tranh tặng Tổng thống Hàn Quốc",
@@ -241,11 +417,11 @@
    "important": false
   },
   {
-   "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-   "summary": "1.000 tù binh Nga và Ukraine được trở về trong đợt đầu của cuộc trao đổi tù binh lớn nhất kể từ khi xung đột bùng phát.",
+   "title": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm",
+   "summary": "Từ làm chủ thiết kế xe tăng, tàu chiến đến phát triển đồng bộ các hệ thống tên lửa, công nghiệp quốc phòng Việt Nam đang tiến vào những lĩnh vực công nghệ phức tạp.",
    "section": 1,
-   "say": "Nga, Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy. 1000 tù binh Nga và Ukraine được trở về trong đợt đầu của cuộc trao đổi tù binh lớn nhất kể từ khi xung đột bùng phát. Theo VnExpress.",
-   "words": 42,
+   "say": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm. Từ làm chủ thiết kế xe tăng, tàu chiến đến phát triển đồng bộ các hệ thống tên lửa, công nghiệp quốc phòng Việt Nam đang tiến vào những lĩnh vực công nghệ phức tạp. Theo VnExpress.",
+   "words": 48,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -253,18 +429,18 @@
    ],
    "items": [
     {
-     "id": "ea40b419794a",
-     "t": "2026-12-15T13:06:16+00:00",
-     "title": "Nga, Ukraine sắp tiến hành đợt trao đổi tù binh lớn nhất",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nga-ukraine-sap-tien-hanh-dot-trao-doi-tu-binh-lon-nhat-5156517.html"
+     "id": "e5a3c6040b00",
+     "t": "2026-12-16T06:30:00+00:00",
+     "title": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/buoc-tien-cong-nghe-quoc-phong-qua-ba-ky-trien-lam-5155782.html"
     },
     {
-     "id": "6a099065e0d7",
-     "t": "2026-12-16T06:47:17+00:00",
-     "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
+     "id": "a766d7e656fa",
+     "t": "2026-12-16T06:30:00+00:00",
+     "title": "Bước tiến công nghệ quốc phòng Việt Nam qua ba kỳ triển lãm",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/buoc-tien-cong-nghe-quoc-phong-viet-nam-qua-ba-ky-trien-lam-5155782.html"
     }
    ],
    "important": false
@@ -281,13 +457,6 @@
     "VnExpress"
    ],
    "items": [
-    {
-     "id": "08c39550320f",
-     "t": "2026-12-15T11:57:11+00:00",
-     "title": "Ông Trump nói đùa về cuộc hôn nhân với bà Melania tại tiệc G20",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-noi-dua-ve-cuoc-hon-nhan-voi-ba-melania-tai-tiec-g20-5156494.html"
-    },
     {
      "id": "2a2befaab014",
      "t": "2026-12-16T03:56:10+00:00",
@@ -453,11 +622,11 @@
    "important": false
   },
   {
-   "title": "Giáo hoàng lo ngại AI được tích hợp vào hệ thống vũ khí hạt nhân",
-   "summary": "Giáo hoàng Leo XIV cảnh báo rủi ro từ sử dụng AI trong quân sự, đặc biệt là vũ khí hạt nhân, và kêu gọi phản đối quân sự hóa không gian vũ trụ.",
-   "section": 1,
-   "say": "Giáo hoàng lo ngại ây ai được tích hợp vào hệ thống vũ khí hạt nhân. Giáo hoàng Leo XIV cảnh báo rủi ro từ sử dụng ây ai trong quân sự, đặc biệt là vũ khí hạt nhân, và kêu gọi phản đối quân sự hóa không gian vũ trụ. Theo VnExpress.",
-   "words": 53,
+   "title": "'Meta bí mật lên kế hoạch quét 20 triệu cuốn sách để đào tạo AI'",
+   "summary": "Theo Politico, hồ sơ tòa án liên bang Mỹ cho thấy Meta từng lên kế hoạch mua và quét hàng triệu cuốn sách in để huấn luyện AI.",
+   "section": 3,
+   "say": "'Meta bí mật lên kế hoạch quét 20 triệu cuốn sách để đào tạo ây ai'. Theo Politico, hồ sơ tòa án liên bang Mỹ cho thấy Meta từng lên kế hoạch mua và quét hàng triệu cuốn sách in để huấn luyện ây ai. Theo VnExpress.",
+   "words": 47,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -465,21 +634,21 @@
    ],
    "items": [
     {
-     "id": "f85aed7103e3",
-     "t": "2026-12-15T13:54:20+00:00",
-     "title": "Giáo hoàng lo ngại AI được tích hợp vào hệ thống vũ khí hạt nhân",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/giao-hoang-lo-ngai-ai-duoc-tich-hop-vao-he-thong-vu-khi-hat-nhan-5156531.html"
+     "id": "d5463760452f",
+     "t": "2026-12-16T17:25:14+00:00",
+     "title": "'Meta bí mật lên kế hoạch quét 20 triệu cuốn sách để đào tạo AI'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/meta-bi-mat-len-ke-hoach-quet-20-trieu-cuon-sach-de-dao-tao-ai-5156303.html"
     }
    ],
    "important": false
   },
   {
-   "title": "Thủ tướng thăm, tặng quà người dân vùng cao Đà Nẵng",
-   "summary": "Thủ tướng Lê Minh Hưng trao 150 suất quà cho người có công, người có uy tín và hộ nghèo xã Sông Vàng, đề nghị Đà Nẵng dành thêm nguồn lực chăm lo đời sống người dân vùng khó khăn.",
+   "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
+   "summary": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ được kết nối với Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh qua 7 tuyến cao tốc quy mô 6-10 làn xe.",
    "section": 1,
-   "say": "Thủ tướng thăm, tặng quà người dân vùng cao Đà Nẵng. Thủ tướng Lê Minh Hưng trao 150 suất quà cho người có công, người có uy tín và hộ nghèo xã Sông Vàng, đề nghị Đà Nẵng dành thêm nguồn lực chăm lo đời sống người dân vùng khó khăn. Theo VnExpress.",
-   "words": 53,
+   "say": "7 tuyến cao tốc kết nối sân bay Gia Bình. Theo quy hoạch, sân bay quốc tế Gia Bình sẽ được kết nối với Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh qua 7 tuyến cao tốc quy mô 6-10 làn xe. Theo VnExpress.",
+   "words": 48,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -487,11 +656,172 @@
    ],
    "items": [
     {
-     "id": "908a68321bd5",
-     "t": "2026-12-15T13:02:45+00:00",
-     "title": "Thủ tướng thăm, tặng quà người dân vùng cao Đà Nẵng",
+     "id": "c90a7e3635b2",
+     "t": "2026-12-16T17:00:00+00:00",
+     "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thu-tuong-tham-tang-qua-nguoi-dan-vung-cao-da-nang-5156508.html"
+     "url": "https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ",
+   "summary": "4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.",
+   "section": 1,
+   "say": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ. 4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1150 tỷ đô la Mỹ. Theo VnExpress.",
+   "words": 51,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "0acf1113bb7a",
+     "t": "2026-12-16T17:00:00+00:00",
+     "title": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "6 mỹ nhân Việt mặc đẹp năm 2026",
+   "summary": "Thanh Hằng, Tóc Tiên thu hút nhờ phong cách thời trang tôn vóc dáng, linh hoạt khi dự sự kiện lẫn hoạt động đời thường.",
+   "section": 3,
+   "say": "6 mỹ nhân Việt mặc đẹp năm 2026. Thanh Hằng, Tóc Tiên thu hút nhờ phong cách thời trang tôn vóc dáng, linh hoạt khi dự sự kiện lẫn hoạt động đời thường. Theo VnExpress.",
+   "words": 35,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "60b3cff703d7",
+     "t": "2026-12-16T17:00:00+00:00",
+     "title": "6 mỹ nhân Việt mặc đẹp năm 2026",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/6-my-nhan-viet-mac-dep-nam-2026-5156173.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Chồng cứu vợ khi ghe lật, cả hai mất tích",
+   "summary": "Ghe lật khi đánh cá trên sông Trà Khúc, anh Trần Văn Bình, 39 tuổi, cố bơi cứu vợ nhưng bất thành, cả hai mất tích, chiều 16/12.",
+   "section": 1,
+   "say": "Chồng cứu vợ khi ghe lật, cả hai mất tích. Ghe lật khi đánh cá trên sông Trà Khúc, anh Trần Văn Bình, 39 tuổi, cố bơi cứu vợ nhưng bất thành, cả hai mất tích, chiều 16/12. Theo VnExpress.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "32f4391ed3d4",
+     "t": "2026-12-16T14:37:43+00:00",
+     "title": "Chồng cứu vợ khi ghe lật, cả hai mất tích",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/chong-cuu-vo-khi-ghe-lat-ca-hai-mat-tich-5156942.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cháy lớn trong Khu du lịch Đại Nam, một người chết",
+   "summary": "Công trình vui chơi rộng 1.100 m2 trong Khu du lịch Đại Nam, phường Phú An, bốc cháy dữ dội khi đang sửa chữa, nam nhân viên quản lý 42 tuổi tử vong, chiều 16/12.",
+   "section": 1,
+   "say": "Cháy lớn trong Khu du lịch Đại Nam, một người chết. Công trình vui chơi rộng 1100 mét vuông trong Khu du lịch Đại Nam, phường Phú An, bốc cháy dữ dội khi đang sửa chữa, nam nhân viên quản lý 42 tuổi tử vong, chiều 16/12. Theo VnExpress.",
+   "words": 50,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "850503518680",
+     "t": "2026-12-16T09:30:43+00:00",
+     "title": "Cháy lớn trong Khu du lịch Đại Nam, một người chết",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/chay-lon-trong-khu-du-lich-dai-nam-mot-nguoi-chet-5156859.html"
+    },
+    {
+     "id": "744232dd4436",
+     "t": "2026-12-16T13:28:33+00:00",
+     "title": "Cháy tiểu cảnh Giáng sinh trước Diamond Plaza",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/chay-tieu-canh-giang-sinh-truoc-diamond-plaza-5156933.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "6 ứng viên tranh ngôi quán quân The Face Vietnam 2026",
+   "summary": "Người mẫu 1,48 m Thư Thor và Đỗ Hoàng Sơn - \"chàng thơ\" của Đỗ Mạnh Cường sẽ tranh tài ở chung kết The Face Vietnam 2026.",
+   "section": 3,
+   "say": "6 ứng viên tranh ngôi quán quân The Face Vietnam 2026. Người mẫu 1,48 m Thư Thor và Đỗ Hoàng Sơn, chàng thơ của Đỗ Mạnh Cường sẽ tranh tài ở chung kết The Face Vietnam 2026. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "9fec1e177d83",
+     "t": "2026-12-16T13:20:55+00:00",
+     "title": "6 ứng viên tranh ngôi quán quân The Face Vietnam 2026",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/6-ung-vien-tranh-ngoi-quan-quan-the-face-vietnam-2026-5156713.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hoài Lâm công khai 'trục trặc hôn nhân' sau hai tháng cưới",
+   "summary": "Hoài Lâm - ca sĩ của hit \"Hoa nở không màu\", \"Buồn làm chi em ơi\" - thông báo \"kết thúc hôn nhân\", còn vợ anh nói mâu thuẫn \"không nghiêm trọng, có thể giải quyết\".",
+   "section": 3,
+   "say": "Hoài Lâm công khai 'trục trặc hôn nhân' sau hai tháng cưới. Hoài Lâm, ca sĩ của hit Hoa nở không màu, Buồn làm chi em ơi, thông báo kết thúc hôn nhân, còn vợ anh nói mâu thuẫn không nghiêm trọng, có thể giải quyết. Theo VnExpress.",
+   "words": 48,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "660ec344b1ae",
+     "t": "2026-12-16T12:18:34+00:00",
+     "title": "Hoài Lâm công khai 'trục trặc hôn nhân' sau hai tháng cưới",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/hoai-lam-cong-khai-truc-trac-hon-nhan-sau-hai-thang-cuoi-5156914.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Đà Nẵng sẽ mở rộng đường ven biển nối Hội An lên 6 làn xe",
+   "summary": "Tuyến đường biển dài hơn 28 km nối trung tâm Đà Nẵng với Hội An dự kiến được đầu tư gần 2.900 tỷ đồng để mở rộng từ 4 lên 6 làn xe.",
+   "section": 1,
+   "say": "Đà Nẵng sẽ mở rộng đường ven biển nối Hội An lên 6 làn xe. Tuyến đường biển dài hơn 28 ki lô mét nối trung tâm Đà Nẵng với Hội An dự kiến được đầu tư gần 2900 tỷ đồng để mở rộng từ 4 lên 6 làn xe. Theo VnExpress.",
+   "words": 52,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "78cb65828979",
+     "t": "2026-12-16T12:00:39+00:00",
+     "title": "Đà Nẵng sẽ mở rộng đường ven biển nối Hội An lên 6 làn xe",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/da-nang-se-mo-rong-duong-ven-bien-noi-hoi-an-len-6-lan-xe-5156892.html"
     }
    ],
    "important": false
@@ -624,292 +954,6 @@
      "title": "Sách giải thích các khái niệm văn hóa đương đại",
      "source": "VnExpress - Giải trí",
      "url": "https://vnexpress.net/sach-giai-thich-cac-khai-niem-van-hoa-duong-dai-5155592.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Warren Buffett tặng 100.000 USD cho hàng xóm, chủ quán quen",
-   "summary": "Tỷ phú Buffett không chỉ chia tài sản cho gia đình, nhân viên lâu năm mà còn tặng tiền cho hàng xóm và chủ nhà hàng ông thường lui tới.",
-   "section": 1,
-   "say": "Warren Buffett tặng 100000 đô la Mỹ cho hàng xóm, chủ quán quen. Tỷ phú Buffett không chỉ chia tài sản cho gia đình, nhân viên lâu năm mà còn tặng tiền cho hàng xóm và chủ nhà hàng ông thường lui tới. Theo VnExpress.",
-   "words": 45,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "5e9d50c8e0ad",
-     "t": "2026-12-16T04:34:40+00:00",
-     "title": "Warren Buffett tặng 100.000 USD cho hàng xóm, chủ quán quen",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/warren-buffett-tang-100-000-usd-cho-hang-xom-chu-quan-quen-5156668.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Đà Nẵng khánh thành cầu vượt đường sắt, xóa điểm nghẽn giao thông",
-   "summary": "Cầu vượt đường sắt dài 165 m được khánh thành ngày 16/12 giúp phương tiện trên quốc lộ 14E không còn phải dừng chờ tàu, giảm ùn tắc và nguy cơ tai nạn.",
-   "section": 1,
-   "say": "Đà Nẵng khánh thành cầu vượt đường sắt, xóa điểm nghẽn giao thông. Cầu vượt đường sắt dài 165 m được khánh thành ngày 16 tháng 12 giúp phương tiện trên quốc lộ 14E không còn phải dừng chờ tàu, giảm ùn tắc và nguy cơ tai nạn. Theo VnExpress.",
-   "words": 50,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "873a2569636b",
-     "t": "2026-12-16T04:27:26+00:00",
-     "title": "Đà Nẵng khánh thành cầu vượt đường sắt, xóa điểm nghẽn giao thông",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/da-nang-khanh-thanh-cau-vuot-duong-sat-xoa-diem-nghen-giao-thong-5156717.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Lưu Diệc Phi lấp lánh trong nắng đông",
-   "summary": "Diễn viên Trung Quốc Lưu Diệc Phi chọn thiết kế bắt sáng, cảm hứng nắng và vết nứt trên sa mạc.",
-   "section": 3,
-   "say": "Lưu Diệc Phi lấp lánh trong nắng đông. Diễn viên Trung Quốc Lưu Diệc Phi chọn thiết kế bắt sáng, cảm hứng nắng và vết nứt trên sa mạc. Theo VnExpress.",
-   "words": 31,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d61edf8cb69e",
-     "t": "2026-12-16T04:00:36+00:00",
-     "title": "Lưu Diệc Phi lấp lánh trong nắng đông",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/luu-diec-phi-lap-lanh-trong-nang-dong-5156699.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Cả đồn cảnh sát từ chức sau một vụ kiểm tra giao thông",
-   "summary": "Toàn bộ đồn cảnh sát thị trấn Howe từ chức sau khi một sĩ quan dùng hơi cay, súng điện khống chế cụ bà 70 tuổi phạm luật giao thông.",
-   "section": 1,
-   "say": "Cả đồn cảnh sát từ chức sau một vụ kiểm tra giao thông. Toàn bộ đồn cảnh sát thị trấn Howe từ chức sau khi một sĩ quan dùng hơi cay, súng điện khống chế cụ bà 70 tuổi phạm luật giao thông. Theo VnExpress.",
-   "words": 45,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "5ffb06ef6f6c",
-     "t": "2026-12-16T03:32:34+00:00",
-     "title": "Cả đồn cảnh sát từ chức sau một vụ kiểm tra giao thông",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ca-don-canh-sat-tu-chuc-sau-mot-vu-kiem-tra-giao-thong-5156302.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Miền Bắc đón thêm không khí lạnh, có nơi dưới 11 độ",
-   "summary": "Không khí lạnh tăng cường khiến miền Bắc có mưa, trời rét, vùng núi có nơi rét đậm, rét hại; nhiệt độ thấp nhất ở đồng bằng phổ biến 14-17 độ C.",
-   "section": 1,
-   "say": "Miền Bắc đón thêm không khí lạnh, có nơi dưới 11 độ. Không khí lạnh tăng cường khiến miền Bắc có mưa, trời rét, vùng núi có nơi rét đậm, rét hại, nhiệt độ thấp nhất ở đồng bằng phổ biến 14-17 độ C. Theo VnExpress.",
-   "words": 47,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a917d117736f",
-     "t": "2026-12-16T03:28:29+00:00",
-     "title": "Miền Bắc đón thêm không khí lạnh, có nơi dưới 11 độ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/mien-bac-don-them-khong-khi-lanh-co-noi-duoi-11-do-5156694.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Robert Downey Jr. được khen trong 'Avengers: Doomsday'",
-   "summary": "Giới chuyên môn đánh giá Robert Downey Jr. khắc họa Doctor Doom như kẻ săn mồi nguy hiểm, mang dáng dấp nhân vật sát nhân phim kinh dị.",
-   "section": 3,
-   "say": "Robert Downey Jr. được khen trong 'Avengers: Doomsday'. Giới chuyên môn đánh giá Robert Downey Jr. khắc họa Doctor Doom như kẻ săn mồi nguy hiểm, mang dáng dấp nhân vật sát nhân phim kinh dị. Theo VnExpress.",
-   "words": 38,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "6887d59b1147",
-     "t": "2026-12-16T03:27:45+00:00",
-     "title": "Robert Downey Jr. được khen trong 'Avengers: Doomsday'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/robert-downey-jr-duoc-khen-trong-avengers-doomsday-5156620.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "'Running Man Vietnam', show giải trí rộn tiếng cười",
-   "summary": "Running Man Vietnam chinh phục khán giả bằng màn tung hứng của Trấn Thành, Anh Tú Atus, Lan Ngọc, mang đến tiếng cười qua thử thách vận động, đấu trí.",
-   "section": 3,
-   "say": "'Running Man Vietnam', show giải trí rộn tiếng cười. Running Man Vietnam chinh phục khán giả bằng màn tung hứng của Trấn Thành, Anh Tú Atus, Lan Ngọc, mang đến tiếng cười qua thử thách vận động, đấu trí. Theo VnExpress.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "2df5981b7802",
-     "t": "2026-12-16T02:59:35+00:00",
-     "title": "'Running Man Vietnam', show giải trí rộn tiếng cười",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/running-man-vietnam-show-giai-tri-ron-tieng-cuoi-5155468.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nhà thờ hồng Tân Định tròn 150 tuổi",
-   "summary": "Nhà thờ màu hồng nổi tiếng trên đường Hai Bà Trưng, một trong những thánh đường lâu đời nhất thành phố, tròn 150 năm khánh thành hôm nay.",
-   "section": 1,
-   "say": "Nhà thờ hồng Tân Định tròn 150 tuổi. Nhà thờ màu hồng nổi tiếng trên đường Hai Bà Trưng, một trong những thánh đường lâu đời nhất thành phố, tròn 150 năm khánh thành hôm nay. Theo VnExpress.",
-   "words": 38,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "be03cdc47564",
-     "t": "2026-12-16T02:50:15+00:00",
-     "title": "Nhà thờ hồng Tân Định tròn 150 tuổi",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/nha-tho-hong-tan-dinh-tron-150-tuoi-5156653.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "'Hộ linh tráng sĩ' trượt đề cử Oscar 2027",
-   "summary": "\"Hộ linh tráng sĩ\" - phim huyền sử Việt do Johnny Trí Nguyễn đạo diễn hành động - trượt đề cử Oscar ở hạng mục Phim quốc tế xuất sắc.",
-   "section": 3,
-   "say": "'Hộ linh tráng sĩ' trượt đề cử Oscar 2027. Hộ linh tráng sĩ, phim huyền sử Việt do Johnny Trí Nguyễn đạo diễn hành động, trượt đề cử Oscar ở hạng mục Phim quốc tế xuất sắc. Theo VnExpress.",
-   "words": 39,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "5157fe188a8a",
-     "t": "2026-12-16T02:15:47+00:00",
-     "title": "'Hộ linh tráng sĩ' trượt đề cử Oscar 2027",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/ho-linh-trang-si-truot-de-cu-oscar-2027-5156627.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Đường trên cao đầu tiên ở TP HCM trước ngày thông xe",
-   "summary": "Đoạn đường Vành đai 3 TP HCM dài 17 km qua khu vực Thủ Đức cơ bản hoàn thành, sẽ thông xe trong tháng 12 giúp mở thêm hướng đến sân bay Long Thành.",
-   "section": 1,
-   "say": "Đường trên cao đầu tiên ở Thành phố Hồ Chí Minh trước ngày thông xe. Đoạn đường Vành đai 3 Thành phố Hồ Chí Minh dài 17 ki lô mét qua khu vực Thủ Đức cơ bản hoàn thành, sẽ thông xe trong tháng 12 giúp mở thêm hướng đến sân bay Long Thành. Theo VnExpress.",
-   "words": 56,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a70c46268106",
-     "t": "2026-12-16T02:10:48+00:00",
-     "title": "Đường trên cao đầu tiên ở TP HCM trước ngày thông xe",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/duong-tren-cao-dau-tien-o-tp-hcm-truoc-ngay-thong-xe-5156549.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nvidia hướng dẫn cách đọc tên công ty",
-   "summary": "Hãng chip lớn nhất thế giới Nvidia cho biết tên công ty phải được phát âm là \"en-VID-ee-uh\" thay vì \"nuh-VID-ee-uh\".",
-   "section": 1,
-   "say": "Nvidia hướng dẫn cách đọc tên công ty. Hãng chip lớn nhất thế giới Nvidia cho biết tên công ty phải được phát âm là en-VID-ee-uh thay vì nuh-VID-ee-uh. Theo VnExpress.",
-   "words": 37,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "ee6aae4f804e",
-     "t": "2026-12-16T01:00:00+00:00",
-     "title": "Nvidia hướng dẫn cách đọc tên công ty",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/nvidia-huong-dan-cach-doc-ten-cong-ty-5156525.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Giám đốc Viber: 'Chúng tôi không đọc tin nhắn người dùng'",
-   "summary": "David Tse, Giám đốc cấp cao của Rakuten Viber, cho biết nền tảng không đọc nội dung tin nhắn của người dùng và không khai thác dữ liệu hội thoại để phát triển AI.",
-   "section": 1,
-   "say": "Giám đốc Viber: 'Chúng tôi không đọc tin nhắn người dùng'. David Tse, Giám đốc cấp cao của Rakuten Viber, cho biết nền tảng không đọc nội dung tin nhắn của người dùng và không khai thác dữ liệu hội thoại để phát triển ây ai. Theo VnExpress.",
-   "words": 48,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "cd88e1229279",
-     "t": "2026-12-16T00:00:00+00:00",
-     "title": "Giám đốc Viber: 'Chúng tôi không đọc tin nhắn người dùng'",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/giam-doc-viber-chung-toi-khong-doc-tin-nhan-nguoi-dung-5156050.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành chỉ 0,18%",
-   "summary": "Tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành là 0,18%, trong khi kết quả giải quyết thủ tục hành chính điện tử đạt 42%, tính đến tháng 10.",
-   "section": 1,
-   "say": "Tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành chỉ 0,18 phần trăm. Tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành là 0,18 phần trăm, trong khi kết quả giải quyết thủ tục hành chính điện tử đạt 42 phần trăm, tính đến tháng 10. Theo VnExpress.",
-   "words": 54,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "84f18bb8b692",
-     "t": "2026-12-15T23:59:22+00:00",
-     "title": "Tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành chỉ 0,18%",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/ty-le-tai-su-dung-du-lieu-tai-cac-bo-nganh-chi-0-18-5156524.html"
     }
    ],
    "important": false

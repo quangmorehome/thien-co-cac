@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:46:59.541788+00:00",
+ "updated": "2026-12-16T19:53:45.872877+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 29,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00",
+   "last_ok": "2026-12-16T19:53:45.872877+00:00",
    "filtered": 1
   },
   {
@@ -17,16 +17,16 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00"
+   "last_ok": "2026-12-16T19:53:45.872877+00:00"
   },
   {
    "id": "vnexpress-sohoa",
    "name": "VnExpress - Số hóa",
    "status": "ok",
-   "items": 22,
+   "items": 20,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00",
-   "filtered": 8
+   "last_ok": "2026-12-16T19:53:45.872877+00:00",
+   "filtered": 10
   },
   {
    "id": "tuoitre-thoisu",
@@ -34,7 +34,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00"
+   "last_ok": "2026-12-16T19:53:45.872877+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -42,7 +42,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00"
+   "last_ok": "2026-12-16T19:53:45.872877+00:00"
   },
   {
    "id": "bbc-world",
@@ -50,17 +50,17 @@
    "status": "ok",
    "items": 12,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00",
-   "filtered": 18
+   "last_ok": "2026-12-16T19:53:45.872877+00:00",
+   "filtered": 15
   },
   {
    "id": "vnexpress-phapluat",
    "name": "VnExpress - Pháp luật",
    "status": "ok",
-   "items": 2,
+   "items": 3,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00",
-   "filtered": 28
+   "last_ok": "2026-12-16T19:53:45.872877+00:00",
+   "filtered": 27
   },
   {
    "id": "tuoitre-phapluat",
@@ -68,7 +68,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00"
+   "last_ok": "2026-12-16T19:53:45.872877+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -76,7 +76,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00"
+   "last_ok": "2026-12-16T19:53:45.872877+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -84,13 +84,13 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-16T09:46:59.541788+00:00"
+   "last_ok": "2026-12-16T19:53:45.872877+00:00"
   }
  ],
  "counts": {
-  "1": 409,
-  "2": 4,
-  "3": 105
+  "1": 411,
+  "2": 6,
+  "3": 101
  },
  "warnings": [],
  "ai": {
@@ -111,8 +111,8 @@
   },
   "bantin": {
    "status": "ok",
-   "stories": 40,
-   "n_items": 57,
+   "stories": 42,
+   "n_items": 61,
    "note": ""
   },
   "long": {
