@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T01:58:00.159414+00:00",
+ "updated": "2026-12-17T08:19:38.811984+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
    "count": 2,
-   "prev": 2,
+   "prev": 0,
    "week": 14,
    "days": [
     4,
@@ -22,7 +22,7 @@
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin)."
+    "Trong 24 giờ qua có 2 tin, mảng này vừa có tin trở lại sau một ngày trống."
    ],
    "stories": [
     {
@@ -45,25 +45,6 @@
      "important": true
     },
     {
-     "title": "Thủ tướng muốn Đà Nẵng thành trung tâm kinh tế Đông Nam Á",
-     "summary": "Thủ tướng Lê Minh Hưng yêu cầu thành phố duy trì tăng trưởng hai con số, ưu tiên thu hút đầu tư vào 4 lĩnh vực để 2050 trở thành trung tâm kinh tế lớn của cả nước và khu vực Đông Nam Á.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "450bb63a52c5",
-       "t": "2026-12-15T04:57:30+00:00",
-       "title": "Thủ tướng muốn Đà Nẵng thành trung tâm kinh tế Đông Nam Á",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/thu-tuong-muon-da-nang-thanh-trung-tam-kinh-te-dong-nam-a-5156301.html"
-      }
-     ],
-     "important": true
-    },
-    {
      "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
      "summary": "Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1.000 hộ dân.",
      "impact": "Tham khảo",
@@ -78,6 +59,25 @@
        "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Thủ tướng muốn Đà Nẵng thành trung tâm kinh tế Đông Nam Á",
+     "summary": "Thủ tướng Lê Minh Hưng yêu cầu thành phố duy trì tăng trưởng hai con số, ưu tiên thu hút đầu tư vào 4 lĩnh vực để 2050 trở thành trung tâm kinh tế lớn của cả nước và khu vực Đông Nam Á.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "450bb63a52c5",
+       "t": "2026-12-15T04:57:30+00:00",
+       "title": "Thủ tướng muốn Đà Nẵng thành trung tâm kinh tế Đông Nam Á",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/thu-tuong-muon-da-nang-thanh-trung-tam-kinh-te-dong-nam-a-5156301.html"
       }
      ],
      "important": false
@@ -128,52 +128,52 @@
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 32,
-   "prev": 38,
-   "week": 222,
+   "count": 34,
+   "prev": 35,
+   "week": 235,
    "days": [
     49,
     35,
     18,
     32,
     43,
-    33,
-    12
+    32,
+    26
    ],
    "outlets": 2,
-   "important": 1,
+   "important": 2,
    "action": 0,
    "keywords": [
+    [
+     "ông trump",
+     9
+    ],
     [
      "tên lửa",
      8
     ],
     [
-     "ông trump",
+     "tổng thống",
      8
     ],
     [
-     "tổng thống",
-     6
-    ],
-    [
      "khoảnh khắc",
-     5
+     7
     ],
     [
      "thủ tướng",
      5
     ],
     [
-     "nga ukraine",
+     "thỏa thuận",
      4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 32 tin, tương đương hôm qua (38 tin).",
+    "Trong 24 giờ qua có 34 tin, tương đương hôm qua (35 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
-    "Cụm từ xuất hiện nhiều: tên lửa (8), ông trump (8), tổng thống (6), khoảnh khắc (5)."
+    "Cụm từ xuất hiện nhiều: ông trump (9), tên lửa (8), tổng thống (8), khoảnh khắc (7)."
    ],
    "stories": [
     {
@@ -195,7 +195,7 @@
       },
       {
        "id": "85d62c0eb5e4",
-       "t": "2026-12-17T01:00:52+00:00",
+       "t": "2026-12-17T04:43:02+00:00",
        "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
@@ -204,8 +204,8 @@
      "important": true
     },
     {
-     "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
-     "summary": "Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em. Theo VnExpress: NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft.",
+     "title": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ",
+     "summary": "Tổng thống Trump đã gặp Tổng Bí thư, Chủ tịch nước Tô Lâm và đánh giá cao nỗ lực thúc đẩy quan hệ kinh tế, thương mại song phương. Theo BBC: Tổng thống công bố quyết định phủ quyết dự luật trong một bức thư đọc trước Hạ viện trước thời hạn 20 phút.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -213,39 +213,6 @@
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "576233fd86fb",
-       "t": "2026-12-15T00:59:01+00:00",
-       "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html"
-      },
-      {
-       "id": "e9db133c913b",
-       "t": "2026-12-17T00:30:57+00:00",
-       "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ",
-     "summary": "Tổng thống Trump đã gặp Tổng Bí thư, Chủ tịch nước Tô Lâm và đánh giá cao nỗ lực thúc đẩy quan hệ kinh tế, thương mại song phương.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "235ab56b29e3",
-       "t": "2026-12-14T05:28:08+00:00",
-       "title": "Việt Nam - Mỹ trao văn kiện hợp tác về an toàn bức xạ hạt nhân",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/viet-nam-my-trao-van-kien-hop-tac-ve-an-toan-buc-xa-hat-nhan-5155902.html"
-      },
       {
        "id": "3e0d802caa6d",
        "t": "2026-12-14T22:18:59+00:00",
@@ -371,9 +338,69 @@
        "title": "Lý do Brazil không tán thành tuyên bố G20",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ly-do-brazil-khong-tan-thanh-tuyen-bo-g20-5156814.html"
+      },
+      {
+       "id": "cb21aa58a8e6",
+       "t": "2026-12-17T07:31:33+00:00",
+       "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-phu-quyet-du-luat-cong-bo-them-ho-so-epstein-5157204.html"
+      },
+      {
+       "id": "6b523d90eb9f",
+       "t": "2026-12-17T07:52:54+00:00",
+       "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
+    },
+    {
+     "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+     "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "09926e652ab2-1",
+       "t": "2026-12-16T06:47:17+00:00",
+       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
+      },
+      {
+       "id": "09926e652ab2",
+       "t": "2026-12-16T14:22:58+00:00",
+       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
+     "summary": "Tổng thống Ukraine cho rằng phát ngôn của ông Trump thể hiện việc đứng về phía Nga.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "c10984618c59",
+       "t": "2026-12-17T05:13:55+00:00",
+       "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
@@ -414,182 +441,8 @@
      "important": false
     },
     {
-     "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
-     "summary": "Cựu tư lệnh Israel Eisenkot trải qua 6 tuần đấu trí sau cuộc bầu cử cuối tháng 10 để giành ghế Thủ tướng từ tay ông Netanyahu.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "0561342249bf",
-       "t": "2026-12-16T04:50:03+00:00",
-       "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/6-tuan-cuu-tu-lenh-israel-giai-the-co-bi-de-lat-ghe-ong-netanyahu-5156589.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
-     "summary": "Báo Mỹ dẫn nguồn thạo tin cho biết Tổng thống Putin đã ấn định tháng 6/2027 là thời điểm Nga bắt đầu đàm phán với Ukraine sau khi kiểm soát toàn bộ vùng Donbass.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1380878fc5f6",
-       "t": "2026-12-16T04:13:58+00:00",
-       "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-     "summary": "Nga và Ukraine thực hiện cuộc trao đổi tù binh lớn chưa từng thấy khi 1.000 tù binh từ cả hai bên được trở về trong đợt đầu. Theo BBC: Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "ea40b419794a",
-       "t": "2026-12-15T13:06:16+00:00",
-       "title": "Nga, Ukraine sắp tiến hành đợt trao đổi tù binh lớn nhất",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-ukraine-sap-tien-hanh-dot-trao-doi-tu-binh-lon-nhat-5156517.html"
-      },
-      {
-       "id": "6a099065e0d7",
-       "t": "2026-12-16T06:47:17+00:00",
-       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
-      },
-      {
-       "id": "d16950784b96",
-       "t": "2026-12-16T14:12:48+00:00",
-       "title": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html"
-      },
-      {
-       "id": "09926e652ab2",
-       "t": "2026-12-16T14:22:58+00:00",
-       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    }
-   ],
-   "sig": "86|32|2026-12-17T01:20:24+00:00",
-   "ai": {
-    "overview": "Các tin tức quốc tế ghi nhận nhiều diễn biến ngoại giao và quân sự đáng chú ý, nổi bật là các hoạt động liên quan đến xung đột Nga - Ukraine và tình hình chính trị tại Israel. Bên cạnh đó, các hội nghị và quan hệ song phương giữa các cường quốc cũng thu hút sự quan tâm lớn của dư luận.",
-    "points": [
-     "Israel pháo kích nhầm vào cơ sở Liên Hợp Quốc khiến các binh sĩ gìn giữ hòa bình thiệt mạng và bị thương, gây xôn xao dư luận quốc tế.",
-     "Nga và Ukraine tiến hành cuộc trao đổi hơn 3.400 tù binh với quy mô lớn nhất kể từ khi xung đột bùng phát dưới sự giám sát của đặc phái viên Mỹ.",
-     "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ và đánh giá cao nỗ lực thúc đẩy quan hệ kinh tế, thương mại song phương.",
-     "Hội đồng Bảo an Liên Hợp Quốc vẫn chưa đạt được đồng thuận về người kế nhiệm Tổng thư ký Antonio Guterres qua cuộc bỏ phiếu mới nhất."
-    ],
-    "watch": [],
-    "updated": "2026-12-17T01:39:59.613848+00:00",
-    "sig": "82|35|2026-12-17T01:20:24+00:00",
-    "model": "gemini-3.5-flash-lite"
-   }
-  },
-  {
-   "id": "chien-su",
-   "name": "Chiến sự - an ninh",
-   "icon": "shield",
-   "count": 16,
-   "prev": 14,
-   "week": 79,
-   "days": [
-    14,
-    11,
-    2,
-    14,
-    16,
-    16,
-    6
-   ],
-   "outlets": 2,
-   "important": 1,
-   "action": 0,
-   "keywords": [
-    [
-     "tên lửa",
-     10
-    ],
-    [
-     "tấn công",
-     6
-    ],
-    [
-     "nga ukraine",
-     4
-    ],
-    [
-     "trao đổi",
-     4
-    ],
-    [
-     "tù binh",
-     4
-    ],
-    [
-     "đổi tù",
-     4
-    ]
-   ],
-   "assessment": [
-    "Trong 24 giờ qua có 16 tin, tương đương hôm qua (14 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
-    "Cụm từ xuất hiện nhiều: tên lửa (10), tấn công (6), nga ukraine (4), trao đổi (4)."
-   ],
-   "stories": [
-    {
-     "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
-     "summary": "Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "85d62c0eb5e4-1",
-       "t": "2026-12-16T16:43:49+00:00",
-       "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
-      },
-      {
-       "id": "85d62c0eb5e4",
-       "t": "2026-12-17T01:00:52+00:00",
-       "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
-     "summary": "Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em. Theo VnExpress: NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft.",
+     "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+     "summary": "NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft. Theo BBC: Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -612,6 +465,176 @@
        "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
       }
      ],
+     "important": false
+    },
+    {
+     "title": "Nga diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12.000 km",
+     "summary": "Lực lượng Tên lửa Chiến lược Nga thực hiện diễn tập tuần tra chiến đấu với tổ hợp tên lửa RS-24 Yars.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "e436cf50274c",
+       "t": "2026-12-16T03:45:50+00:00",
+       "title": "Phòng không Ukraine bất lực trước loạt tên lửa Nga, Kiev rung chuyển",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phong-khong-ukraine-bat-luc-truoc-loat-ten-lua-nga-kiev-rung-chuyen-5156629.html"
+      },
+      {
+       "id": "118a6f2309fd",
+       "t": "2026-12-17T07:11:19+00:00",
+       "title": "Nga diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12.000 km",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-dien-tap-chien-dau-voi-ten-lua-dan-dao-tam-ban-12-000-km-5157123.html"
+      }
+     ],
+     "important": false
+    }
+   ],
+   "sig": "87|34|2026-12-17T07:52:54+00:00",
+   "ai": {
+    "overview": "Tình hình quốc tế gần đây xoay quanh các diễn biến ngoại giao và xung đột tại Ukraine, các động thái chính trị tại Israel sau sự thay đổi lãnh đạo, cùng các quyết định chính sách nổi bật của Mỹ liên quan đến quan hệ song phương và hồ sơ nội bộ.",
+    "points": [
+     "Tổng thống Ukraine chỉ trích phát ngôn về thỏa thuận hòa bình của ông Trump, trong khi diễn ra cuộc trao đổi tù binh lớn với Nga có sự tham gia của đặc phái viên Mỹ.",
+     "Tổng thống Trump đã phủ quyết dự luật buộc Bộ Tư pháp công bố thêm hồ sơ liên quan đến tỷ phú Epstein trước thời hạn.",
+     "Thủ tướng Israel Eisenkot lên án các cuộc tấn công phân biệt chủng tộc tại biểu tình và nỗ lực tạo khác biệt với di sản của người tiền nhiệm Netanyahu.",
+     "Chương trình tên lửa xuyên lục địa LGM-35A Sentinel của Mỹ tiếp tục đội giá lên mức 155-185 tỷ USD so với ước tính ban đầu.",
+     "Hội đồng Bảo an vẫn chưa đạt đồng thuận về người kế nhiệm Tổng thư ký Liên Hợp Quốc Antonio Guterres qua cuộc bỏ phiếu mới nhất."
+    ],
+    "watch": [
+     "Hội đồng Bảo an tiếp tục quá trình tìm kiếm và đạt đồng thuận về người kế nhiệm Tổng thư ký Liên Hợp Quốc Antonio Guterres."
+    ],
+    "updated": "2026-12-17T08:19:38.811984+00:00",
+    "sig": "87|34|2026-12-17T07:52:54+00:00",
+    "model": "gemini-3.5-flash-lite"
+   }
+  },
+  {
+   "id": "chien-su",
+   "name": "Chiến sự - an ninh",
+   "icon": "shield",
+   "count": 16,
+   "prev": 16,
+   "week": 84,
+   "days": [
+    14,
+    11,
+    2,
+    14,
+    16,
+    15,
+    12
+   ],
+   "outlets": 2,
+   "important": 2,
+   "action": 0,
+   "keywords": [
+    [
+     "tên lửa",
+     10
+    ],
+    [
+     "tấn công",
+     6
+    ],
+    [
+     "khoảnh khắc",
+     3
+    ],
+    [
+     "nga ukraine",
+     3
+    ],
+    [
+     "trao đổi",
+     3
+    ],
+    [
+     "tù binh",
+     3
+    ]
+   ],
+   "assessment": [
+    "Trong 24 giờ qua có 16 tin, tương đương hôm qua (16 tin).",
+    "2 báo cùng đưa tin về mảng này.",
+    "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (10), tấn công (6), khoảnh khắc (3), nga ukraine (3)."
+   ],
+   "stories": [
+    {
+     "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
+     "summary": "Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "85d62c0eb5e4-1",
+       "t": "2026-12-16T16:43:49+00:00",
+       "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
+      },
+      {
+       "id": "85d62c0eb5e4",
+       "t": "2026-12-17T04:43:02+00:00",
+       "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+     "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "09926e652ab2-1",
+       "t": "2026-12-16T06:47:17+00:00",
+       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
+      },
+      {
+       "id": "09926e652ab2",
+       "t": "2026-12-16T14:22:58+00:00",
+       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
+     "summary": "Tổng thống Ukraine cho rằng phát ngôn của ông Trump thể hiện việc đứng về phía Nga.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "c10984618c59",
+       "t": "2026-12-17T05:13:55+00:00",
+       "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
      "important": true
     },
     {
@@ -631,49 +654,11 @@
        "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
-    },
-    {
-     "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
-     "summary": "Cựu tư lệnh Israel Eisenkot trải qua 6 tuần đấu trí sau cuộc bầu cử cuối tháng 10 để giành ghế Thủ tướng từ tay ông Netanyahu.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "0561342249bf",
-       "t": "2026-12-16T04:50:03+00:00",
-       "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/6-tuan-cuu-tu-lenh-israel-giai-the-co-bi-de-lat-ghe-ong-netanyahu-5156589.html"
-      }
-     ],
      "important": false
     },
     {
-     "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
-     "summary": "Báo Mỹ dẫn nguồn thạo tin cho biết Tổng thống Putin đã ấn định tháng 6/2027 là thời điểm Nga bắt đầu đàm phán với Ukraine sau khi kiểm soát toàn bộ vùng Donbass.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1380878fc5f6",
-       "t": "2026-12-16T04:13:58+00:00",
-       "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-     "summary": "Nga và Ukraine thực hiện cuộc trao đổi tù binh lớn chưa từng thấy khi 1.000 tù binh từ cả hai bên được trở về trong đợt đầu. Theo BBC: Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
+     "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+     "summary": "NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft. Theo BBC: Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -682,39 +667,25 @@
      ],
      "items": [
       {
-       "id": "ea40b419794a",
-       "t": "2026-12-15T13:06:16+00:00",
-       "title": "Nga, Ukraine sắp tiến hành đợt trao đổi tù binh lớn nhất",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-ukraine-sap-tien-hanh-dot-trao-doi-tu-binh-lon-nhat-5156517.html"
+       "id": "576233fd86fb",
+       "t": "2026-12-15T00:59:01+00:00",
+       "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html"
       },
       {
-       "id": "6a099065e0d7",
-       "t": "2026-12-16T06:47:17+00:00",
-       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
-      },
-      {
-       "id": "d16950784b96",
-       "t": "2026-12-16T14:12:48+00:00",
-       "title": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html"
-      },
-      {
-       "id": "09926e652ab2",
-       "t": "2026-12-16T14:22:58+00:00",
-       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+       "id": "e9db133c913b",
+       "t": "2026-12-17T00:30:57+00:00",
+       "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     },
     {
-     "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
-     "summary": "Đội tiêm kích Mirage 2000-5F của Ukraine gặp khó khăn và phải bắn dè sẻn do tổn thất chiến đấu và nguồn cung vũ khí hạn chế.",
+     "title": "Nga diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12.000 km",
+     "summary": "Lực lượng Tên lửa Chiến lược Nga thực hiện diễn tập tuần tra chiến đấu với tổ hợp tên lửa RS-24 Yars.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -722,25 +693,25 @@
      ],
      "items": [
       {
-       "id": "20e110fe29ab",
-       "t": "2026-12-15T03:08:09+00:00",
-       "title": "Tư lệnh Mỹ lái tiêm kích F-15, lệnh cho UAV phóng tên lửa",
+       "id": "e436cf50274c",
+       "t": "2026-12-16T03:45:50+00:00",
+       "title": "Phòng không Ukraine bất lực trước loạt tên lửa Nga, Kiev rung chuyển",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tu-lenh-my-lai-tiem-kich-f-15-lenh-cho-uav-phong-ten-lua-5156222.html"
+       "url": "https://vnexpress.net/phong-khong-ukraine-bat-luc-truoc-loat-ten-lua-nga-kiev-rung-chuyen-5156629.html"
       },
       {
-       "id": "cff1e0143975",
-       "t": "2026-12-17T01:20:24+00:00",
-       "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
+       "id": "118a6f2309fd",
+       "t": "2026-12-17T07:11:19+00:00",
+       "title": "Nga diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12.000 km",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phi-doi-mirage-ukraine-phai-ban-de-sen-vi-doi-ten-lua-5156883.html"
+       "url": "https://vnexpress.net/nga-dien-tap-chien-dau-voi-ten-lua-dan-dao-tam-ban-12-000-km-5157123.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
-     "summary": "Chiếc máy bay Learjet 60 đã đổi hướng tránh thời tiết xấu và phớt lờ cảnh báo trước khi rơi tại Florida.",
+     "title": "Trung úy Ukraine kể khoảnh khắc lao xe qua 'tử địa' cứu đồng đội",
+     "summary": "Một trung úy Ukraine lái xe vượt qua bãi mìn để cứu đồng đội bị tập kích.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -748,38 +719,43 @@
      ],
      "items": [
       {
-       "id": "c189fdd1ef78",
-       "t": "2026-12-14T07:11:18+00:00",
-       "title": "Trung Quốc hạ thủy tàu thu hồi tên lửa tự hành 25.900 tấn",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/trung-quoc-ha-thuy-tau-thu-hoi-ten-lua-tu-hanh-25-900-tan-5155924.html"
-      },
-      {
-       "id": "d685c04be07d",
-       "t": "2026-12-16T02:59:02+00:00",
-       "title": "12 tiếng ác mộng trên con tàu liên tiếp trúng 4 tên lửa ở Hormuz",
+       "id": "95d793418b73",
+       "t": "2026-12-17T04:41:37+00:00",
+       "title": "Trung úy Ukraine kể khoảnh khắc lao xe qua 'tử địa' cứu đồng đội",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/12-tieng-ac-mong-tren-con-tau-lien-tiep-trung-4-ten-lua-o-hormuz-5156372.html"
+       "url": "https://vnexpress.net/trung-uy-ukraine-ke-khoanh-khac-lao-xe-qua-tu-dia-cuu-dong-doi-5157009.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
+     "summary": "Một con khỉ đuôi lợn nặng 7 kg cào bị thương ba trẻ em và một phụ nữ tại Lâm Đồng đã bị bắn thuốc mê để bắt giữ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1125e2de0071",
+       "t": "2026-12-14T10:46:06+00:00",
+       "title": "Khỉ đuôi lợn tấn công bé trai 4 tuổi",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/khi-duoi-lon-tan-cong-be-trai-4-tuoi-5156096.html"
       },
       {
-       "id": "cb5a07b598ac",
-       "t": "2026-12-16T17:00:00+00:00",
-       "title": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/spacex-se-thu-lai-viec-thu-hoi-ca-hai-tang-ten-lua-starship-5156671.html"
-      },
-      {
-       "id": "a8bdb481f1f5",
-       "t": "2026-12-16T23:56:47+00:00",
-       "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/he-lo-dien-bien-truoc-vu-may-bay-roi-nhu-ten-lua-o-my-5156990.html"
+       "id": "66c1e1b751cc",
+       "t": "2026-12-17T03:33:24+00:00",
+       "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/bat-giu-khi-duoi-lon-tan-cong-4-nguoi-o-lam-dong-5157100.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "34|16|2026-12-17T01:20:24+00:00",
+   "sig": "35|16|2026-12-17T07:11:19+00:00",
    "ai": {
     "overview": "Mảng chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng trong các điểm nóng quốc tế, với các cuộc tập kích tên lửa, không kích và động thái quân sự đáng chú ý. Bên cạnh đó, các biến động chính trị nội bộ và những thỏa thuận trao đổi tù binh quy mô lớn cũng thu hút sự quan tâm.",
     "points": [
@@ -856,7 +832,7 @@
        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Hành khách lập hàng rào bảo vệ thiếu nữ trên tàu điện ngầm New York",
@@ -885,9 +861,9 @@
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 1,
-   "prev": 2,
-   "week": 7,
+   "count": 5,
+   "prev": 1,
+   "week": 11,
    "days": [
     1,
     2,
@@ -895,18 +871,22 @@
     1,
     2,
     0,
-    1
+    5
    ],
    "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
     [
-     "bay gia",
+     "cao tốc",
+     5
+    ],
+    [
+     "10 làn",
      2
     ],
     [
-     "cao tốc",
+     "bay gia",
      2
     ],
     [
@@ -918,19 +898,68 @@
      2
     ],
     [
-     "nối sân",
-     2
-    ],
-    [
-     "sân bay",
+     "làn xe",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (2 tin).",
-    "Cụm từ xuất hiện nhiều: bay gia (2), cao tốc (2), gia bình (2), kết nối (2)."
+    "Trong 24 giờ qua có 5 tin, tăng 400% so với hôm qua (1 tin).",
+    "Cao hơn bình thường: trung bình 6 ngày trước là 1 tin mỗi ngày.",
+    "Cụm từ xuất hiện nhiều: cao tốc (5), 10 làn (2), bay gia (2), gia bình (2)."
    ],
    "stories": [
+    {
+     "title": "Đồng Tháp xây đại lộ 10 làn xe nối cao tốc TP HCM - Trung Lương",
+     "summary": "Đồng Tháp dự kiến hoàn thành đại lộ Hùng Vương dài 9,2 km với 10 làn xe nối Mỹ Tho với cao tốc vào năm 2028.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "a9b71e29fd04",
+       "t": "2026-12-17T02:32:36+00:00",
+       "title": "Diện mạo đoạn cao tốc 10 làn xe đầu tiên cả nước",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/dien-mao-doan-cao-toc-10-lan-xe-dau-tien-ca-nuoc-5156932.html"
+      },
+      {
+       "id": "fcd15c186af5",
+       "t": "2026-12-17T05:38:22+00:00",
+       "title": "Đồng Tháp xây đại lộ 10 làn xe nối cao tốc TP HCM - Trung Lương",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/dai-lo-hung-vuong-noi-my-tho-voi-cao-toc-5157121.html"
+      },
+      {
+       "id": "3f4ed3916e8f",
+       "t": "2026-12-17T07:17:00+00:00",
+       "title": "Ôtô đầu kéo cháy ngùn ngụt trên cao tốc Bến Lức - Long Thành",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/oto-dau-keo-chay-ngun-ngut-tren-cao-toc-ben-luc-long-thanh-5157220.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ USD",
+     "summary": "Chương trình tên lửa LGM-35A Sentinel của Mỹ tiếp tục đội giá lên mức 155-185 tỷ USD, tăng đáng kể so với ước tính ban đầu.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "a79e16664d06",
+       "t": "2026-12-17T03:21:08+00:00",
+       "title": "Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ USD",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/du-an-ten-lua-xuyen-luc-dia-my-tiep-tuc-doi-gia-cham-moc-185-ty-usd-5157026.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
      "summary": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ kết nối với nhiều địa phương thông qua 7 tuyến cao tốc quy mô lớn.",
@@ -984,16 +1013,16 @@
      "important": false
     }
    ],
-   "sig": "4|1|2026-12-16T17:00:00+00:00",
+   "sig": "8|5|2026-12-17T07:17:00+00:00",
    "ai": null
   },
   {
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 3,
-   "prev": 5,
-   "week": 43,
+   "count": 5,
+   "prev": 6,
+   "week": 48,
    "days": [
     16,
     8,
@@ -1001,9 +1030,9 @@
     4,
     7,
     5,
-    0
+    5
    ],
-   "outlets": 1,
+   "outlets": 2,
    "important": 0,
    "action": 0,
    "keywords": [
@@ -1033,7 +1062,8 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (5 tin).",
+    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (6 tin).",
+    "2 báo cùng đưa tin về mảng này.",
     "Cụm từ xuất hiện nhiều: công nghệ (3), nghệ quốc (3), quốc phòng (3), ba kỳ (2)."
    ],
    "stories": [
@@ -1071,6 +1101,63 @@
      "important": true
     },
     {
+     "title": "Samsung ra mắt máy giặt, máy sấy công nghiệp tại Đông Nam Á",
+     "summary": "Samsung ra mắt hai mẫu máy giặt và máy sấy công nghiệp dung tích lớn tại thị trường Đông Nam Á.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "0125d960d08a",
+       "t": "2026-12-17T04:45:00+00:00",
+       "title": "Samsung ra mắt máy giặt, máy sấy công nghiệp tại Đông Nam Á",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/samsung-ra-mat-may-giat-may-say-cong-nghiep-tai-dong-nam-a-5157158.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Nhóm người nhập cư trộm 200 triệu USD chip Nvidia",
+     "summary": "Cảnh sát tại California đã thu hồi được số chip Nvidia trị giá hơn 200 triệu USD bị một nhóm người nhập cư đánh cắp trên xe chở hàng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "c86fb039ecc9",
+       "t": "2026-12-17T04:26:27+00:00",
+       "title": "Nhóm người nhập cư trộm 200 triệu USD chip Nvidia",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nhom-nguoi-nhap-cu-trom-200-trieu-usd-chip-nvidia-5157122.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Báo Mỹ: New York điều tra Nvidia về những vụ ngoại tình của Jensen Huang",
+     "summary": "Tổng chưởng lý New York điều tra về việc ban lãnh đạo Nvidia biết gì về các mối quan hệ tình ái của CEO Jensen Huang.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6642431059b9",
+       "t": "2026-12-17T03:30:37+00:00",
+       "title": "Báo Mỹ: New York điều tra Nvidia về những vụ ngoại tình của Jensen Huang",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/bao-my-new-york-dieu-tra-nvidia-ve-nhung-vu-ngoai-tinh-cua-jensen-huang-5157045.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Apple tặng gói xem phim, chơi game trong iCloud+ tại Việt Nam",
      "summary": "Từ ngày 15/12, người dùng đăng ký iCloud+ tại Việt Nam được tích hợp sẵn dịch vụ xem phim Apple TV, kho game Apple Arcade mà không mất thêm chi phí.",
      "impact": "Tham khảo",
@@ -1090,8 +1177,8 @@
      "important": false
     },
     {
-     "title": "Kanye West quỳ gối trước robot AI mang hình dáng của vợ",
-     "summary": "Trước robot khổng lồ mô phỏng cơ thể khỏa thân của vợ, ngôi sao Mỹ Kanye West vừa quỳ gối vừa hỏi người máy \"yêu thích rapper nào nhất\".",
+     "title": "Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ",
+     "summary": "Apple ký thỏa thuận trị giá 8,5 tỷ USD với Micron nhằm đảm bảo nguồn cung chip sản xuất tại Mỹ giữa cơn khát bộ nhớ toàn cầu.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1099,11 +1186,11 @@
      ],
      "items": [
       {
-       "id": "7562eed8847c",
-       "t": "2026-12-16T07:16:34+00:00",
-       "title": "Kanye West quỳ gối trước robot AI mang hình dáng của vợ",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/kanye-west-quy-goi-truoc-robot-ai-mang-hinh-dang-cua-vo-5156599.html"
+       "id": "f23d7c810704",
+       "t": "2026-12-17T01:58:32+00:00",
+       "title": "Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html"
       }
      ],
      "important": false
@@ -1152,66 +1239,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Nvidia hướng dẫn cách đọc tên công ty",
-     "summary": "Hãng chip lớn nhất thế giới Nvidia cho biết tên công ty phải được phát âm là \"en-VID-ee-uh\" thay vì \"nuh-VID-ee-uh\".",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "ee6aae4f804e",
-       "t": "2026-12-16T01:00:00+00:00",
-       "title": "Nvidia hướng dẫn cách đọc tên công ty",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/nvidia-huong-dan-cach-doc-ten-cong-ty-5156525.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành chỉ 0,18%",
-     "summary": "Tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành là 0,18%, trong khi kết quả giải quyết thủ tục hành chính điện tử đạt 42%, tính đến tháng 10.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "84f18bb8b692",
-       "t": "2026-12-15T23:59:22+00:00",
-       "title": "Tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành chỉ 0,18%",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ty-le-tai-su-dung-du-lieu-tai-cac-bo-nganh-chi-0-18-5156524.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Cục CSGT gửi dữ liệu vi phạm giao thông về xã, phường",
-     "summary": "Cục Cảnh sát giao thông thống kê dữ liệu vi phạm giao thông của người dân trong năm 2026 để gửi lãnh đạo xã, phường, giúp địa phương chủ động phòng ngừa tai nạn.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "62d8f423865a",
-       "t": "2026-12-15T05:43:33+00:00",
-       "title": "Cục CSGT gửi dữ liệu vi phạm giao thông về xã, phường",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/cuc-csgt-gui-du-lieu-vi-pham-giao-thong-ve-xa-phuong-5156269.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "13|3|2026-12-16T07:16:34+00:00",
+   "sig": "16|5|2026-12-17T04:45:00+00:00",
    "ai": null
   },
   {
@@ -1219,8 +1249,8 @@
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
    "count": 6,
-   "prev": 2,
-   "week": 18,
+   "prev": 3,
+   "week": 20,
    "days": [
     2,
     2,
@@ -1228,7 +1258,7 @@
     1,
     3,
     5,
-    2
+    4
    ],
    "outlets": 2,
    "important": 1,
@@ -1239,19 +1269,32 @@
      4
     ],
     [
-     "thủ tướng",
+     "hồ sơ",
+     3
+    ],
+    [
+     "dự luật",
      2
     ],
     [
-     "tấn công",
+     "phủ quyết",
+     2
+    ],
+    [
+     "sơ epstein",
+     2
+    ],
+    [
+     "thủ tướng",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 6 tin, tăng 200% so với hôm qua (2 tin).",
+    "Trong 24 giờ qua có 6 tin, tăng 100% so với hôm qua (3 tin).",
     "Cao hơn bình thường: trung bình 6 ngày trước là 3 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: chính phủ (4), thủ tướng (2), tấn công (2)."
+    "Chuyện được nhiều báo đưa nhất: Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein (2 báo).",
+    "Cụm từ xuất hiện nhiều: chính phủ (4), hồ sơ (3), dự luật (2), phủ quyết (2)."
    ],
    "stories": [
     {
@@ -1269,6 +1312,33 @@
        "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
        "source": "VnExpress - Pháp luật",
        "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
+     "summary": "Tổng thống Trump đã phủ quyết dự luật buộc Bộ Tư pháp công bố thêm hồ sơ liên quan đến tỷ phú Epstein. Theo BBC: Tổng thống công bố quyết định phủ quyết dự luật trong một bức thư đọc trước Hạ viện trước thời hạn 20 phút.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "cb21aa58a8e6",
+       "t": "2026-12-17T07:31:33+00:00",
+       "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-phu-quyet-du-luat-cong-bo-them-ho-so-epstein-5157204.html"
+      },
+      {
+       "id": "6b523d90eb9f",
+       "t": "2026-12-17T07:52:54+00:00",
+       "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -1312,70 +1382,6 @@
      "important": false
     },
     {
-     "title": "Kagame đáp trả Liên minh châu Âu về lệnh trừng phạt đối với bộ trưởng mỏ mới của Rwanda",
-     "summary": "Kagame bác bỏ các lệnh trừng phạt của EU đối với bộ trưởng mỏ mới của Rwanda, gọi đây là hành động khinh miệt và cố gắng trừng phạt Rwanda.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "95a23282dc52",
-       "t": "2026-12-16T07:38:40+00:00",
-       "title": "Kagame đáp trả Liên minh châu Âu về lệnh trừng phạt đối với bộ trưởng mỏ mới của Rwanda",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Bất ổn thách thức cam kết giải giáp Hezbollah của chính phủ Lebanon",
-     "summary": "Tình trạng bất ổn làm gia tăng thách thức đối với cam kết giải giáp Hezbollah của chính phủ Lebanon liên quan đến vấn đề kho vũ khí.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "286a0c28ab56",
-       "t": "2026-12-16T06:09:13+00:00",
-       "title": "Bất ổn thách thức cam kết giải giáp Hezbollah của chính phủ Lebanon",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Thêm 5 trường hợp được miễn trách nhiệm hình sự theo luật mới",
-     "summary": "Bộ luật Hình sự 2026 nâng số căn cứ bắt buộc miễn trách nhiệm hình sự từ 2 lên 7 trường hợp.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "186fed1e8f5c",
-       "t": "2026-12-15T02:00:00+00:00",
-       "title": "Thêm 5 trường hợp được miễn trách nhiệm hình sự theo luật mới",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/them-5-truong-hop-duoc-mien-trach-nhiem-hinh-su-theo-luat-moi-5155920.html"
-      },
-      {
-       "id": "f68a9823f2d5",
-       "t": "2026-12-15T22:00:00+00:00",
-       "title": "Án tử hình chưa thi hành được chuyển thành chung thân, trừ 4 tội",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/an-tu-hinh-chua-thi-hanh-duoc-chuyen-thanh-chung-than-tru-4-toi-5156036.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
      "summary": "NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft.",
      "impact": "Tham khảo",
@@ -1412,9 +1418,47 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Kagame đáp trả Liên minh châu Âu về lệnh trừng phạt đối với bộ trưởng mỏ mới của Rwanda",
+     "summary": "Kagame bác bỏ các lệnh trừng phạt của EU đối với bộ trưởng mỏ mới của Rwanda, gọi đây là hành động khinh miệt và cố gắng trừng phạt Rwanda.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "95a23282dc52",
+       "t": "2026-12-16T07:38:40+00:00",
+       "title": "Kagame đáp trả Liên minh châu Âu về lệnh trừng phạt đối với bộ trưởng mỏ mới của Rwanda",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Bất ổn thách thức cam kết giải giáp Hezbollah của chính phủ Lebanon",
+     "summary": "Tình trạng bất ổn làm gia tăng thách thức đối với cam kết giải giáp Hezbollah của chính phủ Lebanon liên quan đến vấn đề kho vũ khí.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "286a0c28ab56",
+       "t": "2026-12-16T06:09:13+00:00",
+       "title": "Bất ổn thách thức cam kết giải giáp Hezbollah của chính phủ Lebanon",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "11|6|2026-12-16T17:00:00+00:00",
+   "sig": "13|6|2026-12-17T07:52:54+00:00",
    "ai": {
     "overview": "Mảng pháp luật và chính sách ghi nhận nhiều thông tin quan trọng trong nước và quốc tế thời gian gần đây. Các nội dung xoay quanh quy định pháp lý mới, các vụ án lớn và những thách thức về an ninh, chính sách đối ngoại.",
     "points": [
@@ -1433,9 +1477,9 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 4,
+   "count": 5,
    "prev": 4,
-   "week": 9,
+   "week": 13,
    "days": [
     1,
     0,
@@ -1443,10 +1487,10 @@
     0,
     4,
     4,
-    0
+    4
    ],
    "outlets": 1,
-   "important": 2,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
@@ -1471,13 +1515,14 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (4 tin).",
+    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (4 tin).",
+    "Cao hơn bình thường: trung bình 6 ngày trước là 2 tin mỗi ngày.",
     "Cụm từ xuất hiện nhiều: giao thông (5), cục csgt (2), giảm phạt (2), lỗi giao (2)."
    ],
    "stories": [
     {
-     "title": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027",
-     "summary": "Bộ Nội vụ đề xuất từ 1/1/2027, việc tuyển dụng, bố trí, sử dụng và quản lý công chức căn cứ vào vị trí việc làm và mức độ phức tạp của công việc, thay cho cơ chế quản lý theo ngạch hiện nay.",
+     "title": "Nghiên cứu điều chỉnh trợ cấp người có công dịp 80 năm Ngày Thương binh - Liệt sĩ",
+     "summary": "Phó thủ tướng giao Bộ Nội vụ xây dựng phương án điều chỉnh trợ cấp ưu đãi người có công, đề xuất áp dụng từ 1/7/2027.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1521,6 +1566,82 @@
       }
      ],
      "important": true
+    },
+    {
+     "title": "Đề xuất tiền ăn ca cao nhất 35.000 đồng theo vùng lương tối thiểu",
+     "summary": "Công đoàn Việt Nam đề xuất thương lượng giá trị bữa ăn ca theo vùng lương tối thiểu vào năm 2027 với mức cao nhất từ 35.000 đồng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "9413d52e9c18",
+       "t": "2026-12-17T07:25:31+00:00",
+       "title": "Đề xuất tiền ăn ca cao nhất 35.000 đồng theo vùng lương tối thiểu",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/de-xuat-tien-an-ca-cao-nhat-35-000-dong-theo-vung-luong-toi-thieu-5157185.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Đồng Tháp xây đại lộ 10 làn xe nối cao tốc TP HCM - Trung Lương",
+     "summary": "Đồng Tháp dự kiến hoàn thành đại lộ Hùng Vương dài 9,2 km với 10 làn xe nối Mỹ Tho với cao tốc vào năm 2028.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "fcd15c186af5",
+       "t": "2026-12-17T05:38:22+00:00",
+       "title": "Đồng Tháp xây đại lộ 10 làn xe nối cao tốc TP HCM - Trung Lương",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/dai-lo-hung-vuong-noi-my-tho-voi-cao-toc-5157121.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Phương tiện ngầm cảm tử mang tên Yết Kiêu",
+     "summary": "YK-15C mang tên Yết Kiêu là phương tiện ngầm không người lái do Việt Nam chế tạo dùng để tấn công tàu chiến.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "3925285a790c",
+       "t": "2026-12-17T04:30:00+00:00",
+       "title": "Phương tiện ngầm cảm tử mang tên Yết Kiêu",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/phuong-tien-ngam-cam-tu-mang-ten-yet-kieu-5156329.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Nỗi sợ AI không còn dừng ở chuyện mất việc làm",
+     "summary": "Nhiều người lo sợ AI gây diệt vong và giảm tư duy phản biện, khiến chuyên gia tâm lý phải tìm phương pháp điều trị mới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4b35993eb0fb",
+       "t": "2026-12-17T03:37:24+00:00",
+       "title": "Nỗi sợ AI không còn dừng ở chuyện mất việc làm",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/noi-so-ai-khong-con-dung-o-chuyen-mat-viec-lam-5156970.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Đà Nẵng khánh thành cầu vượt đường sắt, xóa điểm nghẽn giao thông",
@@ -1580,7 +1701,7 @@
      "important": false
     }
    ],
-   "sig": "8|4|2026-12-16T13:27:22+00:00",
+   "sig": "12|5|2026-12-17T07:25:31+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1600,9 +1721,9 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 2,
+   "count": 4,
    "prev": 0,
-   "week": 12,
+   "week": 14,
    "days": [
     3,
     3,
@@ -1610,16 +1731,41 @@
     1,
     1,
     1,
-    1
+    3
    ],
    "outlets": 1,
    "important": 0,
    "action": 0,
-   "keywords": [],
+   "keywords": [
+    [
+     "điểm trường",
+     2
+    ]
+   ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, mảng này vừa có tin trở lại sau một ngày trống."
+    "Trong 24 giờ qua có 4 tin, mảng này vừa có tin trở lại sau một ngày trống.",
+    "Cụm từ xuất hiện nhiều: điểm trường (2)."
    ],
    "stories": [
+    {
+     "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
+     "summary": "Một con khỉ đuôi lợn nặng 7 kg cào bị thương ba trẻ em và một phụ nữ tại Lâm Đồng đã bị bắn thuốc mê để bắt giữ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "66c1e1b751cc",
+       "t": "2026-12-17T03:33:24+00:00",
+       "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/bat-giu-khi-duoi-lon-tan-cong-4-nguoi-o-lam-dong-5157100.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027",
      "summary": "Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình trường học xã hội chủ nghĩa từ năm học 2027-2028, với mục tiêu tại Hà Nội và TP HCM.",
@@ -1635,6 +1781,25 @@
        "title": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/thi-diem-truong-hoc-xa-hoi-chu-nghia-tren-ca-nuoc-tu-nam-2027-5156920.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Thư viện đầu tiên cho 154 học sinh ở điểm trường vùng cao Sơn La",
+     "summary": "Điểm trường Sum Pàn thuộc Trường Tiểu học Nguyễn Trãi tại Sơn La đã có phòng thư viện mới cho 154 học sinh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "fcf87b642271",
+       "t": "2026-12-17T07:38:37+00:00",
+       "title": "Thư viện đầu tiên cho 154 học sinh ở điểm trường vùng cao Sơn La",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/thu-vien-dau-tien-cho-154-hoc-sinh-o-diem-truong-vung-cao-son-la-5156953.html"
       }
      ],
      "important": false
@@ -1678,16 +1843,16 @@
      "important": false
     }
    ],
-   "sig": "3|2|2026-12-16T23:00:00+00:00",
+   "sig": "5|4|2026-12-17T07:38:37+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 22,
-   "prev": 21,
-   "week": 148,
+   "count": 20,
+   "prev": 23,
+   "week": 158,
    "days": [
     33,
     18,
@@ -1695,14 +1860,14 @@
     26,
     26,
     22,
-    3
+    13
    ],
    "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
     [
-     "tp hcm",
+     "miền bắc",
      4
     ],
     [
@@ -1718,17 +1883,17 @@
      3
     ],
     [
-     "miền bắc",
+     "đà nẵng",
      3
     ],
     [
-     "việt nam",
-     3
+     "11 độ",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 22 tin, tương đương hôm qua (21 tin).",
-    "Cụm từ xuất hiện nhiều: tp hcm (4), giáng sinh (3), hoa hậu (3), hôn nhân (3)."
+    "Trong 24 giờ qua có 20 tin, tương đương hôm qua (23 tin).",
+    "Cụm từ xuất hiện nhiều: miền bắc (4), giáng sinh (3), hoa hậu (3), hôn nhân (3)."
    ],
    "stories": [
     {
@@ -1751,8 +1916,8 @@
      "important": false
     },
     {
-     "title": "Con gái Angelina Jolie: 'Tôi không muốn nổi tiếng'",
-     "summary": "Shiloh - con gái Angelina Jolie và Brad Pitt - lần đầu lên tiếng về cuộc sống luôn bị soi xét, nói mong được tôn trọng quyền riêng tư.",
+     "title": "'Tô Ngọc Vân - Nét vẽ vượt thời gian'",
+     "summary": "Những bức tranh nổi tiếng về thiếu nữ, quân dân trong kháng chiến của danh họa Tô Ngọc Vân được giới thiệu trong sách ảnh.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1760,25 +1925,89 @@
      ],
      "items": [
       {
-       "id": "001f426fef02",
-       "t": "2026-12-15T03:39:44+00:00",
-       "title": "Angelina Jolie ủng hộ show nhảy của con gái",
+       "id": "b55b561ee96e",
+       "t": "2026-12-17T07:46:11+00:00",
+       "title": "'Tô Ngọc Vân - Nét vẽ vượt thời gian'",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/angelina-jolie-ung-ho-show-nhay-cua-con-gai-5156186.html"
+       "url": "https://vnexpress.net/to-ngoc-van-net-ve-vuot-thoi-gian-5156756.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Đề xuất xây cống ngăn triều trên sông Sài Gòn",
+     "summary": "Chuyên gia đưa ra đề xuất nghiên cứu xây cống ngăn triều trên dòng chính sông Sài Gòn để kiểm soát mực nước.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "298808dc3d29",
+       "t": "2026-12-17T07:32:07+00:00",
+       "title": "Đề xuất xây cống ngăn triều trên sông Sài Gòn",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/de-xuat-xay-cong-ngan-trieu-tren-song-sai-gon-5157229.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Miền Bắc rét sâu, Mẫu Sơn xuống 4 độ C",
+     "summary": "Miền Bắc tiếp tục rét sâu vào ngày 17/12 với nhiệt độ vùng núi dưới 11 độ và Mẫu Sơn xuống 4 độ C.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "a917d117736f",
+       "t": "2026-12-16T03:28:29+00:00",
+       "title": "Miền Bắc đón thêm không khí lạnh, có nơi dưới 11 độ",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/mien-bac-don-them-khong-khi-lanh-co-noi-duoi-11-do-5156694.html"
       },
       {
-       "id": "9fd6b97c0fd9",
-       "t": "2026-12-17T01:43:10+00:00",
-       "title": "Con gái Angelina Jolie: 'Tôi không muốn nổi tiếng'",
+       "id": "46d274ea2c80",
+       "t": "2026-12-16T03:28:29+00:00",
+       "title": "Miền Bắc đón thêm không khí lạnh, có nơi dưới 11 độ C",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/mien-bac-don-them-khong-khi-lanh-co-noi-duoi-11-do-c-5156694.html"
+      },
+      {
+       "id": "98475a439d59",
+       "t": "2026-12-17T07:17:37+00:00",
+       "title": "Miền Bắc rét sâu, Mẫu Sơn xuống 4 độ C",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/mien-bac-ret-sau-mau-son-xuong-4-do-c-5157219.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Cựu Thủ tướng Canada: 'Tôi và Katy Perry tâm đầu ý hợp'",
+     "summary": "Cựu Thủ tướng Justin Trudeau nói ông và Katy Perry hợp nhau từ những tin nhắn đầu tiên và tình cảm cứ thế phát triển tự nhiên.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "3443dd3fba97",
+       "t": "2026-12-17T05:11:14+00:00",
+       "title": "Cựu Thủ tướng Canada: 'Tôi và Katy Perry tâm đầu ý hợp'",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/con-gai-angelina-jolie-toi-khong-muon-noi-tieng-5157001.html"
+       "url": "https://vnexpress.net/cuu-thu-tuong-canada-toi-va-katy-perry-tam-dau-y-hop-5157033.html"
       }
      ],
      "important": false
     },
     {
-     "title": "‘Anh hai Sài Gòn’ vượt trạm gác và sự ương bướng của đồng bằng",
-     "summary": "Nguyên Chủ tịch UBND An Giang Nguyễn Minh Nhị nhắc lại kỷ niệm khó quên năm 1978 khi nông dân gặp khó khăn trong việc bán lúa.",
+     "title": "Vợ chồng tử vong dưới gầm xe đầu kéo",
+     "summary": "Hai vợ chồng cao tuổi tử vong sau khi va chạm với ôtô đầu kéo trên quốc lộ 1 tuyến tránh TP Hà Tĩnh cũ.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1786,18 +2015,18 @@
      ],
      "items": [
       {
-       "id": "ffc8486f5fcc",
-       "t": "2026-12-16T22:00:00+00:00",
-       "title": "‘Anh hai Sài Gòn’ vượt trạm gác và sự ương bướng của đồng bằng",
+       "id": "51bae36f2fc1",
+       "t": "2026-12-17T05:00:15+00:00",
+       "title": "Vợ chồng tử vong dưới gầm xe đầu kéo",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/anh-hai-sai-gon-vuot-tram-gac-va-su-uong-buong-cua-dong-bang-5154640.html"
+       "url": "https://vnexpress.net/vo-chong-tu-vong-duoi-gam-xe-dau-keo-5157156.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Thủ tướng thăm, tặng quà người dân vùng cao Đà Nẵng",
-     "summary": "Thủ tướng Lê Minh Hưng trao 150 suất quà cho người có công, người có uy tín và hộ nghèo xã Sông Vàng, đề nghị Đà Nẵng dành thêm nguồn lực chăm lo đời sống người dân vùng khó khăn.",
+     "title": "Ôtô tải tông 4 xe máy trước cổng trường giờ đến lớp",
+     "summary": "Ôtô tải chở cà phê tông 4 xe máy, trong đó hai xe chở ba học sinh, trước cổng trường THPT Quang Trung, xã Ea Knuếc, khiến hai người bị thương, sáng 17/12.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1805,18 +2034,18 @@
      ],
      "items": [
       {
-       "id": "908a68321bd5",
-       "t": "2026-12-15T13:02:45+00:00",
-       "title": "Thủ tướng thăm, tặng quà người dân vùng cao Đà Nẵng",
+       "id": "1479c7d4cd79",
+       "t": "2026-12-17T04:32:38+00:00",
+       "title": "Ôtô tải tông 4 xe máy trước cổng trường giờ đến lớp",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/thu-tuong-tham-tang-qua-nguoi-dan-vung-cao-da-nang-5156508.html"
+       "url": "https://vnexpress.net/oto-tai-tong-4-xe-may-truoc-cong-truong-gio-den-lop-5157153.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Ra mắt bộ sách 18 cuốn của đại tướng Võ Nguyên Giáp",
-     "summary": "Bộ sách gồm 18 cuốn, dày khoảng 3.400 trang, tập hợp các tác phẩm của đại tướng Võ Nguyên Giáp về tư tưởng Hồ Chí Minh và quân sự - quốc phòng, ra mắt sáng 15/12.",
+     "title": "Hòa Minzy và bạn bè dự lễ ăn hỏi của cầu thủ Văn Toàn",
+     "summary": "Ca sĩ Hòa Minzy, diễn viên Hải Nam cùng bạn bè khuấy động lễ ăn hỏi của tiền đạo Nguyễn Văn Toàn, sáng 17/12.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1824,74 +2053,17 @@
      ],
      "items": [
       {
-       "id": "f96c4fe3ec07",
-       "t": "2026-12-15T04:07:37+00:00",
-       "title": "Ra mắt bộ sách 18 cuốn của đại tướng Võ Nguyên Giáp",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/ra-mat-bo-sach-18-cuon-cua-dai-tuong-vo-nguyen-giap-5156217.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Bốn đoạn đường quanh vòng xoay Dân Chủ chuyển thành một chiều",
-     "summary": "Một số đoạn trên đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng sẽ chuyển thành một chiều từ 19/12 để thi công metro.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "9940f8c3ae43",
-       "t": "2026-12-14T17:00:00+00:00",
-       "title": "Bốn đoạn đường quanh vòng xoay Dân Chủ chuyển thành một chiều",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/bon-doan-duong-quanh-vong-xoay-dan-chu-chuyen-thanh-mot-chieu-5156122.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Hơn 500 hài cốt liệt sĩ tìm thấy đợt hai ở công viên Lê Thị Riêng sắp an táng",
-     "summary": "Sau khoảng hai tháng rưỡi tìm kiếm trong đợt hai, hơn 500 hài cốt liệt sĩ tại công viên Lê Thị Riêng sẽ được truy điệu, an táng từ ngày 25-29/12.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "8e7ddda2bd72",
-       "t": "2026-12-14T08:03:43+00:00",
-       "title": "Hơn 500 hài cốt liệt sĩ tìm thấy đợt hai ở công viên Lê Thị Riêng sắp an táng",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/hon-500-hai-cot-liet-si-tim-thay-dot-hai-o-cong-vien-le-thi-rieng-sap-an-tang-5155995.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "'Meta bí mật lên kế hoạch quét 20 triệu cuốn sách để đào tạo AI'",
-     "summary": "Theo Politico, hồ sơ tòa án liên bang Mỹ cho thấy Meta từng lên kế hoạch mua và quét hàng triệu cuốn sách in để huấn luyện AI.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "d5463760452f",
-       "t": "2026-12-16T17:25:14+00:00",
-       "title": "'Meta bí mật lên kế hoạch quét 20 triệu cuốn sách để đào tạo AI'",
+       "id": "d29aaed64fc8",
+       "t": "2026-12-17T04:23:08+00:00",
+       "title": "Hòa Minzy và bạn bè dự lễ ăn hỏi của cầu thủ Văn Toàn",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/meta-bi-mat-len-ke-hoach-quet-20-trieu-cuon-sach-de-dao-tao-ai-5156303.html"
+       "url": "https://vnexpress.net/hoa-minzy-va-ban-be-du-le-an-hoi-cua-cau-thu-van-toan-5157116.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "70|22|2026-12-17T01:43:10+00:00",
+   "sig": "67|20|2026-12-17T07:46:11+00:00",
    "ai": null
   }
  ]
