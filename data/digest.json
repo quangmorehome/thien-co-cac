@@ -1,15 +1,58 @@
 {
  "method": "rule",
- "updated": "2026-12-16T19:53:45.872877+00:00",
+ "sectors": [
+  {
+   "id": "tai-chinh",
+   "name": "Tài chính"
+  },
+  {
+   "id": "quoc-te",
+   "name": "Quốc tế"
+  },
+  {
+   "id": "chien-su",
+   "name": "Chiến sự - an ninh"
+  },
+  {
+   "id": "xang-dau",
+   "name": "Xăng dầu - năng lượng"
+  },
+  {
+   "id": "xay-dung",
+   "name": "Xây dựng - bất động sản"
+  },
+  {
+   "id": "cong-nghe",
+   "name": "Công nghệ"
+  },
+  {
+   "id": "phap-luat",
+   "name": "Pháp luật - chính sách"
+  },
+  {
+   "id": "doi-song",
+   "name": "Đời sống"
+  },
+  {
+   "id": "suc-khoe-giao-duc",
+   "name": "Sức khỏe - giáo dục"
+  },
+  {
+   "id": "tin-khac",
+   "name": "Tin khác"
+  }
+ ],
+ "updated": "2026-12-17T01:22:07.788986+00:00",
  "window_hours": 24,
- "n_items": 61,
- "est_words": 2053,
- "headline": "42 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế; Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng; Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027.",
+ "n_items": 55,
+ "est_words": 1932,
+ "headline": "40 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế; Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027; Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng.",
  "stories": [
   {
    "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
    "summary": "Tôi sắp về nước và mua quà tặng, mang đồ cá nhân nên đang băn khoăn trước thông tin hành lý của người nhập cảnh có định mức miễn thuế với tổng trị giá không quá 10 triệu đồng.",
    "section": 2,
+   "sector": "tai-chinh",
    "say": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế. Tôi sắp về nước và mua quà tặng, mang đồ cá nhân nên đang băn khoăn trước thông tin hành lý của người nhập cảnh có định mức miễn thuế với tổng trị giá không quá 10 triệu đồng. Theo VnExpress.",
    "words": 57,
    "impact": "Nên biết",
@@ -29,31 +72,10 @@
    "important": true
   },
   {
-   "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-   "summary": "Đạn pháo Israel rơi trúng cơ sở gìn giữ hòa bình Liên Hợp Quốc, khiến ba binh sĩ Nepal thiệt mạng, 15 người bị thương.",
-   "section": 1,
-   "say": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng. Đạn pháo Israel rơi trúng cơ sở gìn giữ hòa bình Liên Hợp Quốc, khiến ba binh sĩ Nepal thiệt mạng, 15 người bị thương. Theo VnExpress.",
-   "words": 42,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "7b0323976fe6",
-     "t": "2026-12-16T16:43:49+00:00",
-     "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
-    }
-   ],
-   "important": true
-  },
-  {
    "title": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027",
    "summary": "Bộ Nội vụ đề xuất từ 1/1/2027, việc tuyển dụng, bố trí, sử dụng và quản lý công chức căn cứ vào vị trí việc làm và mức độ phức tạp của công việc, thay cho cơ chế quản lý theo ngạch hiện nay.",
    "section": 1,
+   "sector": "doi-song",
    "say": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ ngày 1 tháng 1 năm 2027. Bộ Nội vụ đề xuất từ ngày 1 tháng 1 năm 2027, việc tuyển dụng, bố trí, sử dụng và quản lý công chức căn cứ vào vị trí việc làm và mức độ phức tạp của công việc, thay cho cơ chế quản lý theo ngạch hiện nay. Theo VnExpress.",
    "words": 70,
    "impact": "Tham khảo",
@@ -80,9 +102,33 @@
    "important": true
   },
   {
+   "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
+   "summary": "Đạn pháo Israel rơi trúng cơ sở gìn giữ hòa bình Liên Hợp Quốc, khiến ba binh sĩ Nepal thiệt mạng, 15 người bị thương.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng. Đạn pháo Israel rơi trúng cơ sở gìn giữ hòa bình Liên Hợp Quốc, khiến ba binh sĩ Nepal thiệt mạng, 15 người bị thương. Theo VnExpress.",
+   "words": 42,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7b0323976fe6",
+     "t": "2026-12-16T16:43:49+00:00",
+     "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
+    }
+   ],
+   "important": true
+  },
+  {
    "title": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ",
    "summary": "Tổng thống Trump gặp Tổng Bí thư, Chủ tịch nước Tô Lâm, đánh giá cao nỗ lực của Việt Nam trong thúc đẩy quan hệ kinh tế, thương mại song phương.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt, Mỹ. Tổng thống Trump gặp Tổng Bí thư, Chủ tịch nước Tô Lâm, đánh giá cao nỗ lực của Việt Nam trong thúc đẩy quan hệ kinh tế, thương mại song phương. Theo VnExpress.",
    "words": 44,
    "impact": "Tham khảo",
@@ -105,6 +151,7 @@
    "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
    "summary": "Sau cuộc bầu cử cuối tháng 10, ông Eisenkot đã trải qua 6 tuần đấu trí nghẹt thở để lật đổ ông Netanyahu, giành ghế Thủ tướng Israel.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu. Sau cuộc bầu cử cuối tháng 10, ông Eisenkot đã trải qua 6 tuần đấu trí nghẹt thở để lật đổ ông Netanyahu, giành ghế Thủ tướng Israel. Theo VnExpress.",
    "words": 45,
    "impact": "Tham khảo",
@@ -127,6 +174,7 @@
    "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
    "summary": "Báo Mỹ dẫn nguồn thạo tin cho biết Tổng thống Putin đã ấn định tháng 6/2027 là thời điểm Nga bắt đầu đàm phán với Ukraine sau khi kiểm soát toàn bộ vùng Donbass.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine. Báo Mỹ dẫn nguồn thạo tin cho biết Tổng thống Putin đã ấn định tháng 6/2027 là thời điểm Nga bắt đầu đàm phán với Ukraine sau khi kiểm soát toàn bộ vùng Donbass. Theo VnExpress.",
    "words": 49,
    "impact": "Tham khảo",
@@ -146,11 +194,12 @@
    "important": true
   },
   {
-   "title": "Ông Trump tiết lộ lý do hậu thuẫn Jensen Huang phục chức",
-   "summary": "Tổng thống Trump cho biết ông hậu thuẫn Jensen Huang trở lại vị trí CEO Nvidia nhằm bảo vệ thị trường chứng khoán, tránh khủng hoảng tài chính.",
+   "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
+   "summary": "Chiếc Learjet 60 đã đổi hướng để tránh vùng thời tiết xấu nhưng phi công phớt lờ các cảnh báo tiếp theo trước khi rơi tại Florida.",
    "section": 1,
-   "say": "Ông Trump tiết lộ lý do hậu thuẫn Jensen Huang phục chức. Tổng thống Trump cho biết ông hậu thuẫn Jensen Huang trở lại vị trí CEO Nvidia nhằm bảo vệ thị trường chứng khoán, tránh khủng hoảng tài chính. Theo VnExpress.",
-   "words": 42,
+   "sector": "quoc-te",
+   "say": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ. Chiếc Learjet 60 đã đổi hướng để tránh vùng thời tiết xấu nhưng phi công phớt lờ các cảnh báo tiếp theo trước khi rơi tại Florida. Theo VnExpress.",
+   "words": 43,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -158,21 +207,29 @@
    ],
    "items": [
     {
-     "id": "4681844f325b",
-     "t": "2026-12-16T00:36:24+00:00",
-     "title": "Ông Trump tiết lộ lý do hậu thuẫn Jensen Huang phục chức",
+     "id": "d685c04be07d",
+     "t": "2026-12-16T02:59:02+00:00",
+     "title": "12 tiếng ác mộng trên con tàu liên tiếp trúng 4 tên lửa ở Hormuz",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-tiet-lo-ly-do-hau-thuan-jensen-huang-phuc-chuc-5156581.html"
+     "url": "https://vnexpress.net/12-tieng-ac-mong-tren-con-tau-lien-tiep-trung-4-ten-lua-o-hormuz-5156372.html"
+    },
+    {
+     "id": "a8bdb481f1f5",
+     "t": "2026-12-16T23:56:47+00:00",
+     "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/he-lo-dien-bien-truoc-vu-may-bay-roi-nhu-ten-lua-o-my-5156990.html"
     }
    ],
    "important": true
   },
   {
-   "title": "Ông Zelensky: Tôi sẵn sàng rời ghế nếu điều đó giúp chấm dứt xung đột",
-   "summary": "Tổng thống Ukraine Zelensky tuyên bố sẵn sàng rời ghế và không tái tranh cử nếu điều đó giúp chấm dứt xung đột với Nga.",
+   "title": "Lý do Brazil không tán thành tuyên bố G20",
+   "summary": "Bất đồng về mục tiêu khí hậu và việc đại diện Nam Phi vắng mặt ở hội nghị khiến Brazil không ủng hộ tuyên bố G20 do Mỹ công bố.",
    "section": 1,
-   "say": "Ông Zelensky: Tôi sẵn sàng rời ghế nếu điều đó giúp chấm dứt xung đột. Tổng thống Ukraine Zelensky tuyên bố sẵn sàng rời ghế và không tái tranh cử nếu điều đó giúp chấm dứt xung đột với Nga. Theo VnExpress.",
-   "words": 42,
+   "sector": "quoc-te",
+   "say": "Lý do Brazil không tán thành tuyên bố G20. Bất đồng về mục tiêu khí hậu và việc đại diện Nam Phi vắng mặt ở hội nghị khiến Brazil không ủng hộ tuyên bố G20 do Mỹ công bố. Theo VnExpress.",
+   "words": 41,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -180,41 +237,20 @@
    ],
    "items": [
     {
-     "id": "1208efa64992",
-     "t": "2026-12-15T23:52:25+00:00",
-     "title": "Ông Zelensky: Tôi sẵn sàng rời ghế nếu điều đó giúp chấm dứt xung đột",
+     "id": "fc455595ac65",
+     "t": "2026-12-16T22:00:00+00:00",
+     "title": "Lý do Brazil không tán thành tuyên bố G20",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-zelensky-toi-san-sang-roi-ghe-neu-dieu-do-giup-cham-dut-xung-dot-5156577.html"
+     "url": "https://vnexpress.net/ly-do-brazil-khong-tan-thanh-tuyen-bo-g20-5156814.html"
     }
    ],
    "important": true
-  },
-  {
-   "title": "Thông điệp của ông Putin khi đưa siêu tên lửa Sarmat vào trực chiến",
-   "summary": "Triển khai siêu tên lửa Sarmat, ông Putin dường như muốn phát thông điệp răn đe trực diện tới NATO về năng lực vũ khí hủy diệt của Nga.",
-   "section": 1,
-   "say": "Thông điệp của ông Putin khi đưa siêu tên lửa Sarmat vào trực chiến. Triển khai siêu tên lửa Sarmat, ông Putin dường như muốn phát thông điệp răn đe trực diện tới Na tô về năng lực vũ khí hủy diệt của Nga. Theo VnExpress.",
-   "words": 46,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "62cf86d98370",
-     "t": "2026-12-15T22:00:00+00:00",
-     "title": "Thông điệp của ông Putin khi đưa siêu tên lửa Sarmat vào trực chiến",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/thong-diep-cua-ong-putin-khi-dua-sieu-ten-lua-sarmat-vao-truc-chien-5156178.html"
-    }
-   ],
-   "important": false
   },
   {
    "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
    "summary": "Trần Anh Lan Như, 25 tuổi, bỏ việc ở ngân hàng, về quê làm trưởng thôn quản lý hơn 1.000 hộ dân, cùng em gái song sinh gánh vác việc làng.",
    "section": 1,
+   "sector": "tai-chinh",
    "say": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn. Trần Anh Lan Như, 25 tuổi, bỏ việc ở ngân hàng, về quê làm trưởng thôn quản lý hơn 1000 hộ dân, cùng em gái song sinh gánh vác việc làng. Theo VnExpress.",
    "words": 45,
    "impact": "Tham khảo",
@@ -237,6 +273,7 @@
    "title": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship",
    "summary": "SpaceX dự kiến thu hồi cả hai bộ phận tên lửa, gồm tầng đẩy Super Heavy và tàu vũ trụ, trong cùng một chuyến bay.",
    "section": 1,
+   "sector": "chien-su",
    "say": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship. SpaceX dự kiến thu hồi cả hai bộ phận tên lửa, gồm tầng đẩy Super Heavy và tàu vũ trụ, trong cùng một chuyến bay. Theo VnExpress.",
    "words": 40,
    "impact": "Tham khảo",
@@ -256,11 +293,12 @@
    "important": false
   },
   {
-   "title": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine",
-   "summary": "Nga - Ukraine tiếp tục trao đổi hơn 3.400 tù binh, quy mô lớn nhất từ khi nổ ra xung đột, dưới sự giám sát của hai đặc phái viên Mỹ.",
+   "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+   "summary": "1.000 tù binh Nga và Ukraine được trở về trong đợt đầu của cuộc trao đổi tù binh lớn nhất kể từ khi xung đột bùng phát.",
    "section": 1,
-   "say": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga, Ukraine. Nga, Ukraine tiếp tục trao đổi hơn 3400 tù binh, quy mô lớn nhất từ khi nổ ra xung đột, dưới sự giám sát của hai đặc phái viên Mỹ. Theo VnExpress.",
-   "words": 46,
+   "sector": "quoc-te",
+   "say": "Nga, Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy. 1000 tù binh Nga và Ukraine được trở về trong đợt đầu của cuộc trao đổi tù binh lớn nhất kể từ khi xung đột bùng phát. Theo VnExpress.",
+   "words": 42,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -288,6 +326,7 @@
    "title": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên",
    "summary": "Sau khi quay lại xét hỏi một bị cáo về thời gian làm việc tại công ty làm giả hàng trăm nghìn lon sữa Ensure, Glucerna, tòa quyết định trả hồ sơ điều tra bổ sung.",
    "section": 2,
+   "sector": "phap-luat",
    "say": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên. Sau khi quay lại xét hỏi một bị cáo về thời gian làm việc tại công ty làm giả hàng trăm nghìn lon sữa Ensure, Glucerna, tòa quyết định trả hồ sơ điều tra bổ sung. Theo VnExpress.",
    "words": 57,
    "impact": "Nên biết",
@@ -310,6 +349,7 @@
    "title": "Thành lập Hội đồng điều phối vùng Thủ đô",
    "summary": "Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch, có nhiệm vụ thúc đẩy liên kết phát triển, giải quyết các vấn đề liên tỉnh giữa Hà Nội và 5 địa phương giáp ranh.",
    "section": 1,
+   "sector": "tin-khac",
    "say": "Thành lập Hội đồng điều phối vùng Thủ đô. Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch, có nhiệm vụ thúc đẩy liên kết phát triển, giải quyết các vấn đề liên tỉnh giữa Hà Nội và 5 địa phương giáp ranh. Theo VnExpress.",
    "words": 53,
    "impact": "Tham khảo",
@@ -332,6 +372,7 @@
    "title": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027",
    "summary": "Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình trường học xã hội chủ nghĩa từ năm học 2027-2028, trong đó Hà Nội và TP HCM phấn đấu mỗi nơi ít nhất 10 trường.",
    "section": 1,
+   "sector": "suc-khoe-giao-duc",
    "say": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027. Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình trường học xã hội chủ nghĩa từ năm học 2027-2028, trong đó Hà Nội và Thành phố Hồ Chí Minh phấn đấu mỗi nơi ít nhất 10 trường. Theo VnExpress.",
    "words": 57,
    "impact": "Tham khảo",
@@ -354,6 +395,7 @@
    "title": "UAV Geran 'chuyên phá cầu' thử nghiệm thực chiến ở Ukraine",
    "summary": "Nga dường như đang thử nghiệm phiên bản Geran-5K mang đầu đạn 200 kg, chuẩn bị cho đòn tập kích những cây cầu kiên cố.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "UAV Geran 'chuyên phá cầu' thử nghiệm thực chiến ở Ukraine. Nga dường như đang thử nghiệm phiên bản Geran-5K mang đầu đạn 200 ki lô gam, chuẩn bị cho đòn tập kích những cây cầu kiên cố. Theo VnExpress.",
    "words": 41,
    "impact": "Tham khảo",
@@ -376,6 +418,7 @@
    "title": "Ái nữ mê K-pop của Thủ tướng Italy vẽ tranh tặng Tổng thống Hàn Quốc",
    "summary": "Thủ tướng Italy Giorgia Meloni khiến Tổng thống Hàn Quốc Lee Jae Myung thích thú khi gửi bức tranh mà con gái bà tự vẽ để tặng ông.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "Ái nữ mê K-pop của Thủ tướng Italy vẽ tranh tặng Tổng thống Hàn Quốc. Thủ tướng Italy Giorgia Meloni khiến Tổng thống Hàn Quốc Lee Jae Myung thích thú khi gửi bức tranh mà con gái bà tự vẽ để tặng ông. Theo VnExpress.",
    "words": 46,
    "impact": "Tham khảo",
@@ -398,6 +441,7 @@
    "title": "Nhà tiên tri Nostradamus dự đoán thế giới năm 2027",
    "summary": "Khủng hoảng nợ toàn cầu, biến động chính trị tại Pháp và bước ngoặt tại Trung Đông là những tiên đoán của nhà tiên tri Nostradamus cho năm 2027.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "Nhà tiên tri Nostradamus dự đoán thế giới năm 2027. Khủng hoảng nợ toàn cầu, biến động chính trị tại Pháp và bước ngoặt tại Trung Đông là những tiên đoán của nhà tiên tri Nostradamus cho năm 2027. Theo VnExpress.",
    "words": 41,
    "impact": "Tham khảo",
@@ -420,6 +464,7 @@
    "title": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm",
    "summary": "Từ làm chủ thiết kế xe tăng, tàu chiến đến phát triển đồng bộ các hệ thống tên lửa, công nghiệp quốc phòng Việt Nam đang tiến vào những lĩnh vực công nghệ phức tạp.",
    "section": 1,
+   "sector": "cong-nghe",
    "say": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm. Từ làm chủ thiết kế xe tăng, tàu chiến đến phát triển đồng bộ các hệ thống tên lửa, công nghiệp quốc phòng Việt Nam đang tiến vào những lĩnh vực công nghệ phức tạp. Theo VnExpress.",
    "words": 48,
    "impact": "Tham khảo",
@@ -449,6 +494,7 @@
    "title": "Ngoại trưởng Mỹ lên tiếng về bức ảnh 'ngồi riêng' với Ngoại trưởng Nga",
    "summary": "Ngoại trưởng Mỹ không tiết lộ nội dung trao đổi khi ngồi riêng với người đồng cấp Nga trong bữa tiệc ở Mar-a-Lago, nhưng khẳng định đó là điều \"cần thiết\".",
    "section": 1,
+   "sector": "quoc-te",
    "say": "Ngoại trưởng Mỹ lên tiếng về bức ảnh 'ngồi riêng' với Ngoại trưởng Nga. Ngoại trưởng Mỹ không tiết lộ nội dung trao đổi khi ngồi riêng với người đồng cấp Nga trong bữa tiệc ở Mar-a-Lago, nhưng khẳng định đó là điều cần thiết. Theo VnExpress.",
    "words": 49,
    "impact": "Tham khảo",
@@ -471,6 +517,7 @@
    "title": "Phòng không Ukraine bất lực trước loạt tên lửa Nga, Kiev rung chuyển",
    "summary": "Nga phóng tên lửa đạn đạo vào Kiev, chấm dứt hai ngày thành phố không có báo động phòng không, khiến ít nhất 7 người thiệt mạng.",
    "section": 1,
+   "sector": "chien-su",
    "say": "Phòng không Ukraine bất lực trước loạt tên lửa Nga, Kiev rung chuyển. Nga phóng tên lửa đạn đạo vào Kiev, chấm dứt hai ngày thành phố không có báo động phòng không, khiến ít nhất 7 người thiệt mạng. Theo VnExpress.",
    "words": 42,
    "impact": "Tham khảo",
@@ -490,31 +537,10 @@
    "important": false
   },
   {
-   "title": "12 tiếng ác mộng trên con tàu liên tiếp trúng 4 tên lửa ở Hormuz",
-   "summary": "Hứng 4 quả tên lửa liên tiếp, thủy thủ đoàn tàu Tara Gas đã trải qua 12 giờ sinh tử giữa biển lửa khi mạo hiểm vượt qua eo biển Hormuz.",
-   "section": 1,
-   "say": "12 tiếng ác mộng trên con tàu liên tiếp trúng 4 tên lửa ở Hormuz. Hứng 4 quả tên lửa liên tiếp, thủy thủ đoàn tàu Tara Gas đã trải qua 12 giờ sinh tử giữa biển lửa khi mạo hiểm vượt qua eo biển Hormuz. Theo VnExpress.",
-   "words": 48,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d685c04be07d",
-     "t": "2026-12-16T02:59:02+00:00",
-     "title": "12 tiếng ác mộng trên con tàu liên tiếp trúng 4 tên lửa ở Hormuz",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/12-tieng-ac-mong-tren-con-tau-lien-tiep-trung-4-ten-lua-o-hormuz-5156372.html"
-    }
-   ],
-   "important": false
-  },
-  {
    "title": "Báo Mỹ: Jensen Huang có quan hệ với nhiều phụ nữ nước ngoài hơn thừa nhận",
    "summary": "CEO Nvidia dường như thừa nhận trước quốc hội Mỹ rằng ông có quan hệ với nhiều phụ nữ nước ngoài hơn những gì từng công khai, theo New York Times.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "Báo Mỹ: Jensen Huang có quan hệ với nhiều phụ nữ nước ngoài hơn thừa nhận. CEO Nvidia dường như thừa nhận trước quốc hội Mỹ rằng ông có quan hệ với nhiều phụ nữ nước ngoài hơn những gì từng công khai, theo New York Times. Theo VnExpress.",
    "words": 49,
    "impact": "Tham khảo",
@@ -534,11 +560,12 @@
    "important": false
   },
   {
-   "title": "Khoảnh khắc UAV Nga tập kích loạt tổ phòng không bảo vệ cầu Ukraine",
-   "summary": "Video mới công bố cho thấy UAV Geran-4 tập kích các tổ phòng không di động Ukraine đang bảo vệ cầu bắc qua sông Dnieper ở thành phố Zaporizhzhia.",
+   "title": "Harry - Meghan không được Vua Charles mời dự tiệc dịp Giáng sinh",
+   "summary": "Vợ chồng Harry - Meghan không được Vua Charles mời dự tiệc trưa thường niên trước dịp Giáng sinh, dù đang sinh sống ở Anh.",
    "section": 1,
-   "say": "Khoảnh khắc UAV Nga tập kích loạt tổ phòng không bảo vệ cầu Ukraine. Video mới công bố cho thấy UAV Geran-4 tập kích các tổ phòng không di động Ukraine đang bảo vệ cầu bắc qua sông Dnieper ở thành phố Zaporizhzhia. Theo VnExpress.",
-   "words": 46,
+   "sector": "quoc-te",
+   "say": "Harry, Meghan không được Vua Charles mời dự tiệc dịp Giáng sinh. Vợ chồng Harry, Meghan không được Vua Charles mời dự tiệc trưa thường niên trước dịp Giáng sinh, dù đang sinh sống ở Anh. Theo VnExpress.",
+   "words": 38,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -546,21 +573,22 @@
    ],
    "items": [
     {
-     "id": "6729ec668559",
-     "t": "2026-12-16T01:17:50+00:00",
-     "title": "Khoảnh khắc UAV Nga tập kích loạt tổ phòng không bảo vệ cầu Ukraine",
+     "id": "0120f6b5de19",
+     "t": "2026-12-17T00:50:43+00:00",
+     "title": "Harry - Meghan không được Vua Charles mời dự tiệc dịp Giáng sinh",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/khoanh-khac-uav-nga-tap-kich-loat-to-phong-khong-bao-ve-cau-ukraine-5156450.html"
+     "url": "https://vnexpress.net/harry-meghan-khong-duoc-vua-charles-moi-du-tiec-dip-giang-sinh-5156995.html"
     }
    ],
    "important": false
   },
   {
-   "title": "G20 ra tuyên bố chung dù Brazil không tán thành",
-   "summary": "G20 phá vỡ truyền thống đồng thuận khi công bố tuyên bố chung sau hội nghị thượng đỉnh ở Miami, Mỹ, bất chấp việc Brazil từ chối tán thành văn kiện cuối cùng.",
+   "title": "Cây thông Noel từ hàng nghìn chai truyền dịch, vỏ lon",
+   "summary": "Những chai truyền dịch, vỏ lon bia, nước ngọt bỏ đi được giáo dân ở Đồng Nai kết thành những cây thông khổng lồ, lung linh sắc màu dịp Giáng sinh.",
    "section": 1,
-   "say": "G20 ra tuyên bố chung dù Brazil không tán thành. G20 phá vỡ truyền thống đồng thuận khi công bố tuyên bố chung sau hội nghị thượng đỉnh ở Miami, Mỹ, bất chấp việc Brazil từ chối tán thành văn kiện cuối cùng. Theo VnExpress.",
-   "words": 45,
+   "sector": "suc-khoe-giao-duc",
+   "say": "Cây thông Noel từ hàng nghìn chai truyền dịch, vỏ lon. Những chai truyền dịch, vỏ lon bia, nước ngọt bỏ đi được giáo dân ở Đồng Nai kết thành những cây thông khổng lồ, lung linh sắc màu dịp Giáng sinh. Theo VnExpress.",
+   "words": 44,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -568,21 +596,22 @@
    ],
    "items": [
     {
-     "id": "bff42877d252",
-     "t": "2026-12-16T01:07:58+00:00",
-     "title": "G20 ra tuyên bố chung dù Brazil không tán thành",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/g20-ra-tuyen-bo-chung-du-brazil-khong-tan-thanh-5156587.html"
+     "id": "6eaa764b368c",
+     "t": "2026-12-16T23:00:00+00:00",
+     "title": "Cây thông Noel từ hàng nghìn chai truyền dịch, vỏ lon",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/cay-thong-noel-tu-hang-nghin-chai-truyen-dich-vo-lon-5156710.html"
     }
    ],
    "important": false
   },
   {
-   "title": "Tổng thống Mỹ nhắc các lãnh đạo dự G20 đừng quên quà tặng",
-   "summary": "Hội trường rộ lên những tiếng cười khi ông Trump nhắc các lãnh đạo dự G20 đừng để quên quà là chiếc túi da thiết kế riêng, nếu không sẽ bị lấy mất.",
+   "title": "‘Anh hai Sài Gòn’ vượt trạm gác và sự ương bướng của đồng bằng",
+   "summary": "Lần hiếm hoi trong đời ông Nguyễn Minh Nhị, nguyên Chủ tịch UBND An Giang, khóc là năm 1978, khi thấy lúa chất đầy đường mà nông dân không bán được.",
    "section": 1,
-   "say": "Tổng thống Mỹ nhắc các lãnh đạo dự G20 đừng quên quà tặng. Hội trường rộ lên những tiếng cười khi ông Trump nhắc các lãnh đạo dự G20 đừng để quên quà là chiếc túi da thiết kế riêng, nếu không sẽ bị lấy mất. Theo VnExpress.",
-   "words": 48,
+   "sector": "tin-khac",
+   "say": "‘Anh hai Sài Gòn’ vượt trạm gác và sự ương bướng của đồng bằng. Lần hiếm hoi trong đời ông Nguyễn Minh Nhị, nguyên Chủ tịch Ủy ban nhân dân An Giang, khóc là năm 1978, khi thấy lúa chất đầy đường mà nông dân không bán được. Theo VnExpress.",
+   "words": 50,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -590,33 +619,11 @@
    ],
    "items": [
     {
-     "id": "d61433052ce6",
-     "t": "2026-12-16T00:38:56+00:00",
-     "title": "Tổng thống Mỹ nhắc các lãnh đạo dự G20 đừng quên quà tặng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tong-thong-my-nhac-cac-lanh-dao-du-g20-dung-quen-qua-tang-5156506.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Án tử hình chưa thi hành được chuyển thành chung thân, trừ 4 tội",
-   "summary": "Người bị tuyên tử hình trước ngày công bố Bộ luật Hình sự 2026 nhưng chưa thi hành án sẽ được chuyển sang tù chung thân, trừ phạm tội phản bội Tổ quốc, giết người, khủng bố hoặc sản xuất trái phép chất ma túy.",
-   "section": 2,
-   "say": "Án tử hình chưa thi hành được chuyển thành chung thân, trừ 4 tội. Người bị tuyên tử hình trước ngày công bố Bộ luật Hình sự 2026 nhưng chưa thi hành án sẽ được chuyển sang tù chung thân, trừ phạm tội phản bội Tổ quốc, giết người, khủng bố hoặc sản xuất trái phép chất ma túy. Theo VnExpress.",
-   "words": 61,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "f68a9823f2d5",
-     "t": "2026-12-15T22:00:00+00:00",
-     "title": "Án tử hình chưa thi hành được chuyển thành chung thân, trừ 4 tội",
-     "source": "VnExpress - Pháp luật",
-     "url": "https://vnexpress.net/an-tu-hinh-chua-thi-hanh-duoc-chuyen-thanh-chung-than-tru-4-toi-5156036.html"
+     "id": "ffc8486f5fcc",
+     "t": "2026-12-16T22:00:00+00:00",
+     "title": "‘Anh hai Sài Gòn’ vượt trạm gác và sự ương bướng của đồng bằng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/anh-hai-sai-gon-vuot-tram-gac-va-su-uong-buong-cua-dong-bang-5154640.html"
     }
    ],
    "important": false
@@ -625,6 +632,7 @@
    "title": "'Meta bí mật lên kế hoạch quét 20 triệu cuốn sách để đào tạo AI'",
    "summary": "Theo Politico, hồ sơ tòa án liên bang Mỹ cho thấy Meta từng lên kế hoạch mua và quét hàng triệu cuốn sách in để huấn luyện AI.",
    "section": 3,
+   "sector": "tin-khac",
    "say": "'Meta bí mật lên kế hoạch quét 20 triệu cuốn sách để đào tạo ây ai'. Theo Politico, hồ sơ tòa án liên bang Mỹ cho thấy Meta từng lên kế hoạch mua và quét hàng triệu cuốn sách in để huấn luyện ây ai. Theo VnExpress.",
    "words": 47,
    "impact": "Tham khảo",
@@ -647,6 +655,7 @@
    "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
    "summary": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ được kết nối với Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh qua 7 tuyến cao tốc quy mô 6-10 làn xe.",
    "section": 1,
+   "sector": "xay-dung",
    "say": "7 tuyến cao tốc kết nối sân bay Gia Bình. Theo quy hoạch, sân bay quốc tế Gia Bình sẽ được kết nối với Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh qua 7 tuyến cao tốc quy mô 6-10 làn xe. Theo VnExpress.",
    "words": 48,
    "impact": "Tham khảo",
@@ -669,6 +678,7 @@
    "title": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ",
    "summary": "4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ. 4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1150 tỷ đô la Mỹ. Theo VnExpress.",
    "words": 51,
    "impact": "Tham khảo",
@@ -691,6 +701,7 @@
    "title": "6 mỹ nhân Việt mặc đẹp năm 2026",
    "summary": "Thanh Hằng, Tóc Tiên thu hút nhờ phong cách thời trang tôn vóc dáng, linh hoạt khi dự sự kiện lẫn hoạt động đời thường.",
    "section": 3,
+   "sector": "quoc-te",
    "say": "6 mỹ nhân Việt mặc đẹp năm 2026. Thanh Hằng, Tóc Tiên thu hút nhờ phong cách thời trang tôn vóc dáng, linh hoạt khi dự sự kiện lẫn hoạt động đời thường. Theo VnExpress.",
    "words": 35,
    "impact": "Tham khảo",
@@ -713,6 +724,7 @@
    "title": "Chồng cứu vợ khi ghe lật, cả hai mất tích",
    "summary": "Ghe lật khi đánh cá trên sông Trà Khúc, anh Trần Văn Bình, 39 tuổi, cố bơi cứu vợ nhưng bất thành, cả hai mất tích, chiều 16/12.",
    "section": 1,
+   "sector": "tin-khac",
    "say": "Chồng cứu vợ khi ghe lật, cả hai mất tích. Ghe lật khi đánh cá trên sông Trà Khúc, anh Trần Văn Bình, 39 tuổi, cố bơi cứu vợ nhưng bất thành, cả hai mất tích, chiều 16/12. Theo VnExpress.",
    "words": 41,
    "impact": "Tham khảo",
@@ -735,6 +747,7 @@
    "title": "Cháy lớn trong Khu du lịch Đại Nam, một người chết",
    "summary": "Công trình vui chơi rộng 1.100 m2 trong Khu du lịch Đại Nam, phường Phú An, bốc cháy dữ dội khi đang sửa chữa, nam nhân viên quản lý 42 tuổi tử vong, chiều 16/12.",
    "section": 1,
+   "sector": "tin-khac",
    "say": "Cháy lớn trong Khu du lịch Đại Nam, một người chết. Công trình vui chơi rộng 1100 mét vuông trong Khu du lịch Đại Nam, phường Phú An, bốc cháy dữ dội khi đang sửa chữa, nam nhân viên quản lý 42 tuổi tử vong, chiều 16/12. Theo VnExpress.",
    "words": 50,
    "impact": "Tham khảo",
@@ -764,6 +777,7 @@
    "title": "6 ứng viên tranh ngôi quán quân The Face Vietnam 2026",
    "summary": "Người mẫu 1,48 m Thư Thor và Đỗ Hoàng Sơn - \"chàng thơ\" của Đỗ Mạnh Cường sẽ tranh tài ở chung kết The Face Vietnam 2026.",
    "section": 3,
+   "sector": "tin-khac",
    "say": "6 ứng viên tranh ngôi quán quân The Face Vietnam 2026. Người mẫu 1,48 m Thư Thor và Đỗ Hoàng Sơn, chàng thơ của Đỗ Mạnh Cường sẽ tranh tài ở chung kết The Face Vietnam 2026. Theo VnExpress.",
    "words": 40,
    "impact": "Tham khảo",
@@ -786,6 +800,7 @@
    "title": "Hoài Lâm công khai 'trục trặc hôn nhân' sau hai tháng cưới",
    "summary": "Hoài Lâm - ca sĩ của hit \"Hoa nở không màu\", \"Buồn làm chi em ơi\" - thông báo \"kết thúc hôn nhân\", còn vợ anh nói mâu thuẫn \"không nghiêm trọng, có thể giải quyết\".",
    "section": 3,
+   "sector": "tin-khac",
    "say": "Hoài Lâm công khai 'trục trặc hôn nhân' sau hai tháng cưới. Hoài Lâm, ca sĩ của hit Hoa nở không màu, Buồn làm chi em ơi, thông báo kết thúc hôn nhân, còn vợ anh nói mâu thuẫn không nghiêm trọng, có thể giải quyết. Theo VnExpress.",
    "words": 48,
    "impact": "Tham khảo",
@@ -808,6 +823,7 @@
    "title": "Đà Nẵng sẽ mở rộng đường ven biển nối Hội An lên 6 làn xe",
    "summary": "Tuyến đường biển dài hơn 28 km nối trung tâm Đà Nẵng với Hội An dự kiến được đầu tư gần 2.900 tỷ đồng để mở rộng từ 4 lên 6 làn xe.",
    "section": 1,
+   "sector": "tin-khac",
    "say": "Đà Nẵng sẽ mở rộng đường ven biển nối Hội An lên 6 làn xe. Tuyến đường biển dài hơn 28 ki lô mét nối trung tâm Đà Nẵng với Hội An dự kiến được đầu tư gần 2900 tỷ đồng để mở rộng từ 4 lên 6 làn xe. Theo VnExpress.",
    "words": 52,
    "impact": "Tham khảo",
@@ -830,6 +846,7 @@
    "title": "Thực đơn tiệc tối riêng tư giữa ông Trump và ông Tập",
    "summary": "Bữa tối giữa hai lãnh đạo Mỹ - Trung diễn ra trong hơn hai tiếng, với thực đơn là salad, bít tết hoặc cá bơn áp chảo, bánh kem chanh Florida.",
    "section": 1,
+   "sector": "quoc-te",
    "say": "Thực đơn tiệc tối riêng tư giữa ông Trump và ông Tập. Bữa tối giữa hai lãnh đạo Mỹ, Trung diễn ra trong hơn hai tiếng, với thực đơn là salad, bít tết hoặc cá bơn áp chảo, bánh kem chanh Florida. Theo VnExpress.",
    "words": 44,
    "impact": "Tham khảo",
@@ -852,6 +869,7 @@
    "title": "Làn Sóng Xanh 2026 lần đầu có giải 'Chương trình của năm'",
    "summary": "Ban tổ chức Làn Sóng Xanh 2026 bổ sung giải \"Chương trình của năm\" nhằm vinh danh các concert cá nhân hiệu ứng tốt, quy mô 5.000 người trở lên.",
    "section": 3,
+   "sector": "tin-khac",
    "say": "Làn Sóng Xanh 2026 lần đầu có giải 'Chương trình của năm'. Ban tổ chức Làn Sóng Xanh 2026 bổ sung giải Chương trình của năm nhằm vinh danh các concert cá nhân hiệu ứng tốt, quy mô 5000 người trở lên. Theo VnExpress.",
    "words": 44,
    "impact": "Tham khảo",
@@ -874,6 +892,7 @@
    "title": "Kanye West quỳ gối trước robot AI mang hình dáng của vợ",
    "summary": "Trước robot khổng lồ mô phỏng cơ thể khỏa thân của vợ, ngôi sao Mỹ Kanye West vừa quỳ gối vừa hỏi người máy \"yêu thích rapper nào nhất\".",
    "section": 3,
+   "sector": "cong-nghe",
    "say": "Kanye West quỳ gối trước robot ây ai mang hình dáng của vợ. Trước robot khổng lồ mô phỏng cơ thể khỏa thân của vợ, ngôi sao Mỹ Kanye West vừa quỳ gối vừa hỏi người máy yêu thích rapper nào nhất. Theo VnExpress.",
    "words": 44,
    "impact": "Tham khảo",
@@ -896,6 +915,7 @@
    "title": "Viettel làm mô hình AI hiểu sâu tiếng Việt",
    "summary": "Viettel phát triển mô hình ngôn ngữ lớn VAI-1.3, được huấn luyện với hơn 80 tỷ token tiếng Việt và có một số điểm làm tốt hơn DeepSeek.",
    "section": 1,
+   "sector": "tin-khac",
    "say": "Viettel làm mô hình ây ai hiểu sâu tiếng Việt. Viettel phát triển mô hình ngôn ngữ lớn VAI-1.3, được huấn luyện với hơn 80 tỷ token tiếng Việt và có một số điểm làm tốt hơn DeepSeek. Theo VnExpress.",
    "words": 42,
    "impact": "Tham khảo",
@@ -918,6 +938,7 @@
    "title": "Sự nghiệp, tình duyên Bích Phương sau 16 năm vào showbiz",
    "summary": "Ở tuổi 37, Bích Phương ghi dấu ấn qua loạt hit \"Bao giờ lấy chồng\", \"Đi đu đưa đi\" và tìm thấy hạnh phúc bên Tăng Duy Tân.",
    "section": 3,
+   "sector": "tin-khac",
    "say": "Sự nghiệp, tình duyên Bích Phương sau 16 năm vào showbiz. Ở tuổi 37, Bích Phương ghi dấu ấn qua loạt hit Bao giờ lấy chồng, Đi đu đưa đi và tìm thấy hạnh phúc bên Tăng Duy Tân. Theo VnExpress.",
    "words": 41,
    "impact": "Tham khảo",
@@ -940,6 +961,7 @@
    "title": "Sách giải thích các khái niệm văn hóa đương đại",
    "summary": "\"Lý thuyết văn hóa: Những khái niệm then chốt\" hệ thống hóa 269 thuật ngữ, giúp độc giả tiếp cận các chủ đề về bản sắc, quyền lực, ý nghĩa và đời sống xã hội.",
    "section": 3,
+   "sector": "tin-khac",
    "say": "Sách giải thích các khái niệm văn hóa đương đại. Lý thuyết văn hóa: Những khái niệm then chốt hệ thống hóa 269 thuật ngữ, giúp độc giả tiếp cận các chủ đề về bản sắc, quyền lực, ý nghĩa và đời sống xã hội. Theo VnExpress.",
    "words": 47,
    "impact": "Tham khảo",
@@ -954,6 +976,29 @@
      "title": "Sách giải thích các khái niệm văn hóa đương đại",
      "source": "VnExpress - Giải trí",
      "url": "https://vnexpress.net/sach-giai-thich-cac-khai-niem-van-hoa-duong-dai-5155592.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Warren Buffett tặng 100.000 USD cho hàng xóm, chủ quán quen",
+   "summary": "Tỷ phú Buffett không chỉ chia tài sản cho gia đình, nhân viên lâu năm mà còn tặng tiền cho hàng xóm và chủ nhà hàng ông thường lui tới.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Warren Buffett tặng 100000 đô la Mỹ cho hàng xóm, chủ quán quen. Tỷ phú Buffett không chỉ chia tài sản cho gia đình, nhân viên lâu năm mà còn tặng tiền cho hàng xóm và chủ nhà hàng ông thường lui tới. Theo VnExpress.",
+   "words": 45,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "5e9d50c8e0ad",
+     "t": "2026-12-16T04:34:40+00:00",
+     "title": "Warren Buffett tặng 100.000 USD cho hàng xóm, chủ quán quen",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/warren-buffett-tang-100-000-usd-cho-hang-xom-chu-quan-quen-5156668.html"
     }
    ],
    "important": false
