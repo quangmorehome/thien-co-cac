@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:22:07.788986+00:00",
+ "updated": "2026-12-17T01:39:59.613848+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -27,7 +27,7 @@
    "stories": [
     {
      "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-     "summary": "Tôi sắp về nước và mua quà tặng, mang đồ cá nhân nên đang băn khoăn trước thông tin hành lý của người nhập cảnh có định mức miễn thuế với tổng trị giá không quá 10 triệu đồng.",
+     "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
      "outlets": [
@@ -65,7 +65,7 @@
     },
     {
      "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-     "summary": "Trần Anh Lan Như, 25 tuổi, bỏ việc ở ngân hàng, về quê làm trưởng thôn quản lý hơn 1.000 hộ dân, cùng em gái song sinh gánh vác việc làng.",
+     "summary": "Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1.000 hộ dân.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -128,9 +128,9 @@
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 33,
+   "count": 35,
    "prev": 37,
-   "week": 221,
+   "week": 224,
    "days": [
     49,
     35,
@@ -138,7 +138,7 @@
     32,
     43,
     35,
-    9
+    12
    ],
    "outlets": 2,
    "important": 0,
@@ -146,11 +146,11 @@
    "keywords": [
     [
      "ông trump",
-     8
+     9
     ],
     [
      "tên lửa",
-     7
+     8
     ],
     [
      "tổng thống",
@@ -158,7 +158,7 @@
     ],
     [
      "khoảnh khắc",
-     4
+     5
     ],
     [
      "thủ tướng",
@@ -170,11 +170,66 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 33 tin, tương đương hôm qua (37 tin).",
+    "Trong 24 giờ qua có 35 tin, tương đương hôm qua (37 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: ông trump (8), tên lửa (7), tổng thống (6), khoảnh khắc (4)."
+    "Chuyện được nhiều báo đưa nhất: Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng (2 báo).",
+    "Cụm từ xuất hiện nhiều: ông trump (9), tên lửa (8), tổng thống (6), khoảnh khắc (5)."
    ],
    "stories": [
+    {
+     "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
+     "summary": "Israel pháo kích nhầm vào cơ sở Liên Hợp Quốc khiến ba binh sĩ gìn giữ hòa bình thiệt mạng và 15 người bị thương. Theo BBC: Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "7b0323976fe6",
+       "t": "2026-12-16T16:43:49+00:00",
+       "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
+      },
+      {
+       "id": "85d62c0eb5e4",
+       "t": "2026-12-17T01:00:52+00:00",
+       "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
+     "summary": "Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em. Theo VnExpress: NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "576233fd86fb",
+       "t": "2026-12-15T00:59:01+00:00",
+       "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html"
+      },
+      {
+       "id": "e9db133c913b",
+       "t": "2026-12-17T00:30:57+00:00",
+       "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ",
      "summary": "Tổng thống Trump gặp Tổng Bí thư, Chủ tịch nước Tô Lâm, đánh giá cao nỗ lực của Việt Nam trong thúc đẩy quan hệ kinh tế, thương mại song phương.",
@@ -321,25 +376,6 @@
      "important": true
     },
     {
-     "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-     "summary": "Đạn pháo Israel rơi trúng cơ sở gìn giữ hòa bình Liên Hợp Quốc, khiến ba binh sĩ Nepal thiệt mạng, 15 người bị thương.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "7b0323976fe6",
-       "t": "2026-12-16T16:43:49+00:00",
-       "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
-      }
-     ],
-     "important": true
-    },
-    {
      "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
      "summary": "Sau cuộc bầu cử cuối tháng 10, ông Eisenkot đã trải qua 6 tuần đấu trí nghẹt thở để lật đổ ông Netanyahu, giành ghế Thủ tướng Israel.",
      "impact": "Tham khảo",
@@ -356,7 +392,7 @@
        "url": "https://vnexpress.net/6-tuan-cuu-tu-lenh-israel-giai-the-co-bi-de-lat-ghe-ong-netanyahu-5156589.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
@@ -378,8 +414,60 @@
      "important": false
     },
     {
+     "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
+     "summary": "Đội tiêm kích Mirage 2000-5F của Ukraine gặp khó khăn và phải bắn dè sẻn do tổn thất chiến đấu và nguồn cung vũ khí hạn chế.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "20e110fe29ab",
+       "t": "2026-12-15T03:08:09+00:00",
+       "title": "Tư lệnh Mỹ lái tiêm kích F-15, lệnh cho UAV phóng tên lửa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tu-lenh-my-lai-tiem-kich-f-15-lenh-cho-uav-phong-ten-lua-5156222.html"
+      },
+      {
+       "id": "cff1e0143975",
+       "t": "2026-12-17T01:20:24+00:00",
+       "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phi-doi-mirage-ukraine-phai-ban-de-sen-vi-doi-ten-lua-5156883.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Hội đồng Bảo an chưa tìm được lãnh đạo Liên Hợp Quốc",
+     "summary": "Hội đồng Bảo an chưa đạt đồng thuận về người kế nhiệm Tổng thư ký Antonio Guterres qua cuộc bỏ phiếu mới nhất.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "97329b86f257",
+       "t": "2026-12-14T12:53:17+00:00",
+       "title": "Thủ tướng Pháp bị bỏ phiếu bất tín nhiệm 4 lần trong một ngày",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/thu-tuong-phap-bi-bo-phieu-bat-tin-nhiem-4-lan-trong-mot-ngay-5156121.html"
+      },
+      {
+       "id": "ad9be1e04c7c",
+       "t": "2026-12-17T01:09:16+00:00",
+       "title": "Hội đồng Bảo an chưa tìm được lãnh đạo Liên Hợp Quốc",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/hoi-dong-bao-an-chua-tim-duoc-lanh-dao-lien-hop-quoc-5156996.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
-     "summary": "Chiếc Learjet 60 đã đổi hướng để tránh vùng thời tiết xấu nhưng phi công phớt lờ các cảnh báo tiếp theo trước khi rơi tại Florida.",
+     "summary": "Chiếc máy bay Learjet 60 đã đổi hướng tránh thời tiết xấu và phớt lờ cảnh báo trước khi rơi tại Florida.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -409,96 +497,30 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Ukraine nói Nga định tăng quân đến Kaliningrad, Litva bác bỏ",
-     "summary": "Tổng thống Ukraine tuyên bố Nga có kế hoạch triển khai hơn 40.000 binh sĩ đến lãnh thổ hải ngoại Kaliningrad, nhưng Litva phủ nhận thông tin.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "13f165c92de2",
-       "t": "2026-12-14T03:21:44+00:00",
-       "title": "Loạt vận tải cơ chiến lược Nga đến Kaliningrad giữa căng thẳng với NATO",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/loat-van-tai-co-chien-luoc-nga-den-kaliningrad-giua-cang-thang-voi-nato-5155748.html"
-      },
-      {
-       "id": "7886f23f8d89",
-       "t": "2026-12-15T00:00:00+00:00",
-       "title": "Kaliningrad - vùng lãnh thổ Nga lọt thỏm giữa NATO",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/kaliningrad-vung-lanh-tho-nga-lot-thom-giua-nato-5156002.html"
-      },
-      {
-       "id": "85104b23c6ef",
-       "t": "2026-12-15T07:48:48+00:00",
-       "title": "Ukraine nói Nga định tăng quân đến Kaliningrad, Litva bác bỏ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-noi-nga-dinh-tang-quan-den-kaliningrad-litva-bac-bo-5156278.html"
-      },
-      {
-       "id": "1208efa64992",
-       "t": "2026-12-15T23:52:25+00:00",
-       "title": "Ông Zelensky: Tôi sẵn sàng rời ghế nếu điều đó giúp chấm dứt xung đột",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-zelensky-toi-san-sang-roi-ghe-neu-dieu-do-giup-cham-dut-xung-dot-5156577.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Thông điệp của ông Putin khi đưa siêu tên lửa Sarmat vào trực chiến",
-     "summary": "Triển khai siêu tên lửa Sarmat, ông Putin dường như muốn phát thông điệp răn đe trực diện tới NATO về năng lực vũ khí hủy diệt của Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "62cf86d98370",
-       "t": "2026-12-15T22:00:00+00:00",
-       "title": "Thông điệp của ông Putin khi đưa siêu tên lửa Sarmat vào trực chiến",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thong-diep-cua-ong-putin-khi-dua-sieu-ten-lua-sarmat-vao-truc-chien-5156178.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng",
-     "summary": "Tổng thống Belarus Lukashenko bày tỏ quan tâm đến kinh nghiệm quân sự của Triều Tiên và mong muốn nước này chia sẻ công nghệ quốc phòng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "f31973b8157f",
-       "t": "2026-12-15T15:54:09+00:00",
-       "title": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/belarus-muon-trieu-tien-chia-se-cong-nghe-quoc-phong-5156559.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "75|33|2026-12-17T00:50:43+00:00",
-   "ai": null
+   "sig": "82|35|2026-12-17T01:20:24+00:00",
+   "ai": {
+    "overview": "Các tin tức quốc tế ghi nhận nhiều diễn biến ngoại giao và quân sự đáng chú ý, nổi bật là các hoạt động liên quan đến xung đột Nga - Ukraine và tình hình chính trị tại Israel. Bên cạnh đó, các hội nghị và quan hệ song phương giữa các cường quốc cũng thu hút sự quan tâm lớn của dư luận.",
+    "points": [
+     "Israel pháo kích nhầm vào cơ sở Liên Hợp Quốc khiến các binh sĩ gìn giữ hòa bình thiệt mạng và bị thương, gây xôn xao dư luận quốc tế.",
+     "Nga và Ukraine tiến hành cuộc trao đổi hơn 3.400 tù binh với quy mô lớn nhất kể từ khi xung đột bùng phát dưới sự giám sát của đặc phái viên Mỹ.",
+     "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ và đánh giá cao nỗ lực thúc đẩy quan hệ kinh tế, thương mại song phương.",
+     "Hội đồng Bảo an Liên Hợp Quốc vẫn chưa đạt được đồng thuận về người kế nhiệm Tổng thư ký Antonio Guterres qua cuộc bỏ phiếu mới nhất."
+    ],
+    "watch": [],
+    "updated": "2026-12-17T01:39:59.613848+00:00",
+    "sig": "82|35|2026-12-17T01:20:24+00:00",
+    "model": "gemini-3.5-flash-lite"
+   }
   },
   {
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 16,
+   "count": 18,
    "prev": 14,
-   "week": 79,
+   "week": 81,
    "days": [
     14,
     11,
@@ -506,7 +528,7 @@
     14,
     16,
     18,
-    4
+    6
    ],
    "outlets": 2,
    "important": 0,
@@ -514,14 +536,18 @@
    "keywords": [
     [
      "tên lửa",
-     9
+     10
     ],
     [
      "tấn công",
-     4
+     5
     ],
     [
      "nga ukraine",
+     3
+    ],
+    [
+     "thiệt mạng",
      3
     ],
     [
@@ -531,24 +557,22 @@
     [
      "tù binh",
      3
-    ],
-    [
-     "đổi tù",
-     3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 16 tin, tương đương hôm qua (14 tin).",
+    "Trong 24 giờ qua có 18 tin, tương đương hôm qua (14 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: tên lửa (9), tấn công (4), nga ukraine (3), trao đổi (3)."
+    "Chuyện được nhiều báo đưa nhất: Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (10), tấn công (5), nga ukraine (3), thiệt mạng (3)."
    ],
    "stories": [
     {
      "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-     "summary": "Đạn pháo Israel rơi trúng cơ sở gìn giữ hòa bình Liên Hợp Quốc, khiến ba binh sĩ Nepal thiệt mạng, 15 người bị thương.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
+     "summary": "Israel pháo kích nhầm vào cơ sở Liên Hợp Quốc khiến ba binh sĩ gìn giữ hòa bình thiệt mạng và 15 người bị thương. Theo BBC: Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
+      "BBC",
       "VnExpress"
      ],
      "items": [
@@ -558,6 +582,40 @@
        "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
+      },
+      {
+       "id": "85d62c0eb5e4",
+       "t": "2026-12-17T01:00:52+00:00",
+       "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
+     "summary": "Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em. Theo VnExpress: NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "576233fd86fb",
+       "t": "2026-12-15T00:59:01+00:00",
+       "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html"
+      },
+      {
+       "id": "e9db133c913b",
+       "t": "2026-12-17T00:30:57+00:00",
+       "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -598,11 +656,37 @@
        "url": "https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html"
       }
      ],
-     "important": true
+     "important": false
+    },
+    {
+     "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
+     "summary": "Đội tiêm kích Mirage 2000-5F của Ukraine gặp khó khăn và phải bắn dè sẻn do tổn thất chiến đấu và nguồn cung vũ khí hạn chế.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "20e110fe29ab",
+       "t": "2026-12-15T03:08:09+00:00",
+       "title": "Tư lệnh Mỹ lái tiêm kích F-15, lệnh cho UAV phóng tên lửa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tu-lenh-my-lai-tiem-kich-f-15-lenh-cho-uav-phong-ten-lua-5156222.html"
+      },
+      {
+       "id": "cff1e0143975",
+       "t": "2026-12-17T01:20:24+00:00",
+       "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phi-doi-mirage-ukraine-phai-ban-de-sen-vi-doi-ten-lua-5156883.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
-     "summary": "Chiếc Learjet 60 đã đổi hướng để tránh vùng thời tiết xấu nhưng phi công phớt lờ các cảnh báo tiếp theo trước khi rơi tại Florida.",
+     "summary": "Chiếc máy bay Learjet 60 đã đổi hướng tránh thời tiết xấu và phớt lờ cảnh báo trước khi rơi tại Florida.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -641,6 +725,25 @@
      "important": false
     },
     {
+     "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
+     "summary": "BBC Verify phân tích đoạn phim camera an ninh ghi lại diễn biến trước vụ sát hại Liang Jie Cai tại tòa.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "052280b27011",
+       "t": "2026-12-16T21:30:21+00:00",
+       "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Ukraine nói Nga định tăng quân đến Kaliningrad, Litva bác bỏ",
      "summary": "Tổng thống Ukraine tuyên bố Nga có kế hoạch triển khai hơn 40.000 binh sĩ đến lãnh thổ hải ngoại Kaliningrad, nhưng Litva phủ nhận thông tin.",
      "impact": "Tham khảo",
@@ -665,75 +768,33 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Thông điệp của ông Putin khi đưa siêu tên lửa Sarmat vào trực chiến",
-     "summary": "Triển khai siêu tên lửa Sarmat, ông Putin dường như muốn phát thông điệp răn đe trực diện tới NATO về năng lực vũ khí hủy diệt của Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "62cf86d98370",
-       "t": "2026-12-15T22:00:00+00:00",
-       "title": "Thông điệp của ông Putin khi đưa siêu tên lửa Sarmat vào trực chiến",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thong-diep-cua-ong-putin-khi-dua-sieu-ten-lua-sarmat-vao-truc-chien-5156178.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng",
-     "summary": "Tổng thống Belarus Lukashenko bày tỏ quan tâm đến kinh nghiệm quân sự của Triều Tiên và mong muốn nước này chia sẻ công nghệ quốc phòng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "f31973b8157f",
-       "t": "2026-12-15T15:54:09+00:00",
-       "title": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/belarus-muon-trieu-tien-chia-se-cong-nghe-quoc-phong-5156559.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nỗ lực đoạn tuyệt với di sản thời Netanyahu của tân Thủ tướng Israel",
-     "summary": "Thủ tướng Eisenkot triển khai loạt thay đổi chính sách nhằm tạo khác biệt với người tiền nhiệm Netanyahu, trong nỗ lực đưa Israel bước sang chương mới.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "85a1f2d32d03",
-       "t": "2026-12-15T12:00:00+00:00",
-       "title": "Nỗ lực đoạn tuyệt với di sản thời Netanyahu của tân Thủ tướng Israel",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/no-luc-doan-tuyet-voi-di-san-thoi-netanyahu-cua-tan-thu-tuong-israel-5156224.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "29|16|2026-12-16T23:56:47+00:00",
-   "ai": null
+   "sig": "33|18|2026-12-17T01:20:24+00:00",
+   "ai": {
+    "overview": "Mảng chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng trong các điểm nóng quốc tế, với các cuộc tập kích tên lửa, không kích và động thái quân sự đáng chú ý. Bên cạnh đó, các biến động chính trị nội bộ và những thỏa thuận trao đổi tù binh quy mô lớn cũng thu hút sự quan tâm.",
+    "points": [
+     "Israel pháo kích nhầm vào cơ sở Liên Hợp Quốc ở miền nam Syria, khiến ba đến bốn binh sĩ gìn giữ hòa bình thiệt mạng và 15 người bị thương.",
+     "Nga và Ukraine tiến hành cuộc trao đổi hơn 3.400 tù binh với quy mô lớn nhất từ khi xung đột bùng phát, dưới sự giám sát của đặc phái viên Mỹ.",
+     "Nga phóng tên lửa đạn đạo làm rung chuyển Kiev và khiến ít nhất 7 người thiệt mạng, trong bối cảnh Ukraine gặp khó khăn về nguồn cung vũ khí.",
+     "Gần 80 cơ quan chính phủ Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn khai thác lỗ hổng phần mềm Microsoft."
+    ],
+    "watch": [
+     "SpaceX thử nghiệm thu hồi cả tầng đẩy Super Heavy và tàu vũ trụ của tên lửa Starship trong cùng một chuyến bay.",
+     "Tiếp tục thực hiện các đợt trao đổi tù binh quy mô lớn giữa Nga và Ukraine tại Belarus."
+    ],
+    "updated": "2026-12-17T01:39:59.613848+00:00",
+    "sig": "33|18|2026-12-17T01:20:24+00:00",
+    "model": "gemini-3.5-flash-lite"
+   }
   },
   {
    "id": "xang-dau",
    "name": "Xăng dầu - năng lượng",
    "icon": "local_gas_station",
-   "count": 0,
+   "count": 1,
    "prev": 1,
-   "week": 8,
+   "week": 9,
    "days": [
     3,
     2,
@@ -741,16 +802,53 @@
     1,
     1,
     0,
-    0
+    1
    ],
-   "outlets": 0,
+   "outlets": 1,
    "important": 0,
    "action": 0,
-   "keywords": [],
+   "keywords": [
+    [
+     "new york",
+     2
+    ],
+    [
+     "ngầm new",
+     2
+    ],
+    [
+     "tàu điện",
+     2
+    ],
+    [
+     "điện ngầm",
+     2
+    ]
+   ],
    "assessment": [
-    "Hôm nay chưa có tin nào thuộc mảng này."
+    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (1 tin).",
+    "Cụm từ xuất hiện nhiều: new york (2), ngầm new (2), tàu điện (2), điện ngầm (2)."
    ],
    "stories": [
+    {
+     "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
+     "summary": "BBC Verify phân tích đoạn phim camera an ninh ghi lại diễn biến trước vụ sát hại Liang Jie Cai tại tòa.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "052280b27011",
+       "t": "2026-12-16T21:30:21+00:00",
+       "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Hành khách lập hàng rào bảo vệ thiếu nữ trên tàu điện ngầm New York",
      "summary": "Hành khách trên tàu điện ngầm New York dùng chính cơ thể mình để bảo vệ một cô gái 13 tuổi bị người đàn ông liên tục chửi bới.",
@@ -771,7 +869,7 @@
      "important": false
     }
    ],
-   "sig": "1|0|2026-12-15T14:00:00+00:00",
+   "sig": "2|1|2026-12-16T21:30:21+00:00",
    "ai": null
   },
   {
@@ -826,7 +924,7 @@
    "stories": [
     {
      "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
-     "summary": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ được kết nối với Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh qua 7 tuyến cao tốc quy mô 6-10 làn xe.",
+     "summary": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ kết nối với nhiều địa phương thông qua 7 tuyến cao tốc quy mô lớn.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1139,7 +1237,7 @@
    "stories": [
     {
      "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-     "summary": "Tôi sắp về nước và mua quà tặng, mang đồ cá nhân nên đang băn khoăn trước thông tin hành lý của người nhập cảnh có định mức miễn thuế với tổng trị giá không quá 10 triệu đồng.",
+     "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
      "outlets": [
@@ -1158,7 +1256,7 @@
     },
     {
      "title": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên",
-     "summary": "Sau khi quay lại xét hỏi một bị cáo về thời gian làm việc tại công ty làm giả hàng trăm nghìn lon sữa Ensure, Glucerna, tòa quyết định trả hồ sơ điều tra bổ sung.",
+     "summary": "Tòa quyết định trả hồ sơ điều tra bổ sung trong vụ làm giả hàng trăm nghìn lon sữa Ensure và Glucerna sau lời khai của nhân viên.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
      "outlets": [
@@ -1177,7 +1275,7 @@
     },
     {
      "title": "Thêm 5 trường hợp được miễn trách nhiệm hình sự theo luật mới",
-     "summary": "Bộ luật Hình sự 2026 nâng số căn cứ bắt buộc miễn trách nhiệm hình sự từ 2 lên 7, đáng chú ý là cơ chế \"bảo vệ người đổi mới sáng tạo vì lợi ích chung\".",
+     "summary": "Bộ luật Hình sự 2026 nâng số căn cứ bắt buộc miễn trách nhiệm hình sự từ 2 lên 7 trường hợp.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
      "outlets": [
@@ -1241,7 +1339,7 @@
     },
     {
      "title": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ",
-     "summary": "4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.",
+     "summary": "Hạ viện Mỹ thất bại lần thứ hai trong việc thúc đẩy dự luật quốc phòng 1.150 tỷ USD do sự bất hòa nội bộ.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1480,7 +1578,7 @@
     },
     {
      "title": "Cây thông Noel từ hàng nghìn chai truyền dịch, vỏ lon",
-     "summary": "Những chai truyền dịch, vỏ lon bia, nước ngọt bỏ đi được giáo dân ở Đồng Nai kết thành những cây thông khổng lồ, lung linh sắc màu dịp Giáng sinh.",
+     "summary": "Giáo dân ở Đồng Nai dùng các chai truyền dịch và vỏ lon bỏ đi để kết thành cây thông Noel khổng lồ.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1591,7 +1689,7 @@
     },
     {
      "title": "‘Anh hai Sài Gòn’ vượt trạm gác và sự ương bướng của đồng bằng",
-     "summary": "Lần hiếm hoi trong đời ông Nguyễn Minh Nhị, nguyên Chủ tịch UBND An Giang, khóc là năm 1978, khi thấy lúa chất đầy đường mà nông dân không bán được.",
+     "summary": "Nguyên Chủ tịch UBND An Giang Nguyễn Minh Nhị nhắc lại kỷ niệm khó quên năm 1978 khi nông dân gặp khó khăn trong việc bán lúa.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
