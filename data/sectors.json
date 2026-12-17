@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-17T15:45:41.492512+00:00",
+ "updated": "2026-12-17T20:30:38.249949+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
-   "count": 2,
-   "prev": 0,
-   "week": 14,
+   "count": 0,
+   "prev": 2,
+   "week": 10,
    "days": [
-    4,
     1,
     4,
     0,
     3,
     0,
-    2
+    2,
+    0
    ],
-   "outlets": 1,
+   "outlets": 0,
    "important": 1,
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, mảng này vừa có tin trở lại sau một ngày trống."
+    "Hôm nay chưa có tin nào thuộc mảng này."
    ],
    "stories": [
     {
@@ -45,25 +45,6 @@
      "important": true
     },
     {
-     "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-     "summary": "Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1.000 hộ dân.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "edd87bff99b7",
-       "t": "2026-12-16T17:23:39+00:00",
-       "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Thủ tướng muốn Đà Nẵng thành trung tâm kinh tế Đông Nam Á",
      "summary": "Thủ tướng Lê Minh Hưng yêu cầu thành phố duy trì tăng trưởng hai con số, ưu tiên thu hút đầu tư vào 4 lĩnh vực để 2050 trở thành trung tâm kinh tế lớn của cả nước và khu vực Đông Nam Á.",
      "impact": "Tham khảo",
@@ -78,6 +59,25 @@
        "title": "Thủ tướng muốn Đà Nẵng thành trung tâm kinh tế Đông Nam Á",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/thu-tuong-muon-da-nang-thanh-trung-tam-kinh-te-dong-nam-a-5156301.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
+     "summary": "Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1.000 hộ dân.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "edd87bff99b7",
+       "t": "2026-12-16T17:23:39+00:00",
+       "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
       }
      ],
      "important": false
@@ -121,7 +121,7 @@
      "important": false
     }
    ],
-   "sig": "5|2|2026-12-16T17:23:39+00:00",
+   "sig": "5|0|2026-12-16T17:23:39+00:00",
    "ai": null
   },
   {
@@ -129,51 +129,51 @@
    "name": "Quốc tế",
    "icon": "public",
    "count": 39,
-   "prev": 33,
-   "week": 247,
+   "prev": 30,
+   "week": 201,
    "days": [
-    49,
     35,
     18,
     32,
     43,
     32,
-    38
+    37,
+    4
    ],
    "outlets": 2,
-   "important": 3,
+   "important": 2,
    "action": 0,
    "keywords": [
     [
-     "tổng thống",
-     10
-    ],
-    [
      "ông trump",
-     9
+     11
     ],
     [
      "tên lửa",
      8
     ],
     [
+     "tổng thống",
+     8
+    ],
+    [
      "khoảnh khắc",
-     7
+     6
     ],
     [
      "thỏa thuận",
-     4
+     5
     ],
     [
-     "thống trump",
+     "jensen huang",
      4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 39 tin, tương đương hôm qua (33 tin).",
+    "Trong 24 giờ qua có 39 tin, tăng 30% so với hôm qua (30 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
-    "Cụm từ xuất hiện nhiều: tổng thống (10), ông trump (9), tên lửa (8), khoảnh khắc (7)."
+    "Cụm từ xuất hiện nhiều: ông trump (11), tên lửa (8), tổng thống (8), khoảnh khắc (6)."
    ],
    "stories": [
     {
@@ -204,73 +204,8 @@
      "important": true
     },
     {
-     "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
-     "summary": "Tổng thống công bố quyết định phủ quyết dự luật trong một bức thư đọc trước Hạ viện trước thời hạn 20 phút.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6b523d90eb9f-1",
-       "t": "2026-12-17T07:31:33+00:00",
-       "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-phu-quyet-du-luat-cong-bo-them-ho-so-epstein-5157204.html"
-      },
-      {
-       "id": "6b523d90eb9f",
-       "t": "2026-12-17T07:52:54+00:00",
-       "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
-     "summary": "Tổng thống Ukraine cho rằng phát ngôn của ông Trump thể hiện việc đứng về phía Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "c10984618c59",
-       "t": "2026-12-17T14:55:05+00:00",
-       "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
-     "summary": "Thiếu úy Muniz là quân nhân Mỹ đầu tiên được chấp thuận xuất ngũ vì lý do lương tâm sau khi chiến sự với Iran bùng phát.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "81e6dc245636",
-       "t": "2026-12-17T11:03:58+00:00",
-       "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Ông Trump tiết lộ lý do hậu thuẫn Jensen Huang phục chức",
-     "summary": "Tổng thống Trump cho biết ông hậu thuẫn Jensen Huang trở lại vị trí CEO Nvidia nhằm bảo vệ thị trường chứng khoán, tránh khủng hoảng tài chính. Theo BBC: Nam Phi lên tiếng chỉ trích Nigeria và Kenya do giữ im lặng khi quốc gia này không được mời tham dự hội nghị thượng đỉnh G20.",
+     "title": "Ấn Độ và EU ký kết 'thỏa thuận của mọi thỏa thuận' khi ông Trump định hình lại thương mại toàn cầu",
+     "summary": "Ấn Độ và EU đã ký thỏa thuận thương mại mang tính bước ngoặt nhằm mở cửa thị trường trong bối cảnh các cuộc chiến thuế quan toàn cầu. Theo VnExpress: Tổng thống Trump đã phủ quyết dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -405,7 +340,28 @@
        "url": "https://vnexpress.net/ly-do-brazil-khong-tan-thanh-tuyen-bo-g20-5156814.html"
       },
       {
-       "id": "a13608dfee87",
+       "id": "a601ed24888b",
+       "t": "2026-12-17T06:22:05+00:00",
+       "title": "Ấn Độ và EU ký kết 'thỏa thuận của mọi thỏa thuận' khi ông Trump định hình lại thương mại toàn cầu",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "cb21aa58a8e6",
+       "t": "2026-12-17T07:31:33+00:00",
+       "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-phu-quyet-du-luat-cong-bo-them-ho-so-epstein-5157204.html"
+      },
+      {
+       "id": "cb21aa58a8e6-2",
+       "t": "2026-12-17T07:52:54+00:00",
+       "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "bff42877d252-5",
        "t": "2026-12-17T10:55:00+00:00",
        "title": "Nam Phi chỉ trích Nigeria và Kenya vì giữ im lặng về việc bị loại khỏi G20",
        "source": "BBC - World",
@@ -419,11 +375,11 @@
        "url": "https://vnexpress.net/khoanh-khac-ong-trump-de-nghi-lanh-dao-du-g20-lay-bang-ten-ve-lam-ky-niem-5157290.html"
       }
      ],
-     "important": false
+     "important": true
     },
     {
-     "title": "Sara Duterte bị phế truất chức phó tổng thống Philippines và cấm hoạt động chính trị",
-     "summary": "Tòa án luận tội của Thượng viện đã kết án Sara Duterte vì tài sản không giải thích được. Theo VnExpress: Thượng viện Philippines bỏ phiếu luận tội và phế truất Phó tổng thống Sara Duterte giữa các cáo buộc.",
+     "title": "Con gái ông Duterte bị phế truất chức Phó tổng thống Philippines",
+     "summary": "Thượng viện Philippines bỏ phiếu luận tội và phế truất Phó tổng thống Sara Duterte giữa các cáo buộc.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -439,152 +395,11 @@
        "url": "https://vnexpress.net/con-gai-ong-duterte-bi-phe-truat-chuc-pho-tong-thong-philippines-5157291.html"
       },
       {
-       "id": "8265865313ca",
+       "id": "4e3e0b36b1e4-1",
        "t": "2026-12-17T11:20:14+00:00",
        "title": "Sara Duterte bị phế truất chức phó tổng thống Philippines và cấm hoạt động chính trị",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-     "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "09926e652ab2-1",
-       "t": "2026-12-16T06:47:17+00:00",
-       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
-      },
-      {
-       "id": "09926e652ab2",
-       "t": "2026-12-16T14:22:58+00:00",
-       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "078d750e68e0",
-       "t": "2026-12-16T16:02:12+00:00",
-       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    }
-   ],
-   "sig": "92|39|2026-12-17T14:55:05+00:00",
-   "ai": {
-    "overview": "Tin tức quốc tế ghi nhận nhiều diễn biến quan trọng xoay quanh tình hình xung đột, ngoại giao và chính trị tại nhiều khu vực trên thế giới. Các sự kiện nổi bật bao gồm các bước ngoặt trong quan hệ quốc tế, các phán quyết chính trị trong nước và các hoạt động quân sự đáng chú ý.",
-    "points": [
-     "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do đợt pháo kích vô tình bắn trúng vị trí ở Cao nguyên Golan.",
-     "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là vô nghĩa và thể hiện việc đứng về phía Nga.",
-     "Sara Duterte bị Thượng viện Philippines phế truất chức phó tổng thống và cấm hoạt động chính trị sau cáo buộc tài sản không giải thích được.",
-     "Tổng thống Trump đã gặp Tổng Bí thư, Chủ tịch nước Tô Lâm và hoan nghênh các thỏa thuận lớn song phương giữa Việt Nam và Mỹ."
-    ],
-    "watch": [],
-    "updated": "2026-12-17T15:45:41.492512+00:00",
-    "sig": "92|39|2026-12-17T14:55:05+00:00",
-    "model": "gemini-3.5-flash-lite"
-   }
-  },
-  {
-   "id": "chien-su",
-   "name": "Chiến sự - an ninh",
-   "icon": "shield",
-   "count": 15,
-   "prev": 15,
-   "week": 86,
-   "days": [
-    14,
-    11,
-    2,
-    14,
-    16,
-    15,
-    14
-   ],
-   "outlets": 2,
-   "important": 4,
-   "action": 0,
-   "keywords": [
-    [
-     "tên lửa",
-     10
-    ],
-    [
-     "tấn công",
-     5
-    ],
-    [
-     "chính phủ",
-     3
-    ],
-    [
-     "khoảnh khắc",
-     3
-    ],
-    [
-     "nga ukraine",
-     3
-    ],
-    [
-     "trao đổi",
-     3
-    ]
-   ],
-   "assessment": [
-    "Trong 24 giờ qua có 15 tin, tương đương hôm qua (15 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
-    "Cụm từ xuất hiện nhiều: tên lửa (10), tấn công (5), chính phủ (3), khoảnh khắc (3)."
-   ],
-   "stories": [
-    {
-     "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
-     "summary": "Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "85d62c0eb5e4-1",
-       "t": "2026-12-16T16:43:49+00:00",
-       "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
-      },
-      {
-       "id": "85d62c0eb5e4",
-       "t": "2026-12-17T04:43:02+00:00",
-       "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -606,44 +421,6 @@
        "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
-    },
-    {
-     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e4daf7d33d47",
-       "t": "2026-12-17T13:27:38+00:00",
-       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
-     "summary": "Thiếu úy Muniz là quân nhân Mỹ đầu tiên được chấp thuận xuất ngũ vì lý do lương tâm sau khi chiến sự với Iran bùng phát.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "81e6dc245636",
-       "t": "2026-12-17T11:03:58+00:00",
-       "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html"
-      }
-     ],
      "important": false
     },
     {
@@ -674,20 +451,20 @@
      "important": false
     },
     {
-     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
+     "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
+     "summary": "Thiếu úy Muniz là quân nhân Mỹ đầu tiên được chấp thuận xuất ngũ vì lý do lương tâm sau khi chiến sự với Iran bùng phát.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC"
+      "VnExpress"
      ],
      "items": [
       {
-       "id": "078d750e68e0",
-       "t": "2026-12-16T16:02:12+00:00",
-       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+       "id": "81e6dc245636",
+       "t": "2026-12-17T11:03:58+00:00",
+       "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html"
       }
      ],
      "important": false
@@ -720,8 +497,188 @@
      "important": false
     },
     {
-     "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
-     "summary": "Cựu tư lệnh Israel Eisenkot trải qua 6 tuần đấu trí sau cuộc bầu cử cuối tháng 10 để giành ghế Thủ tướng từ tay ông Netanyahu.",
+     "title": "Phân tích: Trump đối mặt với sự tức giận mới từ đảng Cộng hòa khi phản ứng dữ dội về Epstein bùng phát trở lại",
+     "summary": "Tổng thống đối mặt với sự bất mãn mới từ đảng Cộng hòa khi các tài liệu liên quan đến Epstein tiếp tục gây tranh cãi.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "645b9fe0ef5f",
+       "t": "2026-12-17T18:26:09+00:00",
+       "title": "Phân tích: Trump đối mặt với sự tức giận mới từ đảng Cộng hòa khi phản ứng dữ dội về Epstein bùng phát trở lại",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    }
+   ],
+   "sig": "96|39|2026-12-17T19:29:17+00:00",
+   "ai": {
+    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến nóng từ xung đột, ngoại giao đến các tranh chấp chính trị trong nước tại các quốc gia. Các sự kiện lớn bao gồm hội nghị G20, các thỏa thuận thương mại, cùng những biến động quân sự và ngoại giao liên quan đến Nga, Ukraine và Mỹ.",
+    "points": [
+     "Bốn lính gìn giữ hòa bình Liên Hợp Quốc người Nepal thiệt mạng do pháo binh Israel bắn trúng vị trí ở Cao nguyên Golan.",
+     "Ấn Độ và EU đã ký kết thỏa thuận thương mại mang tính bước ngoặt nhằm mở cửa thị trường trong bối cảnh chiến tranh thuế quan.",
+     "Hơn 2.000 tù binh chiến tranh được trao đổi tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến giữa Nga và Ukraine.",
+     "Tổng thống Trump đã phủ quyết dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein, gây tranh cãi trong đảng Cộng hòa.",
+     "Thượng viện Philippines bỏ phiếu luận tội và phế truất Phó tổng thống Sara Duterte giữa các cáo buộc."
+    ],
+    "watch": [],
+    "updated": "2026-12-17T20:30:38.249949+00:00",
+    "sig": "96|39|2026-12-17T19:29:17+00:00",
+    "model": "gemini-3.5-flash-lite"
+   }
+  },
+  {
+   "id": "chien-su",
+   "name": "Chiến sự - an ninh",
+   "icon": "shield",
+   "count": 14,
+   "prev": 14,
+   "week": 73,
+   "days": [
+    11,
+    2,
+    14,
+    16,
+    15,
+    15,
+    0
+   ],
+   "outlets": 2,
+   "important": 3,
+   "action": 0,
+   "keywords": [
+    [
+     "tên lửa",
+     10
+    ],
+    [
+     "tấn công",
+     6
+    ],
+    [
+     "chính phủ",
+     3
+    ],
+    [
+     "khoảnh khắc",
+     3
+    ],
+    [
+     "nga ukraine",
+     3
+    ],
+    [
+     "trao đổi",
+     3
+    ]
+   ],
+   "assessment": [
+    "Trong 24 giờ qua có 14 tin, tương đương hôm qua (14 tin).",
+    "2 báo cùng đưa tin về mảng này.",
+    "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (10), tấn công (6), chính phủ (3), khoảnh khắc (3)."
+   ],
+   "stories": [
+    {
+     "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
+     "summary": "Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "85d62c0eb5e4-1",
+       "t": "2026-12-16T16:43:49+00:00",
+       "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
+      },
+      {
+       "id": "85d62c0eb5e4",
+       "t": "2026-12-17T04:43:02+00:00",
+       "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
+     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "e4daf7d33d47",
+       "t": "2026-12-17T15:55:52+00:00",
+       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
+     "summary": "Tổng thống Ukraine cho rằng phát ngôn của ông Trump thể hiện việc đứng về phía Nga.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "c10984618c59",
+       "t": "2026-12-17T14:55:05+00:00",
+       "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+     "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "09926e652ab2-1",
+       "t": "2026-12-16T06:47:17+00:00",
+       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
+      },
+      {
+       "id": "09926e652ab2",
+       "t": "2026-12-16T14:22:58+00:00",
+       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
+     "summary": "Thiếu úy Muniz là quân nhân Mỹ đầu tiên được chấp thuận xuất ngũ vì lý do lương tâm sau khi chiến sự với Iran bùng phát.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -729,17 +686,89 @@
      ],
      "items": [
       {
-       "id": "0561342249bf",
-       "t": "2026-12-16T04:50:03+00:00",
-       "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
+       "id": "81e6dc245636",
+       "t": "2026-12-17T11:03:58+00:00",
+       "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/6-tuan-cuu-tu-lenh-israel-giai-the-co-bi-de-lat-ghe-ong-netanyahu-5156589.html"
+       "url": "https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+     "summary": "NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft. Theo BBC: Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "576233fd86fb",
+       "t": "2026-12-15T00:59:01+00:00",
+       "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html"
+      },
+      {
+       "id": "e9db133c913b",
+       "t": "2026-12-17T00:30:57+00:00",
+       "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Lo tấn công mạng, New Zealand khuyên người dân tích trữ nhu yếu phẩm",
+     "summary": "New Zealand khuyến cáo người dân tích trữ nhu yếu phẩm đủ dùng trong ba ngày để đề phòng nguy cơ tấn công mạng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "2574220e9c4b",
+       "t": "2026-12-15T03:00:00+00:00",
+       "title": "AI sao nhãng việc tấn công mạng do mải chơi game",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/ai-sao-nhang-viec-tan-cong-mang-do-mai-choi-game-5156111.html"
+      },
+      {
+       "id": "0bfb83d9831e",
+       "t": "2026-12-17T15:00:58+00:00",
+       "title": "Lo tấn công mạng, New Zealand khuyên người dân tích trữ nhu yếu phẩm",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/lo-tan-cong-mang-new-zealand-khuyen-nguoi-dan-tich-tru-nhu-yeu-pham-5157358.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "078d750e68e0",
+       "t": "2026-12-16T16:02:12+00:00",
+       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "35|15|2026-12-17T14:55:05+00:00",
+   "sig": "35|14|2026-12-17T15:55:52+00:00",
    "ai": {
     "overview": "Mảng chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng trong các điểm nóng quốc tế, với các cuộc tập kích tên lửa, không kích và động thái quân sự đáng chú ý. Bên cạnh đó, các biến động chính trị nội bộ và những thỏa thuận trao đổi tù binh quy mô lớn cũng thu hút sự quan tâm.",
     "points": [
@@ -763,15 +792,15 @@
    "icon": "local_gas_station",
    "count": 1,
    "prev": 0,
-   "week": 9,
+   "week": 6,
    "days": [
-    3,
     2,
     1,
     1,
     1,
     0,
-    1
+    1,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -845,17 +874,17 @@
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 7,
-   "prev": 0,
-   "week": 13,
+   "count": 6,
+   "prev": 1,
+   "week": 12,
    "days": [
-    1,
     2,
     0,
     1,
     2,
     0,
-    7
+    7,
+    0
    ],
    "outlets": 2,
    "important": 1,
@@ -887,8 +916,8 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 7 tin, mảng này vừa có tin trở lại sau một ngày trống.",
-    "Cao hơn bình thường: trung bình 6 ngày trước là 1 tin mỗi ngày.",
+    "Trong 24 giờ qua có 6 tin, tăng 500% so với hôm qua (1 tin).",
+    "Cao hơn bình thường: trung bình 6 ngày trước là 2 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
     "Cụm từ xuất hiện nhiều: cao tốc (5), 10 làn (2), bay gia (2), gia bình (2)."
    ],
@@ -904,7 +933,7 @@
      "items": [
       {
        "id": "e4daf7d33d47",
-       "t": "2026-12-17T13:27:38+00:00",
+       "t": "2026-12-17T15:55:52+00:00",
        "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
@@ -1017,24 +1046,24 @@
      "important": false
     }
    ],
-   "sig": "9|7|2026-12-17T14:10:32+00:00",
+   "sig": "9|6|2026-12-17T15:55:52+00:00",
    "ai": null
   },
   {
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 9,
-   "prev": 6,
-   "week": 52,
+   "count": 10,
+   "prev": 5,
+   "week": 37,
    "days": [
-    16,
     8,
     3,
     4,
     7,
     5,
-    9
+    9,
+    1
    ],
    "outlets": 2,
    "important": 0,
@@ -1066,7 +1095,8 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 9 tin, tăng 50% so với hôm qua (6 tin).",
+    "Trong 24 giờ qua có 10 tin, tăng 100% so với hôm qua (5 tin).",
+    "Cao hơn bình thường: trung bình 6 ngày trước là 6 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
     "Cụm từ xuất hiện nhiều: công nghệ (3), dữ liệu (3), nghệ quốc (3), quốc phòng (3)."
    ],
@@ -1102,23 +1132,23 @@
        "url": "https://vnexpress.net/buoc-tien-cong-nghe-quoc-phong-viet-nam-qua-ba-ky-trien-lam-5155782.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
-     "title": "Siri AI 'đào sâu' dữ liệu trong iPhone thế nào",
-     "summary": "Siri AI hỗ trợ tìm kiếm thông tin chính xác theo mô tả trên iPhone nhưng cũng làm dấy lên câu hỏi về bảo mật quyền riêng tư.",
+     "title": "Lutnick đối mặt với lời kêu gọi từ chức khi từ chối nhận lỗi về việc buôn lậu chip Nvidia trong phiên điều trần căng thẳ",
+     "summary": "Lutnick đối mặt với yêu cầu từ chức và bác bỏ trách nhiệm về vụ buôn lậu chip Nvidia trong một phiên điều trần.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "VnExpress"
+      "BBC"
      ],
      "items": [
       {
-       "id": "540e2125e873",
-       "t": "2026-12-17T11:00:00+00:00",
-       "title": "Siri AI 'đào sâu' dữ liệu trong iPhone thế nào",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/siri-ai-dao-sau-du-lieu-trong-iphone-the-nao-5157019.html"
+       "id": "40c3cf6b0ec3",
+       "t": "2026-12-17T19:29:17+00:00",
+       "title": "Lutnick đối mặt với lời kêu gọi từ chức khi từ chối nhận lỗi về việc buôn lậu chip Nvidia trong phiên điều trần căng thẳng",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1138,6 +1168,25 @@
        "title": "Apple tặng gói xem phim, chơi game trong iCloud+ tại Việt Nam",
        "source": "VnExpress - Số hóa",
        "url": "https://vnexpress.net/apple-tang-goi-xem-phim-choi-game-trong-icloud-tai-viet-nam-5156307.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Siri AI 'đào sâu' dữ liệu trong iPhone thế nào",
+     "summary": "Siri AI hỗ trợ tìm kiếm thông tin chính xác theo mô tả trên iPhone nhưng cũng làm dấy lên câu hỏi về bảo mật quyền riêng tư.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "540e2125e873",
+       "t": "2026-12-17T11:00:00+00:00",
+       "title": "Siri AI 'đào sâu' dữ liệu trong iPhone thế nào",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/siri-ai-dao-sau-du-lieu-trong-iphone-the-nao-5157019.html"
       }
      ],
      "important": false
@@ -1163,7 +1212,7 @@
     },
     {
      "title": "AI phát hiện dấu hiệu sai sót trong hàng trăm bài báo khoa học",
-     "summary": "Các chuyên gia điều tra gian lận dùng AI kiểm tra lượng dữ liệu khổng lồ trong tài liệu nghiên cứu, phát hiện dấu hiệu vi phạm trong hàng trăm công trình khoa học đã công bố.",
+     "summary": "Các chuyên gia sử dụng trí tuệ nhân tạo để kiểm tra dữ liệu và phát hiện dấu hiệu sai sót trong hàng trăm bài báo khoa học.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1182,7 +1231,7 @@
     },
     {
      "title": "Trợ lý AI giúp TV Samsung ‘đối thoại tự nhiên’ với người dùng",
-     "summary": "Samsung tích hợp Trợ lý AI trên danh mục TV 2026, cho phép người dùng đặt câu hỏi bằng giọng nói, tìm kiếm nội dung, nhận gợi ý cá nhân hóa và tương tác với nhiều mô hình AI.",
+     "summary": "Samsung tích hợp Trợ lý AI trên danh mục TV 2026 để người dùng trò chuyện giọng nói, tìm kiếm nội dung và nhận gợi ý cá nhân hóa.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1217,45 +1266,26 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Nhóm người nhập cư trộm 200 triệu USD chip Nvidia",
-     "summary": "Cảnh sát tại California đã thu hồi được số chip Nvidia trị giá hơn 200 triệu USD bị một nhóm người nhập cư đánh cắp trên xe chở hàng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "c86fb039ecc9",
-       "t": "2026-12-17T04:26:27+00:00",
-       "title": "Nhóm người nhập cư trộm 200 triệu USD chip Nvidia",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nhom-nguoi-nhap-cu-trom-200-trieu-usd-chip-nvidia-5157122.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "19|9|2026-12-17T11:00:00+00:00",
+   "sig": "20|10|2026-12-17T19:29:17+00:00",
    "ai": null
   },
   {
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 5,
-   "prev": 4,
+   "count": 4,
+   "prev": 7,
    "week": 20,
    "days": [
-    2,
     2,
     3,
     1,
     3,
     5,
-    4
+    5,
+    1
    ],
    "outlets": 2,
    "important": 2,
@@ -1264,6 +1294,14 @@
     [
      "chính phủ",
      4
+    ],
+    [
+     "bộ trưởng",
+     2
+    ],
+    [
+     "dự luật",
+     2
     ],
     [
      "hồ sơ",
@@ -1279,34 +1317,15 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (4 tin).",
+    "Trong 24 giờ qua có 4 tin, giảm 43% so với hôm qua (7 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn (2 báo).",
-    "Cụm từ xuất hiện nhiều: chính phủ (4), hồ sơ (2), israel án (2), tấn công (2)."
+    "Chuyện được nhiều báo đưa nhất: Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein (2 báo).",
+    "Cụm từ xuất hiện nhiều: chính phủ (4), bộ trưởng (2), dự luật (2), hồ sơ (2)."
    ],
    "stories": [
     {
-     "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-     "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "49dc893ca89f",
-       "t": "2026-12-16T17:00:00+00:00",
-       "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
-     "summary": "Tổng thống công bố quyết định phủ quyết dự luật trong một bức thư đọc trước Hạ viện trước thời hạn 20 phút.",
+     "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
+     "summary": "Tổng thống Trump đã phủ quyết dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -1315,14 +1334,14 @@
      ],
      "items": [
       {
-       "id": "6b523d90eb9f-1",
+       "id": "cb21aa58a8e6",
        "t": "2026-12-17T07:31:33+00:00",
        "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ong-trump-phu-quyet-du-luat-cong-bo-them-ho-so-epstein-5157204.html"
       },
       {
-       "id": "6b523d90eb9f",
+       "id": "cb21aa58a8e6-1",
        "t": "2026-12-17T07:52:54+00:00",
        "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
        "source": "BBC - World",
@@ -1342,10 +1361,29 @@
      "items": [
       {
        "id": "e4daf7d33d47",
-       "t": "2026-12-17T13:27:38+00:00",
+       "t": "2026-12-17T15:55:52+00:00",
        "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
+     "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "49dc893ca89f",
+       "t": "2026-12-16T17:00:00+00:00",
+       "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
+       "source": "VnExpress - Pháp luật",
+       "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
       }
      ],
      "important": true
@@ -1408,6 +1446,25 @@
      "important": false
     },
     {
+     "title": "Bộ trưởng Thương mại Mỹ kêu gọi không truy tố Jensen Huang",
+     "summary": "Bộ trưởng Thương mại Mỹ nhận định CEO Nvidia Jensen Huang không gây nguy hại cho an ninh quốc gia và không nên bị truy tố.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "41556ede296c",
+       "t": "2026-12-17T17:09:46+00:00",
+       "title": "Bộ trưởng Thương mại Mỹ kêu gọi không truy tố Jensen Huang",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/bo-truong-thuong-mai-my-keu-goi-khong-truy-to-jensen-huang-5157401.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên",
      "summary": "Tòa quyết định trả hồ sơ điều tra bổ sung trong vụ làm giả hàng trăm nghìn lon sữa Ensure và Glucerna sau lời khai của nhân viên.",
      "impact": "Nên biết",
@@ -1425,28 +1482,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Kagame đáp trả Liên minh châu Âu về lệnh trừng phạt đối với bộ trưởng mỏ mới của Rwanda",
-     "summary": "Kagame bác bỏ các lệnh trừng phạt của EU đối với bộ trưởng mỏ mới của Rwanda, gọi đây là hành động khinh miệt và cố gắng trừng phạt Rwanda.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "95a23282dc52",
-       "t": "2026-12-16T07:38:40+00:00",
-       "title": "Kagame đáp trả Liên minh châu Âu về lệnh trừng phạt đối với bộ trưởng mỏ mới của Rwanda",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "12|5|2026-12-17T13:27:38+00:00",
+   "sig": "13|4|2026-12-17T17:09:46+00:00",
    "ai": {
     "overview": "Mảng pháp luật và chính sách ghi nhận nhiều thông tin quan trọng trong nước và quốc tế thời gian gần đây. Các nội dung xoay quanh quy định pháp lý mới, các vụ án lớn và những thách thức về an ninh, chính sách đối ngoại.",
     "points": [
@@ -1467,15 +1505,15 @@
    "icon": "diversity_3",
    "count": 4,
    "prev": 4,
-   "week": 13,
+   "week": 12,
    "days": [
-    1,
     0,
     0,
     0,
     4,
     4,
-    4
+    4,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -1710,15 +1748,15 @@
    "icon": "school",
    "count": 3,
    "prev": 1,
-   "week": 14,
+   "week": 11,
    "days": [
-    3,
     3,
     2,
     1,
     1,
     1,
-    3
+    3,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -1809,45 +1847,26 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
-     "summary": "Apple phát hành bản iOS 27.3 bản chính thức, bổ sung tiếng Việt cho Siri AI và làm mới hoàn toàn ứng dụng Sức khỏe sử dụng Apple Intelligence.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "275384bb14b8",
-       "t": "2026-12-14T18:20:46+00:00",
-       "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "5|3|2026-12-17T07:38:37+00:00",
+   "sig": "4|3|2026-12-17T07:38:37+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 19,
+   "count": 22,
    "prev": 22,
-   "week": 164,
+   "week": 135,
    "days": [
-    33,
     18,
     20,
     26,
     26,
     22,
-    19
+    20,
+    3
    ],
    "outlets": 1,
    "important": 0,
@@ -1879,10 +1898,48 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 19 tin, tương đương hôm qua (22 tin).",
+    "Trong 24 giờ qua có 22 tin, tương đương hôm qua (22 tin).",
     "Cụm từ xuất hiện nhiều: miền bắc (4), giáng sinh (3), hoa hậu (3), 11 độ (2)."
    ],
    "stories": [
+    {
+     "title": "Uy lực bộ ba thiết giáp do Việt Nam chế tạo",
+     "summary": "Bộ ba xe thiết giáp do Việt Nam chế tạo gồm XCB-01, XTC-02 và XTC-03 lần đầu xuất hiện tại Triển lãm Quốc phòng quốc tế 2026.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "401e922ce61e",
+       "t": "2026-12-17T18:00:00+00:00",
+       "title": "Uy lực bộ ba thiết giáp do Việt Nam chế tạo",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/uy-luc-bo-ba-thiet-giap-do-viet-nam-che-tao-5156474.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Văn phòng Chủ tịch nước phải tinh, gọn, mạnh",
+     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu xây dựng Văn phòng Chủ tịch nước tinh gọn, chuyên nghiệp và hiệu quả.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "f18b64762c41",
+       "t": "2026-12-17T15:57:55+00:00",
+       "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Văn phòng Chủ tịch nước phải tinh, gọn, mạnh",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-to-lam-van-phong-chu-tich-nuoc-phai-tinh-gon-manh-5157384.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
      "summary": "Cơ quan hành pháp EU xử phạt TikTok hơn 2 tỷ USD với cáo buộc nền tảng này thiết kế gây nghiện và có hại cho người dùng.",
@@ -1922,8 +1979,8 @@
      "important": false
     },
     {
-     "title": "Trang phục táo bạo của sao ngoại năm 2026",
-     "summary": "Trang phục dự Met Gala của siêu mẫu Irina Shayk thu hút sự chú ý với áo ngực nhỏ, hở gần hết thân trên.",
+     "title": "'Dune 3': Bi kịch của đấng cứu thế",
+     "summary": "Paul Atreides từng được người Fremen tôn sùng như vị cứu tinh, nhưng khi trở thành Hoàng đế, anh lại dẫn dắt cuộc thánh chiến đẩy vũ trụ vào chiến tranh.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1931,18 +1988,18 @@
      ],
      "items": [
       {
-       "id": "fbd01f9447dc",
-       "t": "2026-12-17T13:26:00+00:00",
-       "title": "Trang phục táo bạo của sao ngoại năm 2026",
+       "id": "e35c712d299f",
+       "t": "2026-12-17T17:00:00+00:00",
+       "title": "'Dune 3': Bi kịch của đấng cứu thế",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/trang-phuc-tao-bao-cua-sao-ngoai-nam-2026-5156582.html"
+       "url": "https://vnexpress.net/giai-tri/phim/thu-vien-phim/dune-part-three-946"
       }
      ],
      "important": false
     },
     {
-     "title": "Victor Vũ đóng tàu quay phim trên biển",
-     "summary": "Đạo diễn Victor Vũ và êkíp hơn 10 người đóng tàu trên biển Quảng Trị để quay \"Thám tử Kiên 2\" - phim lấy bối cảnh thế kỷ 19, ra rạp dịp Tết Đinh Mùi.",
+     "title": "Maximalism - phong cách hot nhất 2026",
+     "summary": "Phong cách maximalism (tối đa) đề cao vẻ rực rỡ, nhiều chi tiết, ảnh hưởng mạnh đến làng mốt năm nay.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1950,30 +2007,11 @@
      ],
      "items": [
       {
-       "id": "10ba0461107d",
-       "t": "2026-12-17T12:30:00+00:00",
-       "title": "Victor Vũ đóng tàu quay phim trên biển",
+       "id": "e7fc1b6cd408",
+       "t": "2026-12-17T17:00:00+00:00",
+       "title": "Maximalism - phong cách hot nhất 2026",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/victor-vu-dong-tau-quay-phim-tren-bien-5157234.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "'Đát Kỷ đẹp nhất màn ảnh' cảm ơn chồng nâng niu, chăm sóc",
-     "summary": "Diễn viên người Nga Na Nhiên cảm ơn thiếu gia Hoắc Khải Sơn, thề hẹn yêu thương suốt bốn mùa khi cử hành hôn lễ ở Hong Kong.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "b7947dad9a33",
-       "t": "2026-12-17T11:30:00+00:00",
-       "title": "'Đát Kỷ đẹp nhất màn ảnh' cảm ơn chồng nâng niu, chăm sóc",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/dat-ky-dep-nhat-man-anh-cam-on-chong-nang-niu-cham-soc-5157240.html"
+       "url": "https://vnexpress.net/maximalism-phong-cach-hot-nhat-2026-5154423.html"
       }
      ],
      "important": false
@@ -1998,8 +2036,8 @@
      "important": false
     },
     {
-     "title": "Bốn đoạn đường quanh vòng xoay Dân Chủ chuyển thành một chiều",
-     "summary": "Một số đoạn trên đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng sẽ chuyển thành một chiều từ 19/12 để thi công metro.",
+     "title": "Trang phục táo bạo của sao ngoại năm 2026",
+     "summary": "Trang phục dự Met Gala của siêu mẫu Irina Shayk thu hút sự chú ý với áo ngực nhỏ, hở gần hết thân trên.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2007,36 +2045,17 @@
      ],
      "items": [
       {
-       "id": "9940f8c3ae43",
-       "t": "2026-12-14T17:00:00+00:00",
-       "title": "Bốn đoạn đường quanh vòng xoay Dân Chủ chuyển thành một chiều",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/bon-doan-duong-quanh-vong-xoay-dan-chu-chuyen-thanh-mot-chieu-5156122.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Lễ vu quy của Thảo Tâm 'Mắt biếc'",
-     "summary": "Thảo Tâm, 26 tuổi, nổi tiếng với phim \"Mắt biếc\", tổ chức lễ vu quy cùng bạn trai sau hai năm hẹn hò.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "7623f9a33a8f",
-       "t": "2026-12-17T08:35:04+00:00",
-       "title": "Lễ vu quy của Thảo Tâm 'Mắt biếc'",
+       "id": "fbd01f9447dc",
+       "t": "2026-12-17T13:26:00+00:00",
+       "title": "Trang phục táo bạo của sao ngoại năm 2026",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/le-vu-quy-cua-thao-tam-mat-biec-5157210.html"
+       "url": "https://vnexpress.net/trang-phuc-tao-bao-cua-sao-ngoai-nam-2026-5156582.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "67|19|2026-12-17T13:26:00+00:00",
+   "sig": "68|22|2026-12-17T18:00:00+00:00",
    "ai": null
   }
  ]

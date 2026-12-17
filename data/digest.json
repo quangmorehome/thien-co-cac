@@ -1,5 +1,4 @@
 {
- "method": "rule",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -42,743 +41,72 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-17T15:45:41.492512+00:00",
+ "updated": "2026-12-17T20:30:38.249949+00:00",
  "window_hours": 24,
- "n_items": 76,
- "est_words": 2051,
- "headline": "45 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, c; Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế; Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn.",
+ "n_items": 63,
+ "sig": "060868fc970c",
+ "model": "gemini-3.5-flash-lite",
+ "headline": "CEO Nvidia đối mặt điều trần căng thẳng về quan hệ cá nhân và cáo buộc buôn lậu chip, trong khi các cơ quan quốc tế ghi nhận nhiều diễn biến lớn từ xung đột Ukraine đến các thỏa thuận thương mại toàn cầu.",
  "stories": [
   {
-   "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
-   "summary": "Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
-   "section": 1,
+   "title": "Diễn biến liên quan đến Nvidia và CEO Jensen Huang",
+   "summary": "CEO Nvidia Jensen Huang thừa nhận các mối quan hệ tình dục với người nước ngoài trước Quốc hội Mỹ. Trong khi đó, Tổng chưởng lý New York tiến hành điều tra về những vụ việc này, còn Bộ trưởng Thương mại Mỹ kêu gọi không truy tố ông Huang vì cho rằng không gây hại cho an ninh quốc gia. Ở diễn biến khác, Lutnick đối mặt với lời kêu gọi từ chức khi từ chối nhận lỗi về việc buôn lậu chip Nvidia trong phiên điều trần.",
+   "impact": "Tham khảo",
+   "impact_reason": "Các thông tin xoay quanh cuộc điều trần và tình hình nhân sự cấp cao tại Nvidia.",
    "sector": "quoc-te",
-   "say": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết. Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan. Các báo đưa tin: BBC, VnExpress.",
-   "words": 64,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+   "section": 1,
    "outlets": [
     "BBC",
     "VnExpress"
    ],
+   "important": false,
+   "say": "Diễn biến liên quan đến Nvidia và CEO Jensen Huang. CEO Nvidia Jensen Huang thừa nhận các mối quan hệ tình dục với người nước ngoài trước Quốc hội Mỹ. Trong khi đó, Tổng chưởng lý New York tiến hành điều tra về những vụ việc này, còn Bộ trưởng Thương mại Mỹ kêu gọi không truy tố ông Huang vì cho rằng không gây hại cho an ninh quốc gia. Ở diễn biến khác, Lutnick đối mặt với lời kêu gọi từ chức khi từ chối nhận lỗi về việc buôn lậu chip Nvidia trong phiên điều trần. Các báo đưa tin: BBC, VnExpress.",
+   "words": 105,
    "items": [
     {
-     "id": "85d62c0eb5e4-1",
-     "t": "2026-12-16T16:43:49+00:00",
-     "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
+     "id": "193de4c2c4b1",
+     "t": "2026-12-17T00:18:13+00:00",
+     "title": "Sếp Nvidia Huang thừa nhận có thêm nhiều quan hệ tình dục với người nước ngoài trước các thành viên Quốc hội Mỹ",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "id": "85d62c0eb5e4",
-     "t": "2026-12-17T04:43:02+00:00",
-     "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-   "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
-   "section": 2,
-   "sector": "tai-chinh",
-   "say": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế. Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh. Theo VnExpress.",
-   "words": 47,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
+     "id": "6642431059b9",
+     "t": "2026-12-17T03:30:37+00:00",
+     "title": "Báo Mỹ: New York điều tra Nvidia về những vụ ngoại tình của Jensen Huang",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/bao-my-new-york-dieu-tra-nvidia-ve-nhung-vu-ngoai-tinh-cua-jensen-huang-5157045.html"
+    },
     {
-     "id": "49dc893ca89f",
-     "t": "2026-12-16T17:00:00+00:00",
-     "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-     "source": "VnExpress - Pháp luật",
-     "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
+     "id": "41556ede296c",
+     "t": "2026-12-17T17:09:46+00:00",
+     "title": "Bộ trưởng Thương mại Mỹ kêu gọi không truy tố Jensen Huang",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/bo-truong-thuong-mai-my-keu-goi-khong-truy-to-jensen-huang-5157401.html"
+    },
+    {
+     "id": "40c3cf6b0ec3",
+     "t": "2026-12-17T19:29:17+00:00",
+     "title": "Lutnick đối mặt với lời kêu gọi từ chức khi từ chối nhận lỗi về việc buôn lậu chip Nvidia trong phiên điều trần căng thẳng",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
     }
-   ],
-   "important": true
+   ]
   },
   {
-   "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
-   "summary": "Tổng thống công bố quyết định phủ quyết dự luật trong một bức thư đọc trước Hạ viện trước thời hạn 20 phút.",
-   "section": 1,
+   "title": "Tình hình xung đột Nga - Ukraine và an ninh quốc tế",
+   "summary": "Nga thực hiện đợt tập kích lớn vào Zaporizhzhia làm hư hại hai cầu, đồng thời diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12.000 km. Phía Ukraine gặp khó khăn về nguồn cung vũ khí và phi đội Mirage phải bắn dè sẻn, trong khi cảnh sát cho biết các thiếu nữ bị chiêu dụ để đầu độc binh sĩ Ukraine. Tại Latvia, một bảo vệ bị kết án tám năm tù vì làm gián điệp cho Nga.",
+   "impact": "Tham khảo",
+   "impact_reason": "Cập nhật các hoạt động quân sự và an ninh quốc tế.",
    "sector": "quoc-te",
-   "say": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn. Tổng thống công bố quyết định phủ quyết dự luật trong một bức thư đọc trước Hạ viện trước thời hạn 20 phút. Các báo đưa tin: BBC, VnExpress.",
-   "words": 45,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+   "section": 1,
    "outlets": [
     "BBC",
     "VnExpress"
    ],
-   "items": [
-    {
-     "id": "6b523d90eb9f-1",
-     "t": "2026-12-17T07:31:33+00:00",
-     "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-phu-quyet-du-luat-cong-bo-them-ho-so-epstein-5157204.html"
-    },
-    {
-     "id": "6b523d90eb9f",
-     "t": "2026-12-17T07:52:54+00:00",
-     "title": "Xem: Khoảnh khắc tổng thống Trump phủ quyết hồ sơ Epstein vài phút trước thời hạn",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
-   "summary": "Tổng thống Ukraine cho rằng phát ngôn của ông Trump thể hiện việc đứng về phía Nga.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'. Tổng thống Ukraine cho rằng phát ngôn của ông Trump thể hiện việc đứng về phía Nga. Theo BBC.",
-   "words": 36,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "c10984618c59",
-     "t": "2026-12-17T14:55:05+00:00",
-     "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-   "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
-   "section": 1,
-   "sector": "chien-su",
-   "say": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3000 ngôi nhà cho người định cư. Kế hoạch thúc đẩy xây dựng 3000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình. Theo BBC.",
-   "words": 54,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "e4daf7d33d47",
-     "t": "2026-12-17T13:27:38+00:00",
-     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
-   "summary": "Thiếu úy Muniz là quân nhân Mỹ đầu tiên được chấp thuận xuất ngũ vì lý do lương tâm sau khi chiến sự với Iran bùng phát.",
-   "section": 1,
-   "sector": "chien-su",
-   "say": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran. Thiếu úy Muniz là quân nhân Mỹ đầu tiên được chấp thuận xuất ngũ vì lý do lương tâm sau khi chiến sự với Iran bùng phát. Theo VnExpress.",
-   "words": 43,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "81e6dc245636",
-     "t": "2026-12-17T11:03:58+00:00",
-     "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Sara Duterte bị phế truất chức phó tổng thống Philippines và cấm hoạt động chính trị",
-   "summary": "Tòa án luận tội của Thượng viện đã kết án Sara Duterte vì tài sản không giải thích được. Theo VnExpress: Thượng viện Philippines bỏ phiếu luận tội và phế truất Phó tổng thống Sara Duterte giữa các cáo buộc.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Sara Duterte bị phế truất chức phó tổng thống Philippines và cấm hoạt động chính trị. Tòa án luận tội của Thượng viện đã kết án Sara Duterte vì tài sản không giải thích được. Theo VnExpress: Thượng viện Philippines bỏ phiếu luận tội và phế truất Phó tổng thống Sara Duterte giữa các cáo buộc. Các báo đưa tin: BBC, VnExpress.",
-   "words": 62,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-   "outlets": [
-    "BBC",
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "4e3e0b36b1e4",
-     "t": "2026-12-17T09:07:15+00:00",
-     "title": "Con gái ông Duterte bị phế truất chức Phó tổng thống Philippines",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/con-gai-ong-duterte-bi-phe-truat-chuc-pho-tong-thong-philippines-5157291.html"
-    },
-    {
-     "id": "8265865313ca",
-     "t": "2026-12-17T11:20:14+00:00",
-     "title": "Sara Duterte bị phế truất chức phó tổng thống Philippines và cấm hoạt động chính trị",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-   "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
-   "section": 1,
-   "sector": "chien-su",
-   "say": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ. Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe. Theo BBC.",
-   "words": 51,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "078d750e68e0",
-     "t": "2026-12-16T16:02:12+00:00",
-     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Món bánh đặc sản 'cứng như đá' có thể tích trữ cả năm của người Italy",
-   "summary": "Món bánh friselle của người Italy nổi tiếng với khả năng lưu trữ dài ngày trong bối cảnh nhiều nước kêu gọi chuẩn bị túi sinh tồn.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Món bánh đặc sản 'cứng như đá' có thể tích trữ cả năm của người Italy. Món bánh friselle của người Italy nổi tiếng với khả năng lưu trữ dài ngày trong bối cảnh nhiều nước kêu gọi chuẩn bị túi sinh tồn. Theo VnExpress.",
-   "words": 45,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "3856648a0863",
-     "t": "2026-12-17T14:00:00+00:00",
-     "title": "Món bánh đặc sản 'cứng như đá' có thể tích trữ cả năm của người Italy",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/mon-banh-dac-san-cung-nhu-da-co-the-tich-tru-ca-nam-cua-nguoi-italy-5156869.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
-   "summary": "Cơ quan hành pháp EU xử phạt TikTok hơn 2 tỷ USD với cáo buộc nền tảng này thiết kế gây nghiện và có hại cho người dùng.",
-   "section": 1,
-   "sector": "tin-khac",
-   "say": "TikTok bị phạt hơn 2 tỷ đô la Mỹ vì 'thiết kế gây nghiện'. Cơ quan hành pháp Liên minh châu Âu xử phạt TikTok hơn 2 tỷ đô la Mỹ với cáo buộc nền tảng này thiết kế gây nghiện và có hại cho người dùng. Theo VnExpress.",
-   "words": 49,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d07657197494",
-     "t": "2026-12-17T12:35:30+00:00",
-     "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Khoảnh khắc ông Trump đề nghị lãnh đạo dự G20 lấy bảng tên về làm kỷ niệm",
-   "summary": "Khoảnh khắc ông Trump đề nghị các lãnh đạo dự G20 lấy bảng tên về làm kỷ niệm và Tổng thống Thổ Nhĩ Kỳ đã gỡ tấm biển đưa cho trợ lý.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Khoảnh khắc ông Trump đề nghị lãnh đạo dự G20 lấy bảng tên về làm kỷ niệm. Khoảnh khắc ông Trump đề nghị các lãnh đạo dự G20 lấy bảng tên về làm kỷ niệm và Tổng thống Thổ Nhĩ Kỳ đã gỡ tấm biển đưa cho trợ lý. Theo VnExpress.",
-   "words": 51,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "41f4e9fac205",
-     "t": "2026-12-17T12:18:55+00:00",
-     "title": "Khoảnh khắc ông Trump đề nghị lãnh đạo dự G20 lấy bảng tên về làm kỷ niệm",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/khoanh-khac-ong-trump-de-nghi-lanh-dao-du-g20-lay-bang-ten-ve-lam-ky-niem-5157290.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Tài phiệt Nga đối mặt vụ kiện ly hôn đắt giá nhất ở Anh",
-   "summary": "Vợ cũ tỷ phú Nga Vladimir Potanin đòi bồi thường 2,9 tỷ USD sau 12 năm ly hôn trong vụ tranh chấp tốn kém nhất lịch sử Anh.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Tài phiệt Nga đối mặt vụ kiện ly hôn đắt giá nhất ở Anh. Vợ cũ tỷ phú Nga Vladimir Potanin đòi bồi thường 2,9 tỷ đô la Mỹ sau 12 năm ly hôn trong vụ tranh chấp tốn kém nhất lịch sử Anh. Theo VnExpress.",
-   "words": 47,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "9e99407a3506",
-     "t": "2026-12-17T12:00:00+00:00",
-     "title": "Tài phiệt Nga đối mặt vụ kiện ly hôn đắt giá nhất ở Anh",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tai-phiet-nga-doi-mat-vu-kien-ly-hon-dat-gia-nhat-o-anh-5157103.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nam Phi chỉ trích Nigeria và Kenya vì giữ im lặng về việc bị loại khỏi G20",
-   "summary": "Nam Phi lên tiếng chỉ trích Nigeria và Kenya do giữ im lặng khi quốc gia này không được mời tham dự hội nghị thượng đỉnh G20.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Nam Phi chỉ trích Nigeria và Kenya vì giữ im lặng về việc bị loại khỏi G20. Nam Phi lên tiếng chỉ trích Nigeria và Kenya do giữ im lặng khi quốc gia này không được mời tham dự hội nghị thượng đỉnh G20. Theo BBC.",
-   "words": 46,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "a13608dfee87",
-     "t": "2026-12-17T10:55:00+00:00",
-     "title": "Nam Phi chỉ trích Nigeria và Kenya vì giữ im lặng về việc bị loại khỏi G20",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nga 'tập kích lớn chưa từng thấy' vào Zaporizhzhia, đánh hỏng loạt cầu",
-   "summary": "Nga thực hiện đợt tập kích lớn vào thành phố Zaporizhzhia do Ukraine kiểm soát, làm hư hại hai cây cầu.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Nga 'tập kích lớn chưa từng thấy' vào Zaporizhzhia, đánh hỏng loạt cầu. Nga thực hiện đợt tập kích lớn vào thành phố Zaporizhzhia do Ukraine kiểm soát, làm hư hại hai cây cầu. Theo VnExpress.",
-   "words": 36,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "030739fb5bfb",
-     "t": "2026-12-17T08:46:14+00:00",
-     "title": "Nga 'tập kích lớn chưa từng thấy' vào Zaporizhzhia, đánh hỏng loạt cầu",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nga-tap-kich-lon-chua-tung-thay-vao-zaporizhzhia-danh-hong-loat-cau-5157251.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Tòa chưa tuyên án, tiếp tục truy hỏi Shark Thủy hơn 8.400 tỷ đồng 'đã đi đâu'",
-   "summary": "Tòa án quyết định tiếp tục xét hỏi Shark Thủy và các bị cáo vì việc sử dụng hơn 8.400 tỷ đồng bị cáo buộc chiếm đoạt còn nhiều điểm chưa rõ.",
-   "section": 2,
-   "sector": "tin-khac",
-   "say": "Tòa chưa tuyên án, tiếp tục truy hỏi Shark Thủy hơn 8400 tỷ đồng 'đã đi đâu'. Tòa án quyết định tiếp tục xét hỏi Shark Thủy và các bị cáo vì việc sử dụng hơn 8400 tỷ đồng bị cáo buộc chiếm đoạt còn nhiều điểm chưa rõ. Theo VnExpress.",
-   "words": 51,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "ce8e0affbce9",
-     "t": "2026-12-17T08:19:08+00:00",
-     "title": "Tòa chưa tuyên án, tiếp tục truy hỏi Shark Thủy hơn 8.400 tỷ đồng 'đã đi đâu'",
-     "source": "VnExpress - Pháp luật",
-     "url": "https://vnexpress.net/toa-chua-tuyen-an-tiep-tuc-truy-hoi-shark-thuy-hon-8-400-ty-dong-da-di-dau-5157245.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Đề xuất tiền ăn ca cao nhất 35.000 đồng theo vùng lương tối thiểu",
-   "summary": "Công đoàn Việt Nam đề xuất thương lượng giá trị bữa ăn ca theo vùng lương tối thiểu vào năm 2027 với mức cao nhất từ 35.000 đồng.",
-   "section": 1,
-   "sector": "doi-song",
-   "say": "Đề xuất tiền ăn ca cao nhất 35000 đồng theo vùng lương tối thiểu. Công đoàn Việt Nam đề xuất thương lượng giá trị bữa ăn ca theo vùng lương tối thiểu vào năm 2027 với mức cao nhất từ 35000 đồng. Theo VnExpress.",
-   "words": 44,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "9413d52e9c18",
-     "t": "2026-12-17T07:25:31+00:00",
-     "title": "Đề xuất tiền ăn ca cao nhất 35.000 đồng theo vùng lương tối thiểu",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/de-xuat-tien-an-ca-cao-nhat-35-000-dong-theo-vung-luong-toi-thieu-5157185.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Đồng Tháp xây đại lộ 10 làn xe nối cao tốc TP HCM - Trung Lương",
-   "summary": "Đồng Tháp dự kiến hoàn thành đại lộ Hùng Vương dài 9,2 km với 10 làn xe nối Mỹ Tho với cao tốc vào năm 2028.",
-   "section": 1,
-   "sector": "xay-dung",
-   "say": "Đồng Tháp xây đại lộ 10 làn xe nối cao tốc Thành phố Hồ Chí Minh, Trung Lương. Đồng Tháp dự kiến hoàn thành đại lộ Hùng Vương dài 9,2 ki lô mét với 10 làn xe nối Mỹ Tho với cao tốc vào năm 2028. Theo VnExpress.",
-   "words": 49,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a9b71e29fd04",
-     "t": "2026-12-17T02:32:36+00:00",
-     "title": "Diện mạo đoạn cao tốc 10 làn xe đầu tiên cả nước",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/dien-mao-doan-cao-toc-10-lan-xe-dau-tien-ca-nuoc-5156932.html"
-    },
-    {
-     "id": "51bae36f2fc1",
-     "t": "2026-12-17T05:00:15+00:00",
-     "title": "Vợ chồng tử vong dưới gầm xe đầu kéo",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/vo-chong-tu-vong-duoi-gam-xe-dau-keo-5157156.html"
-    },
-    {
-     "id": "fcd15c186af5",
-     "t": "2026-12-17T05:38:22+00:00",
-     "title": "Đồng Tháp xây đại lộ 10 làn xe nối cao tốc TP HCM - Trung Lương",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/dai-lo-hung-vuong-noi-my-tho-voi-cao-toc-5157121.html"
-    },
-    {
-     "id": "3f4ed3916e8f",
-     "t": "2026-12-17T07:17:00+00:00",
-     "title": "Ôtô đầu kéo cháy ngùn ngụt trên cao tốc Bến Lức - Long Thành",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/oto-dau-keo-chay-ngun-ngut-tren-cao-toc-ben-luc-long-thanh-5157220.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nga diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12.000 km",
-   "summary": "Lực lượng Tên lửa Chiến lược Nga thực hiện diễn tập tuần tra chiến đấu với tổ hợp tên lửa RS-24 Yars.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Nga diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12000 ki lô mét. Lực lượng Tên lửa Chiến lược Nga thực hiện diễn tập tuần tra chiến đấu với tổ hợp tên lửa RS-24 Yars. Theo VnExpress.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "118a6f2309fd",
-     "t": "2026-12-17T07:11:19+00:00",
-     "title": "Nga diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12.000 km",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nga-dien-tap-chien-dau-voi-ten-lua-dan-dao-tam-ban-12-000-km-5157123.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Trung úy Ukraine kể khoảnh khắc lao xe qua 'tử địa' cứu đồng đội",
-   "summary": "Một trung úy Ukraine lái xe vượt qua bãi mìn để cứu đồng đội bị tập kích.",
-   "section": 1,
-   "sector": "chien-su",
-   "say": "Trung úy Ukraine kể khoảnh khắc lao xe qua 'tử địa' cứu đồng đội. Một trung úy Ukraine lái xe vượt qua bãi mìn để cứu đồng đội bị tập kích. Theo VnExpress.",
-   "words": 33,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "95d793418b73",
-     "t": "2026-12-17T04:41:37+00:00",
-     "title": "Trung úy Ukraine kể khoảnh khắc lao xe qua 'tử địa' cứu đồng đội",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/trung-uy-ukraine-ke-khoanh-khac-lao-xe-qua-tu-dia-cuu-dong-doi-5157009.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Phương tiện ngầm cảm tử mang tên Yết Kiêu",
-   "summary": "YK-15C mang tên Yết Kiêu là phương tiện ngầm không người lái do Việt Nam chế tạo dùng để tấn công tàu chiến.",
-   "section": 1,
-   "sector": "doi-song",
-   "say": "Phương tiện ngầm cảm tử mang tên Yết Kiêu. YK-15C mang tên Yết Kiêu là phương tiện ngầm không người lái do Việt Nam chế tạo dùng để tấn công tàu chiến. Theo VnExpress.",
-   "words": 35,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "3925285a790c",
-     "t": "2026-12-17T04:30:00+00:00",
-     "title": "Phương tiện ngầm cảm tử mang tên Yết Kiêu",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/phuong-tien-ngam-cam-tu-mang-ten-yet-kieu-5156329.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nỗi sợ AI không còn dừng ở chuyện mất việc làm",
-   "summary": "Nhiều người lo sợ AI gây diệt vong và giảm tư duy phản biện, khiến chuyên gia tâm lý phải tìm phương pháp điều trị mới.",
-   "section": 1,
-   "sector": "doi-song",
-   "say": "Nỗi sợ ây ai không còn dừng ở chuyện mất việc làm. Nhiều người lo sợ ây ai gây diệt vong và giảm tư duy phản biện, khiến chuyên gia tâm lý phải tìm phương pháp điều trị mới. Theo VnExpress.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "4b35993eb0fb",
-     "t": "2026-12-17T03:37:24+00:00",
-     "title": "Nỗi sợ AI không còn dừng ở chuyện mất việc làm",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/noi-so-ai-khong-con-dung-o-chuyen-mat-viec-lam-5156970.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
-   "summary": "Một con khỉ đuôi lợn nặng 7 kg cào bị thương ba trẻ em và một phụ nữ tại Lâm Đồng đã bị bắn thuốc mê để bắt giữ.",
-   "section": 1,
-   "sector": "chien-su",
-   "say": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng. Một con khỉ đuôi lợn nặng 7 ki lô gam cào bị thương ba trẻ em và một phụ nữ tại Lâm Đồng đã bị bắn thuốc mê để bắt giữ. Theo VnExpress.",
-   "words": 45,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "66c1e1b751cc",
-     "t": "2026-12-17T03:33:24+00:00",
-     "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/bat-giu-khi-duoi-lon-tan-cong-4-nguoi-o-lam-dong-5157100.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ USD",
-   "summary": "Chương trình tên lửa LGM-35A Sentinel của Mỹ tiếp tục đội giá lên mức 155-185 tỷ USD, tăng đáng kể so với ước tính ban đầu.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ đô la Mỹ. Chương trình tên lửa LGM-35A Sentinel của Mỹ tiếp tục đội giá lên mức 155-185 tỷ đô la Mỹ, tăng đáng kể so với ước tính ban đầu. Theo VnExpress.",
-   "words": 51,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a79e16664d06",
-     "t": "2026-12-17T03:21:08+00:00",
-     "title": "Dự án tên lửa xuyên lục địa Mỹ tiếp tục đội giá, chạm mốc 185 tỷ USD",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/du-an-ten-lua-xuyen-luc-dia-my-tiep-tuc-doi-gia-cham-moc-185-ty-usd-5157026.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Bằng cử nhân ở Mỹ 'mất giá'",
-   "summary": "Bằng cử nhân tại Mỹ không còn là sự đảm bảo cho cuộc sống tốt đẹp trong bối cảnh giá nhà và sinh hoạt phí tăng cao.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Bằng cử nhân ở Mỹ 'mất giá'. Bằng cử nhân tại Mỹ không còn là sự đảm bảo cho cuộc sống tốt đẹp trong bối cảnh giá nhà và sinh hoạt phí tăng cao. Theo VnExpress.",
-   "words": 36,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "ad731234fd14",
-     "t": "2026-12-17T02:45:00+00:00",
-     "title": "Bằng cử nhân ở Mỹ 'mất giá'",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/bang-cu-nhan-o-my-mat-gia-5156093.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Triều Tiên mở nhà máy, trung tâm thương mại gần biên giới với Trung Quốc",
-   "summary": "Triều Tiên khánh thành một tổ hợp giải trí có trung tâm thương mại cùng nhà máy chế biến rau củ ở khu vực giáp Trung Quốc.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Triều Tiên mở nhà máy, trung tâm thương mại gần biên giới với Trung Quốc. Triều Tiên khánh thành một tổ hợp giải trí có trung tâm thương mại cùng nhà máy chế biến rau củ ở khu vực giáp Trung Quốc. Theo VnExpress.",
-   "words": 44,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "854d37a39cc4",
-     "t": "2026-12-17T02:24:41+00:00",
-     "title": "Triều Tiên mở nhà máy, trung tâm thương mại gần biên giới với Trung Quốc",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/trieu-tien-mo-nha-may-trung-tam-thuong-mai-gan-bien-gioi-voi-trung-quoc-5157016.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
-   "summary": "Đội tiêm kích Mirage 2000-5F của Ukraine gặp khó khăn và phải bắn dè sẻn do tổn thất chiến đấu và nguồn cung vũ khí hạn chế.",
-   "section": 1,
-   "sector": "chien-su",
-   "say": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa. Đội tiêm kích Mirage 2000-5F của Ukraine gặp khó khăn và phải bắn dè sẻn do tổn thất chiến đấu và nguồn cung vũ khí hạn chế. Theo VnExpress.",
-   "words": 42,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "cff1e0143975",
-     "t": "2026-12-17T01:20:24+00:00",
-     "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/phi-doi-mirage-ukraine-phai-ban-de-sen-vi-doi-ten-lua-5156883.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Hội đồng Bảo an chưa tìm được lãnh đạo Liên Hợp Quốc",
-   "summary": "Hội đồng Bảo an chưa đạt đồng thuận về người kế nhiệm Tổng thư ký Antonio Guterres qua cuộc bỏ phiếu mới nhất.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Hội đồng Bảo an chưa tìm được lãnh đạo Liên Hợp Quốc. Hội đồng Bảo an chưa đạt đồng thuận về người kế nhiệm Tổng thư ký Antonio Guterres qua cuộc bỏ phiếu mới nhất. Theo VnExpress.",
-   "words": 37,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "ad9be1e04c7c",
-     "t": "2026-12-17T01:09:16+00:00",
-     "title": "Hội đồng Bảo an chưa tìm được lãnh đạo Liên Hợp Quốc",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/hoi-dong-bao-an-chua-tim-duoc-lanh-dao-lien-hop-quoc-5156996.html"
-    },
-    {
-     "id": "0399c8932f71",
-     "t": "2026-12-17T01:09:16+00:00",
-     "title": "LHQ vẫn bế tắc trong nỗ lực tìm Tổng thư ký mới",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/lhq-van-be-tac-trong-no-luc-tim-tong-thu-ky-moi-5156996.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
-   "summary": "Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine. Cảnh sát cho biết khoảng 60 binh sĩ Ukraine đã trở thành nạn nhân của thủ đoạn này, với một số nghi phạm là trẻ em. Theo BBC.",
-   "words": 46,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "e9db133c913b",
-     "t": "2026-12-17T00:30:57+00:00",
-     "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
-   "summary": "Chiếc máy bay Learjet 60 đã đổi hướng tránh thời tiết xấu và phớt lờ cảnh báo trước khi rơi tại Florida.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ. Chiếc máy bay Learjet 60 đã đổi hướng tránh thời tiết xấu và phớt lờ cảnh báo trước khi rơi tại Florida. Theo VnExpress.",
-   "words": 38,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a8bdb481f1f5",
-     "t": "2026-12-16T23:56:47+00:00",
-     "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/he-lo-dien-bien-truoc-vu-may-bay-roi-nhu-ten-lua-o-my-5156990.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Bảo vệ Latvia bị bỏ tù vì làm gián điệp cho Nga",
-   "summary": "Igors Andrejevs bị kết án tám năm tù vì tội thu thập thông tin về những người ủng hộ Ukraine và hệ thống phòng thủ biên giới.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Bảo vệ Latvia bị bỏ tù vì làm gián điệp cho Nga. Igors Andrejevs bị kết án tám năm tù vì tội thu thập thông tin về những người ủng hộ Ukraine và hệ thống phòng thủ biên giới. Theo BBC.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
+   "important": false,
+   "say": "Tình hình xung đột Nga, Ukraine và an ninh quốc tế. Nga thực hiện đợt tập kích lớn vào Zaporizhzhia làm hư hại hai cầu, đồng thời diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12000 ki lô mét. Phía Ukraine gặp khó khăn về nguồn cung vũ khí và phi đội Mirage phải bắn dè sẻn, trong khi cảnh sát cho biết các thiếu nữ bị chiêu dụ để đầu độc binh sĩ Ukraine. Tại Latvia, một bảo vệ bị kết án tám năm tù vì làm gián điệp cho Nga. Các báo đưa tin: BBC, VnExpress.",
+   "words": 101,
    "items": [
     {
      "id": "f8602e692291",
@@ -786,354 +114,117 @@
      "title": "Bảo vệ Latvia bị bỏ tù vì làm gián điệp cho Nga",
      "source": "BBC - World",
      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Lý do Brazil không tán thành tuyên bố G20",
-   "summary": "Brazil không ủng hộ tuyên bố G20 do Mỹ công bố do bất đồng về mục tiêu khí hậu và sự vắng mặt của đại diện Nam Phi.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Lý do Brazil không tán thành tuyên bố G20. Brazil không ủng hộ tuyên bố G20 do Mỹ công bố do bất đồng về mục tiêu khí hậu và sự vắng mặt của đại diện Nam Phi. Theo VnExpress.",
-   "words": 39,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
+    },
     {
-     "id": "fc455595ac65",
-     "t": "2026-12-16T22:00:00+00:00",
-     "title": "Lý do Brazil không tán thành tuyên bố G20",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ly-do-brazil-khong-tan-thanh-tuyen-bo-g20-5156814.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
-   "summary": "BBC Verify phân tích đoạn phim camera an ninh ghi lại diễn biến trước vụ sát hại Liang Jie Cai tại tòa.",
-   "section": 1,
-   "sector": "chien-su",
-   "say": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York. BBC Verify phân tích đoạn phim camera an ninh ghi lại diễn biến trước vụ sát hại Liang Jie Cai tại tòa. Theo BBC.",
-   "words": 48,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "052280b27011",
-     "t": "2026-12-16T21:30:21+00:00",
-     "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
+     "id": "e9db133c913b",
+     "t": "2026-12-17T00:30:57+00:00",
+     "title": "Các thiếu nữ dễ bị tổn thương bị Nga chiêu dụ để đầu độc binh sĩ ở Ukraine",
      "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "cff1e0143975",
+     "t": "2026-12-17T01:20:24+00:00",
+     "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/phi-doi-mirage-ukraine-phai-ban-de-sen-vi-doi-ten-lua-5156883.html"
+    },
+    {
+     "id": "118a6f2309fd",
+     "t": "2026-12-17T07:11:19+00:00",
+     "title": "Nga diễn tập chiến đấu với tên lửa đạn đạo tầm bắn 12.000 km",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nga-dien-tap-chien-dau-voi-ten-lua-dan-dao-tam-ban-12-000-km-5157123.html"
+    },
+    {
+     "id": "030739fb5bfb",
+     "t": "2026-12-17T08:46:14+00:00",
+     "title": "Nga 'tập kích lớn chưa từng thấy' vào Zaporizhzhia, đánh hỏng loạt cầu",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nga-tap-kich-lon-chua-tung-thay-vao-zaporizhzhia-danh-hong-loat-cau-5157251.html"
     }
-   ],
-   "important": false
+   ]
   },
   {
-   "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-   "summary": "Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1.000 hộ dân.",
-   "section": 1,
-   "sector": "tai-chinh",
-   "say": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn. Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1000 hộ dân. Theo VnExpress.",
-   "words": 39,
+   "title": "Các quyết định pháp lý và tranh chấp quốc tế nổi bật",
+   "summary": "Cơ quan hành pháp EU xử phạt TikTok hơn 2 tỷ USD với cáo buộc nền tảng thiết kế gây nghiện. Tại Anh, vợ cũ tỷ phú Nga Vladimir Potanin đòi bồi thường 2,9 tỷ USD trong vụ tranh chấp ly hôn đắt giá nhất lịch sử nước này. Ngoài ra, Tổng thống Trump đã phủ quyết dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
    "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
+   "impact_reason": "Tin tức về các phán quyết pháp lý và tranh chấp tài chính quốc tế lớn.",
+   "sector": "quoc-te",
+   "section": 1,
    "outlets": [
     "VnExpress"
    ],
+   "important": false,
+   "say": "Các quyết định pháp lý và tranh chấp quốc tế nổi bật. Cơ quan hành pháp Liên minh châu Âu xử phạt TikTok hơn 2 tỷ đô la Mỹ với cáo buộc nền tảng thiết kế gây nghiện. Tại Anh, vợ cũ tỷ phú Nga Vladimir Potanin đòi bồi thường 2,9 tỷ đô la Mỹ trong vụ tranh chấp ly hôn đắt giá nhất lịch sử nước này. Ngoài ra, Tổng thống Trump đã phủ quyết dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein. Theo VnExpress.",
+   "words": 94,
    "items": [
     {
-     "id": "edd87bff99b7",
-     "t": "2026-12-16T17:23:39+00:00",
-     "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship",
-   "summary": "SpaceX dự kiến thử nghiệm thu hồi cả tầng đẩy Super Heavy và tàu vũ trụ của tên lửa Starship trong cùng một chuyến bay.",
-   "section": 1,
-   "sector": "chien-su",
-   "say": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship. SpaceX dự kiến thử nghiệm thu hồi cả tầng đẩy Super Heavy và tàu vũ trụ của tên lửa Starship trong cùng một chuyến bay. Theo VnExpress.",
-   "words": 40,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
+     "id": "cb21aa58a8e6",
+     "t": "2026-12-17T07:31:33+00:00",
+     "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-trump-phu-quyet-du-luat-cong-bo-them-ho-so-epstein-5157204.html"
+    },
     {
-     "id": "cb5a07b598ac",
-     "t": "2026-12-16T17:00:00+00:00",
-     "title": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship",
+     "id": "9e99407a3506",
+     "t": "2026-12-17T12:00:00+00:00",
+     "title": "Tài phiệt Nga đối mặt vụ kiện ly hôn đắt giá nhất ở Anh",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tai-phiet-nga-doi-mat-vu-kien-ly-hon-dat-gia-nhat-o-anh-5157103.html"
+    },
+    {
+     "id": "d07657197494",
+     "t": "2026-12-17T12:35:30+00:00",
+     "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
      "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/spacex-se-thu-lai-viec-thu-hoi-ca-hai-tang-ten-lua-starship-5156671.html"
+     "url": "https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html"
     }
-   ],
-   "important": false
+   ]
   },
   {
-   "title": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027",
-   "summary": "Bộ trưởng Xây dựng yêu cầu nghiên cứu phân chia dự án đường sắt tốc độ cao Bắc Nam và phấn đấu khởi công vào cuối năm 2027.",
-   "section": 1,
-   "sector": "xay-dung",
-   "say": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027. Bộ trưởng Xây dựng yêu cầu nghiên cứu phân chia dự án đường sắt tốc độ cao Bắc Nam và phấn đấu khởi công vào cuối năm 2027. Theo VnExpress.",
-   "words": 42,
+   "title": "Thông tin thời sự và phát triển hạ tầng tại Việt Nam",
+   "summary": "Bộ ba thiết giáp và pháo nhiệt áp do Việt Nam tự sản xuất lần đầu xuất hiện tại Triển lãm Quốc phòng quốc tế 2026. Bộ Xây dựng yêu cầu phấn đấu khởi công đường sắt tốc độ cao Bắc Nam vào cuối năm 2027. Đồng thời, miền Bắc tiếp tục chịu đợt rét sâu với nhiệt độ vùng núi xuống thấp.",
    "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
+   "impact_reason": "Cập nhật các sự kiện quốc phòng, hạ tầng và thời tiết trong nước.",
+   "sector": "tin-khac",
+   "section": 1,
    "outlets": [
     "VnExpress"
    ],
+   "important": false,
+   "say": "Thông tin thời sự và phát triển hạ tầng tại Việt Nam. Bộ ba thiết giáp và pháo nhiệt áp do Việt Nam tự sản xuất lần đầu xuất hiện tại Triển lãm Quốc phòng quốc tế 2026. Bộ Xây dựng yêu cầu phấn đấu khởi công đường sắt tốc độ cao Bắc Nam vào cuối năm 2027. Đồng thời, miền Bắc tiếp tục chịu đợt rét sâu với nhiệt độ vùng núi xuống thấp. Theo VnExpress.",
+   "words": 77,
    "items": [
+    {
+     "id": "98475a439d59",
+     "t": "2026-12-17T07:17:37+00:00",
+     "title": "Miền Bắc rét sâu, Mẫu Sơn xuống 4 độ C",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/mien-bac-ret-sau-mau-son-xuong-4-do-c-5157219.html"
+    },
     {
      "id": "82fa90f413b7",
      "t": "2026-12-17T14:10:32+00:00",
      "title": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/phan-dau-khoi-cong-duong-sat-toc-do-cao-cuoi-nam-2027-5157381.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Trang phục táo bạo của sao ngoại năm 2026",
-   "summary": "Trang phục dự Met Gala của siêu mẫu Irina Shayk thu hút sự chú ý với áo ngực nhỏ, hở gần hết thân trên.",
-   "section": 3,
-   "sector": "tin-khac",
-   "say": "Trang phục táo bạo của sao ngoại năm 2026. Trang phục dự Met Gala của siêu mẫu Irina Shayk thu hút sự chú ý với áo ngực nhỏ, hở gần hết thân trên. Theo VnExpress.",
-   "words": 35,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
+    },
     {
-     "id": "fbd01f9447dc",
-     "t": "2026-12-17T13:26:00+00:00",
-     "title": "Trang phục táo bạo của sao ngoại năm 2026",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/trang-phuc-tao-bao-cua-sao-ngoai-nam-2026-5156582.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nữ nhà báo nêu lý do nằm trong danh sách hưởng 20 triệu USD từ Warren Buffett",
-   "summary": "Nữ nhà báo Becky Quick lý giải ý tốt của Warren Buffett khi đưa cô vào danh sách hưởng 20 triệu USD có thể do con gái cô mắc bệnh hiểm nghèo.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Nữ nhà báo nêu lý do nằm trong danh sách hưởng 20 triệu đô la Mỹ từ Warren Buffett. Nữ nhà báo Becky Quick lý giải ý tốt của Warren Buffett khi đưa cô vào danh sách hưởng 20 triệu đô la Mỹ có thể do con gái cô mắc bệnh hiểm nghèo. Theo VnExpress.",
-   "words": 55,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
+     "id": "401e922ce61e",
+     "t": "2026-12-17T18:00:00+00:00",
+     "title": "Uy lực bộ ba thiết giáp do Việt Nam chế tạo",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/uy-luc-bo-ba-thiet-giap-do-viet-nam-che-tao-5156474.html"
+    },
     {
-     "id": "7cc5deced107",
-     "t": "2026-12-17T13:00:00+00:00",
-     "title": "Nữ nhà báo nêu lý do nằm trong danh sách hưởng 20 triệu USD từ Warren Buffett",
+     "id": "d24ad451e08b",
+     "t": "2026-12-17T18:00:00+00:00",
+     "title": "Truyền thông quốc tế ấn tượng với pháo nhiệt áp Việt Nam tự sản xuất",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nu-nha-bao-neu-ly-do-nam-trong-danh-sach-huong-20-trieu-usd-tu-warren-buffett-5157266.html"
+     "url": "https://vnexpress.net/truyen-thong-quoc-te-an-tuong-voi-phao-nhiet-ap-viet-nam-tu-san-xuat-5157319.html"
     }
-   ],
-   "important": false
-  },
-  {
-   "title": "Bé 3 tuổi một mình tìm người cứu bà bị xuất huyết não",
-   "summary": "Một bé gái 3 tuổi ở Hồ Nam đã chạy 200 mét một mình để nhờ hàng xóm cứu giúp sau khi bà bị xuất huyết não.",
-   "section": 1,
-   "sector": "quoc-te",
-   "say": "Bé 3 tuổi một mình tìm người cứu bà bị xuất huyết não. Một bé gái 3 tuổi ở Hồ Nam đã chạy 200 mét một mình để nhờ hàng xóm cứu giúp sau khi bà bị xuất huyết não. Theo VnExpress.",
-   "words": 42,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "37ffd8261dd4",
-     "t": "2026-12-17T12:48:28+00:00",
-     "title": "Bé 3 tuổi một mình tìm người cứu bà bị xuất huyết não",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/be-3-tuoi-mot-minh-tim-nguoi-cuu-ba-bi-xuat-huyet-nao-5157371.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Victor Vũ đóng tàu quay phim trên biển",
-   "summary": "Đạo diễn Victor Vũ và êkíp hơn 10 người đóng tàu trên biển Quảng Trị để quay \"Thám tử Kiên 2\" - phim lấy bối cảnh thế kỷ 19, ra rạp dịp Tết Đinh Mùi.",
-   "section": 3,
-   "sector": "tin-khac",
-   "say": "Victor Vũ đóng tàu quay phim trên biển. Đạo diễn Victor Vũ và êkíp hơn 10 người đóng tàu trên biển Quảng Trị để quay Thám tử Kiên 2, phim lấy bối cảnh thế kỷ 19, ra rạp dịp Tết Đinh Mùi. Theo VnExpress.",
-   "words": 44,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "10ba0461107d",
-     "t": "2026-12-17T12:30:00+00:00",
-     "title": "Victor Vũ đóng tàu quay phim trên biển",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/victor-vu-dong-tau-quay-phim-tren-bien-5157234.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "'Đát Kỷ đẹp nhất màn ảnh' cảm ơn chồng nâng niu, chăm sóc",
-   "summary": "Diễn viên người Nga Na Nhiên cảm ơn thiếu gia Hoắc Khải Sơn, thề hẹn yêu thương suốt bốn mùa khi cử hành hôn lễ ở Hong Kong.",
-   "section": 3,
-   "sector": "tin-khac",
-   "say": "'Đát Kỷ đẹp nhất màn ảnh' cảm ơn chồng nâng niu, chăm sóc. Diễn viên người Nga Na Nhiên cảm ơn thiếu gia Hoắc Khải Sơn, thề hẹn yêu thương suốt bốn mùa khi cử hành hôn lễ ở Hong Kong. Theo VnExpress.",
-   "words": 43,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "b7947dad9a33",
-     "t": "2026-12-17T11:30:00+00:00",
-     "title": "'Đát Kỷ đẹp nhất màn ảnh' cảm ơn chồng nâng niu, chăm sóc",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/dat-ky-dep-nhat-man-anh-cam-on-chong-nang-niu-cham-soc-5157240.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Khán giả nhiều nước đổ xô xem 'Dune 3' và 'Avengers: Doomsday'",
-   "summary": "Nhiều người ở Mỹ, các nước châu Âu và châu Á đặt vé xem liên tiếp bom tấn \"Dune 3\" và \"Avengers: Doomsday\" khi hai phim ra rạp cùng ngày.",
-   "section": 3,
-   "sector": "quoc-te",
-   "say": "Khán giả nhiều nước đổ xô xem 'Dune 3' và 'Avengers: Doomsday'. Nhiều người ở Mỹ, các nước châu Âu và châu Á đặt vé xem liên tiếp bom tấn Dune 3 và Avengers: Doomsday khi hai phim ra rạp cùng ngày. Theo VnExpress.",
-   "words": 44,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "1166dea22e55",
-     "t": "2026-12-17T10:35:33+00:00",
-     "title": "Khán giả nhiều nước đổ xô xem 'Dune 3' và 'Avengers: Doomsday'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/khan-gia-nhieu-nuoc-do-xo-xem-dune-3-va-avengers-doomsday-5157176.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Lễ vu quy của Thảo Tâm 'Mắt biếc'",
-   "summary": "Thảo Tâm, 26 tuổi, nổi tiếng với phim \"Mắt biếc\", tổ chức lễ vu quy cùng bạn trai sau hai năm hẹn hò.",
-   "section": 3,
-   "sector": "tin-khac",
-   "say": "Lễ vu quy của Thảo Tâm 'Mắt biếc'. Thảo Tâm, 26 tuổi, nổi tiếng với phim Mắt biếc, tổ chức lễ vu quy cùng bạn trai sau hai năm hẹn hò. Theo VnExpress.",
-   "words": 33,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "7623f9a33a8f",
-     "t": "2026-12-17T08:35:04+00:00",
-     "title": "Lễ vu quy của Thảo Tâm 'Mắt biếc'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/le-vu-quy-cua-thao-tam-mat-biec-5157210.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "'Tô Ngọc Vân - Nét vẽ vượt thời gian'",
-   "summary": "Những bức tranh nổi tiếng về thiếu nữ, quân dân trong kháng chiến của danh họa Tô Ngọc Vân được giới thiệu trong sách ảnh.",
-   "section": 3,
-   "sector": "tin-khac",
-   "say": "'Tô Ngọc Vân, Nét vẽ vượt thời gian'. Những bức tranh nổi tiếng về thiếu nữ, quân dân trong kháng chiến của danh họa Tô Ngọc Vân được giới thiệu trong sách ảnh. Theo VnExpress.",
-   "words": 35,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "b55b561ee96e",
-     "t": "2026-12-17T07:46:11+00:00",
-     "title": "'Tô Ngọc Vân - Nét vẽ vượt thời gian'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/to-ngoc-van-net-ve-vuot-thoi-gian-5156756.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Cựu Thủ tướng Canada: 'Tôi và Katy Perry tâm đầu ý hợp'",
-   "summary": "Cựu Thủ tướng Justin Trudeau nói ông và Katy Perry hợp nhau từ những tin nhắn đầu tiên và tình cảm cứ thế phát triển tự nhiên.",
-   "section": 3,
-   "sector": "tin-khac",
-   "say": "Cựu Thủ tướng Canada: 'Tôi và Katy Perry tâm đầu ý hợp'. Cựu Thủ tướng Justin Trudeau nói ông và Katy Perry hợp nhau từ những tin nhắn đầu tiên và tình cảm cứ thế phát triển tự nhiên. Theo VnExpress.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "3443dd3fba97",
-     "t": "2026-12-17T05:11:14+00:00",
-     "title": "Cựu Thủ tướng Canada: 'Tôi và Katy Perry tâm đầu ý hợp'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/cuu-thu-tuong-canada-toi-va-katy-perry-tam-dau-y-hop-5157033.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Hòa Minzy và bạn bè dự lễ ăn hỏi của cầu thủ Văn Toàn",
-   "summary": "Ca sĩ Hòa Minzy, diễn viên Hải Nam cùng bạn bè khuấy động lễ ăn hỏi của tiền đạo Nguyễn Văn Toàn, sáng 17/12.",
-   "section": 3,
-   "sector": "tin-khac",
-   "say": "Hòa Minzy và bạn bè dự lễ ăn hỏi của cầu thủ Văn Toàn. Ca sĩ Hòa Minzy, diễn viên Hải Nam cùng bạn bè khuấy động lễ ăn hỏi của tiền đạo Nguyễn Văn Toàn, sáng 17/12. Theo VnExpress.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d29aaed64fc8",
-     "t": "2026-12-17T04:23:08+00:00",
-     "title": "Hòa Minzy và bạn bè dự lễ ăn hỏi của cầu thủ Văn Toàn",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/hoa-minzy-va-ban-be-du-le-an-hoi-cua-cau-thu-van-toan-5157116.html"
-    }
-   ],
-   "important": false
+   ]
   }
  ]
 }
