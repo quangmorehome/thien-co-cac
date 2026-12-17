@@ -25,3 +25,5 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "data: cập nhật $(date -u +%FT%TZ)"
           git push
+env:
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
