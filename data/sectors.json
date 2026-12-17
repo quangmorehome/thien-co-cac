@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:39:59.613848+00:00",
+ "updated": "2026-12-17T01:58:00.159414+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -128,28 +128,28 @@
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 35,
-   "prev": 37,
-   "week": 224,
+   "count": 32,
+   "prev": 38,
+   "week": 222,
    "days": [
     49,
     35,
     18,
     32,
     43,
-    35,
+    33,
     12
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
-     "ông trump",
-     9
+     "tên lửa",
+     8
     ],
     [
-     "tên lửa",
+     "ông trump",
      8
     ],
     [
@@ -162,23 +162,23 @@
     ],
     [
      "thủ tướng",
-     4
+     5
     ],
     [
-     "bếp gốc",
-     3
+     "nga ukraine",
+     4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 35 tin, tương đương hôm qua (37 tin).",
+    "Trong 24 giờ qua có 32 tin, tương đương hôm qua (38 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng (2 báo).",
-    "Cụm từ xuất hiện nhiều: ông trump (9), tên lửa (8), tổng thống (6), khoảnh khắc (5)."
+    "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (8), ông trump (8), tổng thống (6), khoảnh khắc (5)."
    ],
    "stories": [
     {
-     "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-     "summary": "Israel pháo kích nhầm vào cơ sở Liên Hợp Quốc khiến ba binh sĩ gìn giữ hòa bình thiệt mạng và 15 người bị thương. Theo BBC: Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
+     "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
+     "summary": "Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -187,7 +187,7 @@
      ],
      "items": [
       {
-       "id": "7b0323976fe6",
+       "id": "85d62c0eb5e4-1",
        "t": "2026-12-16T16:43:49+00:00",
        "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
        "source": "VnExpress - Thế giới",
@@ -232,7 +232,7 @@
     },
     {
      "title": "Tổng thống Trump hoan nghênh các thỏa thuận lớn Việt - Mỹ",
-     "summary": "Tổng thống Trump gặp Tổng Bí thư, Chủ tịch nước Tô Lâm, đánh giá cao nỗ lực của Việt Nam trong thúc đẩy quan hệ kinh tế, thương mại song phương.",
+     "summary": "Tổng thống Trump đã gặp Tổng Bí thư, Chủ tịch nước Tô Lâm và đánh giá cao nỗ lực thúc đẩy quan hệ kinh tế, thương mại song phương.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -376,8 +376,46 @@
      "important": true
     },
     {
+     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "078d750e68e0",
+       "t": "2026-12-16T16:02:12+00:00",
+       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Trump bế mạc hội nghị thượng đỉnh G20, cho rằng Putin muốn đạt thỏa thuận còn Zelensky thì không",
+     "summary": "Kết thúc hội nghị G20, các cuộc thảo luận chủ yếu xoay quanh vấn đề Ukraine trong khi quy định về AI ít có tiến triển.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "ebfee5e362f4",
+       "t": "2026-12-16T10:02:36+00:00",
+       "title": "Trump bế mạc hội nghị thượng đỉnh G20, cho rằng Putin muốn đạt thỏa thuận còn Zelensky thì không",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
-     "summary": "Sau cuộc bầu cử cuối tháng 10, ông Eisenkot đã trải qua 6 tuần đấu trí nghẹt thở để lật đổ ông Netanyahu, giành ghế Thủ tướng Israel.",
+     "summary": "Cựu tư lệnh Israel Eisenkot trải qua 6 tuần đấu trí sau cuộc bầu cử cuối tháng 10 để giành ghế Thủ tướng từ tay ông Netanyahu.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -414,92 +452,48 @@
      "important": false
     },
     {
-     "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
-     "summary": "Đội tiêm kích Mirage 2000-5F của Ukraine gặp khó khăn và phải bắn dè sẻn do tổn thất chiến đấu và nguồn cung vũ khí hạn chế.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
+     "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+     "summary": "Nga và Ukraine thực hiện cuộc trao đổi tù binh lớn chưa từng thấy khi 1.000 tù binh từ cả hai bên được trở về trong đợt đầu. Theo BBC: Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
+      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "20e110fe29ab",
-       "t": "2026-12-15T03:08:09+00:00",
-       "title": "Tư lệnh Mỹ lái tiêm kích F-15, lệnh cho UAV phóng tên lửa",
+       "id": "ea40b419794a",
+       "t": "2026-12-15T13:06:16+00:00",
+       "title": "Nga, Ukraine sắp tiến hành đợt trao đổi tù binh lớn nhất",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tu-lenh-my-lai-tiem-kich-f-15-lenh-cho-uav-phong-ten-lua-5156222.html"
+       "url": "https://vnexpress.net/nga-ukraine-sap-tien-hanh-dot-trao-doi-tu-binh-lon-nhat-5156517.html"
       },
       {
-       "id": "cff1e0143975",
-       "t": "2026-12-17T01:20:24+00:00",
-       "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
+       "id": "6a099065e0d7",
+       "t": "2026-12-16T06:47:17+00:00",
+       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phi-doi-mirage-ukraine-phai-ban-de-sen-vi-doi-ten-lua-5156883.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Hội đồng Bảo an chưa tìm được lãnh đạo Liên Hợp Quốc",
-     "summary": "Hội đồng Bảo an chưa đạt đồng thuận về người kế nhiệm Tổng thư ký Antonio Guterres qua cuộc bỏ phiếu mới nhất.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "97329b86f257",
-       "t": "2026-12-14T12:53:17+00:00",
-       "title": "Thủ tướng Pháp bị bỏ phiếu bất tín nhiệm 4 lần trong một ngày",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thu-tuong-phap-bi-bo-phieu-bat-tin-nhiem-4-lan-trong-mot-ngay-5156121.html"
+       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
       },
       {
-       "id": "ad9be1e04c7c",
-       "t": "2026-12-17T01:09:16+00:00",
-       "title": "Hội đồng Bảo an chưa tìm được lãnh đạo Liên Hợp Quốc",
+       "id": "d16950784b96",
+       "t": "2026-12-16T14:12:48+00:00",
+       "title": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/hoi-dong-bao-an-chua-tim-duoc-lanh-dao-lien-hop-quoc-5156996.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
-     "summary": "Chiếc máy bay Learjet 60 đã đổi hướng tránh thời tiết xấu và phớt lờ cảnh báo trước khi rơi tại Florida.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "c189fdd1ef78",
-       "t": "2026-12-14T07:11:18+00:00",
-       "title": "Trung Quốc hạ thủy tàu thu hồi tên lửa tự hành 25.900 tấn",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/trung-quoc-ha-thuy-tau-thu-hoi-ten-lua-tu-hanh-25-900-tan-5155924.html"
+       "url": "https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html"
       },
       {
-       "id": "d685c04be07d",
-       "t": "2026-12-16T02:59:02+00:00",
-       "title": "12 tiếng ác mộng trên con tàu liên tiếp trúng 4 tên lửa ở Hormuz",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/12-tieng-ac-mong-tren-con-tau-lien-tiep-trung-4-ten-lua-o-hormuz-5156372.html"
-      },
-      {
-       "id": "a8bdb481f1f5",
-       "t": "2026-12-16T23:56:47+00:00",
-       "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/he-lo-dien-bien-truoc-vu-may-bay-roi-nhu-ten-lua-o-my-5156990.html"
+       "id": "09926e652ab2",
+       "t": "2026-12-16T14:22:58+00:00",
+       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "82|35|2026-12-17T01:20:24+00:00",
+   "sig": "86|32|2026-12-17T01:20:24+00:00",
    "ai": {
     "overview": "Các tin tức quốc tế ghi nhận nhiều diễn biến ngoại giao và quân sự đáng chú ý, nổi bật là các hoạt động liên quan đến xung đột Nga - Ukraine và tình hình chính trị tại Israel. Bên cạnh đó, các hội nghị và quan hệ song phương giữa các cường quốc cũng thu hút sự quan tâm lớn của dư luận.",
     "points": [
@@ -518,20 +512,20 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 18,
+   "count": 16,
    "prev": 14,
-   "week": 81,
+   "week": 79,
    "days": [
     14,
     11,
     2,
     14,
     16,
-    18,
+    16,
     6
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
@@ -540,35 +534,35 @@
     ],
     [
      "tấn công",
-     5
+     6
     ],
     [
      "nga ukraine",
-     3
-    ],
-    [
-     "thiệt mạng",
-     3
+     4
     ],
     [
      "trao đổi",
-     3
+     4
     ],
     [
      "tù binh",
-     3
+     4
+    ],
+    [
+     "đổi tù",
+     4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 18 tin, tương đương hôm qua (14 tin).",
+    "Trong 24 giờ qua có 16 tin, tương đương hôm qua (14 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng (2 báo).",
-    "Cụm từ xuất hiện nhiều: tên lửa (10), tấn công (5), nga ukraine (3), thiệt mạng (3)."
+    "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (10), tấn công (6), nga ukraine (4), trao đổi (4)."
    ],
    "stories": [
     {
-     "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
-     "summary": "Israel pháo kích nhầm vào cơ sở Liên Hợp Quốc khiến ba binh sĩ gìn giữ hòa bình thiệt mạng và 15 người bị thương. Theo BBC: Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
+     "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
+     "summary": "Quân đội Israel cho biết các lính gìn giữ hòa bình người Nepal đã thiệt mạng khi đợt pháo kích vô tình bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -577,7 +571,7 @@
      ],
      "items": [
       {
-       "id": "7b0323976fe6",
+       "id": "85d62c0eb5e4-1",
        "t": "2026-12-16T16:43:49+00:00",
        "title": "Israel pháo kích nhầm, ba lính gìn giữ hòa bình LHQ thiệt mạng",
        "source": "VnExpress - Thế giới",
@@ -621,8 +615,27 @@
      "important": true
     },
     {
+     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "078d750e68e0",
+       "t": "2026-12-16T16:02:12+00:00",
+       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
      "title": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu",
-     "summary": "Sau cuộc bầu cử cuối tháng 10, ông Eisenkot đã trải qua 6 tuần đấu trí nghẹt thở để lật đổ ông Netanyahu, giành ghế Thủ tướng Israel.",
+     "summary": "Cựu tư lệnh Israel Eisenkot trải qua 6 tuần đấu trí sau cuộc bầu cử cuối tháng 10 để giành ghế Thủ tướng từ tay ông Netanyahu.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -637,7 +650,7 @@
        "url": "https://vnexpress.net/6-tuan-cuu-tu-lenh-israel-giai-the-co-bi-de-lat-ghe-ong-netanyahu-5156589.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
@@ -654,6 +667,47 @@
        "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+     "summary": "Nga và Ukraine thực hiện cuộc trao đổi tù binh lớn chưa từng thấy khi 1.000 tù binh từ cả hai bên được trở về trong đợt đầu. Theo BBC: Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "ea40b419794a",
+       "t": "2026-12-15T13:06:16+00:00",
+       "title": "Nga, Ukraine sắp tiến hành đợt trao đổi tù binh lớn nhất",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-ukraine-sap-tien-hanh-dot-trao-doi-tu-binh-lon-nhat-5156517.html"
+      },
+      {
+       "id": "6a099065e0d7",
+       "t": "2026-12-16T06:47:17+00:00",
+       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
+      },
+      {
+       "id": "d16950784b96",
+       "t": "2026-12-16T14:12:48+00:00",
+       "title": "Đặc phái viên Mỹ giám sát quá trình trao đổi tù binh Nga - Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html"
+      },
+      {
+       "id": "09926e652ab2",
+       "t": "2026-12-16T14:22:58+00:00",
+       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -723,54 +777,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
-     "summary": "BBC Verify phân tích đoạn phim camera an ninh ghi lại diễn biến trước vụ sát hại Liang Jie Cai tại tòa.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "052280b27011",
-       "t": "2026-12-16T21:30:21+00:00",
-       "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Ukraine nói Nga định tăng quân đến Kaliningrad, Litva bác bỏ",
-     "summary": "Tổng thống Ukraine tuyên bố Nga có kế hoạch triển khai hơn 40.000 binh sĩ đến lãnh thổ hải ngoại Kaliningrad, nhưng Litva phủ nhận thông tin.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "85104b23c6ef",
-       "t": "2026-12-15T07:48:48+00:00",
-       "title": "Ukraine nói Nga định tăng quân đến Kaliningrad, Litva bác bỏ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-noi-nga-dinh-tang-quan-den-kaliningrad-litva-bac-bo-5156278.html"
-      },
-      {
-       "id": "1208efa64992",
-       "t": "2026-12-15T23:52:25+00:00",
-       "title": "Ông Zelensky: Tôi sẵn sàng rời ghế nếu điều đó giúp chấm dứt xung đột",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-zelensky-toi-san-sang-roi-ghe-neu-dieu-do-giup-cham-dut-xung-dot-5156577.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "33|18|2026-12-17T01:20:24+00:00",
+   "sig": "34|16|2026-12-17T01:20:24+00:00",
    "ai": {
     "overview": "Mảng chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng trong các điểm nóng quốc tế, với các cuộc tập kích tên lửa, không kích và động thái quân sự đáng chú ý. Bên cạnh đó, các biến động chính trị nội bộ và những thỏa thuận trao đổi tù binh quy mô lớn cũng thu hút sự quan tâm.",
     "points": [
@@ -1209,30 +1218,40 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 3,
+   "count": 6,
    "prev": 2,
-   "week": 16,
+   "week": 18,
    "days": [
     2,
     2,
     3,
-    2,
+    1,
     3,
-    2,
+    5,
     2
    ],
-   "outlets": 1,
+   "outlets": 2,
    "important": 1,
    "action": 0,
    "keywords": [
     [
      "chính phủ",
+     4
+    ],
+    [
+     "thủ tướng",
+     2
+    ],
+    [
+     "tấn công",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (2 tin).",
-    "Cụm từ xuất hiện nhiều: chính phủ (2)."
+    "Trong 24 giờ qua có 6 tin, tăng 200% so với hôm qua (2 tin).",
+    "Cao hơn bình thường: trung bình 6 ngày trước là 3 tin mỗi ngày.",
+    "2 báo cùng đưa tin về mảng này.",
+    "Cụm từ xuất hiện nhiều: chính phủ (4), thủ tướng (2), tấn công (2)."
    ],
    "stories": [
     {
@@ -1255,6 +1274,25 @@
      "important": true
     },
     {
+     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "078d750e68e0",
+       "t": "2026-12-16T16:02:12+00:00",
+       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
      "title": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên",
      "summary": "Tòa quyết định trả hồ sơ điều tra bổ sung trong vụ làm giả hàng trăm nghìn lon sữa Ensure và Glucerna sau lời khai của nhân viên.",
      "impact": "Nên biết",
@@ -1269,6 +1307,44 @@
        "title": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên",
        "source": "VnExpress - Pháp luật",
        "url": "https://vnexpress.net/vu-lam-gia-hang-tram-nghin-lon-sua-ensure-glucerna-tra-ho-so-sau-loi-khai-cua-nhan-vien-5156924.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Kagame đáp trả Liên minh châu Âu về lệnh trừng phạt đối với bộ trưởng mỏ mới của Rwanda",
+     "summary": "Kagame bác bỏ các lệnh trừng phạt của EU đối với bộ trưởng mỏ mới của Rwanda, gọi đây là hành động khinh miệt và cố gắng trừng phạt Rwanda.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "95a23282dc52",
+       "t": "2026-12-16T07:38:40+00:00",
+       "title": "Kagame đáp trả Liên minh châu Âu về lệnh trừng phạt đối với bộ trưởng mỏ mới của Rwanda",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Bất ổn thách thức cam kết giải giáp Hezbollah của chính phủ Lebanon",
+     "summary": "Tình trạng bất ổn làm gia tăng thách thức đối với cam kết giải giáp Hezbollah của chính phủ Lebanon liên quan đến vấn đề kho vũ khí.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "286a0c28ab56",
+       "t": "2026-12-16T06:09:13+00:00",
+       "title": "Bất ổn thách thức cam kết giải giáp Hezbollah của chính phủ Lebanon",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1336,48 +1412,22 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ",
-     "summary": "Hạ viện Mỹ thất bại lần thứ hai trong việc thúc đẩy dự luật quốc phòng 1.150 tỷ USD do sự bất hòa nội bộ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "0acf1113bb7a",
-       "t": "2026-12-16T17:00:00+00:00",
-       "title": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
-     "summary": "Apple phát hành bản iOS 27.3 bản chính thức, bổ sung tiếng Việt cho Siri AI và làm mới hoàn toàn ứng dụng Sức khỏe sử dụng Apple Intelligence.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "275384bb14b8",
-       "t": "2026-12-14T18:20:46+00:00",
-       "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "8|3|2026-12-16T17:00:00+00:00",
-   "ai": null
+   "sig": "11|6|2026-12-16T17:00:00+00:00",
+   "ai": {
+    "overview": "Mảng pháp luật và chính sách ghi nhận nhiều thông tin quan trọng trong nước và quốc tế thời gian gần đây. Các nội dung xoay quanh quy định pháp lý mới, các vụ án lớn và những thách thức về an ninh, chính sách đối ngoại.",
+    "points": [
+     "Bộ luật Hình sự 2026 đã nâng số căn cứ bắt buộc miễn trách nhiệm hình sự từ 2 lên 7 trường hợp đáng chú ý.",
+     "Người bị tuyên án tử hình chưa thi hành trước khi công bố Bộ luật Hình sự 2026 được chuyển thành chung thân, trừ 4 tội danh.",
+     "Tòa quyết định trả hồ sơ điều tra bổ sung trong vụ làm giả hàng trăm nghìn lon sữa Ensure và Glucerna sau lời khai của nhân viên.",
+     "Thủ tướng cho biết Chính phủ đang triển khai đồng bộ các giải pháp về việc làm, thu nhập và nhà ở để hỗ trợ người trẻ."
+    ],
+    "watch": [],
+    "updated": "2026-12-17T01:58:00.159414+00:00",
+    "sig": "11|6|2026-12-16T17:00:00+00:00",
+    "model": "gemini-3.5-flash-lite"
+   }
   },
   {
    "id": "doi-song",
@@ -1531,7 +1581,20 @@
     }
    ],
    "sig": "8|4|2026-12-16T13:27:22+00:00",
-   "ai": null
+   "ai": {
+    "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
+    "points": [
+     "Bộ Nội vụ xây dựng phương án điều chỉnh trợ cấp ưu đãi người có công để đề xuất áp dụng từ ngày 1/7/2027.",
+     "Bộ Nội vụ đề xuất sắp xếp công chức theo vị trí việc làm từ ngày 1/1/2027 thay cho cơ chế quản lý theo ngạch hiện nay.",
+     "Thủ tướng yêu cầu nghiên cứu áp dụng cảnh cáo hoặc trừ điểm giấy phép lái xe thay cho phạt tiền với lỗi giao thông nhẹ, vô ý.",
+     "Cục Cảnh sát giao thông nghiên cứu giảm tiền phạt với một số lỗi như đi quá vạch dừng khi đèn đỏ hoặc không đội mũ bảo hiểm lần đầu.",
+     "Cầu vượt đường sắt dài 165 m tại Đà Nẵng được khánh thành giúp phương tiện không phải dừng chờ tàu và xóa điểm nghẽn giao thông."
+    ],
+    "watch": [],
+    "updated": "2026-12-17T01:58:00.159414+00:00",
+    "sig": "8|4|2026-12-16T13:27:22+00:00",
+    "model": "gemini-3.5-flash-lite"
+   }
   },
   {
    "id": "suc-khoe-giao-duc",
@@ -1559,7 +1622,7 @@
    "stories": [
     {
      "title": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027",
-     "summary": "Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình trường học xã hội chủ nghĩa từ năm học 2027-2028, trong đó Hà Nội và TP HCM phấn đấu mỗi nơi ít nhất 10 trường.",
+     "summary": "Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình trường học xã hội chủ nghĩa từ năm học 2027-2028, với mục tiêu tại Hà Nội và TP HCM.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1622,9 +1685,9 @@
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 21,
+   "count": 22,
    "prev": 21,
-   "week": 147,
+   "week": 148,
    "days": [
     33,
     18,
@@ -1632,7 +1695,7 @@
     26,
     26,
     22,
-    2
+    3
    ],
    "outlets": 1,
    "important": 0,
@@ -1664,13 +1727,13 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 21 tin, tương đương hôm qua (21 tin).",
+    "Trong 24 giờ qua có 22 tin, tương đương hôm qua (21 tin).",
     "Cụm từ xuất hiện nhiều: tp hcm (4), giáng sinh (3), hoa hậu (3), hôn nhân (3)."
    ],
    "stories": [
     {
      "title": "Thành lập Hội đồng điều phối vùng Thủ đô",
-     "summary": "Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch, có nhiệm vụ thúc đẩy liên kết phát triển, giải quyết các vấn đề liên tỉnh giữa Hà Nội và 5 địa phương giáp ranh.",
+     "summary": "Thành lập Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch nhằm thúc đẩy liên kết phát triển.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1683,6 +1746,32 @@
        "title": "Thành lập Hội đồng điều phối vùng Thủ đô",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/thanh-lap-hoi-dong-dieu-phoi-vung-thu-do-5156928.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Con gái Angelina Jolie: 'Tôi không muốn nổi tiếng'",
+     "summary": "Shiloh - con gái Angelina Jolie và Brad Pitt - lần đầu lên tiếng về cuộc sống luôn bị soi xét, nói mong được tôn trọng quyền riêng tư.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "001f426fef02",
+       "t": "2026-12-15T03:39:44+00:00",
+       "title": "Angelina Jolie ủng hộ show nhảy của con gái",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/angelina-jolie-ung-ho-show-nhay-cua-con-gai-5156186.html"
+      },
+      {
+       "id": "9fd6b97c0fd9",
+       "t": "2026-12-17T01:43:10+00:00",
+       "title": "Con gái Angelina Jolie: 'Tôi không muốn nổi tiếng'",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/con-gai-angelina-jolie-toi-khong-muon-noi-tieng-5157001.html"
       }
      ],
      "important": false
@@ -1800,28 +1889,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Chồng cứu vợ khi ghe lật, cả hai mất tích",
-     "summary": "Ghe lật khi đánh cá trên sông Trà Khúc, anh Trần Văn Bình, 39 tuổi, cố bơi cứu vợ nhưng bất thành, cả hai mất tích, chiều 16/12.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "32f4391ed3d4",
-       "t": "2026-12-16T14:37:43+00:00",
-       "title": "Chồng cứu vợ khi ghe lật, cả hai mất tích",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/chong-cuu-vo-khi-ghe-lat-ca-hai-mat-tich-5156942.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "69|21|2026-12-16T22:00:00+00:00",
+   "sig": "70|22|2026-12-17T01:43:10+00:00",
    "ai": null
   }
  ]
