@@ -70,3 +70,11 @@ AI được suy luận về tương lai nhưng kết quả bắt buộc mang nh�
 - Kết quả lưu trong `news.json` (trường `long`), giữ qua các lượt chạy, không gọi lại cho bài đã có. Không lưu toàn văn.
 - Hiển thị trong ba mục: tiêu đề và ảnh của báo giữ nguyên, thay đoạn tóm tắt ngắn bằng các dòng gạch đầu dòng, kèm nhãn "Tóm tắt dài (AI)". Chưa có thì hiện tóm tắt ngắn của báo.
 - Cần khóa `GEMINI_API_KEY`. Hạn mức miễn phí có thể không đủ cho mọi bài, các bài còn lại được làm dần ở các lượt sau. Tiến độ hiện ở Cấm Địa, dòng "Tóm tắt dài 7-10 dòng".
+
+## 13. Kiểm tra khóa AI và chia tin theo mảng (cập nhật 2026-12-13)
+- `scripts/ai_check.py` chạy đầu mỗi lượt: hỏi Google danh sách mô hình dùng được rồi thử một lời gọi nhỏ. Ghi `data/ai_check.json` (trạng thái, lời giải thích tiếng Việt, mã lỗi, lời nhắn đã che khóa) và `data/ai_models.json` (mô hình thật sự dùng được, ưu tiên flash-lite mới nhất bản ổn định). **Không bao giờ ghi hoặc in khóa**, chỉ ghi độ dài khóa. Kết quả hiện ở Cấm Địa, dòng "Kiểm tra khóa AI".
+- Các trạng thái: no_key (GitHub chưa đưa khóa vào bước chạy), invalid_key, forbidden, quota, network, model_issue, ok. Mỗi trạng thái có hướng dẫn xử lý cụ thể bằng tiếng Việt.
+- `scripts/run_all.py` gom các bước (kiểm tra khóa, thu tin, tạo giọng). File workflow chỉ gọi file này và truyền biến môi trường GEMINI_API_KEY, nên thêm bước mới không phải sửa lại workflow.
+- `scripts/sectors.py`: gắn mỗi tin vào tối đa 3 mảng bằng từ khóa (định nghĩa ở `filters.json`, mục `sectors`, sửa được không cần code), thống kê (24 giờ, hôm qua, 7 ngày, số báo), đánh giá nhanh bằng quy tắc (chỉ nêu số liệu, không dự đoán), diễn biến chính của mảng. Ghi `data/sectors.json`.
+- AI phân tích từng mảng (tùy chọn, cần khóa): tối đa 2 mảng mỗi lượt, chỉ dựa vào tin của mảng, hậu kiểm số liệu và tên riêng, không link, mục "cần theo dõi" chỉ gồm việc các tin đã nhắc là sắp diễn ra.
+- Phân loại bằng từ khóa có sai sót; một tin có thể thuộc nhiều mảng.

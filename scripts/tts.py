@@ -8,9 +8,6 @@ from tts_text import speakable
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICES = {"nu": ("vi-VN-HoaiMyNeural", "HoaiMy"), "nam": ("vi-VN-NamMinhNeural", "NamMinh")}
 FIXED = {"intro": "Đây là bản tin tổng hợp của Thiên Cơ Các.",
-         "sec1": "Mục Thiên Hạ: tin nóng trong nước và thế giới.",
-         "sec2": "Mục Pháp Lệnh: luật và quy định mới.",
-         "sec3": "Mục Phong Văn: tin nhẹ và chuyện được nhiều người quan tâm.",
          "imp": "Tin quan trọng.",
          "outro": "Hết bản tin. Chi tiết từng tin và đường dẫn bài gốc có trên trang."}
 
@@ -50,13 +47,19 @@ def build(root=ROOT, synth=default_synth, sleep=time.sleep):
     stories = d.get("stories") or []
     if not stories:
         rep["note"] = "Bản tin trống"; return finish(root, rep)
-    jobs = [("intro", FIXED["intro"]), ("outro", FIXED["outro"]), ("imp", FIXED["imp"]), ("sec1", FIXED["sec1"]), ("sec2", FIXED["sec2"]), ("sec3", FIXED["sec3"])]
+    FIX = dict(FIXED)
+    try:
+        with open(os.path.join(root, "filters.json"), encoding="utf-8") as f:
+            for sd in json.load(f).get("sectors", []): FIX["sec_" + sd["id"]] = "Mục " + sd["name"] + "."
+    except Exception:
+        pass
+    jobs = []
     for s in stories:
         s["aid"] = seg_id(speakable(s.get("say") or s["title"] + ". " + s["summary"]))
-    fixed = {k: seg_id(t) for k, t in FIXED.items()}
-    texts = {seg_id(t): t for _, t in jobs}
+    fixed = {k: seg_id(t) for k, t in FIX.items()}
+    texts = {seg_id(t): t for t in FIX.values()}
     texts.update({s["aid"]: (s.get("say") or s["title"] + ". " + s["summary"]) for s in stories})
-    order = [fixed["intro"], fixed["imp"], fixed["outro"], fixed["sec1"], fixed["sec2"], fixed["sec3"]] + [s["aid"] for s in stories]
+    order = [fixed["intro"], fixed["imp"], fixed["outro"]] + [v for k, v in fixed.items() if k.startswith("sec")] + [s["aid"] for s in stories]
     budget = int(c["max_new_per_run"]); err = ""
     for v in c["voices"]:
         if v not in VOICES: continue
@@ -86,7 +89,7 @@ def build(root=ROOT, synth=default_synth, sleep=time.sleep):
             dv = os.path.join(root, "audio", v); have[v] = {f[:-4] for f in os.listdir(dv) if f.endswith(".mp3")} if os.path.isdir(dv) else set()
     for s in stories:
         s["audio"] = [v for v in have if s["aid"] in have[v]]
-    d["audio"] = {"base": "audio/", "voices": {v: VOICES[v][1] for v in have}, "fixed": {k: fixed[k] for k in FIXED}, "fixed_ok": [v for v in have if all(fixed[k] in have[v] for k in FIXED)]}
+    d["audio"] = {"base": "audio/", "voices": {v: VOICES[v][1] for v in have}, "fixed": dict(fixed), "fixed_ok": [v for v in have if all(fixed[k] in have[v] for k in fixed)]}
     keep = set(fixed.values()) | {s["aid"] for s in stories}
     for v in have:  # dọn file không còn dùng để kho lưu trữ nhỏ gọn
         for i in have[v] - keep: os.remove(os.path.join(root, "audio", v, i + ".mp3"))

@@ -11,6 +11,7 @@ import ai
 import digest
 import digest_local
 import longsum
+import sectors
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -201,11 +202,14 @@ def main():
     digest_local.annotate(kept, NOW)
 
     air = ai.enrich(kept, ROOT, NOW) if ok else {"enabled": True, "key": False, "requests": 0, "done": 0, "failed": 0, "note": "Không chạy vì mọi nguồn lỗi"}
+    sectors.classify(kept, ROOT)  # chia tin theo mảng chuyên ngành (dùng cả tiêu đề tiếng Việt do AI dịch)
     if ok:
         air["digest"] = digest.build(kept, ROOT, NOW)
         if air["digest"]["status"] not in ("ok", "reused"):
             air["bantin"] = digest_local.build(kept, ROOT, NOW)  # chưa có AI thì máy tự gom bằng quy tắc
         air["long"] = longsum.run(kept, ROOT, NOW)  # tóm tắt dài 7-10 dòng (cần khóa AI), làm sau cùng để không chiếm hạn mức của các bước chính
+        air["sectors"] = sectors.build(kept, ROOT, NOW)  # thống kê, đánh giá nhanh và các diễn biến chính theo từng mảng
+        air["sectors_ai"] = sectors.analyze(kept, ROOT, NOW)  # AI phân tích từng mảng (cần khóa), tối đa 2 mảng mỗi lượt
     if ok == 0:
         warnings.append("Mọi nguồn đều lỗi: giữ nguyên news.json cũ, không ghi đè.")
     else:

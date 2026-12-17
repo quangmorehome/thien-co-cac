@@ -32,11 +32,23 @@ class Fatal(Exception): pass
 class Transient(Exception): pass
 
 
+def short(msg):
+    """Rút gọn thông báo lỗi của Google, che mọi thứ giống khóa API (không bao giờ để khóa lọt vào nhật ký hay dữ liệu)."""
+    return re.sub(r"\s+", " ", re.sub(r"AIza[\w-]{10,}", "[khóa]", msg or ""))[:140]
+
+
 def load_cfg(root):
     cfg = dict(DEFAULTS)
     try:
         with open(os.path.join(root, "ai.json"), encoding="utf-8") as f:
             cfg.update({k: v for k, v in json.load(f).items() if k in DEFAULTS})
+    except Exception:
+        pass
+    try:  # mô hình đã được bước kiểm tra xác nhận là có thật thì ưu tiên dùng trước
+        with open(os.path.join(root, "data", "ai_models.json"), encoding="utf-8") as f:
+            found = [m for m in json.load(f).get("models", []) if isinstance(m, str)]
+        if found:
+            cfg["models"] = found + [m for m in cfg["models"] if m not in found]
     except Exception:
         pass
     return cfg
@@ -57,13 +69,16 @@ def call(model, key, payload, timeout=60, system=None):
             msg = e.read().decode("utf-8", "ignore")[:400]
         except Exception:
             pass
+        low = msg.lower()
         if e.code == 429:
-            raise (DailyLimit if "PerDay" in msg else RateLimit)(e.code)
-        if e.code in (404, 400) and ("not found" in msg.lower() or "not supported" in msg.lower() or e.code == 404):
-            raise ModelGone(e.code)
+            raise (DailyLimit if "perday" in low.replace(" ", "") else RateLimit)("429 " + short(msg))
+        if e.code == 400 and ("api key not valid" in low or "api_key_invalid" in low):
+            raise Fatal("400 khóa không hợp lệ: " + short(msg))
+        if e.code in (404, 400) and ("not found" in low or "not supported" in low or e.code == 404):
+            raise ModelGone("%s %s" % (e.code, short(msg)))
         if e.code in (401, 403):
-            raise Fatal(e.code)
-        raise Transient(e.code)
+            raise Fatal("%s %s" % (e.code, short(msg)))
+        raise Transient("%s %s" % (e.code, short(msg)))
     except (URLError, TimeoutError, OSError):
         raise Transient("mạng")
     try:
@@ -169,8 +184,8 @@ def request(cfg, key, st, payload, system, rep, sleep):
                 return text
             except Exception:
                 rep["note"] = "Chạm giới hạn số lần gọi mỗi phút, thử lại ở lần sau"; rep["_stop"] = True; return None
-        except Fatal:
-            rep["note"] = "Khóa API bị từ chối (sai khóa hoặc chưa bật quyền)"; rep["_stop"] = True; return None
+        except Fatal as e:
+            rep["note"] = "Khóa API bị từ chối: %s. Xem mục Kiểm tra khóa AI ở Cấm Địa." % e; rep["_stop"] = True; return None
         except Transient as e:
             rep["note"] = "Lỗi tạm thời khi gọi AI: %s" % e; rep["_stop"] = True; return None
     if not rep.get("note"):

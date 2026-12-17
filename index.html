@@ -1443,7 +1443,7 @@ function switchDeskCat(idx) {
 (function () {
   'use strict';
   const TZ = 'Asia/Ho_Chi_Minh';
-  const S = { tab: 1, en: false, kw: false, topic: { 1: 'all', 2: 'all' }, news: { items: [] }, health: null, digest: null, loaded: false };
+  const S = { tab: 1, en: false, kw: false, sector: 'all', win: 24, imp: false, q: '', outlet: 'all', shown: 20, sectors: null, topic: { 1: 'all', 2: 'all' }, news: { items: [] }, health: null, digest: null, loaded: false };
   const TOPIC = { 'chinh-tri': 'Chính trị - ngoại giao', 'chien-su': 'Chiến sự - an ninh', 'cong-nghe': 'Công nghệ - AI', 'kinh-te': 'Kinh tế - đời sống', 'thue-tai-chinh': 'Thuế - tài chính', 'giao-thong': 'Giao thông - xử phạt', 'lao-dong': 'Lao động - bảo hiểm - lương', 'dat-dai-nha-o': 'Đất đai - nhà ở' };
   const TOPICS = { 1: ['chinh-tri', 'chien-su', 'cong-nghe', 'kinh-te'], 2: ['thue-tai-chinh', 'giao-thong', 'lao-dong', 'dat-dai-nha-o'] };
   const NAMES = ['Thiên Hạ', 'Pháp Lệnh', 'Phong Văn'];
@@ -1475,15 +1475,6 @@ function switchDeskCat(idx) {
   /* ---------- Dữ liệu ---------- */
   const kwList = () => { try { return JSON.parse(localStorage.getItem('tcc.tukhoa') || '[]').filter(x => typeof x === 'string' && x); } catch (e) { return []; } };
   const pinned = id => { try { return JSON.parse(localStorage.getItem('tcc.ghim') || '[]').some(x => x.id === id); } catch (e) { return false; } };
-  const tot = t => (S.news.items || []).filter(i => i.type === t).length;
-  function items(type) {
-    let a = (S.news.items || []).filter(i => i.type === type);
-    if (type === 1 && !S.en) a = a.filter(i => !i.lang || i.lang === 'vi' || i.title_vi);
-    const tp = S.topic[type];
-    if (tp && tp !== 'all') a = a.filter(i => (i.topics || []).includes(tp));
-    if (S.kw) { const k = kwList().map(x => x.toLowerCase()); a = a.filter(i => k.some(w => (i.title + ' ' + (i.summary || '')).toLowerCase().includes(w))); }
-    return a.sort((x, y) => (y.score || 0) - (x.score || 0) || String(y.published).localeCompare(String(x.published)));
-  }
   const health = () => {
     const h = S.health;
     if (!h || !h.updated) return { ok: false, text: S.loaded ? 'Chưa có dữ liệu' : 'Đang tải' };
@@ -1496,7 +1487,7 @@ function switchDeskCat(idx) {
   /* ---------- Thẻ tin: nhân bản từ thẻ mẫu của Stitch, điền dữ liệu bằng textContent ---------- */
   const PAN = [];
   function initPanels() {
-    [1, 2, 3].forEach(t => ['panel-', 'desk-panel-'].forEach(p => reg(document.getElementById(p + t), t)));
+    ['panel-1', 'desk-panel-1'].forEach(id => reg(document.getElementById(id), 'list'));
   }
   function reg(root, type) {
     const art = root && root.querySelector('article');
@@ -1527,6 +1518,7 @@ function switchDeskCat(idx) {
     if (it.long && it.long.length) meta.push('Tóm tắt dài (AI)');
     if (it.title_vi) meta.push('Dịch bằng AI từ tiếng Anh'); else if (it.lang && it.lang !== 'vi') meta.push('Tiếng Anh, chưa dịch');
     if (it.also && it.also.length) meta.push('Cũng đăng: ' + it.also.join(', '));
+    if (S.sector === 'all' && it.sectors && it.sectors.length) meta.unshift(secName(it.sectors[0]));
     c.querySelector('footer span').textContent = meta.join(' · ');
     if (isHttp(it.image)) {
       const im = document.createElement('img');
@@ -1557,62 +1549,146 @@ function switchDeskCat(idx) {
     p.textContent = text;
     return p;
   }
-  function renderPanels() {
-    const none = !(S.news.items || []).length;
-    PAN.forEach(p => {
-      $$(':scope > [data-gen]', p.cont).forEach(e => e.remove());
-      const list = p.type === 'top' ? items(1).slice(0, 5) : items(p.type).slice(0, 60);
-      if (!list.length) p.cont.append(msg(!S.loaded ? 'Đang tải dữ liệu...' : none ? 'Chưa có dữ liệu. Hãy chạy workflow "Thu thập tin" trên GitHub lần đầu.' : 'Chưa có tin phù hợp.'));
-      else list.forEach(it => p.cont.append(card(p.tpl, it)));
-      if (p.type === 'top') {
-        const sec = p.cont.closest('section'), cnt = sec && sec.querySelector('.font-mono');
-        if (cnt && /^\d+ tin$/.test(cnt.textContent.trim())) cnt.textContent = list.length + ' tin';
-      }
-    });
-    $$('.desk-cat-tab, .cat-tab').forEach(b => {
-      const n = +b.id.split('-').pop(), sp = b.querySelector('span:last-child');
-      if (b.classList.contains('desk-cat-tab')) sp.textContent = NAMES[n - 1] + ' (' + items(n).length + ')';
-    });
-    const all = items(1).length + items(2).length + items(3).length;
-    $$('.view[data-view="bang"] .font-mono.pb-gutter-sm').forEach(e => { e.textContent = all + ' tin đã lọc'; });
-  }
+  const outletOf = x => (x || '').split(' - ')[0].trim();
+  const FALLBACK = [['tai-chinh', 'Tài chính', 'account_balance'], ['quoc-te', 'Quốc tế', 'public'], ['chien-su', 'Chiến sự - an ninh', 'shield'], ['xang-dau', 'Xăng dầu - năng lượng', 'local_gas_station'], ['xay-dung', 'Xây dựng - bất động sản', 'apartment'], ['cong-nghe', 'Công nghệ', 'memory'], ['phap-luat', 'Pháp luật - chính sách', 'gavel'], ['doi-song', 'Đời sống', 'diversity_3'], ['suc-khoe-giao-duc', 'Sức khỏe - giáo dục', 'school'], ['tin-khac', 'Tin khác', 'inbox']];
+  const secList = () => { const l = (S.sectors && S.sectors.sectors) || []; return l.length ? l : FALLBACK.map(([id, name, icon]) => ({ id, name, icon })); };
+  const secName = id => (secList().find(x => x.id === id) || {}).name || 'Tin khác';
+  const h = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const NS = 'http://www.w3.org/2000/svg';
+  const sv = (tag, at) => { const e = document.createElementNS(NS, tag); Object.entries(at || {}).forEach(([k, v]) => e.setAttribute(k, v)); return e; };
+  const visible = i => S.en || !i.lang || i.lang === 'vi' || i.title_vi;
+  const inSec = (i, id) => id === 'all' || (i.sectors || ['tin-khac']).includes(id);
 
-  /* ---------- Thanh lọc chủ đề và ẩn tin tiếng Anh (thêm vào Thiên Cơ Bảng) ---------- */
-  const BARS = [];
-  function initBars() {
-    ['panel-1', 'desk-panel-1'].forEach(id => {
-      const p1 = document.getElementById(id);
-      if (!p1) return;
-      const bar = document.createElement('div');
-      bar.className = 'flex flex-wrap gap-gutter-xs';
-      p1.parentElement.insertBefore(bar, p1);
-      BARS.push(bar);
+  function stat(id) {   // thống kê theo mốc 24 giờ lăn, tính ngay trên trình duyệt từ news.json
+    const now = Date.now(), days = [0, 0, 0, 0, 0, 0, 0], outs = new Set(); let n = 0, prev = 0, imp = 0;
+    (S.news.items || []).forEach(i => {
+      if (!inSec(i, id) || !visible(i)) return;
+      const t = new Date(i.published).getTime(), a = (now - t) / 36e5;
+      if (a <= 24) { n++; outs.add(outletOf(i.source)); (i.also || []).forEach(x => outs.add(outletOf(x))); if (i.imp) imp++; } else if (a <= 48) prev++;
+      const d = Math.floor((now - t) / 864e5); if (d >= 0 && d < 7) days[6 - d]++;
     });
-    $$('.cat-tab, .desk-cat-tab').forEach(btn => btn.addEventListener('click', () => {
-      S.tab = +btn.id.split('-').pop();
-      if (window.switchCat) window.switchCat(S.tab);
-      if (window.switchDeskCat) window.switchDeskCat(S.tab);
-      renderBars();
-    }));
+    return { n, prev, days, outs: outs.size, imp, week: days.reduce((x, y) => x + y, 0) };
+  }
+  function trend(n, prev) {
+    if (!n && !prev) return { t: '–', cls: 'text-silver-muted' };
+    if (!prev) return { t: '▲ mới', cls: 'text-primary' };
+    if (n >= prev * 1.3 && n - prev >= 3) return { t: '▲ +' + Math.round((n - prev) * 100 / prev) + '%', cls: 'text-primary' };
+    if (n <= prev * 0.7 && prev - n >= 3) return { t: '▼ -' + Math.round((prev - n) * 100 / prev) + '%', cls: 'text-error' };
+    return { t: '–', cls: 'text-silver-muted' };
+  }
+  function items() {
+    const cut = Date.now() - S.win * 36e5, q = S.q.trim().toLowerCase(), kw = S.kw ? kwList().map(x => x.toLowerCase()) : null;
+    return (S.news.items || []).filter(i => {
+      if (!inSec(i, S.sector) || !visible(i) || new Date(i.published).getTime() < cut || (S.imp && !i.imp)) return false;
+      if (S.outlet !== 'all' && outletOf(i.source) !== S.outlet && !(i.also || []).some(x => outletOf(x) === S.outlet)) return false;
+      const t = ((i.title_vi || i.title) + ' ' + (i.summary || '') + ' ' + (i.long || []).join(' ')).toLowerCase();
+      return (!q || t.includes(q)) && (!kw || kw.some(w => t.includes(w)));
+    }).sort((x, y) => (y.score || 0) - (x.score || 0) || String(y.published).localeCompare(String(x.published)));
+  }
+  function spark(days, w, hgt) {
+    const svg = sv('svg', { viewBox: '0 0 ' + w + ' ' + hgt, width: w, height: hgt, 'aria-hidden': 'true', class: 'text-ocean-orange' }), m = Math.max(1, ...days), bw = w / days.length;
+    days.forEach((v, i) => { const bh = Math.max(1, Math.round(v * (hgt - 2) / m)); svg.append(sv('rect', { x: i * bw + 1, y: hgt - bh, width: bw - 2, height: bh, fill: 'currentColor', opacity: i === days.length - 1 ? '1' : '0.55' })); });
+    return svg;
+  }
+  function bigChart(days) {
+    const w = 320, hg = 110, m = Math.max(1, ...days), bw = w / 7, svg = sv('svg', { viewBox: '0 0 ' + w + ' ' + (hg + 18), class: 'w-full max-w-md', role: 'img', 'aria-label': 'Số tin 7 ngày gần nhất' });
+    days.forEach((v, i) => {
+      const bh = Math.max(2, Math.round(v * (hg - 18) / m)), x = i * bw + 6;
+      svg.append(sv('rect', { x, y: hg - bh, width: bw - 12, height: bh, rx: 2, fill: 'currentColor', class: 'text-ocean-orange', opacity: i === 6 ? '1' : '0.55' }));
+      const t = sv('text', { x: x + (bw - 12) / 2, y: hg - bh - 4, 'text-anchor': 'middle', 'font-size': 11, fill: 'currentColor', class: 'text-silver-ink' }); t.textContent = v; svg.append(t);
+      const l = sv('text', { x: x + (bw - 12) / 2, y: hg + 13, 'text-anchor': 'middle', 'font-size': 10, fill: 'currentColor', class: 'text-silver-muted' }); l.textContent = i === 6 ? 'nay' : '-' + (6 - i); svg.append(l);
+    });
+    return svg;
+  }
+  function storyEl(st) {
+    const det = h('details', 'border-t border-ocean-border pt-gutter-sm'), sm = h('summary', 'cursor-pointer flex flex-wrap items-start gap-gutter-sm');
+    if (st.important) sm.append(h('span', BASEB + 'bg-primary text-on-primary', 'Quan trọng'));
+    sm.append(h('span', BASEB + (st.impact === 'Cần hành động' ? 'bg-primary text-on-primary' : st.impact === 'Nên biết' ? 'bg-secondary-container text-on-secondary-container' : 'bg-surface-container-highest text-on-surface-variant border border-outline-variant'), st.impact), h('span', 'font-body text-body-md text-silver-ink font-semibold', st.title));
+    const body = h('div', 'flex flex-col gap-gutter-sm pt-gutter-sm');
+    body.append(h('p', 'font-body text-body-md text-silver-ink text-pretty', st.summary), h('p', 'font-label text-label-md text-silver-muted', 'Vì sao: ' + st.impact_reason + (st.outlets && st.outlets.length > 1 ? ' · Báo đưa: ' + st.outlets.join(', ') : '')));
+    (st.items || []).forEach(x => { const r = h('div', 'flex gap-gutter-sm items-baseline'), a = isHttp(x.url) ? h('a', 'underline', x.title) : h('span', null, x.title);
+      if (isHttp(x.url)) { a.href = x.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      const w = h('span', 'min-w-0 font-body text-body-md text-silver-ink'); w.append(a, h('span', 'font-label text-label-md text-silver-muted', ' · ' + x.source));
+      r.append(h('span', 'flex-none font-mono text-mono-sm text-silver-muted tabular-nums', hm(x.t)), w); body.append(r); });
+    det.append(sm, body); return det;
+  }
+  const BASEB = 'px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm ';
+  function detailEl(id) {
+    const sec = secList().find(x => x.id === id); if (!sec) return null;
+    const st = stat(id), tr = trend(st.n, st.prev), box = h('div', 'bg-ocean-container border border-ocean-border rounded-md p-gutter-lg flex flex-col gap-gutter-md');
+    const hd = h('div', 'flex flex-wrap items-center gap-gutter-sm');
+    hd.append(h('span', 'material-symbols-outlined text-ocean-orange', sec.icon || 'article'), h('h3', 'font-headline text-headline-md text-silver-ink', sec.name));
+    [['Hôm nay ' + st.n + ' tin', ''], [tr.t + ' so với hôm qua', tr.cls], [st.outs + ' báo', ''], [st.imp + ' tin quan trọng', '']].forEach(([t, c]) => hd.append(h('span', 'font-label text-label-md ' + (c || 'text-silver-muted'), t)));
+    box.append(hd, bigChart(st.days));
+    const ev = h('div', 'flex flex-col gap-gutter-xs'); ev.append(h('span', 'font-label text-label-md text-silver-muted', 'ĐÁNH GIÁ NHANH (máy tính từ số liệu)'));
+    const lines = sec.assessment && sec.assessment.length ? sec.assessment : ['Trong 24 giờ qua có ' + st.n + ' tin, hôm qua có ' + st.prev + ' tin.'];
+    lines.forEach(t => ev.append(h('p', 'font-body text-body-md text-silver-ink', '• ' + t))); box.append(ev);
+    if (sec.ai) {
+      const ai = h('div', 'flex flex-col gap-gutter-xs border-t border-ocean-border pt-gutter-sm'); ai.append(h('span', 'font-label text-label-md text-silver-muted', 'PHÂN TÍCH CỦA AI · cập nhật ' + hm(sec.ai.updated) + ' ' + dm(sec.ai.updated)), h('p', 'font-body text-body-md text-silver-ink font-semibold', sec.ai.overview));
+      (sec.ai.points || []).forEach(t => ai.append(h('p', 'font-body text-body-md text-silver-ink', '• ' + t)));
+      if ((sec.ai.watch || []).length) { ai.append(h('span', 'font-label text-label-md text-silver-muted', 'CẦN THEO DÕI (theo chính các tin)')); sec.ai.watch.forEach(t => ai.append(h('p', 'font-body text-body-md text-silver-ink', '• ' + t))); }
+      ai.append(h('p', 'font-label text-label-md text-silver-muted', 'AI viết dựa trên các tin của mảng này và có thể sai. Mở bài gốc khi cần chắc chắn.')); box.append(ai);
+    } else box.append(h('p', 'font-label text-label-md text-silver-muted', S.health && S.health.ai && S.health.ai.key ? 'AI sẽ phân tích sâu mảng này ở các lần chạy sau (mỗi lượt vài mảng).' : 'Phân tích sâu của AI cần khóa Gemini (xem Cấm Địa). Hiện chỉ có đánh giá nhanh bằng số liệu.'));
+    if (sec.stories && sec.stories.length) { const ss = h('div', 'flex flex-col gap-gutter-sm'); ss.append(h('span', 'font-label text-label-md text-silver-muted', 'DIỄN BIẾN CHÍNH CỦA MẢNG')); sec.stories.slice(0, 6).forEach((x, k) => { const d = storyEl(x); if (k === 0) d.open = true; ss.append(d); }); box.append(ss); }
+    return box;
   }
   function chip(label, on, fn) {
-    const b = document.createElement('button');
-    b.type = 'button'; b.textContent = label; b.onclick = fn;
-    b.className = 'px-gutter-sm py-gutter-xs rounded-full border font-label text-label-sm transition-colors duration-state-change ' +
-      (on ? 'bg-primary text-on-primary border-primary' : 'border-ocean-border text-silver-muted hover:text-silver-ink hover:bg-ocean-container-high');
-    return b;
+    const b = h('button', 'px-gutter-sm py-gutter-xs rounded-full border font-label text-label-sm transition-colors duration-state-change ' + (on ? 'bg-primary text-on-primary border-primary' : 'border-ocean-border text-silver-muted hover:text-silver-ink hover:bg-ocean-container-high'), label);
+    b.type = 'button'; b.setAttribute('aria-pressed', String(!!on)); b.onclick = fn; return b;
   }
-  function renderBars() {
-    const kws = kwList();
-    BARS.forEach(bar => {
-      bar.replaceChildren();
-      const t = S.tab, list = TOPICS[t];
-      bar.style.display = list || kws.length ? '' : 'none';
-      if (list) [['all', 'Tất cả']].concat(list.map(k => [k, TOPIC[k]])).forEach(([k, l]) =>
-        bar.append(chip(l, S.topic[t] === k, () => { S.topic[t] = k; renderAll(); })));
-      if (kws.length) bar.append(chip('Từ khóa của tôi', S.kw, () => { S.kw = !S.kw; renderAll(); }));
-      if (t === 1) bar.append(chip('Hiện cả tin tiếng Anh chưa dịch', S.en, () => { S.en = !S.en; renderAll(); }));
+  const UI = [];
+  function buildSectorUI() {
+    ['panel-1', 'desk-panel-1'].forEach(id => {
+      const p1 = document.getElementById(id); if (!p1) return;
+      $$('[role="tablist"]', p1.closest('.view')).forEach(t => { t.style.display = 'none'; });
+      [2, 3].forEach(k => { const e = document.getElementById(id.replace('1', k)); if (e) e.style.display = 'none'; });
+      const root = h('div', 'flex flex-col gap-gutter-lg'); root.dataset.role = 'sector-ui'; p1.parentElement.insertBefore(root, p1); UI.push(root);
     });
+  }
+  function renderUI() {
+    UI.forEach(root => {
+      root.replaceChildren();
+      const grid = h('div', 'grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-5 gap-gutter-sm');
+      const tile = (id, name, icon) => {
+        const st = stat(id), tr = trend(st.n, st.prev), on = S.sector === id;
+        const b = h('button', 'text-left rounded-md border p-gutter-sm flex flex-col gap-gutter-xs transition-colors duration-state-change ' + (on ? 'border-primary bg-ocean-container-high' : 'border-ocean-border bg-ocean-container hover:bg-ocean-container-high'));
+        b.type = 'button'; b.setAttribute('aria-pressed', String(on)); b.onclick = () => { S.sector = id; S.shown = 20; renderAll(); };
+        const top = h('div', 'flex items-center gap-gutter-xs'); top.append(h('span', 'material-symbols-outlined text-ocean-orange', icon), h('span', 'font-label text-label-md text-silver-ink', name));
+        const mid = h('div', 'flex items-end justify-between gap-gutter-xs'); const num = h('div', 'flex items-baseline gap-gutter-xs'); num.append(h('span', 'font-mono text-headline-md text-silver-ink tabular-nums', String(st.n)), h('span', 'font-label text-label-sm ' + tr.cls, tr.t));
+        mid.append(num, spark(st.days, 56, 26)); b.append(top, mid); return b;
+      };
+      grid.append(tile('all', 'Tất cả', 'dashboard'));
+      secList().forEach(x => grid.append(tile(x.id, x.name, x.icon || 'article')));
+      root.append(h('span', 'font-label text-label-md text-silver-muted', 'CÁC MẢNG · số tin 24 giờ qua, mũi tên so với hôm qua, biểu đồ nhỏ là 7 ngày'), grid);
+      if (S.sector !== 'all') { const d = detailEl(S.sector); if (d) root.append(d); }
+      // bộ lọc
+      const bar = h('div', 'flex flex-col gap-gutter-sm'), r1 = h('div', 'flex flex-wrap items-center gap-gutter-xs');
+      r1.append(h('span', 'font-label text-label-md text-silver-muted', 'Thời gian:'));
+      [[24, '24 giờ'], [72, '3 ngày'], [168, '7 ngày']].forEach(([w, l]) => r1.append(chip(l, S.win === w, () => { S.win = w; S.shown = 20; renderAll(); })));
+      r1.append(chip('Chỉ tin quan trọng', S.imp, () => { S.imp = !S.imp; S.shown = 20; renderAll(); }));
+      if (kwList().length) r1.append(chip('Từ khóa của tôi', S.kw, () => { S.kw = !S.kw; S.shown = 20; renderAll(); }));
+      r1.append(chip('Hiện cả tin tiếng Anh chưa dịch', S.en, () => { S.en = !S.en; S.shown = 20; renderAll(); }));
+      const r2 = h('div', 'flex flex-wrap items-center gap-gutter-sm');
+      const q = h('input', 'flex-1 min-w-[10rem] rounded px-gutter-md py-gutter-xs font-body text-body-md bg-ocean-surface border border-ocean-border text-silver-ink placeholder:text-silver-muted focus:outline-none focus:border-primary'); q.type = 'search'; q.placeholder = 'Tìm trong tiêu đề và tóm tắt…'; q.value = S.q; q.setAttribute('aria-label', 'Tìm tin');
+      q.addEventListener('input', () => { S.q = q.value; S.shown = 20; renderPanels(); });
+      const cnt = {}; (S.news.items || []).forEach(i => { if (inSec(i, S.sector)) { const o = outletOf(i.source); cnt[o] = (cnt[o] || 0) + 1; } });
+      const sel = h('select', 'rounded px-gutter-md py-gutter-xs font-body text-body-md bg-ocean-surface border border-ocean-border text-silver-ink'); sel.setAttribute('aria-label', 'Lọc theo báo');
+      [['all', 'Mọi báo']].concat(Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).map(o => [o, o + ' (' + cnt[o] + ')'])).forEach(([v, l]) => { const o = h('option', null, l); o.value = v; sel.append(o); });
+      sel.value = S.outlet; sel.onchange = () => { S.outlet = sel.value; S.shown = 20; renderPanels(); };
+      r2.append(q, sel); bar.append(r1, r2); root.append(bar);
+    });
+  }
+  function renderPanels() {
+    const none = !(S.news.items || []).length, list = items();
+    PAN.forEach(p => {
+      $$(':scope > [data-gen]', p.cont).forEach(e => e.remove());
+      if (!list.length) p.cont.append(msg(!S.loaded ? 'Đang tải dữ liệu...' : none ? 'Chưa có dữ liệu. Hãy chạy workflow "Thu thập tin" trên GitHub lần đầu.' : 'Chưa có tin phù hợp với bộ lọc này.'));
+      else {
+        list.slice(0, S.shown).forEach(it => p.cont.append(card(p.tpl, it)));
+        if (list.length > S.shown) { const m = h('button', 'col-span-full self-start font-label text-label-lg text-primary underline', 'Hiện thêm ' + Math.min(20, list.length - S.shown) + ' tin (còn ' + (list.length - S.shown) + ')'); m.type = 'button'; m.setAttribute('data-gen', ''); m.onclick = () => { S.shown += 20; renderPanels(); }; p.cont.append(m); }
+      }
+    });
+    $$('.view[data-view="bang"] .font-mono.pb-gutter-sm').forEach(e => { e.textContent = list.length + ' tin'; });
   }
 
   /* ---------- Đại Sảnh: Mật báo, giờ cập nhật; trạng thái hệ thống ở mọi màn ---------- */
@@ -1684,17 +1760,19 @@ function switchDeskCat(idx) {
 
   window.TCC = { S, hm, dm, $$, TZ };
   setTimeout(() => { window.TCC.refresh = renderAll; });
-  function renderAll() { renderBars(); renderPanels(); bindStatus(); if (window.TCC.render) window.TCC.render(); }
+  function renderAll() { renderUI(); renderPanels(); bindStatus(); if (window.TCC.render) window.TCC.render(); }
   async function j(p) { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return r.json(); }
   async function load() {
     try { S.news = await j('data/news.json'); } catch (e) { }
     try { S.health = await j('data/health.json'); } catch (e) { }
     try { S.digest = await j('data/digest.json'); } catch (e) { S.digest = null; }
+    try { S.sectors = await j('data/sectors.json'); } catch (e) { S.sectors = null; }
+    try { S.aicheck = await j('data/ai_check.json'); } catch (e) { S.aicheck = null; }
     S.loaded = true;
     renderAll();
   }
 
-  initPanels(); initBars();
+  initPanels(); buildSectorUI();
   $$('button').filter(b => /Làm mới nguồn tin/.test(b.textContent)).forEach(b => b.addEventListener('click', load));
   window.addEventListener('hashchange', route);
   route(); renderAll(); load();
@@ -1921,7 +1999,7 @@ function switchDeskCat(idx) {
   function renderSources() {
     const hh = T.S.health, lg = hh && hh.ai && hh.ai.long;
     $$('[data-role="bangnote"]').forEach(e => {
-      e.textContent = 'Tin tự động thu thập mỗi giờ. Thấy tin đáng nghĩ thì bấm "Chọn làm tin của ngày".' + (lg && lg.enabled ? (!hh.ai.key ? ' Tóm tắt 7-10 dòng mỗi bài cần khóa AI Gemini (xem Cấm Địa).' : lg.pending > 0 ? ' Đang tóm tắt dần, còn ' + lg.pending + ' bài đang chờ.' : '') : '');
+      e.textContent = 'Tin thu thập mỗi giờ, chia theo mảng chuyên ngành. Bấm một mảng để xem đánh giá, biểu đồ và tin riêng của mảng đó; thấy tin đáng nghĩ thì bấm "Chọn làm tin của ngày".' + (lg && lg.enabled ? (!hh.ai.key ? ' Tóm tắt 7-10 dòng mỗi bài cần khóa AI Gemini (xem Cấm Địa).' : lg.pending > 0 ? ' Đang tóm tắt dần, còn ' + lg.pending + ' bài đang chờ.' : '') : '');
     });
     const h = T.S.health, old = !h || !h.updated || Date.now() - new Date(h.updated) > 3 * 36e5, bad = h && (h.sources || []).some(s => s.status !== 'ok');
     const txt = !h || !h.updated ? 'Chưa có dữ liệu' : old ? 'Dữ liệu cũ' : bad || !h.run_ok ? 'Có nguồn lỗi' : 'Ổn định';
@@ -1929,6 +2007,14 @@ function switchDeskCat(idx) {
       if (bd) { bd.textContent = txt; bd.className = BADGE + (txt === 'Ổn định' ? 'bg-success-container text-on-success-container' : 'bg-secondary-container text-on-secondary-container'); } });
     $$('[data-role="src"]').forEach(d => {
       d.replaceChildren();
+      const ac = T.S.aicheck;
+      if (ac) {   // kết quả bước tự kiểm tra khóa AI: nêu nguyên nhân bằng tiếng Việt
+        const okc = ac.status === 'ok', LBL = { no_key: 'Chưa nhận được khóa', invalid_key: 'Khóa bị từ chối', forbidden: 'Khóa chưa được phép', quota: 'Hết hạn mức', network: 'Lỗi mạng', model_issue: 'Mô hình chưa gọi được' };
+        const rc = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+        rc.append(el('span', 'font-body text-body-md text-silver-ink', 'Kiểm tra khóa AI'), el('span', 'font-mono text-mono-sm ' + (okc ? 'text-primary' : 'text-crimson-accent'), okc ? 'Khóa hoạt động' : (LBL[ac.status] || ac.status)));
+        d.append(rc, el('p', 'font-label text-label-md ' + (okc ? 'text-on-surface-variant' : 'text-error'), ac.message + (ac.detail && !okc ? ' Chi tiết từ Google: ' + ac.detail : '')));
+        if (ac.updated) d.append(el('p', 'font-mono text-mono-sm text-on-surface-variant', 'Kiểm tra lúc ' + hmv(ac.updated) + ' · ' + dmy(ac.updated) + (okc && ac.tested ? ' · mô hình ' + ac.tested : '')));
+      }
       if (!h || !h.updated) { d.append(el('p', 'font-body text-body-md text-silver-ink', 'Chưa có báo cáo từ bộ thu thập.')); return; }
       d.append(el('p', 'font-mono text-mono-sm text-on-surface-variant', 'Lần chạy cuối: ' + hmv(h.updated) + ' · ' + dmy(h.updated)));
       if (h.ai) { const a = h.ai, okAi = a.enabled && a.key && !a.failed && !a.note;
@@ -1943,6 +2029,11 @@ function switchDeskCat(idx) {
         if (a.long) { const g2 = a.long, r4 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
           r4.append(el('span', 'font-body text-body-md text-silver-ink', 'Tóm tắt dài 7-10 dòng'), el('span', 'font-mono text-mono-sm ' + (g2.enabled && a.key && !g2.failed ? 'text-primary' : 'text-crimson-accent'), !g2.enabled ? 'Tắt' : !a.key ? 'Chưa có khóa AI' : g2.done + ' bài mới, ' + g2.failed + ' lỗi, ' + g2.pending + ' chờ')); d.append(r4);
           if (g2.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', g2.note)); }
+        if (a.sectors) { const g3 = a.sectors, g4 = a.sectors_ai || {}, r5 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+          r5.append(el('span', 'font-body text-body-md text-silver-ink', 'Chia tin theo mảng'), el('span', 'font-mono text-mono-sm ' + (g3.status === 'ok' ? 'text-primary' : 'text-crimson-accent'), g3.status === 'ok' ? g3.sectors + ' mảng' : 'chưa chạy')); d.append(r5);
+          const r6 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
+          r6.append(el('span', 'font-body text-body-md text-silver-ink', 'AI phân tích từng mảng'), el('span', 'font-mono text-mono-sm ' + (g4.status === 'ok' ? 'text-primary' : 'text-crimson-accent'), g4.status === 'ok' ? g4.done + ' mảng mới' : !a.key ? 'Chưa có khóa AI' : g4.failed ? g4.failed + ' lỗi' : 'chờ lượt sau')); d.append(r6);
+          if (g4.note) d.append(el('p', 'font-label text-label-md text-on-surface-variant', g4.note)); }
         if (a.audio) { const u = a.audio, okU = u.status === 'ok', r3 = el('div', 'flex items-center justify-between py-gutter-xs border-b border-crimson-border');
           r3.append(el('span', 'font-body text-body-md text-silver-ink', 'Giọng AI tạo sẵn'), el('span', 'font-mono text-mono-sm ' + (okU ? 'text-primary' : 'text-crimson-accent'),
             u.status === 'ok' ? u.have + ' đoạn' : u.status === 'partial' ? 'một phần (' + u.have + ' đoạn)' : u.status === 'failed' ? 'lỗi, dùng giọng trong máy' : 'chưa chạy')); d.append(r3);
@@ -1973,14 +2064,14 @@ function switchDeskCat(idx) {
 
   /* ---------- Đổi tên mục, ẩn phòng thừa ---------- */
   function relabel() {
-    const REN = { 'Đại Sảnh': 'Hôm nay', 'Thiên Cơ Bảng': 'Nguyên liệu', 'Bản tin tình báo công khai': 'Phòng làm việc riêng' };
+    const REN = { 'Đại Sảnh': 'Hôm nay', 'Thiên Cơ Bảng': 'Chuyên mục', 'Bản tin tình báo công khai': 'Phòng làm việc riêng' };
     $$('.view span, .view p').forEach(e => {
       if (e.children.length) return;
       const t = e.textContent.trim();
       if (REN[t]) e.textContent = REN[t];
     });
     $$('.view[data-view="bang"]').forEach(v => { const m = v.querySelector('main');
-      if (m) { const np = el('p', 'font-body text-body-md text-on-surface-variant', 'Tin tự động thu thập mỗi giờ. Thấy tin đáng nghĩ thì bấm "Chọn làm tin của ngày".'); np.dataset.role = 'bangnote'; m.prepend(np); } });
+      if (m) { const np = el('p', 'font-body text-body-md text-on-surface-variant', 'Tin thu thập mỗi giờ, chia theo mảng chuyên ngành. Bấm một mảng để xem đánh giá, biểu đồ và tin riêng của mảng đó; thấy tin đáng nghĩ thì bấm "Chọn làm tin của ngày".'); np.dataset.role = 'bangnote'; m.prepend(np); } });
     document.title = 'Thiên Cơ Các · Phòng làm việc riêng';
   }
 
@@ -2129,8 +2220,7 @@ function switchDeskCat(idx) {
   /* ---------- Nghe bản tin: giọng AI tạo sẵn (file mp3) hoặc giọng trong máy; chọn độ dài, mục, giọng, tốc độ ---------- */
   const FIXED_TXT = { intro: 'Đây là bản tin tổng hợp của Thiên Cơ Các.', sec1: 'Mục Thiên Hạ: tin nóng trong nước và thế giới.', sec2: 'Mục Pháp Lệnh: luật và quy định mới.', sec3: 'Mục Phong Văn: tin nhẹ và chuyện được nhiều người quan tâm.', imp: 'Tin quan trọng.', outro: 'Hết bản tin. Chi tiết từng tin và đường dẫn bài gốc có trên trang.' };
   const LENS = { 3: 450, 7: 1050, 15: 2250 };   // số chữ của từng độ dài (150 chữ mỗi phút ở tốc độ 1x)
-  const SECS = [['all', 'Tất cả'], [1, 'Thiên Hạ'], [2, 'Pháp Lệnh'], [3, 'Phong Văn']];
-  const SECNAME = { 1: 'Thiên Hạ', 2: 'Pháp Lệnh', 3: 'Phong Văn' };
+  const secNames = d => Object.fromEntries(((d && d.sectors) || []).map(x => [x.id, x.name]));
   const P = Object.assign({ len: 15, sec: 'all', voice: 'auto', rate: 1 }, get('tcc.nghe', {}));
   const TTS = { q: [], stories: [], pos: 0, playing: false, gen: 0, lock: null, voice: null, key: '' };
   const AU = typeof Audio !== 'undefined' ? new Audio() : null;
@@ -2139,7 +2229,7 @@ function switchDeskCat(idx) {
   if (hasTTS()) { pickVoice(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { pickVoice(); renderPlayers(); }); }
   const savePrefs = () => { try { localStorage.setItem('tcc.nghe', JSON.stringify(P)); } catch (e) { } };
   const sayOf = st => st.say || (st.title.replace(/[.]+$/, '') + '. ' + st.summary);
-  const secOf = st => st.section || 1;
+  const secOf = st => st.sector || 'tin-khac';
   const wordsOf = st => st.words || sayOf(st).split(/\s+/).length;
   function resolveVoice(d) {   // 'nu' | 'nam' (giọng AI tạo sẵn) | 'may' (giọng trong máy)
     const vs = (d && d.audio && d.audio.voices) || {};
@@ -2148,6 +2238,7 @@ function switchDeskCat(idx) {
     return vs.nu ? 'nu' : vs.nam ? 'nam' : 'may';
   }
   function choose(d) {   // chọn các tin theo mục và độ dài
+    if (P.sec !== 'all' && !((d && d.sectors) || []).some(x => x.id === P.sec)) P.sec = 'all';
     const pool = ((d && d.stories) || []).filter(st => P.sec === 'all' || secOf(st) === P.sec), out = []; let w = 0;
     for (const st of pool) { if (out.length && w >= LENS[P.len]) break; out.push(st); w += wordsOf(st); }
     return { stories: out, words: w + 40 };
@@ -2156,7 +2247,7 @@ function switchDeskCat(idx) {
     const kind = resolveVoice(d), A = d.audio, plan = choose(d), q = [];
     const fixedFile = k => kind !== 'may' && A && A.fixed && (A.fixed_ok || []).includes(kind) ? A.base + kind + '/' + A.fixed[k] + '.mp3' : null;
     q.push({ text: FIXED_TXT.intro, file: fixedFile('intro'), story: -1 });
-    if (P.sec !== 'all') q.push({ text: FIXED_TXT['sec' + P.sec], file: fixedFile('sec' + P.sec), story: -1 });
+    if (P.sec !== 'all') q.push({ text: 'Mục ' + (secNames(d)[P.sec] || '') + '.', file: fixedFile('sec_' + P.sec), story: -1 });
     plan.stories.forEach((st, i) => {
       if (st.important) q.push({ text: FIXED_TXT.imp, file: fixedFile('imp'), story: i });
       q.push({ text: sayOf(st), file: kind !== 'may' && A && st.aid && (st.audio || []).includes(kind) ? A.base + kind + '/' + st.aid + '.mp3' : null, story: i });
@@ -2226,7 +2317,7 @@ function switchDeskCat(idx) {
       p.append(bar);
       const reset = () => { stopAudio(false); TTS.q = []; savePrefs(); renderPlayers(); };
       p.append(row('Độ dài:', [3, 7, 15].map(m => mk(m + ' phút', () => { P.len = m; reset(); }, P.len === m))));
-      p.append(row('Mục:', SECS.map(([k, l]) => { const n = (d.stories || []).filter(st => k === 'all' || secOf(st) === k).length; return mk(l + (k === 'all' ? '' : ' (' + n + ')'), () => { P.sec = k; reset(); }, P.sec === k, !n); })));
+      p.append(row('Mảng:', [['all', 'Tất cả']].concat((d.sectors || []).map(x => [x.id, x.name])).map(([k, l]) => { const n = (d.stories || []).filter(st => k === 'all' || secOf(st) === k).length; return k !== 'all' && !n ? null : mk(l + (k === 'all' ? '' : ' (' + n + ')'), () => { P.sec = k; reset(); }, P.sec === k); }).filter(Boolean)));
       const vch = [];
       if (vs.nu) vch.push(mk('Nữ (AI)', () => { P.voice = 'nu'; reset(); }, kind === 'nu'));
       if (vs.nam) vch.push(mk('Nam (AI)', () => { P.voice = 'nam'; reset(); }, kind === 'nam'));
@@ -2255,7 +2346,7 @@ function switchDeskCat(idx) {
           const det = el('details', 'border-t border-outline-variant pt-gutter-sm'); if (i === 0) det.open = true;
           const sm = el('summary', 'cursor-pointer flex flex-wrap items-start gap-gutter-sm');
           if (s.important) sm.append(el('span', BADGE + 'flex-none bg-primary text-on-primary', 'Quan trọng'));
-          sm.append(el('span', 'flex-none font-label text-label-sm text-on-surface-variant', SECNAME[s.section || 1]));
+          sm.append(el('span', 'flex-none font-label text-label-sm text-on-surface-variant', secNames(d)[s.sector] || ''));
           sm.append(el('span', BADGE + 'flex-none ' + (IMPACT_CLS[s.impact] || IMPACT_CLS['Tham khảo']), s.impact), el('span', 'font-body text-body-md text-on-surface font-semibold', s.title));
           const body = el('div', 'flex flex-col gap-gutter-sm pt-gutter-sm');
           body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', s.summary), el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + s.impact_reason + (s.outlets && s.outlets.length > 1 ? ' · Báo đưa: ' + s.outlets.join(', ') : '')));
