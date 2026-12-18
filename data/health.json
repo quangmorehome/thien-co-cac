@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:48:22.698509+00:00",
+ "updated": "2026-12-18T22:47:43.573444+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00"
+   "last_ok": "2026-12-18T22:47:43.573444+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,7 +16,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00"
+   "last_ok": "2026-12-18T22:47:43.573444+00:00"
   },
   {
    "id": "vnexpress-sohoa",
@@ -24,7 +24,7 @@
    "status": "ok",
    "items": 18,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00",
+   "last_ok": "2026-12-18T22:47:43.573444+00:00",
    "filtered": 12
   },
   {
@@ -33,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00"
+   "last_ok": "2026-12-18T22:47:43.573444+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,16 +41,16 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00"
+   "last_ok": "2026-12-18T22:47:43.573444+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 7,
+   "items": 5,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00",
-   "filtered": 14
+   "last_ok": "2026-12-18T22:47:43.573444+00:00",
+   "filtered": 17
   },
   {
    "id": "vnexpress-phapluat",
@@ -58,7 +58,7 @@
    "status": "ok",
    "items": 4,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00",
+   "last_ok": "2026-12-18T22:47:43.573444+00:00",
    "filtered": 26
   },
   {
@@ -67,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00"
+   "last_ok": "2026-12-18T22:47:43.573444+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00"
+   "last_ok": "2026-12-18T22:47:43.573444+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,45 +83,39 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-18T18:48:22.698509+00:00"
+   "last_ok": "2026-12-18T22:47:43.573444+00:00"
   }
  ],
  "counts": {
-  "1": 381,
+  "1": 378,
   "2": 8,
-  "3": 89
+  "3": 88
  },
  "warnings": [],
  "ai": {
   "enabled": true,
   "key": true,
-  "model": null,
-  "requests": 1,
-  "done": 0,
+  "model": "gemini-3.5-flash-lite",
+  "requests": 3,
+  "done": 24,
   "failed": 0,
-  "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+  "note": "",
   "digest": {
-   "status": "failed",
-   "stories": 0,
-   "n_items": 66,
-   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
-   "requests": 1,
-   "model": null
-  },
-  "bantin": {
    "status": "ok",
-   "stories": 46,
-   "n_items": 77,
-   "note": ""
+   "stories": 4,
+   "n_items": 69,
+   "note": "",
+   "requests": 1,
+   "model": "gemini-3.5-flash-lite"
   },
   "long": {
    "enabled": true,
-   "done": 2,
-   "failed": 1,
-   "pending": 50,
-   "requests": 2,
+   "done": 7,
+   "failed": 2,
+   "pending": 48,
+   "requests": 3,
    "model": "gemini-3.5-flash-lite",
-   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
+   "note": ""
   },
   "sectors": {
    "status": "ok",
@@ -129,12 +123,12 @@
    "note": ""
   },
   "sectors_ai": {
-   "status": "skipped",
-   "done": 0,
+   "status": "ok",
+   "done": 2,
    "failed": 0,
-   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
-   "requests": 1,
-   "model": null
+   "note": "",
+   "requests": 2,
+   "model": "gemini-3.5-flash-lite"
   }
  }
 }
