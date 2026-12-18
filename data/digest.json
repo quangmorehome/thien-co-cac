@@ -1,4 +1,5 @@
 {
+ "method": "rule",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -41,35 +42,56 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-18T13:46:27.552184+00:00",
+ "updated": "2026-12-18T18:48:22.698509+00:00",
  "window_hours": 24,
- "n_items": 62,
- "sig": "2055e582e664",
- "model": "gemini-3.5-flash-lite",
- "headline": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein, trong khi giao thông qua cầu Crimea tê liệt sau các cuộc tập kích.",
+ "n_items": 77,
+ "est_words": 2034,
+ "headline": "46 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: 316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027; Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein; Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới.",
  "stories": [
   {
-   "title": "Căng thẳng xung quanh hồ sơ Epstein và phản ứng của ông Trump",
-   "summary": "Quốc hội Mỹ đã đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein. Sau sự việc này, ông Trump tuyên bố không có gì để giấu, đồng thời đối mặt với sự bất mãn mới từ đảng Cộng hòa.",
-   "impact": "Tham khảo",
-   "impact_reason": "Cập nhật thông tin chính trị quốc tế liên quan đến Tổng thống Mỹ và hồ sơ Epstein.",
-   "sector": "quoc-te",
+   "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
+   "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ trung ương đến địa phương, gồm 39 vị trí quản lý, 212 chuyên môn, nghiệp vụ và 65 hỗ trợ.",
    "section": 1,
+   "sector": "doi-song",
+   "say": "316 vị trí việc làm viên chức dự kiến áp dụng từ ngày 1 tháng 1 năm 2027. Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ trung ương đến địa phương, gồm 39 vị trí quản lý, 212 chuyên môn, nghiệp vụ và 65 hỗ trợ. Theo VnExpress.",
+   "words": 65,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "72781d4350c0",
+     "t": "2026-12-18T04:14:39+00:00",
+     "title": "Dự kiến áp dụng 797 vị trí việc làm công chức từ 1/1/2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/du-kien-ap-dung-797-vi-tri-viec-lam-cong-chuc-tu-1-1-2027-5157402.html"
+    },
+    {
+     "id": "7303ca3c67c7",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein",
+   "summary": "Các nghị sĩ Mỹ đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
+   "section": 1,
+   "sector": "phap-luat",
+   "say": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein. Các nghị sĩ Mỹ đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein. Các báo đưa tin: BBC, VnExpress.",
+   "words": 51,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
    "outlets": [
     "BBC",
     "VnExpress"
    ],
-   "important": false,
-   "say": "Căng thẳng xung quanh hồ sơ Epstein và phản ứng của ông Trump. Quốc hội Mỹ đã đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein. Sau sự việc này, ông Trump tuyên bố không có gì để giấu, đồng thời đối mặt với sự bất mãn mới từ đảng Cộng hòa. Các báo đưa tin: BBC, VnExpress.",
-   "words": 75,
    "items": [
-    {
-     "id": "645b9fe0ef5f",
-     "t": "2026-12-17T18:26:09+00:00",
-     "title": "Phân tích: Trump đối mặt với sự tức giận mới từ đảng Cộng hòa khi phản ứng dữ dội về Epstein bùng phát trở lại",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
-    },
     {
      "id": "8837b5770cee",
      "t": "2026-12-17T23:43:02+00:00",
@@ -78,102 +100,269 @@
      "url": "https://vnexpress.net/quoc-hoi-my-bac-quyet-dinh-phu-quyet-cua-ong-trump-ve-ho-so-epstein-5157407.html"
     },
     {
-     "id": "e53ffe2366d7",
+     "id": "8837b5770cee-1",
      "t": "2026-12-18T10:44:25+00:00",
      "title": "Ông Trump nói \"không có gì để giấu\" sau khi Quốc hội bác quyền phủ quyết hồ sơ Epstein",
      "source": "BBC - World",
      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     }
-   ]
+   ],
+   "important": true
   },
   {
-   "title": "Xung đột Nga - Ukraine và tình hình chiến sự",
-   "summary": "Ukraine đã tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ và giao thông tê liệt. Trong khi đó, Bộ trưởng Quốc phòng Nga cho hay các đơn vị nước này đang tiến sát ngoại ô thành phố Zaporizhzhia, và một người mẹ Ukraine đã vỡ òa khi con trai có tên trong danh sách tù binh được Nga trao trả.",
-   "impact": "Tham khảo",
-   "impact_reason": "Cập nhật diễn biến chiến sự và tình hình xung đột giữa Nga và Ukraine.",
-   "sector": "quoc-te",
+   "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
+   "summary": "Tổng thống Putin nhận định quân đội Nga đang là lực lượng vũ trang phát triển nhanh chóng và bền vững nhất thế giới.",
    "section": 1,
+   "sector": "quoc-te",
+   "say": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới. Tổng thống Putin nhận định quân đội Nga đang là lực lượng vũ trang phát triển nhanh chóng và bền vững nhất thế giới. Theo VnExpress.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
    "outlets": [
-    "BBC",
     "VnExpress"
    ],
-   "important": false,
-   "say": "Xung đột Nga, Ukraine và tình hình chiến sự. Ukraine đã tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ và giao thông tê liệt. Trong khi đó, Bộ trưởng Quốc phòng Nga cho hay các đơn vị nước này đang tiến sát ngoại ô thành phố Zaporizhzhia, và một người mẹ Ukraine đã vỡ òa khi con trai có tên trong danh sách tù binh được Nga trao trả. Các báo đưa tin: BBC, VnExpress.",
-   "words": 82,
    "items": [
     {
-     "id": "ebc700390e18",
-     "t": "2026-12-18T00:00:00+00:00",
-     "title": "Người mẹ Ukraine vỡ òa khi con được Nga trao trả",
+     "id": "5421f8b4763f",
+     "t": "2026-12-18T02:46:26+00:00",
+     "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nguoi-me-ukraine-vo-oa-khi-con-duoc-nga-trao-tra-5157206.html"
+     "url": "https://vnexpress.net/ong-putin-quan-doi-nga-phat-trien-nhanh-nhat-the-gioi-5157427.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Cuộc giằng co trên bàn giấy",
+   "summary": "Vào tháng 9/1986, Tổng Bí thư Trường Chinh quyết định viết lại toàn bộ văn kiện Đại hội VI khi Bộ Chính trị chưa thống nhất quan điểm.",
+   "section": 1,
+   "sector": "tin-khac",
+   "say": "Cuộc giằng co trên bàn giấy. Vào tháng 9/1986, Tổng Bí thư Trường Chinh quyết định viết lại toàn bộ văn kiện Đại hội VI khi Bộ Chính trị chưa thống nhất quan điểm. Theo VnExpress.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "700314c96ae3",
+     "t": "2026-12-17T22:00:00+00:00",
+     "title": "Cuộc giằng co trên bàn giấy",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/cuoc-giang-co-tren-ban-giay-5154695.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
+   "summary": "Ukraine đã tấn công cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ, trong khi mức độ thiệt hại chưa rõ ràng.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết. Ukraine đã tấn công cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ, trong khi mức độ thiệt hại chưa rõ ràng. Theo BBC.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "a23ede57b57a",
+     "t": "2026-12-18T18:22:59+00:00",
+     "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
+   "summary": "Doanh nghiệp quốc phòng Mỹ mở lại dây chuyền chế tạo UAV MQ-9 Reaper, được cho là nhằm bù đắp thiệt hại nặng trong xung đột Trung Đông.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'. Doanh nghiệp quốc phòng Mỹ mở lại dây chuyền chế tạo UAV MQ-9 Reaper, được cho là nhằm bù đắp thiệt hại nặng trong xung đột Trung Đông. Theo VnExpress.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "4a4eac7636bc",
+     "t": "2026-12-18T18:00:00+00:00",
+     "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ton-that-nang-ne-buoc-my-hoi-sinh-day-chuyen-uav-than-chet-5156872.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ",
+   "summary": "Video Ngoại trưởng Vương Nghị chạy bộ tại Miami bên lề Hội nghị G20 khiến nhiều người thán phục sự dẻo dai của ông ở tuổi 73.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ. Video Ngoại trưởng Vương Nghị chạy bộ tại Miami bên lề Hội nghị G20 khiến nhiều người thán phục sự dẻo dai của ông ở tuổi 73. Theo VnExpress.",
+   "words": 42,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "54a4b66820e4",
+     "t": "2026-12-18T14:26:09+00:00",
+     "title": "Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ngoai-truong-trung-quoc-gay-chu-y-voi-video-chay-bo-o-my-5157764.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Rào cản khi truy xuất nguồn gốc nông sản",
+   "summary": "Nhiều doanh nghiệp và nông hộ vẫn gặp khó khăn khi truy xuất nguồn gốc nông sản do phần mềm phức tạp và thiếu kết nối trước thời điểm quy định có hiệu lực.",
+   "section": 1,
+   "sector": "phap-luat",
+   "say": "Rào cản khi truy xuất nguồn gốc nông sản. Nhiều doanh nghiệp và nông hộ vẫn gặp khó khăn khi truy xuất nguồn gốc nông sản do phần mềm phức tạp và thiếu kết nối trước thời điểm quy định có hiệu lực. Theo VnExpress.",
+   "words": 45,
+   "impact": "Cần hành động",
+   "impact_reason": "Có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "91629315bfd0",
+     "t": "2026-12-18T10:21:40+00:00",
+     "title": "Rào cản khi truy xuất nguồn gốc nông sản",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/rao-can-khi-truy-xuat-nguon-goc-nong-san-5157668.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh",
+   "summary": "Lãnh đạo Đảng và Nhà nước do Tổng Bí thư, Chủ tịch nước Tô Lâm dẫn đầu đã vào Lăng viếng Chủ tịch Hồ Chí Minh.",
+   "section": 1,
+   "sector": "tin-khac",
+   "say": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh. Lãnh đạo Đảng và Nhà nước do Tổng Bí thư, Chủ tịch nước Tô Lâm dẫn đầu đã vào Lăng viếng Chủ tịch Hồ Chí Minh. Theo VnExpress.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "00553f07768f",
+     "t": "2026-12-18T03:30:57+00:00",
+     "title": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/lanh-dao-dang-nha-nuoc-vao-lang-vieng-chu-tich-ho-chi-minh-5157494.html"
     },
     {
-     "id": "8e45f6bcf2ab",
-     "t": "2026-12-18T06:57:55+00:00",
-     "title": "Nga tuyên bố áp sát ngoại ô thành phố lớn thứ 7 Ukraine",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nga-tuyen-bo-ap-sat-ngoai-o-thanh-pho-lon-thu-7-ukraine-5157600.html"
+     "id": "207aa9566a28",
+     "t": "2026-12-18T05:06:08+00:00",
+     "title": "'Lũy hoa' - ký ức Hà Nội ngày Toàn quốc kháng chiến",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/luy-hoa-ky-uc-ha-noi-ngay-toan-quoc-khang-chien-5157404.html"
     },
+    {
+     "id": "22707e9dd83a",
+     "t": "2026-12-18T12:40:22+00:00",
+     "title": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị khai trừ Đảng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nguyen-thu-truong-y-te-nguyen-tri-thuc-bi-khai-tru-dang-5154746.html"
+    },
+    {
+     "id": "c92a60452b54",
+     "t": "2026-12-18T13:21:46+00:00",
+     "title": "Hai cựu lãnh đạo Bình Phước bị khai trừ Đảng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hai-cuu-lanh-dao-binh-phuoc-bi-khai-tru-dang-5157771.html"
+    },
+    {
+     "id": "c8489a59b7cc",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "Hang núi phát đi Lời kêu gọi toàn quốc kháng chiến",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hang-nui-phat-di-loi-keu-goi-toan-quoc-khang-chien-5156507.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+   "summary": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027.",
+   "section": 1,
+   "sector": "phap-luat",
+   "say": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027. Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027. Theo VnExpress.",
+   "words": 58,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "19733c1ce51e",
+     "t": "2026-12-18T12:39:10+00:00",
+     "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
+    },
+    {
+     "id": "6fe822328a08",
+     "t": "2026-12-18T13:28:09+00:00",
+     "title": "Đề xuất cảnh cáo thay phạt tiền với lỗi không đội mũ bảo hiểm lần đầu",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/de-xuat-canh-cao-thay-phat-tien-voi-loi-khong-doi-mu-bao-hiem-lan-dau-5157773.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ukraine tiếp tục tập kích cầu Crimea khiến giao thông tê liệt",
+   "summary": "Cầu Crimea bị Ukraine tập kích, khiến giao thông qua khu vực này phải tạm ngừng hoạt động.",
+   "section": 1,
+   "sector": "chien-su",
+   "say": "Ukraine tiếp tục tập kích cầu Crimea khiến giao thông tê liệt. Cầu Crimea bị Ukraine tập kích, khiến giao thông qua khu vực này phải tạm ngừng hoạt động. Theo VnExpress.",
+   "words": 32,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
      "id": "2f8e597a6949",
      "t": "2026-12-18T08:29:13+00:00",
      "title": "Ukraine tiếp tục tập kích cầu Crimea khiến giao thông tê liệt",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/ukraine-tiep-tuc-tap-kich-cau-crimea-khien-giao-thong-te-liet-5157657.html"
-    },
-    {
-     "id": "a23ede57b57a",
-     "t": "2026-12-18T13:12:29+00:00",
-     "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     }
-   ]
-  },
-  {
-   "title": "Quy định pháp lý mới về trách nhiệm của luật sư và tín dụng đen",
-   "summary": "Bộ luật Hình sự quy định luật sư phải chịu trách nhiệm hình sự nếu không tố giác thân chủ chuẩn bị thực hiện các tội nghiêm trọng như rửa tiền hoặc giết người. Bên cạnh đó, công an phát hiện đường dây tín dụng đen núp bóng cho thuê trang sức vàng để cho vay lãi suất cao.",
-   "impact": "Cần hành động",
-   "impact_reason": "Quy định pháp luật hình sự mới liên quan trực tiếp đến nghĩa vụ pháp lý và phòng ngừa tội phạm.",
-   "sector": "phap-luat",
-   "section": 2,
-   "outlets": [
-    "VnExpress"
    ],
-   "important": true,
-   "say": "Quy định pháp lý mới về trách nhiệm của luật sư và tín dụng đen. Bộ luật Hình sự quy định luật sư phải chịu trách nhiệm hình sự nếu không tố giác thân chủ chuẩn bị thực hiện các tội nghiêm trọng như rửa tiền hoặc giết người. Bên cạnh đó, công an phát hiện đường dây tín dụng đen núp bóng cho thuê trang sức vàng để cho vay lãi suất cao. Theo VnExpress.",
-   "words": 76,
-   "items": [
-    {
-     "id": "bcf3a64dc543",
-     "t": "2026-12-17T23:00:00+00:00",
-     "title": "Luật sư có thể bị xử lý hình sự nếu không tố giác thân chủ chuẩn bị rửa tiền, giết người",
-     "source": "VnExpress - Pháp luật",
-     "url": "https://vnexpress.net/luat-su-co-the-bi-xu-ly-hinh-su-neu-khong-to-giac-than-chu-chuan-bi-rua-tien-giet-nguoi-5156292.html"
-    },
-    {
-     "id": "fea1b15bd3cf",
-     "t": "2026-12-18T04:50:23+00:00",
-     "title": "Tín dụng đen núp bóng cho thuê trang sức vàng ta",
-     "source": "VnExpress - Pháp luật",
-     "url": "https://vnexpress.net/tin-dung-den-nup-bong-cho-thue-trang-suc-vang-ta-5157578.html"
-    }
-   ]
+   "important": false
   },
   {
-   "title": "Phó tổng thống Philippines bị phế truất",
-   "summary": "Phó tổng thống Philippines Sara Duterte đối mặt với các nỗ lực luận tội sau lời đe dọa ám sát Tổng thống Marcos và cuối cùng đã bị Thượng viện phế truất do tài sản ròng tăng bất thường trong 18 năm. Bà cho biết đã chấp nhận phán quyết sau khi bị phế truất.",
-   "impact": "Tham khảo",
-   "impact_reason": "Thông tin về biến động chính trị cấp cao tại Philippines.",
-   "sector": "quoc-te",
+   "title": "Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines",
+   "summary": "Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất.",
    "section": 1,
+   "sector": "quoc-te",
+   "say": "Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines. Sau lời đe dọa ám sát Tổng thống Marcos năm 2024, Phó tổng thống Sara Duterte đối mặt hai nỗ lực luận tội và bị Thượng viện phế truất. Theo VnExpress.",
+   "words": 47,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
-   "important": false,
-   "say": "Phó tổng thống Philippines bị phế truất. Phó tổng thống Philippines Sara Duterte đối mặt với các nỗ lực luận tội sau lời đe dọa ám sát Tổng thống Marcos và cuối cùng đã bị Thượng viện phế truất do tài sản ròng tăng bất thường trong 18 năm. Bà cho biết đã chấp nhận phán quyết sau khi bị phế truất. Theo VnExpress.",
-   "words": 64,
    "items": [
     {
      "id": "d0e8cea154c0",
@@ -196,7 +385,818 @@
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/sara-duterte-lan-dau-len-tieng-sau-khi-bi-phe-truat-5157623.html"
     }
-   ]
+   ],
+   "important": false
+  },
+  {
+   "title": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi",
+   "summary": "Ủy ban điều tra cho biết các nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công tại lễ hội người Do Thái.",
+   "section": 1,
+   "sector": "chien-su",
+   "say": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi. Ủy ban điều tra cho biết các nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công tại lễ hội người Do Thái. Theo BBC.",
+   "words": 53,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "89d7209eb0dd",
+     "t": "2026-12-18T08:22:27+00:00",
+     "title": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nga tuyên bố áp sát ngoại ô thành phố lớn thứ 7 Ukraine",
+   "summary": "Bộ trưởng Quốc phòng Belousov cho hay các đơn vị Nga đang cách ngoại ô thành phố Zaporizhzhia do Ukraine kiểm soát khoảng 2 km.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Nga tuyên bố áp sát ngoại ô thành phố lớn thứ 7 Ukraine. Bộ trưởng Quốc phòng Belousov cho hay các đơn vị Nga đang cách ngoại ô thành phố Zaporizhzhia do Ukraine kiểm soát khoảng 2 ki lô mét. Theo VnExpress.",
+   "words": 42,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "8e45f6bcf2ab",
+     "t": "2026-12-18T06:57:55+00:00",
+     "title": "Nga tuyên bố áp sát ngoại ô thành phố lớn thứ 7 Ukraine",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nga-tuyen-bo-ap-sat-ngoai-o-thanh-pho-lon-thu-7-ukraine-5157600.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tín dụng đen núp bóng cho thuê trang sức vàng ta",
+   "summary": "Đường dây cho hàng trăm người dân Hưng Yên vay tiền dưới hình thức thuê trang sức vàng 9999 với mức lãi gấp nhiều lần quy định vừa bị phát hiện.",
+   "section": 2,
+   "sector": "tai-chinh",
+   "say": "Tín dụng đen núp bóng cho thuê trang sức vàng ta. Đường dây cho hàng trăm người dân Hưng Yên vay tiền dưới hình thức thuê trang sức vàng 9999 với mức lãi gấp nhiều lần quy định vừa bị phát hiện. Theo VnExpress.",
+   "words": 44,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "fea1b15bd3cf",
+     "t": "2026-12-18T04:50:23+00:00",
+     "title": "Tín dụng đen núp bóng cho thuê trang sức vàng ta",
+     "source": "VnExpress - Pháp luật",
+     "url": "https://vnexpress.net/tin-dung-den-nup-bong-cho-thue-trang-suc-vang-ta-5157578.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Khoảnh khắc ông Trump trêu chọc lãnh đạo nữ tại hội nghị G20",
+   "summary": "Ông Trump có lời qua tiếng lại trêu chọc lãnh đạo Mexico và Nhật Bản tại hội nghị G20.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Khoảnh khắc ông Trump trêu chọc lãnh đạo nữ tại hội nghị G20. Ông Trump có lời qua tiếng lại trêu chọc lãnh đạo Mexico và Nhật Bản tại hội nghị G20. Theo VnExpress.",
+   "words": 34,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7d5f2ef306e3",
+     "t": "2026-12-18T04:37:50+00:00",
+     "title": "Khoảnh khắc ông Trump trêu chọc lãnh đạo nữ tại hội nghị G20",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/khoanh-khac-ong-trump-treu-choc-lanh-dao-nu-tai-hoi-nghi-g20-5157518.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cô gái Israel 'cực kỳ xinh đẹp' khiến FBI phát cảnh báo",
+   "summary": "FBI phát cảnh báo sau khi một phụ nữ Israel nghi là điệp viên tiếp cận trợ lý Nhà Trắng.",
+   "section": 1,
+   "sector": "chien-su",
+   "say": "Cô gái Israel 'cực kỳ xinh đẹp' khiến FBI phát cảnh báo. FBI phát cảnh báo sau khi một phụ nữ Israel nghi là điệp viên tiếp cận trợ lý Nhà Trắng. Theo VnExpress.",
+   "words": 34,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "47aefd6a29ea",
+     "t": "2026-12-18T04:27:51+00:00",
+     "title": "Cô gái Israel 'cực kỳ xinh đẹp' khiến FBI phát cảnh báo",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/co-gai-israel-cuc-ky-xinh-dep-khien-fbi-phat-canh-bao-5157553.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Con dâu tráo gần 5 lượng vàng của cha mẹ chồng bằng đồ giả",
+   "summary": "Lê Thị Mỹ Trinh mang vàng của cha mẹ chồng đi bán và cầm cố để đánh bạc rồi mua đồ giả thay thế.",
+   "section": 2,
+   "sector": "tai-chinh",
+   "say": "Con dâu tráo gần 5 lượng vàng của cha mẹ chồng bằng đồ giả. Lê Thị Mỹ Trinh mang vàng của cha mẹ chồng đi bán và cầm cố để đánh bạc rồi mua đồ giả thay thế. Theo VnExpress.",
+   "words": 40,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "0edae7655662",
+     "t": "2026-12-18T02:29:36+00:00",
+     "title": "Con dâu tráo gần 5 lượng vàng của cha mẹ chồng bằng đồ giả",
+     "source": "VnExpress - Pháp luật",
+     "url": "https://vnexpress.net/con-dau-trao-gan-5-luong-vang-cua-cha-me-chong-bang-do-gia-5157477.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hội đồng Hòa bình và Cairo ký thỏa thuận đào tạo lực lượng cảnh sát Gaza mới tại Ai Cập",
+   "summary": "Lực lượng dân sự mới sẽ hỗ trợ quản lý Gaza theo kế hoạch chuyển giao quyền lực từ Hamas.",
+   "section": 1,
+   "sector": "chien-su",
+   "say": "Hội đồng Hòa bình và Cairo ký thỏa thuận đào tạo lực lượng cảnh sát Gaza mới tại Ai Cập. Lực lượng dân sự mới sẽ hỗ trợ quản lý Gaza theo kế hoạch chuyển giao quyền lực từ Hamas. Theo BBC.",
+   "words": 42,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "f860cf4db07c",
+     "t": "2026-12-18T02:02:10+00:00",
+     "title": "Hội đồng Hòa bình và Cairo ký thỏa thuận đào tạo lực lượng cảnh sát Gaza mới tại Ai Cập",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ông Trump ủng hộ liên minh Rubio - Vance tranh cử tổng thống",
+   "summary": "Ông Trump ủng hộ liên minh Rubio - Vance tranh cử tổng thống năm 2028 nhưng không nêu rõ ai sẽ đứng đầu.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Ông Trump ủng hộ liên minh Rubio, Vance tranh cử tổng thống. Ông Trump ủng hộ liên minh Rubio, Vance tranh cử tổng thống năm 2028 nhưng không nêu rõ ai sẽ đứng đầu. Theo VnExpress.",
+   "words": 36,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "dbbfbbbc422d",
+     "t": "2026-12-18T01:24:40+00:00",
+     "title": "Ông Trump ủng hộ liên minh Rubio - Vance tranh cử tổng thống",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-trump-ung-ho-lien-minh-rubio-vance-tranh-cu-tong-thong-5157419.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Iran 'tấn công tàu dầu với tần suất cao chưa từng thấy'",
+   "summary": "Ít nhất 8 tàu dầu đã bị tập kích tại eo biển Hormuz trong 24 giờ, đánh dấu tần suất tấn công cao chưa từng thấy.",
+   "section": 1,
+   "sector": "chien-su",
+   "say": "Iran 'tấn công tàu dầu với tần suất cao chưa từng thấy'. Ít nhất 8 tàu dầu đã bị tập kích tại eo biển Hormuz trong 24 giờ, đánh dấu tần suất tấn công cao chưa từng thấy. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "6f4357329612",
+     "t": "2026-12-18T00:34:11+00:00",
+     "title": "Iran 'tấn công tàu dầu với tần suất cao chưa từng thấy'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/iran-tan-cong-tau-dau-voi-tan-suat-cao-chua-tung-thay-5157413.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Người mẹ Ukraine vỡ òa khi con được Nga trao trả",
+   "summary": "Sau gần một năm mất tin tức con trai, bà Ludmyla Marukova vỡ òa khi biết cậu có tên trong danh sách tù binh được Nga trao trả.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Người mẹ Ukraine vỡ òa khi con được Nga trao trả. Sau gần một năm mất tin tức con trai, bà Ludmyla Marukova vỡ òa khi biết cậu có tên trong danh sách tù binh được Nga trao trả. Theo VnExpress.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ebc700390e18",
+     "t": "2026-12-18T00:00:00+00:00",
+     "title": "Người mẹ Ukraine vỡ òa khi con được Nga trao trả",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nguoi-me-ukraine-vo-oa-khi-con-duoc-nga-trao-tra-5157206.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Luật sư có thể bị xử lý hình sự nếu không tố giác thân chủ chuẩn bị rửa tiền, giết người",
+   "summary": "Bộ luật Hình sự 2026 quy định luật sư phải chịu trách nhiệm hình sự nếu không tố giác thân chủ chuẩn bị thực hiện các tội nghiêm trọng.",
+   "section": 2,
+   "sector": "phap-luat",
+   "say": "Luật sư có thể bị xử lý hình sự nếu không tố giác thân chủ chuẩn bị rửa tiền, giết người. Bộ luật Hình sự 2026 quy định luật sư phải chịu trách nhiệm hình sự nếu không tố giác thân chủ chuẩn bị thực hiện các tội nghiêm trọng. Theo VnExpress.",
+   "words": 52,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "bcf3a64dc543",
+     "t": "2026-12-17T23:00:00+00:00",
+     "title": "Luật sư có thể bị xử lý hình sự nếu không tố giác thân chủ chuẩn bị rửa tiền, giết người",
+     "source": "VnExpress - Pháp luật",
+     "url": "https://vnexpress.net/luat-su-co-the-bi-xu-ly-hinh-su-neu-khong-to-giac-than-chu-chuan-bi-rua-tien-giet-nguoi-5156292.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cảnh sát đến trụ sở đảng Vox cực hữu của Tây Ban Nha trong cuộc điều tra gian lận EU",
+   "summary": "Cảnh sát được điều đến trụ sở đảng Vox của Tây Ban Nha liên quan đến cuộc điều tra gian lận EU.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Cảnh sát đến trụ sở đảng Vox cực hữu của Tây Ban Nha trong cuộc điều tra gian lận Liên minh châu Âu. Cảnh sát được điều đến trụ sở đảng Vox của Tây Ban Nha liên quan đến cuộc điều tra gian lận Liên minh châu Âu. Theo BBC.",
+   "words": 50,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "79686bb36987",
+     "t": "2026-12-17T22:13:02+00:00",
+     "title": "Cảnh sát đến trụ sở đảng Vox cực hữu của Tây Ban Nha trong cuộc điều tra gian lận EU",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ",
+   "summary": "Iran cân nhắc các biện pháp đối đầu trên biển và mở rộng tuyến vận chuyển để phá vòm phong tỏa của Mỹ.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ. Iran cân nhắc các biện pháp đối đầu trên biển và mở rộng tuyến vận chuyển để phá vòm phong tỏa của Mỹ. Theo VnExpress.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "5908efc9bebd",
+     "t": "2026-12-17T22:00:00+00:00",
+     "title": "Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/don-chong-do-cua-iran-truoc-gong-kim-phong-toa-tu-my-5157039.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "ICE 'thưởng Giáng sinh' cho người nhập cư tự rời khỏi Mỹ",
+   "summary": "ICE tuyên bố trao khoản \"thưởng Giáng sinh\" 3.000 USD nhằm khuyến khích người nhập cư bất hợp pháp tự nguyện rời đi.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "ICE 'thưởng Giáng sinh' cho người nhập cư tự rời khỏi Mỹ. ICE tuyên bố trao khoản thưởng Giáng sinh 3000 đô la Mỹ nhằm khuyến khích người nhập cư bất hợp pháp tự nguyện rời đi. Theo VnExpress.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f5f3d9b7b307",
+     "t": "2026-12-18T18:00:00+00:00",
+     "title": "ICE 'thưởng Giáng sinh' cho người nhập cư tự rời khỏi Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ice-thuong-giang-sinh-cho-nguoi-nhap-cu-tu-roi-khoi-my-5157621.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Rào cản với công tố viên Mỹ khi điều tra đặc vụ ICE nổ súng",
+   "summary": "Công tố viên hạt Hennepin cho hay họ phải \"đối mặt thách thức chưa từng có tiền lệ\" khi điều tra vụ nổ súng bắn chết người của đặc vụ di trú.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Rào cản với công tố viên Mỹ khi điều tra đặc vụ ICE nổ súng. Công tố viên hạt Hennepin cho hay họ phải đối mặt thách thức chưa từng có tiền lệ khi điều tra vụ nổ súng bắn chết người của đặc vụ di trú. Theo VnExpress.",
+   "words": 49,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c631843d7b92",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "Rào cản với công tố viên Mỹ khi điều tra đặc vụ ICE nổ súng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/rao-can-voi-cong-to-vien-my-khi-dieu-tra-dac-vu-ice-no-sung-5157426.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
+   "summary": "Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia, nhà khoa học hàng đầu về trí tuệ nhân tạo toàn cầu, tham gia giải quyết các bài toán thực tiễn của đất nước.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "say": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới ây ai Việt toàn cầu. Mạng lưới ây ai Việt Nam toàn cầu quy tụ 33 chuyên gia, nhà khoa học hàng đầu về trí tuệ nhân tạo toàn cầu, tham gia giải quyết các bài toán thực tiễn của đất nước. Theo VnExpress.",
+   "words": 53,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "b89bafa995ae",
+     "t": "2026-12-18T03:08:06+00:00",
+     "title": "Kỹ sư dùng AI học thay toàn bộ chương trình cao đẳng",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/ky-su-dung-ai-hoc-thay-toan-bo-chuong-trinh-cao-dang-5157370.html"
+    },
+    {
+     "id": "21598f4007e4",
+     "t": "2026-12-18T13:23:32+00:00",
+     "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html"
+    },
+    {
+     "id": "14eb1ac55f59",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "Cách mạng AI trong toán học trở thành đột phá của năm",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ",
+   "summary": "Năm 2026, điện ảnh Việt đánh dấu số lượng phim ra rạp nhiều kỷ lục, song có nhiều tác phẩm \"chết yểu\".",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ. Năm 2026, điện ảnh Việt đánh dấu số lượng phim ra rạp nhiều kỷ lục, song có nhiều tác phẩm chết yểu. Theo VnExpress.",
+   "words": 34,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "e19e2f81013b",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/phim-viet-2026-ra-rap-o-at-nhung-thua-lo-5156457.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tuổi thọ trung bình của người Mỹ cao chưa từng thấy",
+   "summary": "Tuổi thọ trung bình tại Mỹ chạm mốc kỷ lục 79 năm 3 tháng trong năm 2025, cho thấy đà tăng dần sau đại dịch Covid-19.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Tuổi thọ trung bình của người Mỹ cao chưa từng thấy. Tuổi thọ trung bình tại Mỹ chạm mốc kỷ lục 79 năm 3 tháng trong năm 2025, cho thấy đà tăng dần sau đại dịch Covid-19. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7bd4f19c450c",
+     "t": "2026-12-18T14:00:00+00:00",
+     "title": "Tuổi thọ trung bình của người Mỹ cao chưa từng thấy",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tuoi-tho-trung-binh-cua-nguoi-my-cao-chua-tung-thay-5157548.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Bị bắt oan vì AI nhận diện nhầm thành tội phạm",
+   "summary": "Cảnh sát Florida bắt Dillon vì AI nhận diện khuôn mặt ông trùng khớp 93% với kẻ dụ dỗ trẻ em gái ở cách đó gần 500 km.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Bị bắt oan vì ây ai nhận diện nhầm thành tội phạm. Cảnh sát Florida bắt Dillon vì ây ai nhận diện khuôn mặt ông trùng khớp 93 phần trăm với kẻ dụ dỗ trẻ em gái ở cách đó gần 500 ki lô mét. Theo VnExpress.",
+   "words": 47,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "e11e4fa1ba72",
+     "t": "2026-12-18T13:00:00+00:00",
+     "title": "Bị bắt oan vì AI nhận diện nhầm thành tội phạm",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/bi-bat-oan-vi-ai-nhan-dien-nham-thanh-toi-pham-5157573.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Sao quốc tế tỏa sáng với đầm thương hiệu Việt năm 2026",
+   "summary": "Lisa, Lưu Diệc Phi, Phạm Băng Băng thu hút trong váy áo cắt xẻ của các nhà thiết kế Việt tại nhiều sự kiện trong năm.",
+   "section": 3,
+   "sector": "quoc-te",
+   "say": "Sao quốc tế tỏa sáng với đầm thương hiệu Việt năm 2026. Lisa, Lưu Diệc Phi, Phạm Băng Băng thu hút trong váy áo cắt xẻ của các nhà thiết kế Việt tại nhiều sự kiện trong năm. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c60a7ab28f09",
+     "t": "2026-12-18T13:00:00+00:00",
+     "title": "Sao quốc tế tỏa sáng với đầm thương hiệu Việt năm 2026",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/sao-quoc-te-toa-sang-voi-dam-thuong-hieu-viet-nam-2026-5157323.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Việt Nam mời kiều bào đăng ký dự Xuân Quê hương 2027",
+   "summary": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài thông báo tổ chức chương trình Xuân Quê hương 2027, mời bà con kiều bào đăng ký tham dự.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Việt Nam mời kiều bào đăng ký dự Xuân Quê hương 2027. Ủy ban Nhà nước về người Việt Nam ở nước ngoài thông báo tổ chức chương trình Xuân Quê hương 2027, mời bà con kiều bào đăng ký tham dự. Theo VnExpress.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "9f9d2ebfd0a0",
+     "t": "2026-12-18T12:51:28+00:00",
+     "title": "Việt Nam mời kiều bào đăng ký dự Xuân Quê hương 2027",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/viet-nam-moi-kieu-bao-dang-ky-du-xuan-que-huong-2027-5157754.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ôtô hết hạn đăng kiểm gần 3 năm vẫn chạy trên phố Đà Nẵng",
+   "summary": "Tài xế điều khiển ôtô hết hạn kiểm định gần 3 năm tại Đà Nẵng bị lập biên bản, đối mặt mức phạt tiền và trừ điểm giấy phép lái xe.",
+   "section": 1,
+   "sector": "doi-song",
+   "say": "Ôtô hết hạn đăng kiểm gần 3 năm vẫn chạy trên phố Đà Nẵng. Tài xế điều khiển ôtô hết hạn kiểm định gần 3 năm tại Đà Nẵng bị lập biên bản, đối mặt mức phạt tiền và trừ điểm giấy phép lái xe. Theo VnExpress.",
+   "words": 47,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d135e487a9b6",
+     "t": "2026-12-18T03:09:43+00:00",
+     "title": "Ôtô hết hạn đăng kiểm gần 3 năm vẫn chạy trên phố Đà Nẵng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/oto-het-han-dang-kiem-gan-3-nam-van-chay-tren-pho-da-nang-5157498.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
+   "summary": "Startup công nghệ nhân sự Deel đăng bài giới thiệu dịch vụ giúp doanh nghiệp chấm dứt hợp đồng lao động với nhân viên, chèn thêm biểu tượng ăn mừng.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "say": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'. Startup công nghệ nhân sự Deel đăng bài giới thiệu dịch vụ giúp doanh nghiệp chấm dứt hợp đồng lao động với nhân viên, chèn thêm biểu tượng ăn mừng. Theo VnExpress.",
+   "words": 45,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "6d66c1f975bf",
+     "t": "2026-12-18T12:39:10+00:00",
+     "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/startup-my-hung-chi-trich-khi-tung-dich-vu-sa-thai-nhan-vien-5157760.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Trung Quốc đưa nhà 'xây trong 6 phút' đến vùng động đất",
+   "summary": "Trung Quốc đã đưa những ngôi nhà dã chiến xây nhanh chóng đến vùng động đất Cam Túc để người dân tránh cái lạnh.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Trung Quốc đưa nhà 'xây trong 6 phút' đến vùng động đất. Trung Quốc đã đưa những ngôi nhà dã chiến xây nhanh chóng đến vùng động đất Cam Túc để người dân tránh cái lạnh. Theo VnExpress.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "0426d0642e50",
+     "t": "2026-12-18T12:00:00+00:00",
+     "title": "Trung Quốc đưa nhà 'xây trong 6 phút' đến vùng động đất",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/trung-quoc-dua-nha-xay-trong-6-phut-den-vung-dong-dat-5157717.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
+   "summary": "ACV đề xuất lùi thời gian khai thác sân bay Long Thành đến tháng 10/2027 do một số hạng mục chưa hoàn thành.",
+   "section": 1,
+   "sector": "xay-dung",
+   "say": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027. ACV đề xuất lùi thời gian khai thác sân bay Long Thành đến tháng 10/2027 do một số hạng mục chưa hoàn thành. Theo VnExpress.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "cf3d7ba0ffc9",
+     "t": "2026-12-18T11:03:18+00:00",
+     "title": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Samsung ra mắt tủ lạnh 4 cánh có ngăn chỉnh nhiệt độ linh hoạt",
+   "summary": "Samsung ra mắt tủ lạnh 4 cánh dung tích 596 lít tích hợp ngăn Cool Select+ cho phép chỉnh nhiệt độ linh hoạt.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "say": "Samsung ra mắt tủ lạnh 4 cánh có ngăn chỉnh nhiệt độ linh hoạt. Samsung ra mắt tủ lạnh 4 cánh dung tích 596 lít tích hợp ngăn Cool Select+ cho phép chỉnh nhiệt độ linh hoạt. Theo VnExpress.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1f6c64945715",
+     "t": "2026-12-18T10:00:00+00:00",
+     "title": "Samsung ra mắt tủ lạnh 4 cánh có ngăn chỉnh nhiệt độ linh hoạt",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/samsung-ra-mat-tu-lanh-4-canh-co-ngan-chinh-nhiet-do-linh-hoat-5157699.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
+   "summary": "FBI phối hợp với cảnh sát New York mở chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.",
+   "section": 1,
+   "sector": "xang-dau",
+   "say": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York. FBI phối hợp với cảnh sát New York mở chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm. Theo VnExpress.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d2479f3674a7",
+     "t": "2026-12-18T09:53:26+00:00",
+     "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "CSGT TP HCM chở bé trai ngộ độc thuốc đi cấp cứu",
+   "summary": "Đại úy CSGT ở TP HCM đã dùng xe đặc chủng đưa một bé trai 3 tuổi bị ngộ độc thuốc đi cấp cứu kịp thời.",
+   "section": 1,
+   "sector": "suc-khoe-giao-duc",
+   "say": "cảnh sát giao thông Thành phố Hồ Chí Minh chở bé trai ngộ độc thuốc đi cấp cứu. Đại úy cảnh sát giao thông ở Thành phố Hồ Chí Minh đã dùng xe đặc chủng đưa một bé trai 3 tuổi bị ngộ độc thuốc đi cấp cứu kịp thời. Theo VnExpress.",
+   "words": 52,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a59fdb709a88",
+     "t": "2026-12-18T09:35:10+00:00",
+     "title": "CSGT TP HCM chở bé trai ngộ độc thuốc đi cấp cứu",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/csgt-tp-hcm-cho-be-trai-ngo-doc-thuoc-di-cap-cuu-5157708.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hậu Hoàng qua đời ở tuổi 31",
+   "summary": "YouTuber Hậu Hoàng qua đời ở tuổi 31 sau gần một tháng thông tin cô điều trị ung thư máu được công khai.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Hậu Hoàng qua đời ở tuổi 31. YouTuber Hậu Hoàng qua đời ở tuổi 31 sau gần một tháng thông tin cô điều trị ung thư máu được công khai. Theo VnExpress.",
+   "words": 32,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "cebc709c59a3",
+     "t": "2026-12-18T00:48:22+00:00",
+     "title": "Hậu Hoàng qua đời ở tuổi 31",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/hau-hoang-qua-doi-o-tuoi-31-5156935.html"
+    },
+    {
+     "id": "c5f1ceef668f",
+     "t": "2026-12-18T02:36:06+00:00",
+     "title": "Cuộc đời ngắn ngủi và tươi đẹp của Hậu Hoàng",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/cuoc-doi-ngan-ngui-va-tuoi-dep-cua-hau-hoang-5157439.html"
+    },
+    {
+     "id": "7d767858f6f2",
+     "t": "2026-12-18T08:46:11+00:00",
+     "title": "Dấu ấn Hậu Hoàng tại các chương trình",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/dau-an-hau-hoang-tai-cac-chuong-trinh-5157603.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Con trai cao 1,8 m của Lệ Quyên diễn rap",
+   "summary": "Ca sĩ Lệ Quyên nói hạnh phúc khi thấy con trai Bo, 14 tuổi, tự tin làm MC, biểu diễn âm nhạc tại một sự kiện.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Con trai cao 1,8 m của Lệ Quyên diễn rap. Ca sĩ Lệ Quyên nói hạnh phúc khi thấy con trai Bo, 14 tuổi, tự tin làm MC, biểu diễn âm nhạc tại một sự kiện. Theo VnExpress.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "09d184585b1c",
+     "t": "2026-12-18T08:04:14+00:00",
+     "title": "Con trai cao 1,8 m của Lệ Quyên diễn rap",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/con-trai-cao-1-8-m-cua-le-quyen-dien-rap-5157297.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Chặng đường diễn xuất của Quách Ngọc Tuyên trước khi bị bắt",
+   "summary": "Quách Ngọc Tuyên trưởng thành từ sân khấu Nụ Cười Mới, đóng \"Trại buôn người\" trước khi bị bắt vì liên quan phim ca nhạc \"Bạn và Bè\".",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Chặng đường diễn xuất của Quách Ngọc Tuyên trước khi bị bắt. Quách Ngọc Tuyên trưởng thành từ sân khấu Nụ Cười Mới, đóng Trại buôn người trước khi bị bắt vì liên quan phim ca nhạc Bạn và Bè. Theo VnExpress.",
+   "words": 42,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ad3988171adf",
+     "t": "2026-12-18T07:33:03+00:00",
+     "title": "Chặng đường diễn xuất của Quách Ngọc Tuyên trước khi bị bắt",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/chang-duong-dien-xuat-cua-quach-ngoc-tuyen-truoc-khi-bi-bat-5153402.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tập đầu 'Harry Potter' nhận phản hồi tích cực",
+   "summary": "Hai tập đầu series \"Harry Potter\" do HBO sản xuất được khen \"xuất sắc\" về nội dung và màn hóa thân của dàn diễn viên nhí.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Tập đầu 'Harry Potter' nhận phản hồi tích cực. Hai tập đầu series Harry Potter do HBO sản xuất được khen xuất sắc về nội dung và màn hóa thân của dàn diễn viên nhí. Theo VnExpress.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "fe09085b1901",
+     "t": "2026-12-18T05:45:27+00:00",
+     "title": "Tập đầu 'Harry Potter' nhận phản hồi tích cực",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/tap-dau-harry-potter-nhan-phan-hoi-tich-cuc-5157433.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hà Anh Tuấn: 'Đương nhiên tôi hát hay'",
+   "summary": "Hà Anh Tuấn nói không cần khiêm tốn khi tự thấy rằng giọng hát của anh đủ hay để giữ chân khán giả suốt 20 năm.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Hà Anh Tuấn: 'Đương nhiên tôi hát hay'. Hà Anh Tuấn nói không cần khiêm tốn khi tự thấy rằng giọng hát của anh đủ hay để giữ chân khán giả suốt 20 năm. Theo VnExpress.",
+   "words": 36,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "b2ee43a29aa9",
+     "t": "2026-12-18T03:53:24+00:00",
+     "title": "Hà Anh Tuấn: 'Đương nhiên tôi hát hay'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/ha-anh-tuan-duong-nhien-toi-hat-hay-5157406.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tài tử 20 tuổi bị bắt sau cáo buộc cưỡng dâm",
+   "summary": "Vinh Tử Sam, diễn viên 20 tuổi từng đóng \"Như Ý truyện\", bị giam hình sự sau khi vướng cáo buộc cưỡng hiếp.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Tài tử 20 tuổi bị bắt sau cáo buộc cưỡng dâm. Vinh Tử Sam, diễn viên 20 tuổi từng đóng Như Ý truyện, bị giam hình sự sau khi vướng cáo buộc cưỡng hiếp. Theo VnExpress.",
+   "words": 36,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a93a1883314e",
+     "t": "2026-12-18T03:17:03+00:00",
+     "title": "Tài tử 20 tuổi bị bắt sau cáo buộc cưỡng dâm",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/tai-tu-20-tuoi-bi-bat-sau-cao-buoc-cuong-dam-5157443.html"
+    }
+   ],
+   "important": false
   }
  ]
 }

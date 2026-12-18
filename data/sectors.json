@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-18T13:46:27.552184+00:00",
+ "updated": "2026-12-18T18:48:22.698509+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
    "count": 3,
-   "prev": 2,
-   "week": 13,
+   "prev": 0,
+   "week": 12,
    "days": [
-    1,
     4,
     0,
     3,
     0,
     2,
-    3
+    3,
+    0
    ],
    "outlets": 1,
-   "important": 1,
+   "important": 0,
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (2 tin)."
+    "Trong 24 giờ qua có 3 tin, mảng này vừa có tin trở lại sau một ngày trống."
    ],
    "stories": [
     {
@@ -46,7 +46,7 @@
     },
     {
      "title": "Tín dụng đen núp bóng cho thuê trang sức vàng ta",
-     "summary": "Công an phát hiện đường dây tín dụng đen tại Hưng Yên cho vay tiền bằng hình thức cho thuê trang sức vàng 9999 với lãi suất cao.",
+     "summary": "Đường dây cho hàng trăm người dân Hưng Yên vay tiền dưới hình thức thuê trang sức vàng 9999 với mức lãi gấp nhiều lần quy định vừa bị phát hiện.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
      "outlets": [
@@ -83,25 +83,6 @@
      "important": false
     },
     {
-     "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-     "summary": "Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1.000 hộ dân.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "edd87bff99b7",
-       "t": "2026-12-16T17:23:39+00:00",
-       "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Pickleball - mỏ vàng thu hút 8 triệu người chơi ở Trung Quốc",
      "summary": "Môn pickleball bùng nổ mạnh mẽ tại Trung Quốc với 8 triệu người chơi sau ba năm, thúc đẩy xây sân và sản xuất thiết bị.",
      "impact": "Tham khảo",
@@ -119,6 +100,25 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
+     "summary": "Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1.000 hộ dân.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "edd87bff99b7",
+       "t": "2026-12-16T17:23:39+00:00",
+       "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
+      }
+     ],
+     "important": false
     }
    ],
    "sig": "5|3|2026-12-18T04:50:23+00:00",
@@ -128,17 +128,17 @@
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 37,
-   "prev": 36,
-   "week": 228,
+   "count": 39,
+   "prev": 37,
+   "week": 201,
    "days": [
-    35,
     18,
     32,
     42,
     31,
     36,
-    34
+    38,
+    4
    ],
    "outlets": 2,
    "important": 1,
@@ -146,7 +146,7 @@
    "keywords": [
     [
      "ông trump",
-     10
+     9
     ],
     [
      "tổng thống",
@@ -165,15 +165,15 @@
      5
     ],
     [
-     "tấn công",
+     "trung quốc",
      5
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 37 tin, tương đương hôm qua (36 tin).",
+    "Trong 24 giờ qua có 39 tin, tương đương hôm qua (37 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
-    "Cụm từ xuất hiện nhiều: ông trump (10), tổng thống (8), tên lửa (7), khoảnh khắc (5)."
+    "Cụm từ xuất hiện nhiều: ông trump (9), tổng thống (8), tên lửa (7), khoảnh khắc (5)."
    ],
    "stories": [
     {
@@ -204,8 +204,8 @@
      "important": true
     },
     {
-     "title": "Ông Trump nói \"không có gì để giấu\" sau khi Quốc hội bác quyền phủ quyết hồ sơ Epstein",
-     "summary": "Ông Trump tuyên bố không có gì để giấu sau khi Quốc hội bác bỏ quyết định phủ quyết của ông liên quan đến hồ sơ Epstein. Theo VnExpress: Tổng thống Trump cho biết ông hậu thuẫn Jensen Huang trở lại vị trí CEO Nvidia nhằm bảo vệ thị trường chứng khoán, tránh khủng hoảng tài chính.",
+     "title": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein",
+     "summary": "Các nghị sĩ Mỹ đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -228,38 +228,11 @@
        "url": "https://vnexpress.net/quoc-hoi-my-bac-quyet-dinh-phu-quyet-cua-ong-trump-ve-ho-so-epstein-5157407.html"
       },
       {
-       "id": "e53ffe2366d7",
+       "id": "8837b5770cee-1",
        "t": "2026-12-18T10:44:25+00:00",
        "title": "Ông Trump nói \"không có gì để giấu\" sau khi Quốc hội bác quyền phủ quyết hồ sơ Epstein",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-     "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "09926e652ab2-1",
-       "t": "2026-12-16T06:47:17+00:00",
-       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
-      },
-      {
-       "id": "09926e652ab2",
-       "t": "2026-12-16T14:22:58+00:00",
-       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -288,26 +261,7 @@
        "url": "https://vnexpress.net/ong-putin-quan-doi-nga-phat-trien-nhanh-nhat-the-gioi-5157427.html"
       }
      ],
-     "important": false
-    },
-    {
-     "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
-     "summary": "Tổng thống Ukraine cho rằng phát ngôn của ông Trump thể hiện việc đứng về phía Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "c10984618c59",
-       "t": "2026-12-17T14:55:05+00:00",
-       "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
+     "important": true
     },
     {
      "title": "Ấn Độ và EU ký kết 'thỏa thuận của mọi thỏa thuận' khi ông Trump định hình lại thương mại toàn cầu",
@@ -377,6 +331,33 @@
      "important": false
     },
     {
+     "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+     "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "09926e652ab2-1",
+       "t": "2026-12-16T06:47:17+00:00",
+       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
+      },
+      {
+       "id": "09926e652ab2",
+       "t": "2026-12-16T14:22:58+00:00",
+       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
      "summary": "Ukraine đã tấn công cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ, trong khi mức độ thiệt hại chưa rõ ràng.",
      "impact": "Tham khảo",
@@ -387,16 +368,35 @@
      "items": [
       {
        "id": "a23ede57b57a",
-       "t": "2026-12-18T13:12:29+00:00",
+       "t": "2026-12-18T18:22:59+00:00",
        "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
+    },
+    {
+     "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
+     "summary": "Doanh nghiệp quốc phòng Mỹ mở lại dây chuyền chế tạo UAV MQ-9 Reaper, được cho là nhằm bù đắp thiệt hại nặng trong xung đột Trung Đông.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4a4eac7636bc",
+       "t": "2026-12-18T18:00:00+00:00",
+       "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ton-that-nang-ne-buoc-my-hoi-sinh-day-chuyen-uav-than-chet-5156872.html"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "95|37|2026-12-18T13:12:29+00:00",
+   "sig": "98|39|2026-12-18T18:22:59+00:00",
    "ai": {
     "overview": "Tình hình quốc tế gần đây ghi nhận nhiều diễn biến ngoại giao và xung đột nổi bật. Các sự kiện xoay quanh hội nghị G20, quan hệ thương mại, thỏa thuận giữa các nước lớn cùng các vấn đề nội bộ tại nhiều quốc gia đang thu hút sự chú ý.",
     "points": [
@@ -415,17 +415,17 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 14,
-   "prev": 15,
-   "week": 84,
+   "count": 11,
+   "prev": 14,
+   "week": 73,
    "days": [
-    11,
     2,
     14,
     16,
     15,
     15,
-    11
+    10,
+    1
    ],
    "outlets": 2,
    "important": 1,
@@ -433,7 +433,7 @@
    "keywords": [
     [
      "tên lửa",
-     9
+     8
     ],
     [
      "tấn công",
@@ -457,10 +457,10 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 14 tin, tương đương hôm qua (15 tin).",
+    "Trong 24 giờ qua có 11 tin, tương đương hôm qua (14 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết (2 báo).",
-    "Cụm từ xuất hiện nhiều: tên lửa (9), tấn công (6), hòa bình (3), khoảnh khắc (3)."
+    "Cụm từ xuất hiện nhiều: tên lửa (8), tấn công (6), hòa bình (3), khoảnh khắc (3)."
    ],
    "stories": [
     {
@@ -486,6 +486,32 @@
        "title": "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel ở miền nam Syria, cơ quan cho biết",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
+     "summary": "Tổng thống Putin nhận định quân đội Nga đang là lực lượng vũ trang phát triển nhanh chóng và bền vững nhất thế giới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1380878fc5f6",
+       "t": "2026-12-16T04:13:58+00:00",
+       "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html"
+      },
+      {
+       "id": "5421f8b4763f",
+       "t": "2026-12-18T02:46:26+00:00",
+       "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-putin-quan-doi-nga-phat-trien-nhanh-nhat-the-gioi-5157427.html"
       }
      ],
      "important": true
@@ -518,30 +544,23 @@
      "important": true
     },
     {
-     "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
-     "summary": "Tổng thống Putin nhận định quân đội Nga đang là lực lượng vũ trang phát triển nhanh chóng và bền vững nhất thế giới.",
+     "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
+     "summary": "Ukraine đã tấn công cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ, trong khi mức độ thiệt hại chưa rõ ràng.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "VnExpress"
+      "BBC"
      ],
      "items": [
       {
-       "id": "1380878fc5f6",
-       "t": "2026-12-16T04:13:58+00:00",
-       "title": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html"
-      },
-      {
-       "id": "5421f8b4763f",
-       "t": "2026-12-18T02:46:26+00:00",
-       "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-putin-quan-doi-nga-phat-trien-nhanh-nhat-the-gioi-5157427.html"
+       "id": "a23ede57b57a",
+       "t": "2026-12-18T18:22:59+00:00",
+       "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
@@ -582,20 +601,20 @@
      "important": false
     },
     {
-     "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
-     "summary": "Ukraine đã tấn công cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ, trong khi mức độ thiệt hại chưa rõ ràng.",
+     "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
+     "summary": "Thiếu úy Muniz là quân nhân Mỹ đầu tiên được chấp thuận xuất ngũ vì lý do lương tâm sau khi chiến sự với Iran bùng phát.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC"
+      "VnExpress"
      ],
      "items": [
       {
-       "id": "a23ede57b57a",
-       "t": "2026-12-18T13:12:29+00:00",
-       "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+       "id": "81e6dc245636",
+       "t": "2026-12-17T11:03:58+00:00",
+       "title": "Sĩ quan Mỹ được phép xuất ngũ vì phản đối xung đột với Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/si-quan-my-duoc-phep-xuat-ngu-vi-phan-doi-xung-dot-voi-iran-5157212.html"
       }
      ],
      "important": false
@@ -618,28 +637,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi",
-     "summary": "Ủy ban điều tra cho biết các nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công tại lễ hội người Do Thái.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "89d7209eb0dd",
-       "t": "2026-12-18T08:22:27+00:00",
-       "title": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "40|14|2026-12-18T13:12:29+00:00",
+   "sig": "37|11|2026-12-18T18:22:59+00:00",
    "ai": {
     "overview": "Mảng chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng trong các điểm nóng quốc tế, với các cuộc tập kích tên lửa, không kích và động thái quân sự đáng chú ý. Bên cạnh đó, các biến động chính trị nội bộ và những thỏa thuận trao đổi tù binh quy mô lớn cũng thu hút sự quan tâm.",
     "points": [
@@ -663,15 +663,15 @@
    "icon": "local_gas_station",
    "count": 2,
    "prev": 1,
-   "week": 8,
+   "week": 6,
    "days": [
-    2,
     1,
     1,
     1,
     0,
     1,
-    2
+    2,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -679,28 +679,28 @@
    "keywords": [
     [
      "new york",
-     3
+     2
     ],
     [
      "ngầm new",
-     3
+     2
     ],
     [
      "tàu điện",
-     3
-    ],
-    [
-     "điện ngầm",
-     3
+     2
     ],
     [
      "tấn công",
+     2
+    ],
+    [
+     "điện ngầm",
      2
     ]
    ],
    "assessment": [
     "Trong 24 giờ qua có 2 tin, tương đương hôm qua (1 tin).",
-    "Cụm từ xuất hiện nhiều: new york (3), ngầm new (3), tàu điện (3), điện ngầm (3)."
+    "Cụm từ xuất hiện nhiều: new york (2), ngầm new (2), tàu điện (2), tấn công (2)."
    ],
    "stories": [
     {
@@ -723,32 +723,6 @@
      "important": false
     },
     {
-     "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
-     "summary": "FBI phối hợp với cảnh sát New York mở chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "cf1cd33fa54f",
-       "t": "2026-12-15T14:00:00+00:00",
-       "title": "Hành khách lập hàng rào bảo vệ thiếu nữ trên tàu điện ngầm New York",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/hanh-khach-lap-hang-rao-bao-ve-thieu-nu-tren-tau-dien-ngam-new-york-5156491.html"
-      },
-      {
-       "id": "d2479f3674a7",
-       "t": "2026-12-18T09:53:26+00:00",
-       "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
      "summary": "BBC Verify phân tích đoạn phim camera an ninh ghi lại diễn biến trước vụ sát hại Liang Jie Cai tại tòa.",
      "impact": "Tham khảo",
@@ -766,28 +740,47 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
+     "summary": "FBI phối hợp với cảnh sát New York mở chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d2479f3674a7",
+       "t": "2026-12-18T09:53:26+00:00",
+       "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "4|2|2026-12-18T09:53:26+00:00",
+   "sig": "3|2|2026-12-18T09:53:26+00:00",
    "ai": null
   },
   {
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 4,
-   "prev": 5,
-   "week": 14,
+   "count": 2,
+   "prev": 6,
+   "week": 12,
    "days": [
-    2,
     0,
     1,
     2,
     0,
     7,
-    2
+    2,
+    0
    ],
-   "outlets": 2,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
@@ -817,8 +810,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (5 tin).",
-    "2 báo cùng đưa tin về mảng này.",
+    "Trong 24 giờ qua có 2 tin, giảm 67% so với hôm qua (6 tin).",
     "Cụm từ xuất hiện nhiều: cao tốc (4), 10 làn (2), dự án (2), long thành (2)."
    ],
    "stories": [
@@ -840,51 +832,6 @@
       }
      ],
      "important": true
-    },
-    {
-     "title": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
-     "summary": "ACV đề xuất lùi thời gian khai thác sân bay Long Thành đến tháng 10/2027 do một số hạng mục chưa hoàn thành.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "cf3d7ba0ffc9",
-       "t": "2026-12-18T11:03:18+00:00",
-       "title": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
-     "summary": "Ngành đường sắt Việt Nam đặt mục tiêu cần hơn 105.000 lao động đến năm 2035 cho các dự án.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "82fa90f413b7",
-       "t": "2026-12-17T14:10:32+00:00",
-       "title": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/phan-dau-khoi-cong-duong-sat-toc-do-cao-cuoi-nam-2027-5157381.html"
-      },
-      {
-       "id": "6559562b1b0e",
-       "t": "2026-12-18T08:04:51+00:00",
-       "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/viet-nam-can-hon-100-000-lao-dong-cho-cac-du-an-duong-sat-5157626.html"
-      }
-     ],
-     "important": false
     },
     {
      "title": "Đồng Tháp xây đại lộ 10 làn xe nối cao tốc TP HCM - Trung Lương",
@@ -939,6 +886,51 @@
      "important": false
     },
     {
+     "title": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
+     "summary": "ACV đề xuất lùi thời gian khai thác sân bay Long Thành đến tháng 10/2027 do một số hạng mục chưa hoàn thành.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "cf3d7ba0ffc9",
+       "t": "2026-12-18T11:03:18+00:00",
+       "title": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
+     "summary": "Ngành đường sắt Việt Nam đặt mục tiêu cần hơn 105.000 lao động đến năm 2035 cho các dự án.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "82fa90f413b7",
+       "t": "2026-12-17T14:10:32+00:00",
+       "title": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/phan-dau-khoi-cong-duong-sat-toc-do-cao-cuoi-nam-2027-5157381.html"
+      },
+      {
+       "id": "6559562b1b0e",
+       "t": "2026-12-18T08:04:51+00:00",
+       "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/viet-nam-can-hon-100-000-lao-dong-cho-cac-du-an-duong-sat-5157626.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
      "summary": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ kết nối với nhiều địa phương thông qua 7 tuyến cao tốc quy mô lớn.",
      "impact": "Tham khảo",
@@ -958,24 +950,24 @@
      "important": false
     }
    ],
-   "sig": "9|4|2026-12-18T11:03:18+00:00",
+   "sig": "9|2|2026-12-18T11:03:18+00:00",
    "ai": null
   },
   {
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 6,
+   "count": 9,
    "prev": 8,
-   "week": 41,
+   "week": 36,
    "days": [
-    8,
     3,
     4,
     7,
     5,
     8,
-    6
+    8,
+    1
    ],
    "outlets": 2,
    "important": 0,
@@ -983,18 +975,10 @@
    "keywords": [
     [
      "công nghệ",
-     5
+     4
     ],
     [
      "dữ liệu",
-     3
-    ],
-    [
-     "nghệ quốc",
-     3
-    ],
-    [
-     "quốc phòng",
      3
     ],
     [
@@ -1004,17 +988,26 @@
     [
      "bước tiến",
      2
+    ],
+    [
+     "chip nvidia",
+     2
+    ],
+    [
+     "kỳ triển",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 6 tin, tương đương hôm qua (8 tin).",
+    "Trong 24 giờ qua có 9 tin, tương đương hôm qua (8 tin).",
+    "Cao hơn bình thường: trung bình 6 ngày trước là 6 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: công nghệ (5), dữ liệu (3), nghệ quốc (3), quốc phòng (3)."
+    "Cụm từ xuất hiện nhiều: công nghệ (4), dữ liệu (3), ba kỳ (2), bước tiến (2)."
    ],
    "stories": [
     {
-     "title": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng",
-     "summary": "Tổng thống Belarus Lukashenko bày tỏ quan tâm đến kinh nghiệm quân sự của Triều Tiên và mong muốn nước này chia sẻ công nghệ quốc phòng.",
+     "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
+     "summary": "Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia, nhà khoa học hàng đầu về trí tuệ nhân tạo toàn cầu, tham gia giải quyết các bài toán thực tiễn của đất nước.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1022,25 +1015,51 @@
      ],
      "items": [
       {
-       "id": "f31973b8157f",
-       "t": "2026-12-15T15:54:09+00:00",
-       "title": "Belarus muốn Triều Tiên chia sẻ công nghệ quốc phòng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/belarus-muon-trieu-tien-chia-se-cong-nghe-quoc-phong-5156559.html"
+       "id": "be16dab89374",
+       "t": "2026-12-17T08:45:08+00:00",
+       "title": "AI phát hiện dấu hiệu sai sót trong hàng trăm bài báo khoa học",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/ai-phat-hien-dau-hieu-sai-sot-trong-hang-tram-bai-bao-khoa-hoc-5157252.html"
       },
       {
-       "id": "e5a3c6040b00",
-       "t": "2026-12-16T06:30:00+00:00",
-       "title": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/buoc-tien-cong-nghe-quoc-phong-qua-ba-ky-trien-lam-5155782.html"
+       "id": "b89bafa995ae",
+       "t": "2026-12-18T03:08:06+00:00",
+       "title": "Kỹ sư dùng AI học thay toàn bộ chương trình cao đẳng",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/ky-su-dung-ai-hoc-thay-toan-bo-chuong-trinh-cao-dang-5157370.html"
       },
       {
-       "id": "a766d7e656fa",
-       "t": "2026-12-16T06:30:00+00:00",
-       "title": "Bước tiến công nghệ quốc phòng Việt Nam qua ba kỳ triển lãm",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/buoc-tien-cong-nghe-quoc-phong-viet-nam-qua-ba-ky-trien-lam-5155782.html"
+       "id": "21598f4007e4",
+       "t": "2026-12-18T13:23:32+00:00",
+       "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html"
+      },
+      {
+       "id": "14eb1ac55f59",
+       "t": "2026-12-18T17:00:00+00:00",
+       "title": "Cách mạng AI trong toán học trở thành đột phá của năm",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
+     "summary": "Startup công nghệ nhân sự Deel đăng bài giới thiệu dịch vụ giúp doanh nghiệp chấm dứt hợp đồng lao động với nhân viên, chèn thêm biểu tượng ăn mừng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6d66c1f975bf",
+       "t": "2026-12-18T12:39:10+00:00",
+       "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/startup-my-hung-chi-trich-khi-tung-dich-vu-sa-thai-nhan-vien-5157760.html"
       }
      ],
      "important": false
@@ -1122,32 +1141,6 @@
      "important": false
     },
     {
-     "title": "Kỹ sư dùng AI học thay toàn bộ chương trình cao đẳng",
-     "summary": "Một kỹ sư phần mềm thừa nhận đã dùng trí tuệ nhân tạo để hoàn thành toàn bộ chương trình cao đẳng và nhận bằng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "be16dab89374",
-       "t": "2026-12-17T08:45:08+00:00",
-       "title": "AI phát hiện dấu hiệu sai sót trong hàng trăm bài báo khoa học",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ai-phat-hien-dau-hieu-sai-sot-trong-hang-tram-bai-bao-khoa-hoc-5157252.html"
-      },
-      {
-       "id": "b89bafa995ae",
-       "t": "2026-12-18T03:08:06+00:00",
-       "title": "Kỹ sư dùng AI học thay toàn bộ chương trình cao đẳng",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ky-su-dung-ai-hoc-thay-toan-bo-chuong-trinh-cao-dang-5157370.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Lutnick đối mặt với lời kêu gọi từ chức khi từ chối nhận lỗi về việc buôn lậu chip Nvidia trong phiên điều trần căng thẳ",
      "summary": "Lutnick đối mặt với yêu cầu từ chức và bác bỏ trách nhiệm về vụ buôn lậu chip Nvidia trong một phiên điều trần.",
      "impact": "Tham khảo",
@@ -1167,8 +1160,8 @@
      "important": false
     },
     {
-     "title": "Siri AI 'đào sâu' dữ liệu trong iPhone thế nào",
-     "summary": "Siri AI hỗ trợ tìm kiếm thông tin chính xác theo mô tả trên iPhone nhưng cũng làm dấy lên câu hỏi về bảo mật quyền riêng tư.",
+     "title": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm",
+     "summary": "Công nghiệp quốc phòng Việt Nam đang tiến vào các lĩnh vực công nghệ phức tạp, từ thiết kế xe tăng, tàu chiến đến phát triển hệ thống tên lửa.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1176,37 +1169,44 @@
      ],
      "items": [
       {
-       "id": "540e2125e873",
-       "t": "2026-12-17T11:00:00+00:00",
-       "title": "Siri AI 'đào sâu' dữ liệu trong iPhone thế nào",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/siri-ai-dao-sau-du-lieu-trong-iphone-the-nao-5157019.html"
+       "id": "e5a3c6040b00",
+       "t": "2026-12-16T06:30:00+00:00",
+       "title": "Bước tiến công nghệ quốc phòng qua ba kỳ triển lãm",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/buoc-tien-cong-nghe-quoc-phong-qua-ba-ky-trien-lam-5155782.html"
+      },
+      {
+       "id": "a766d7e656fa",
+       "t": "2026-12-16T06:30:00+00:00",
+       "title": "Bước tiến công nghệ quốc phòng Việt Nam qua ba kỳ triển lãm",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/buoc-tien-cong-nghe-quoc-phong-viet-nam-qua-ba-ky-trien-lam-5155782.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "20|6|2026-12-18T10:00:00+00:00",
+   "sig": "22|9|2026-12-18T17:00:00+00:00",
    "ai": null
   },
   {
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 7,
-   "prev": 3,
-   "week": 23,
+   "count": 5,
+   "prev": 2,
+   "week": 21,
    "days": [
-    2,
     3,
     1,
     3,
     5,
     3,
-    6
+    6,
+    0
    ],
    "outlets": 2,
-   "important": 1,
+   "important": 0,
    "action": 2,
    "keywords": [
     [
@@ -1214,11 +1214,11 @@
      3
     ],
     [
-     "hồ sơ",
-     3
+     "bộ trưởng",
+     2
     ],
     [
-     "bộ trưởng",
+     "hồ sơ",
      2
     ],
     [
@@ -1226,45 +1226,25 @@
      2
     ],
     [
-     "phủ quyết",
+     "quy định",
      2
     ],
     [
-     "quốc hội",
+     "tấn công",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 7 tin, tăng 133% so với hôm qua (3 tin).",
-    "Cao hơn bình thường: trung bình 6 ngày trước là 3 tin mỗi ngày.",
+    "Trong 24 giờ qua có 5 tin, tăng 150% so với hôm qua (2 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Ông Trump nói \"không có gì để giấu\" sau khi Quốc hội bác quyền phủ quyết hồ sơ Epstein (2 báo).",
+    "Chuyện được nhiều báo đưa nhất: Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein (2 báo).",
     "2 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: chính phủ (3), hồ sơ (3), bộ trưởng (2), israel án (2)."
+    "Cụm từ xuất hiện nhiều: chính phủ (3), bộ trưởng (2), hồ sơ (2), israel án (2)."
    ],
    "stories": [
     {
-     "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-     "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "49dc893ca89f",
-       "t": "2026-12-16T17:00:00+00:00",
-       "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Ông Trump nói \"không có gì để giấu\" sau khi Quốc hội bác quyền phủ quyết hồ sơ Epstein",
-     "summary": "Ông Trump tuyên bố không có gì để giấu sau khi Quốc hội bác bỏ quyết định phủ quyết của ông liên quan đến hồ sơ Epstein. Theo VnExpress: Các nghị sĩ Mỹ đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
+     "title": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein",
+     "summary": "Các nghị sĩ Mỹ đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -1280,11 +1260,30 @@
        "url": "https://vnexpress.net/quoc-hoi-my-bac-quyet-dinh-phu-quyet-cua-ong-trump-ve-ho-so-epstein-5157407.html"
       },
       {
-       "id": "e53ffe2366d7",
+       "id": "8837b5770cee-1",
        "t": "2026-12-18T10:44:25+00:00",
        "title": "Ông Trump nói \"không có gì để giấu\" sau khi Quốc hội bác quyền phủ quyết hồ sơ Epstein",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
+     "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "49dc893ca89f",
+       "t": "2026-12-16T17:00:00+00:00",
+       "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
+       "source": "VnExpress - Pháp luật",
+       "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
       }
      ],
      "important": true
@@ -1328,6 +1327,25 @@
      "important": false
     },
     {
+     "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+     "summary": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "19733c1ce51e",
+       "t": "2026-12-18T12:39:10+00:00",
+       "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi",
      "summary": "Ủy ban điều tra cho biết các nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công tại lễ hội người Do Thái.",
      "impact": "Tham khảo",
@@ -1342,25 +1360,6 @@
        "title": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "078d750e68e0",
-       "t": "2026-12-16T16:02:12+00:00",
-       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1392,8 +1391,8 @@
      "important": false
     },
     {
-     "title": "Bất ổn thách thức cam kết giải giáp Hezbollah của chính phủ Lebanon",
-     "summary": "Tình trạng bất ổn làm gia tăng thách thức đối với cam kết giải giáp Hezbollah của chính phủ Lebanon liên quan đến vấn đề kho vũ khí.",
+     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1401,17 +1400,17 @@
      ],
      "items": [
       {
-       "id": "286a0c28ab56",
-       "t": "2026-12-16T06:09:13+00:00",
-       "title": "Bất ổn thách thức cam kết giải giáp Hezbollah của chính phủ Lebanon",
+       "id": "078d750e68e0",
+       "t": "2026-12-16T16:02:12+00:00",
+       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "14|7|2026-12-18T10:44:25+00:00",
+   "sig": "14|5|2026-12-18T12:39:10+00:00",
    "ai": {
     "overview": "Mảng pháp luật và chính sách ghi nhận nhiều thông tin quan trọng trong nước và quốc tế thời gian gần đây. Các nội dung xoay quanh quy định pháp lý mới, các vụ án lớn và những thách thức về an ninh, chính sách đối ngoại.",
     "points": [
@@ -1430,58 +1429,59 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 4,
+   "count": 6,
    "prev": 4,
-   "week": 16,
+   "week": 18,
    "days": [
     0,
     0,
-    0,
     4,
     4,
     4,
-    4
+    5,
+    1
    ],
    "outlets": 1,
-   "important": 1,
+   "important": 2,
    "action": 1,
    "keywords": [
     [
      "giao thông",
+     4
+    ],
+    [
+     "dự kiến",
      3
+    ],
+    [
+     "vị trí",
+     3
+    ],
+    [
+     "chức dự",
+     2
     ],
     [
      "công chức",
      2
     ],
     [
-     "dự kiến",
-     2
-    ],
-    [
-     "vị trí",
-     2
-    ],
-    [
-     "đà nẵng",
-     2
-    ],
-    [
-     "đường sắt",
+     "kiến áp",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (4 tin).",
+    "Trong 24 giờ qua có 6 tin, tương đương hôm qua (4 tin).",
+    "Cao hơn bình thường: trung bình 6 ngày trước là 3 tin mỗi ngày.",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: giao thông (3), công chức (2), dự kiến (2), vị trí (2)."
+    "Cụm từ xuất hiện nhiều: giao thông (4), dự kiến (3), vị trí (3), chức dự (2)."
    ],
    "stories": [
     {
-     "title": "Dự kiến áp dụng 797 vị trí việc làm công chức từ 1/1/2027",
-     "summary": "Bộ Nội vụ đề xuất áp dụng danh mục 797 vị trí việc làm công chức từ năm 2027.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
+     "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
+     "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ trung ương đến địa phương, gồm 39 vị trí quản lý, 212 chuyên môn, nghiệp vụ và 65 hỗ trợ.",
+     "impact": "Cần hành động",
+     "impact_reason": "Có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể",
      "outlets": [
       "VnExpress"
      ],
@@ -1506,6 +1506,20 @@
        "title": "Dự kiến áp dụng 797 vị trí việc làm công chức từ 1/1/2027",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/du-kien-ap-dung-797-vi-tri-viec-lam-cong-chuc-tu-1-1-2027-5157402.html"
+      },
+      {
+       "id": "19733c1ce51e",
+       "t": "2026-12-18T12:39:10+00:00",
+       "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
+      },
+      {
+       "id": "7303ca3c67c7",
+       "t": "2026-12-18T17:00:00+00:00",
+       "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html"
       }
      ],
      "important": true
@@ -1525,25 +1539,6 @@
        "title": "Ukraine tiếp tục tập kích cầu Crimea khiến giao thông tê liệt",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ukraine-tiep-tuc-tap-kich-cau-crimea-khien-giao-thong-te-liet-5157657.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
-     "summary": "Ngành đường sắt Việt Nam đặt mục tiêu cần hơn 105.000 lao động đến năm 2035 cho các dự án.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6559562b1b0e",
-       "t": "2026-12-18T08:04:51+00:00",
-       "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/viet-nam-can-hon-100-000-lao-dong-cho-cac-du-an-duong-sat-5157626.html"
       }
      ],
      "important": false
@@ -1642,9 +1637,28 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
+     "summary": "Ngành đường sắt Việt Nam đặt mục tiêu cần hơn 105.000 lao động đến năm 2035 cho các dự án.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6559562b1b0e",
+       "t": "2026-12-18T08:04:51+00:00",
+       "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/viet-nam-can-hon-100-000-lao-dong-cho-cac-du-an-duong-sat-5157626.html"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "12|4|2026-12-18T08:29:13+00:00",
+   "sig": "14|6|2026-12-18T17:00:00+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1664,17 +1678,17 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 3,
+   "count": 5,
    "prev": 3,
-   "week": 14,
+   "week": 13,
    "days": [
-    3,
     2,
     1,
     1,
     1,
     3,
-    3
+    5,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -1686,10 +1700,67 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (3 tin).",
+    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (3 tin).",
     "Cụm từ xuất hiện nhiều: điểm trường (2)."
    ],
    "stories": [
+    {
+     "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
+     "summary": "Một con khỉ đuôi lợn nặng 7 kg cào bị thương ba trẻ em và một phụ nữ tại Lâm Đồng đã bị bắn thuốc mê để bắt giữ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "66c1e1b751cc",
+       "t": "2026-12-17T03:33:24+00:00",
+       "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/bat-giu-khi-duoi-lon-tan-cong-4-nguoi-o-lam-dong-5157100.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị khai trừ Đảng",
+     "summary": "Ông Nguyễn Tri Thức, nguyên Thứ trưởng Y tế, bị Ban Bí thư khai trừ Đảng do những vi phạm trong quá trình công tác gây hậu quả rất nghiêm trọng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "22707e9dd83a",
+       "t": "2026-12-18T12:40:22+00:00",
+       "title": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị khai trừ Đảng",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/nguyen-thu-truong-y-te-nguyen-tri-thuc-bi-khai-tru-dang-5154746.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
+     "summary": "Startup công nghệ nhân sự Deel đăng bài giới thiệu dịch vụ giúp doanh nghiệp chấm dứt hợp đồng lao động với nhân viên, chèn thêm biểu tượng ăn mừng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6d66c1f975bf",
+       "t": "2026-12-18T12:39:10+00:00",
+       "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/startup-my-hung-chi-trich-khi-tung-dich-vu-sa-thai-nhan-vien-5157760.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
      "summary": "FBI phối hợp với cảnh sát New York mở chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.",
@@ -1748,25 +1819,6 @@
      "important": false
     },
     {
-     "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
-     "summary": "Một con khỉ đuôi lợn nặng 7 kg cào bị thương ba trẻ em và một phụ nữ tại Lâm Đồng đã bị bắn thuốc mê để bắt giữ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "66c1e1b751cc",
-       "t": "2026-12-17T03:33:24+00:00",
-       "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/bat-giu-khi-duoi-lon-tan-cong-4-nguoi-o-lam-dong-5157100.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027",
      "summary": "Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình trường học xã hội chủ nghĩa từ năm học 2027-2028, với mục tiêu tại Hà Nội và TP HCM.",
      "impact": "Tham khảo",
@@ -1803,28 +1855,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Cây thông Noel từ hàng nghìn chai truyền dịch, vỏ lon",
-     "summary": "Giáo dân ở Đồng Nai dùng các chai truyền dịch và vỏ lon bỏ đi để kết thành cây thông Noel khổng lồ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6eaa764b368c",
-       "t": "2026-12-16T23:00:00+00:00",
-       "title": "Cây thông Noel từ hàng nghìn chai truyền dịch, vỏ lon",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/cay-thong-noel-tu-hang-nghin-chai-truyen-dich-vo-lon-5156710.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "7|3|2026-12-18T09:53:26+00:00",
+   "sig": "9|5|2026-12-18T12:40:22+00:00",
    "ai": null
   },
   {
@@ -1832,16 +1865,16 @@
    "name": "Tin khác",
    "icon": "inbox",
    "count": 24,
-   "prev": 20,
-   "week": 155,
+   "prev": 22,
+   "week": 141,
    "days": [
-    18,
     20,
     26,
     26,
     22,
     20,
-    23
+    25,
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -1856,25 +1889,25 @@
      3
     ],
     [
+     "lần đầu",
+     3
+    ],
+    [
      "miền bắc",
+     3
+    ],
+    [
+     "đề xuất",
      3
     ],
     [
      "11 độ",
      2
-    ],
-    [
-     "avengers doomsday",
-     2
-    ],
-    [
-     "bích phương",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 24 tin, tương đương hôm qua (20 tin).",
-    "Cụm từ xuất hiện nhiều: hậu hoàng (3), khí lạnh (3), miền bắc (3), 11 độ (2)."
+    "Trong 24 giờ qua có 24 tin, tương đương hôm qua (22 tin).",
+    "Cụm từ xuất hiện nhiều: hậu hoàng (3), khí lạnh (3), lần đầu (3), miền bắc (3)."
    ],
    "stories": [
     {
@@ -1897,8 +1930,8 @@
      "important": true
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Văn phòng Chủ tịch nước phải tinh, gọn, mạnh",
-     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu xây dựng Văn phòng Chủ tịch nước tinh gọn, chuyên nghiệp và hiệu quả.",
+     "title": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh",
+     "summary": "Lãnh đạo Đảng và Nhà nước do Tổng Bí thư, Chủ tịch nước Tô Lâm dẫn đầu đã vào Lăng viếng Chủ tịch Hồ Chí Minh.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1918,25 +1951,27 @@
        "title": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/lanh-dao-dang-nha-nuoc-vao-lang-vieng-chu-tich-ho-chi-minh-5157494.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Uy lực bộ ba thiết giáp do Việt Nam chế tạo",
-     "summary": "Bộ ba xe thiết giáp do Việt Nam chế tạo gồm XCB-01, XTC-02 và XTC-03 lần đầu xuất hiện tại Triển lãm Quốc phòng quốc tế 2026.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
+      },
       {
-       "id": "401e922ce61e",
-       "t": "2026-12-17T18:00:00+00:00",
-       "title": "Uy lực bộ ba thiết giáp do Việt Nam chế tạo",
+       "id": "207aa9566a28",
+       "t": "2026-12-18T05:06:08+00:00",
+       "title": "'Lũy hoa' - ký ức Hà Nội ngày Toàn quốc kháng chiến",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/luy-hoa-ky-uc-ha-noi-ngay-toan-quoc-khang-chien-5157404.html"
+      },
+      {
+       "id": "c92a60452b54",
+       "t": "2026-12-18T13:21:46+00:00",
+       "title": "Hai cựu lãnh đạo Bình Phước bị khai trừ Đảng",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/uy-luc-bo-ba-thiet-giap-do-viet-nam-che-tao-5156474.html"
+       "url": "https://vnexpress.net/hai-cuu-lanh-dao-binh-phuoc-bi-khai-tru-dang-5157771.html"
+      },
+      {
+       "id": "c8489a59b7cc",
+       "t": "2026-12-18T17:00:00+00:00",
+       "title": "Hang núi phát đi Lời kêu gọi toàn quốc kháng chiến",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/hang-nui-phat-di-loi-keu-goi-toan-quoc-khang-chien-5156507.html"
       }
      ],
      "important": false
@@ -1961,8 +1996,84 @@
      "important": false
     },
     {
-     "title": "Dấu ấn Hậu Hoàng tại các chương trình",
-     "summary": "Hình ảnh Hậu Hoàng nhỏ bé nhưng luôn tràn đầy năng lượng ở \"Sao nhập ngũ\", đa tài ở show \"Đạp gió\" lưu dấu ấn trong lòng nhiều khán giả.",
+     "title": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ",
+     "summary": "Năm 2026, điện ảnh Việt đánh dấu số lượng phim ra rạp nhiều kỷ lục, song có nhiều tác phẩm \"chết yểu\".",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "e19e2f81013b",
+       "t": "2026-12-18T17:00:00+00:00",
+       "title": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/phim-viet-2026-ra-rap-o-at-nhung-thua-lo-5156457.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Đề xuất cảnh cáo thay phạt tiền với lỗi không đội mũ bảo hiểm lần đầu",
+     "summary": "Cục CSGT đề xuất người đi xe máy lần đầu không đội mũ bảo hiểm bị cảnh cáo thay vì phạt tiền, đồng thời phải học và kiểm tra kiến thức pháp luật trực tuyến.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6fe822328a08",
+       "t": "2026-12-18T13:28:09+00:00",
+       "title": "Đề xuất cảnh cáo thay phạt tiền với lỗi không đội mũ bảo hiểm lần đầu",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/de-xuat-canh-cao-thay-phat-tien-voi-loi-khong-doi-mu-bao-hiem-lan-dau-5157773.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Uy lực bộ ba thiết giáp do Việt Nam chế tạo",
+     "summary": "Bộ ba xe thiết giáp do Việt Nam chế tạo gồm XCB-01, XTC-02 và XTC-03 lần đầu xuất hiện tại Triển lãm Quốc phòng quốc tế 2026.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "401e922ce61e",
+       "t": "2026-12-17T18:00:00+00:00",
+       "title": "Uy lực bộ ba thiết giáp do Việt Nam chế tạo",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/uy-luc-bo-ba-thiet-giap-do-viet-nam-che-tao-5156474.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Tòa chưa tuyên án, tiếp tục truy hỏi Shark Thủy hơn 8.400 tỷ đồng 'đã đi đâu'",
+     "summary": "Tòa án quyết định tiếp tục xét hỏi Shark Thủy và các bị cáo vì việc sử dụng hơn 8.400 tỷ đồng bị cáo buộc chiếm đoạt còn nhiều điểm chưa rõ.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "ce8e0affbce9",
+       "t": "2026-12-17T08:19:08+00:00",
+       "title": "Tòa chưa tuyên án, tiếp tục truy hỏi Shark Thủy hơn 8.400 tỷ đồng 'đã đi đâu'",
+       "source": "VnExpress - Pháp luật",
+       "url": "https://vnexpress.net/toa-chua-tuyen-an-tiep-tuc-truy-hoi-shark-thuy-hon-8-400-ty-dong-da-di-dau-5157245.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Hậu Hoàng qua đời ở tuổi 31",
+     "summary": "YouTuber Hậu Hoàng qua đời ở tuổi 31 sau gần một tháng thông tin cô điều trị ung thư máu được công khai.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1992,66 +2103,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Chuyên gia đề nghị nhìn lại cách đưa AI vào trường phổ thông",
-     "summary": "Chuyên gia đề xuất xem xét lại việc đưa AI vào trường phổ thông để tránh ảnh hưởng đến tư duy học sinh.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "8dd734fbd439",
-       "t": "2026-12-18T08:42:15+00:00",
-       "title": "Chuyên gia đề nghị nhìn lại cách đưa AI vào trường phổ thông",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/chuyen-gia-de-nghi-nhin-lai-cach-dua-ai-vao-truong-pho-thong-5157635.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Con trai cao 1,8 m của Lệ Quyên diễn rap",
-     "summary": "Ca sĩ Lệ Quyên nói hạnh phúc khi thấy con trai Bo, 14 tuổi, tự tin làm MC, biểu diễn âm nhạc tại một sự kiện.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "09d184585b1c",
-       "t": "2026-12-18T08:04:14+00:00",
-       "title": "Con trai cao 1,8 m của Lệ Quyên diễn rap",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/con-trai-cao-1-8-m-cua-le-quyen-dien-rap-5157297.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Tòa chưa tuyên án, tiếp tục truy hỏi Shark Thủy hơn 8.400 tỷ đồng 'đã đi đâu'",
-     "summary": "Tòa án quyết định tiếp tục xét hỏi Shark Thủy và các bị cáo vì việc sử dụng hơn 8.400 tỷ đồng bị cáo buộc chiếm đoạt còn nhiều điểm chưa rõ.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "ce8e0affbce9",
-       "t": "2026-12-17T08:19:08+00:00",
-       "title": "Tòa chưa tuyên án, tiếp tục truy hỏi Shark Thủy hơn 8.400 tỷ đồng 'đã đi đâu'",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/toa-chua-tuyen-an-tiep-tuc-truy-hoi-shark-thuy-hon-8-400-ty-dong-da-di-dau-5157245.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "65|24|2026-12-18T08:46:11+00:00",
+   "sig": "68|24|2026-12-18T17:00:00+00:00",
    "ai": null
   }
  ]
