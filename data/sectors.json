@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:02:03.885859+00:00",
+ "updated": "2026-12-19T18:17:47.747643+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -7,14 +7,14 @@
    "icon": "account_balance",
    "count": 0,
    "prev": 3,
-   "week": 12,
+   "week": 8,
    "days": [
-    4,
     0,
     3,
     0,
     2,
     3,
+    0,
     0
    ],
    "outlets": 0,
@@ -26,27 +26,8 @@
    ],
    "stories": [
     {
-     "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-     "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "49dc893ca89f",
-       "t": "2026-12-16T17:00:00+00:00",
-       "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
-      }
-     ],
-     "important": true
-    },
-    {
      "title": "Tín dụng đen núp bóng cho thuê trang sức vàng ta",
-     "summary": "Công an phát hiện đường dây tín dụng đen núp bóng hình thức cho thuê trang sức vàng ta với lãi suất cao tại Hưng Yên.",
+     "summary": "Công an phát hiện đường dây cho vay nặng lãi núp bóng hình thức cho thuê trang sức vàng ta tại Hưng Yên.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
      "outlets": [
@@ -83,25 +64,6 @@
      "important": false
     },
     {
-     "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-     "summary": "Nhân viên ngân hàng 25 tuổi Trần Anh Lan Như đã nghỉ việc để về quê làm trưởng thôn quản lý hơn 1.000 hộ dân.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "edd87bff99b7",
-       "t": "2026-12-16T17:23:39+00:00",
-       "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Pickleball - mỏ vàng thu hút 8 triệu người chơi ở Trung Quốc",
      "summary": "Môn pickleball bùng nổ mạnh mẽ tại Trung Quốc với 8 triệu người chơi sau ba năm, thúc đẩy xây sân và sản xuất thiết bị.",
      "impact": "Tham khảo",
@@ -121,64 +83,64 @@
      "important": false
     }
    ],
-   "sig": "5|0|2026-12-18T04:50:23+00:00",
+   "sig": "3|0|2026-12-18T04:50:23+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 27,
-   "prev": 37,
-   "week": 221,
+   "count": 25,
+   "prev": 32,
+   "week": 198,
    "days": [
-    18,
     32,
     42,
     31,
-    36,
-    36,
-    26
+    34,
+    31,
+    26,
+    2
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
      "ông trump",
-     11
-    ],
-    [
-     "new york",
-     8
+     9
     ],
     [
      "tấn công",
-     7
+     6
+    ],
+    [
+     "new york",
+     5
     ],
     [
      "trung quốc",
-     6
+     5
     ],
     [
-     "tổng thống",
-     6
+     "hòa bình",
+     4
     ],
     [
      "khoảnh khắc",
-     5
+     4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 27 tin, tương đương hôm qua (37 tin).",
+    "Trong 24 giờ qua có 25 tin, tương đương hôm qua (32 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới (2 báo).",
-    "Cụm từ xuất hiện nhiều: ông trump (11), new york (8), tấn công (7), trung quốc (6)."
+    "Cụm từ xuất hiện nhiều: ông trump (9), tấn công (6), new york (5), trung quốc (5)."
    ],
    "stories": [
     {
      "title": "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới",
-     "summary": "Tổng thống Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc. Theo BBC: Lá thư thông báo quyết định phủ quyết của tổng thống đã được công bố 20 phút trước khi dự luật dự kiến trở thành luật vào ngày thứ Tư.",
+     "summary": "Tổng thống Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -187,7 +149,7 @@
      ],
      "items": [
       {
-       "id": "6b523d90eb9f",
+       "id": "8837b5770cee-2",
        "t": "2026-12-17T07:52:54+00:00",
        "title": "Xem: Khoảnh khắc quyết định phủ quyết đạo luật Epstein vào phút chót của ông Trump được đọc trước Hạ viện",
        "source": "BBC - World",
@@ -328,8 +290,27 @@
      "important": true
     },
     {
-     "title": "Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở N",
-     "summary": "Đầu bếp Liang Jie Cai đã được người thân và cộng đồng tưởng nhớ tại một buổi lễ ở New York sau vụ tấn công tàu điện ngầm. Theo VnExpress: Hàng trăm người đã tham dự tang lễ của một đầu bếp gốc Hoa tại New York.",
+     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "19d5fb45d90c",
+       "t": "2026-12-19T17:22:40+00:00",
+       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
+     "summary": "Thiếu nữ là một trong ba thanh thiếu niên bị buộc tội liên quan đến vụ đánh đập tử vong đầu bếp người Trung Quốc Jacky Liang trên tàu điện ngầm ở Thành phố New York.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -345,13 +326,6 @@
        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "0c02919c686b",
-       "t": "2026-12-18T01:03:06+00:00",
-       "title": "Tòa Mỹ thả nghi phạm 15 tuổi liên quan vụ hành hung đầu bếp gốc Hoa",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/toa-my-tha-nghi-pham-15-tuoi-lien-quan-vu-hanh-hung-dau-bep-goc-hoa-5157412.html"
-      },
-      {
        "id": "bdf4f48a5c3b",
        "t": "2026-12-18T01:30:09+00:00",
        "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
@@ -359,39 +333,39 @@
        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "d2479f3674a7",
+       "id": "bdf4f48a5c3b-2",
        "t": "2026-12-18T09:53:26+00:00",
        "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
       },
       {
-       "id": "9b3776562e3e",
+       "id": "bdf4f48a5c3b-1",
        "t": "2026-12-18T19:55:02+00:00",
        "title": "Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở New York",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "5f882248a862",
-       "t": "2026-12-19T00:39:59+00:00",
-       "title": "Hàng trăm người dự tang lễ đầu bếp gốc Hoa tại New York",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/hang-tram-nguoi-du-tang-le-dau-bep-goc-hoa-tai-new-york-5157795.html"
-      },
-      {
-       "id": "296e0019499f",
+       "id": "bdf4f48a5c3b-3",
        "t": "2026-12-19T04:58:34+00:00",
        "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html"
+      },
+      {
+       "id": "099878422194",
+       "t": "2026-12-19T15:59:59+00:00",
+       "title": "Ukraine cho biết đã xác định được nghi phạm trong vụ đánh bom xe ở Kyiv khiến tướng cấp cao thiệt mạng",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     },
     {
-     "title": "Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines",
-     "summary": "Bà Sara Duterte của Philippines đối mặt với bản án phế truất sau quá trình biến động chính trị. Theo BBC: Cựu phó tổng thống Philippines Sara Duterte cho biết bà chấp nhận phán quyết luận tội, việc này cũng khiến bà mất quyền tranh cử tổng thống.",
+     "title": "Sara Duterte: Cựu phó tổng thống Philippines cho biết bà chấp nhận phán quyết luận tội",
+     "summary": "Cựu phó tổng thống Philippines Sara Duterte cho biết bà chấp nhận phán quyết luận tội, việc này cũng khiến bà mất quyền tranh cử tổng thống.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -400,28 +374,28 @@
      ],
      "items": [
       {
-       "id": "4e3e0b36b1e4",
+       "id": "60f2044f7157-1",
        "t": "2026-12-17T09:07:15+00:00",
        "title": "Con gái ông Duterte bị phế truất chức Phó tổng thống Philippines",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/con-gai-ong-duterte-bi-phe-truat-chuc-pho-tong-thong-philippines-5157291.html"
       },
       {
-       "id": "dbbfbbbc422d",
+       "id": "60f2044f7157-5",
        "t": "2026-12-18T01:24:40+00:00",
        "title": "Ông Trump ủng hộ liên minh Rubio - Vance tranh cử tổng thống",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ong-trump-ung-ho-lien-minh-rubio-vance-tranh-cu-tong-thong-5157419.html"
       },
       {
-       "id": "d0e8cea154c0",
+       "id": "60f2044f7157-3",
        "t": "2026-12-18T03:16:38+00:00",
        "title": "Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html"
       },
       {
-       "id": "8fddc9e4ac45",
+       "id": "60f2044f7157-2",
        "t": "2026-12-18T03:45:23+00:00",
        "title": "Khối tài sản tăng hơn 1.200% khiến Phó tổng thống Philippines bị phế truất",
        "source": "VnExpress - Thế giới",
@@ -435,52 +409,18 @@
        "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "5034c88fe624",
+       "id": "60f2044f7157-4",
        "t": "2026-12-18T08:23:16+00:00",
        "title": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/sara-duterte-lan-dau-len-tieng-sau-khi-bi-phe-truat-5157623.html"
-      },
-      {
-       "id": "9c049e44ac83",
-       "t": "2026-12-19T04:00:00+00:00",
-       "title": "Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-     "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "09926e652ab2-1",
-       "t": "2026-12-16T06:47:17+00:00",
-       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
-      },
-      {
-       "id": "09926e652ab2",
-       "t": "2026-12-16T14:22:58+00:00",
-       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Trung tá Mỹ bị bắt sau khi 'viết thư cho Nga xin làm gián điệp'",
-     "summary": "Một trung tá lục quân Mỹ đã bị bắt sau khi gửi thư xin làm gián điệp cho Nga.",
+     "title": "'Nút thắt cổ chai' khiến Mỹ thiếu tàu chở phi hành gia",
+     "summary": "Việc SpaceX dừng dùng tàu Dragon gây khó khăn cho các công ty vận hành trạm vũ trụ tư nhân.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -488,11 +428,11 @@
      ],
      "items": [
       {
-       "id": "6ca982abc9a1",
-       "t": "2026-12-19T08:42:04+00:00",
-       "title": "Trung tá Mỹ bị bắt sau khi 'viết thư cho Nga xin làm gián điệp'",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/trung-ta-my-bi-bat-sau-khi-viet-thu-cho-nga-xin-lam-gian-diep-5157966.html"
+       "id": "9f53f99ffd63",
+       "t": "2026-12-19T17:00:00+00:00",
+       "title": "'Nút thắt cổ chai' khiến Mỹ thiếu tàu chở phi hành gia",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/nut-that-co-chai-khien-my-thieu-tau-cho-phi-hanh-gia-5157355.html"
       }
      ],
      "important": false
@@ -517,21 +457,20 @@
      "important": false
     }
    ],
-   "sig": "101|27|2026-12-19T13:03:23+00:00",
+   "sig": "91|25|2026-12-19T17:22:40+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế thời gian qua ghi nhận nhiều diễn biến căng thẳng từ các điểm nóng xung đột, cùng các động thái ngoại giao và chính sách quốc phòng đáng chú ý của các cường quốc. Các sự kiện xoay quanh xung đột, quan hệ ngoại giao và quyết định của giới chức các nước tiếp tục thu hút sự quan tâm lớn.",
+    "overview": "Các tin tức quốc tế ghi nhận nhiều diễn biến đáng chú ý về xung đột, ngoại giao và chính trị toàn cầu. Nổi bật là các cáo buộc quân sự giữa các quốc gia, biến động chính trị tại một số nước và các quyết định quốc phòng quan trọng.",
     "points": [
-     "Ukraine đã tiến hành tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ và phần đường sắt bị hư hại thêm theo ảnh vệ tinh.",
-     "Bốn lính gìn giữ hòa bình Liên Hợp Quốc người Nepal thiệt mạng do pháo binh Israel vô tình bắn trúng vị trí ở Cao nguyên Golan.",
-     "Nhật Bản phê duyệt kế hoạch tăng chi tiêu lớn cho quốc phòng do coi Trung Quốc là thách thức chiến lược, khiến Bắc Kinh phản ứng.",
-     "Tổng thống Mỹ dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc."
+     "Romania cáo buộc Nga tấn công ba tàu hàng trong vùng biển của quốc gia thành viên NATO này, làm gia tăng căng thẳng khu vực.",
+     "Ukraine đã tiến hành tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ và gây hư hại phần đường sắt.",
+     "Cựu phó tổng thống Philippines Sara Duterte cho biết bà chấp nhận phán quyết luận tội, việc này cũng khiến bà mất quyền tranh cử tổng thống.",
+     "Quốc hội Mỹ đã bác quyết định phủ quyết của ông Trump đối với dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein."
     ],
     "watch": [
-     "Tổng thống Mỹ dự tính gặp lãnh đạo Triều Tiên vào năm tới.",
-     "Lực lượng gìn giữ hòa bình Liên Hợp Quốc rút khỏi Lebanon trong năm tới."
+     "Hội đồng Bảo an Liên Hợp Quốc cho phép phái bộ gìn giữ hòa bình tại Lebanon tiếp tục một số hoạt động trong bối cảnh lực lượng này sẽ rút khỏi Lebanon trong năm tới."
     ],
-    "updated": "2026-12-19T14:02:03.885859+00:00",
-    "sig": "101|27|2026-12-19T13:03:23+00:00",
+    "updated": "2026-12-19T18:17:47.747643+00:00",
+    "sig": "91|25|2026-12-19T17:22:40+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -539,32 +478,28 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 4,
-   "prev": 13,
-   "week": 76,
+   "count": 5,
+   "prev": 10,
+   "week": 75,
    "days": [
-    2,
     14,
     16,
     15,
     15,
     10,
-    4
+    4,
+    1
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
      "tấn công",
-     8
+     7
     ],
     [
      "tên lửa",
-     5
-    ],
-    [
-     "vụ tấn",
      4
     ],
     [
@@ -572,19 +507,23 @@
      3
     ],
     [
-     "new york",
+     "vụ tấn",
      3
     ],
     [
-     "tàu điện",
-     3
+     "chết tàu",
+     2
+    ],
+    [
+     "công chết",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, giảm 69% so với hôm qua (13 tin).",
+    "Trong 24 giờ qua có 5 tin, giảm 50% so với hôm qua (10 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết (2 báo).",
-    "Cụm từ xuất hiện nhiều: tấn công (8), tên lửa (5), vụ tấn (4), hòa bình (3)."
+    "Cụm từ xuất hiện nhiều: tấn công (7), tên lửa (4), hòa bình (3), vụ tấn (3)."
    ],
    "stories": [
     {
@@ -642,6 +581,80 @@
      "important": true
     },
     {
+     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "19d5fb45d90c",
+       "t": "2026-12-19T17:22:40+00:00",
+       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
+     "summary": "Thiếu nữ là một trong ba thanh thiếu niên bị buộc tội liên quan đến vụ đánh đập tử vong đầu bếp người Trung Quốc Jacky Liang trên tàu điện ngầm ở Thành phố New York.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "052280b27011",
+       "t": "2026-12-16T21:30:21+00:00",
+       "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "bdf4f48a5c3b",
+       "t": "2026-12-18T01:30:09+00:00",
+       "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "bdf4f48a5c3b-2",
+       "t": "2026-12-18T09:53:26+00:00",
+       "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
+      },
+      {
+       "id": "bdf4f48a5c3b-1",
+       "t": "2026-12-18T19:55:02+00:00",
+       "title": "Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở New York",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "bdf4f48a5c3b-3",
+       "t": "2026-12-19T04:58:34+00:00",
+       "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html"
+      },
+      {
+       "id": "099878422194",
+       "t": "2026-12-19T15:59:59+00:00",
+       "title": "Ukraine cho biết đã xác định được nghi phạm trong vụ đánh bom xe ở Kyiv khiến tướng cấp cao thiệt mạng",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới",
      "summary": "Tổng thống Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc.",
      "impact": "Tham khảo",
@@ -656,33 +669,6 @@
        "title": "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ong-trump-du-tinh-gap-lanh-dao-trieu-tien-vao-nam-toi-5157794.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-     "summary": "Hơn 2.000 tù binh chiến tranh đã được trao đổi từ thứ Ba đến thứ Tư tại Belarus trong cuộc trao đổi lớn nhất từ đầu cuộc chiến.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "09926e652ab2-1",
-       "t": "2026-12-16T06:47:17+00:00",
-       "title": "Nga - Ukraine tiến hành cuộc trao đổi tù binh lớn chưa từng thấy",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-lon-chua-tung-thay-5156704.html"
-      },
-      {
-       "id": "09926e652ab2",
-       "t": "2026-12-16T14:22:58+00:00",
-       "title": "Đặc phái viên Mỹ Kushner và Witkoff tham gia vụ trao đổi tù binh Nga - Ukraine lớn nhất",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -707,44 +693,6 @@
      "important": false
     },
     {
-     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e4daf7d33d47",
-       "t": "2026-12-17T15:55:52+00:00",
-       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
-     "summary": "Tổng thống Ukraine cho rằng phát ngôn của ông Trump thể hiện việc đứng về phía Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "c10984618c59",
-       "t": "2026-12-17T14:55:05+00:00",
-       "title": "Tổng thống Ukraine gọi phát ngôn của ông Trump về thỏa thuận hòa bình là 'vô nghĩa'",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
      "summary": "Ảnh vệ tinh ghi nhận mái vòm trên phần đường sắt của cầu Crimea bị hư hại thêm sau cuộc tập kích bằng UAV từ Ukraine.",
      "impact": "Tham khảo",
@@ -762,9 +710,28 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
+     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "e4daf7d33d47",
+       "t": "2026-12-17T15:55:52+00:00",
+       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "32|4|2026-12-19T05:13:33+00:00",
+   "sig": "29|5|2026-12-19T17:22:40+00:00",
    "ai": {
     "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều diễn biến căng thẳng tại các điểm nóng như Ukraine, Trung Đông và eo biển Hormuz. Các bên liên tục thực hiện các cuộc tập kích, đồng thời xuất hiện những nỗ lực ngoại giao và trao đổi tù binh quy mô lớn.",
     "points": [
@@ -783,57 +750,56 @@
    "id": "xang-dau",
    "name": "Xăng dầu - năng lượng",
    "icon": "local_gas_station",
-   "count": 3,
-   "prev": 3,
-   "week": 10,
+   "count": 1,
+   "prev": 2,
+   "week": 6,
    "days": [
-    1,
     1,
     1,
     0,
     1,
-    3,
-    3
+    2,
+    1,
+    0
    ],
-   "outlets": 2,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
     [
-     "new york",
-     5
-    ],
-    [
-     "tàu điện",
-     5
-    ],
-    [
      "tấn công",
-     4
+     3
     ],
     [
-     "điện ngầm",
-     4
+     "chết tàu",
+     2
+    ],
+    [
+     "công chết",
+     2
+    ],
+    [
+     "new york",
+     2
     ],
     [
      "ngầm new",
-     3
+     2
     ],
     [
-     "vụ tấn",
-     3
+     "tàu điện",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (3 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở N (2 báo).",
-    "Cụm từ xuất hiện nhiều: new york (5), tàu điện (5), tấn công (4), điện ngầm (4)."
+    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (2 tin).",
+    "Chuyện được nhiều báo đưa nhất: Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York (2 báo).",
+    "Cụm từ xuất hiện nhiều: tấn công (3), chết tàu (2), công chết (2), new york (2)."
    ],
    "stories": [
     {
-     "title": "Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở N",
-     "summary": "Đầu bếp Liang Jie Cai đã được người thân và cộng đồng tưởng nhớ tại một buổi lễ ở New York sau vụ tấn công tàu điện ngầm. Theo VnExpress: Sự việc xảy ra trong 6 phút khiến một đầu bếp gốc Hoa tử vong sau khi lên tàu điện ngầm ở New York.",
+     "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
+     "summary": "Thiếu nữ là một trong ba thanh thiếu niên bị buộc tội liên quan đến vụ đánh đập tử vong đầu bếp người Trung Quốc Jacky Liang trên tàu điện ngầm ở Thành phố New York.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -856,21 +822,21 @@
        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "d2479f3674a7",
+       "id": "bdf4f48a5c3b-2",
        "t": "2026-12-18T09:53:26+00:00",
        "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
       },
       {
-       "id": "9b3776562e3e",
+       "id": "bdf4f48a5c3b-1",
        "t": "2026-12-18T19:55:02+00:00",
        "title": "Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở New York",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "296e0019499f",
+       "id": "bdf4f48a5c3b-3",
        "t": "2026-12-19T04:58:34+00:00",
        "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
        "source": "VnExpress - Thế giới",
@@ -918,7 +884,7 @@
      "important": false
     }
    ],
-   "sig": "7|3|2026-12-19T04:58:34+00:00",
+   "sig": "4|1|2026-12-19T01:05:19+00:00",
    "ai": null
   },
   {
@@ -926,16 +892,16 @@
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
    "count": 2,
-   "prev": 4,
+   "prev": 2,
    "week": 14,
    "days": [
-    0,
     1,
     2,
     0,
     7,
     2,
-    2
+    2,
+    0
    ],
    "outlets": 2,
    "important": 0,
@@ -943,7 +909,7 @@
    "keywords": [
     [
      "cao tốc",
-     4
+     3
     ],
     [
      "10 làn",
@@ -962,35 +928,16 @@
      2
     ],
     [
-     "sân bay",
+     "đường sắt",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (4 tin).",
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: cao tốc (4), 10 làn (2), dự án (2), long thành (2)."
+    "Cụm từ xuất hiện nhiều: cao tốc (3), 10 làn (2), dự án (2), long thành (2)."
    ],
    "stories": [
-    {
-     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e4daf7d33d47",
-       "t": "2026-12-17T15:55:52+00:00",
-       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
     {
      "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
      "summary": "Hồ sơ tòa án hé lộ lời khai của Rihanna về vụ nổ súng tại nhà và bằng chứng nghi can dùng ChatGPT để lên kế hoạch.",
@@ -1006,6 +953,25 @@
        "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
+     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "e4daf7d33d47",
+       "t": "2026-12-17T15:55:52+00:00",
+       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1101,8 +1067,8 @@
      "important": false
     },
     {
-     "title": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027",
-     "summary": "Bộ trưởng Xây dựng yêu cầu nghiên cứu phân chia dự án đường sắt tốc độ cao Bắc Nam và phấn đấu khởi công vào cuối năm 2027.",
+     "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
+     "summary": "Ngành đường sắt Việt Nam đặt mục tiêu cần hơn 105.000 lao động đến năm 2035 cho các dự án.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1125,28 +1091,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
-     "summary": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ kết nối với nhiều địa phương thông qua 7 tuyến cao tốc quy mô lớn.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "c90a7e3635b2",
-       "t": "2026-12-16T17:00:00+00:00",
-       "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "11|2|2026-12-19T01:05:19+00:00",
+   "sig": "10|2|2026-12-19T01:05:19+00:00",
    "ai": null
   },
   {
@@ -1155,15 +1102,15 @@
    "icon": "memory",
    "count": 5,
    "prev": 10,
-   "week": 42,
+   "week": 39,
    "days": [
-    3,
     4,
     7,
     5,
     8,
     10,
-    5
+    5,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -1229,6 +1176,25 @@
        "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "'Giai đoạn hỗn loạn của an ninh mạng đã đến' - một công cụ AI đang tăng cường sức mạnh cho hacker như thế nào",
+     "summary": "Số lượng các vụ tấn công mạng nhắm vào các dịch vụ và thương hiệu lớn đã bùng nổ trong hai tháng qua.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "03c63dd3fbdc",
+       "t": "2026-12-18T00:32:48+00:00",
+       "title": "'Giai đoạn hỗn loạn của an ninh mạng đã đến' - một công cụ AI đang tăng cường sức mạnh cho hacker như thế nào",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1327,25 +1293,6 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
-     "summary": "Startup nhân sự Deel vấp phải chỉ trích khi giới thiệu dịch vụ hỗ trợ doanh nghiệp sa thải nhân viên.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6d66c1f975bf",
-       "t": "2026-12-18T12:39:10+00:00",
-       "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/startup-my-hung-chi-trich-khi-tung-dich-vu-sa-thai-nhan-vien-5157760.html"
-      }
-     ],
-     "important": false
     }
    ],
    "sig": "23|5|2026-12-19T04:00:00+00:00",
@@ -1371,16 +1318,16 @@
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
    "count": 3,
-   "prev": 7,
-   "week": 25,
+   "prev": 5,
+   "week": 21,
    "days": [
-    3,
     1,
     3,
     5,
-    4,
+    3,
     6,
-    3
+    3,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -1388,58 +1335,39 @@
    "keywords": [
     [
      "ông trump",
-     5
-    ],
-    [
-     "luật epstein",
-     3
-    ],
-    [
-     "phủ quyết",
-     3
-    ],
-    [
-     "đạo luật",
-     3
+     4
     ],
     [
      "bộ trưởng",
      2
     ],
     [
-     "chính phủ",
+     "hội mỹ",
+     2
+    ],
+    [
+     "luật epstein",
+     2
+    ],
+    [
+     "phủ quyết",
+     2
+    ],
+    [
+     "quốc hội",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, giảm 57% so với hôm qua (7 tin).",
-    "Chuyện được nhiều báo đưa nhất: Cuộc đấu giữa ông Trump và quốc hội Mỹ về đạo luật Epstein (2 báo).",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (5 tin).",
+    "Chuyện được nhiều báo đưa nhất: Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein (2 báo).",
     "2 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: ông trump (5), luật epstein (3), phủ quyết (3), đạo luật (3)."
+    "Cụm từ xuất hiện nhiều: ông trump (4), bộ trưởng (2), hội mỹ (2), luật epstein (2)."
    ],
    "stories": [
     {
-     "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-     "summary": "Bài viết đề cập đến băn khoăn về quy định định mức miễn thuế trị giá không quá 10 triệu đồng đối với hành lý của người nhập cảnh.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "49dc893ca89f",
-       "t": "2026-12-16T17:00:00+00:00",
-       "title": "Hiểu đúng về quy định nhập cảnh mang quà vượt 10 triệu đồng phải nộp thuế",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/hieu-dung-ve-quy-dinh-nhap-canh-mang-qua-vuot-10-trieu-dong-phai-nop-thue-5156927.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Cuộc đấu giữa ông Trump và quốc hội Mỹ về đạo luật Epstein",
-     "summary": "Ông Trump phủ quyết đạo luật công bố hồ sơ Epstein và vấp phải sự phản kháng từ lưỡng viện Mỹ. Theo BBC: Lá thư thông báo quyết định phủ quyết của tổng thống đã được công bố 20 phút trước khi dự luật dự kiến trở thành luật vào ngày thứ Tư.",
+     "title": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein",
+     "summary": "Các nghị sĩ Mỹ đã đảo ngược quyết định phủ quyết của Tổng thống Trump đối với dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -1448,7 +1376,7 @@
      ],
      "items": [
       {
-       "id": "6b523d90eb9f",
+       "id": "8837b5770cee-1",
        "t": "2026-12-17T07:52:54+00:00",
        "title": "Xem: Khoảnh khắc quyết định phủ quyết đạo luật Epstein vào phút chót của ông Trump được đọc trước Hạ viện",
        "source": "BBC - World",
@@ -1479,25 +1407,6 @@
      "important": true
     },
     {
-     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e4daf7d33d47",
-       "t": "2026-12-17T15:55:52+00:00",
-       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
      "title": "Rào cản khi truy xuất nguồn gốc nông sản",
      "summary": "Nhiều doanh nghiệp và nông hộ vẫn gặp khó khăn khi truy xuất nguồn gốc nông sản do phần mềm phức tạp và thiếu kết nối trước thời điểm quy định có hiệu lực.",
      "impact": "Cần hành động",
@@ -1517,8 +1426,8 @@
      "important": true
     },
     {
-     "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
-     "summary": "Gadi Eisenkot cho biết những người biểu tình ở Jerusalem đã vượt qua vạch đỏ khi tấn công người qua đường và lái xe.",
+     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
+     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1526,11 +1435,11 @@
      ],
      "items": [
       {
-       "id": "078d750e68e0",
-       "t": "2026-12-16T16:02:12+00:00",
-       "title": "Thủ tướng Israel lên án các cuộc tấn công 'phân biệt chủng tộc' nhằm vào người Ả Rập tại cuộc biểu tình chống chính phủ",
+       "id": "e4daf7d33d47",
+       "t": "2026-12-17T15:55:52+00:00",
+       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1591,9 +1500,47 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Ông Trump hòa giải hai bộ trưởng sau màn đấu tố vụ chip Nvidia",
+     "summary": "Ông Trump đã tổ chức họp kín để hòa giải mâu thuẫn giữa hai bộ trưởng sau vụ tranh cãi liên quan đến Nvidia.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "396e1dc0cdf6",
+       "t": "2026-12-19T01:07:01+00:00",
+       "title": "Ông Trump hòa giải hai bộ trưởng sau màn đấu tố vụ chip Nvidia",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-hoa-giai-hai-bo-truong-sau-man-dau-to-vu-chip-nvidia-5157797.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Bộ trưởng Thương mại Mỹ kêu gọi không truy tố Jensen Huang",
+     "summary": "Bộ trưởng Thương mại Mỹ nhận định CEO Nvidia Jensen Huang không gây nguy hại cho an ninh quốc gia và không nên bị truy tố.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "41556ede296c",
+       "t": "2026-12-17T17:09:46+00:00",
+       "title": "Bộ trưởng Thương mại Mỹ kêu gọi không truy tố Jensen Huang",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/bo-truong-thuong-mai-my-keu-goi-khong-truy-to-jensen-huang-5157401.html"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "14|3|2026-12-19T02:36:10+00:00",
+   "sig": "10|3|2026-12-19T02:36:10+00:00",
    "ai": {
     "overview": "Mảng pháp luật và chính sách ghi nhận nhiều thông tin quan trọng trong nước và quốc tế thời gian gần đây. Các nội dung xoay quanh quy định pháp lý mới, các vụ án lớn và những thách thức về an ninh, chính sách đối ngoại.",
     "points": [
@@ -1612,20 +1559,20 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 2,
-   "prev": 4,
+   "count": 1,
+   "prev": 5,
    "week": 18,
    "days": [
     0,
-    0,
     4,
     4,
     4,
     4,
-    2
+    2,
+    0
    ],
    "outlets": 1,
-   "important": 1,
+   "important": 0,
    "action": 1,
    "keywords": [
     [
@@ -1650,14 +1597,14 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (4 tin).",
+    "Trong 24 giờ qua có 1 tin, giảm 80% so với hôm qua (5 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
     "Cụm từ xuất hiện nhiều: dự kiến (2), kiến áp (2), lao động (2), vị trí (2)."
    ],
    "stories": [
     {
-     "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
-     "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ ngày 1/1/2027.",
+     "title": "Dự kiến áp dụng 797 vị trí việc làm công chức từ 1/1/2027",
+     "summary": "Bộ Nội vụ đề xuất áp dụng danh mục 797 vị trí việc làm công chức từ năm 2027.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1815,7 +1762,7 @@
      "important": false
     }
    ],
-   "sig": "10|2|2026-12-18T23:00:00+00:00",
+   "sig": "10|1|2026-12-18T23:00:00+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1835,24 +1782,24 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 1,
-   "prev": 5,
-   "week": 14,
+   "count": 2,
+   "prev": 4,
+   "week": 12,
    "days": [
-    2,
     1,
     1,
     1,
     3,
-    5,
-    1
+    4,
+    2,
+    0
    ],
    "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, giảm 80% so với hôm qua (5 tin)."
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (4 tin)."
    ],
    "stories": [
     {
@@ -1873,6 +1820,25 @@
       }
      ],
      "important": true
+    },
+    {
+     "title": "Cụm bệnh ung thư hiếm gặp xuất hiện tại quận Cam",
+     "summary": "Khu vực Ladera Ranch, quận Cam ghi nhận số ca ung thư xương hiếm gặp ở người trẻ cao gấp 7,5 lần bình thường.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "e40f16873368",
+       "t": "2026-12-19T14:00:00+00:00",
+       "title": "Cụm bệnh ung thư hiếm gặp xuất hiện tại quận Cam",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cum-benh-ung-thu-hiem-gap-xuat-hien-tai-quan-cam-5157854.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Bắn thuốc mê bắt khỉ tấn công 4 người ở Lâm Đồng",
@@ -1927,25 +1893,6 @@
        "title": "Startup Mỹ hứng chỉ trích khi tung 'dịch vụ sa thải nhân viên'",
        "source": "VnExpress - Số hóa",
        "url": "https://vnexpress.net/startup-my-hung-chi-trich-khi-tung-dich-vu-sa-thai-nhan-vien-5157760.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
-     "summary": "FBI phối hợp với cảnh sát New York mở chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "d2479f3674a7",
-       "t": "2026-12-18T09:53:26+00:00",
-       "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
       }
      ],
      "important": false
@@ -2008,24 +1955,24 @@
      "important": false
     }
    ],
-   "sig": "9|1|2026-12-19T13:00:00+00:00",
+   "sig": "9|2|2026-12-19T14:00:00+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 22,
+   "count": 23,
    "prev": 26,
-   "week": 161,
+   "week": 146,
    "days": [
-    20,
     26,
     26,
     22,
     20,
     25,
-    22
+    23,
+    4
    ],
    "outlets": 1,
    "important": 0,
@@ -2044,24 +1991,43 @@
      3
     ],
     [
+     "dãy nhà",
+     3
+    ],
+    [
      "hà nội",
      3
     ],
     [
      "tp hcm",
      3
-    ],
-    [
-     "tỷ đồng",
-     3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 22 tin, tương đương hôm qua (26 tin).",
+    "Trong 24 giờ qua có 23 tin, tương đương hôm qua (26 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: đề xuất (5), hậu hoàng (4), chủ tịch (3), hà nội (3)."
+    "Cụm từ xuất hiện nhiều: đề xuất (5), hậu hoàng (4), chủ tịch (3), dãy nhà (3)."
    ],
    "stories": [
+    {
+     "title": "Vé máy bay Tết cao nhất 3,5 triệu, thấp nhất 49.000 đồng",
+     "summary": "Giá vé máy bay phổ thông dịp Tết Nguyên đán dao động từ 49.000 đồng đến 3,5 triệu đồng mỗi chiều.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "43c70bd8d379",
+       "t": "2026-12-19T17:00:00+00:00",
+       "title": "Vé máy bay Tết cao nhất 3,5 triệu, thấp nhất 49.000 đồng",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ve-may-bay-tet-cao-nhat-3-5-trieu-thap-nhat-49-000-dong-5158009.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Tổng Bí thư, Chủ tịch nước: 'Muốn tự chủ, chúng ta phải có thực lực'",
      "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc muốn tự chủ thì phải có thực lực và nâng cao năng lực con người.",
@@ -2114,7 +2080,64 @@
        "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html"
       }
      ],
-     "important": true
+     "important": false
+    },
+    {
+     "title": "The Face Vietnam 2026 trao hai giải quán quân",
+     "summary": "Cô gái 1,48 m Thư Thor và người mẫu 1,82 m Hương Nguyên cùng đoạt quán quân The Face Vietnam mùa thứ năm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "85aa68fa641c",
+       "t": "2026-12-19T17:00:00+00:00",
+       "title": "The Face Vietnam 2026 trao hai giải quán quân",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/the-face-vietnam-2026-trao-hai-giai-quan-quan-5158039.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Những kỷ vật thời bao cấp",
+     "summary": "Từ cuốn sổ gạo, tấm tem phiếu ở Hà Nội đến tờ áp phích cải lương được nâng niu ở TP HCM, những kỷ vật thời bao cấp lưu giữ ký ức về một giai đoạn thiếu thốn mà đậm tình người.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1f0513378167",
+       "t": "2026-12-19T17:00:00+00:00",
+       "title": "Những kỷ vật thời bao cấp",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/nhung-ky-vat-thoi-bao-cap-5156738.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "5 món ăn đáng nhớ trong hoạt hình Ghibli",
+     "summary": "Món mì nóng cùng trứng luộc, nắm cơm onigiri ở thế giới Ghibli được Hayao Miyazaki khắc họa tỉ mỉ, trở thành dấu ấn trong tác phẩm hoạt hình.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "41e85dbb1689",
+       "t": "2026-12-19T17:00:00+00:00",
+       "title": "5 món ăn đáng nhớ trong hoạt hình Ghibli",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/5-mon-an-dang-nho-trong-hoat-hinh-ghibli-5158040.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Á hậu Khánh Như: 'Tôi không vội kết hôn'",
@@ -2131,63 +2154,6 @@
        "title": "Á hậu Khánh Như: 'Tôi không vội kết hôn'",
        "source": "VnExpress - Giải trí",
        "url": "https://vnexpress.net/a-hau-khanh-nhu-toi-khong-voi-ket-hon-5154160.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "TP HCM đề xuất chi hơn 3.800 tỷ đồng hỗ trợ người thuê nhà, chủ trọ",
-     "summary": "TP HCM đề xuất chi hơn 3.800 tỷ đồng trong 5 năm để hỗ trợ tiền thuê nhà và cải tạo phòng trọ an toàn.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "bf44d7341892",
-       "t": "2026-12-19T10:15:10+00:00",
-       "title": "TP HCM đề xuất chi hơn 3.800 tỷ đồng hỗ trợ người thuê nhà, chủ trọ",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/tp-hcm-de-xuat-chi-hon-3-800-ty-dong-ho-tro-nguoi-thue-nha-chu-tro-5157994.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "5 phong cách thời trang gây tranh cãi năm 2026",
-     "summary": "Khoảnh khắc diễn viên Margaret Qualley \"đi giày như không\" tới buổi quảng bá phim hay Justin Bieber mặc quần đùi lên sân khấu hút nhiều bình luận.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "dda8094c575a",
-       "t": "2026-12-19T09:27:53+00:00",
-       "title": "5 phong cách thời trang gây tranh cãi năm 2026",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/5-phong-cach-thoi-trang-gay-tranh-cai-nam-2026-5157863.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Lưu Đức Hoa quỳ gối tỏ tình với vợ",
-     "summary": "Thiên vương Hong Kong Lưu Đức Hoa công khai hình ảnh ngày cưới, cảm ơn bạn đời - Chu Lệ Thiên - tại liveshow.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "08dce0ab6f34",
-       "t": "2026-12-19T08:51:18+00:00",
-       "title": "Lưu Đức Hoa quỳ gối tỏ tình với vợ",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/luu-duc-hoa-quy-goi-to-tinh-voi-vo-5157961.html"
       }
      ],
      "important": false
@@ -2229,28 +2195,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Võ Hạ Trâm treo cao người hát giữa phố đi bộ",
-     "summary": "Ca sĩ Võ Hạ Trâm được cổ vũ khi vừa thể hiện nốt cao vừa treo người giữa phố đi bộ Nguyễn Huệ, trước hàng nghìn khán giả.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "47ffc0cb65b7",
-       "t": "2026-12-19T07:56:41+00:00",
-       "title": "Võ Hạ Trâm treo cao người hát giữa phố đi bộ",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/vo-ha-tram-treo-cao-nguoi-hat-giua-pho-di-bo-5157899.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "68|22|2026-12-19T12:26:19+00:00",
+   "sig": "71|23|2026-12-19T17:00:00+00:00",
    "ai": null
   }
  ]
