@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:17:47.747643+00:00",
+ "updated": "2026-12-19T22:00:55.437565+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00"
+   "last_ok": "2026-12-19T22:00:55.437565+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,16 +16,15 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00"
+   "last_ok": "2026-12-19T22:00:55.437565+00:00"
   },
   {
    "id": "vnexpress-sohoa",
    "name": "VnExpress - Số hóa",
-   "status": "ok",
-   "items": 18,
-   "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00",
-   "filtered": 12
+   "status": "loi",
+   "items": 0,
+   "error": "The read operation timed out",
+   "last_ok": "2026-12-19T18:17:47.747643+00:00"
   },
   {
    "id": "tuoitre-thoisu",
@@ -33,7 +32,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00"
+   "last_ok": "2026-12-19T22:00:55.437565+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,16 +40,16 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00"
+   "last_ok": "2026-12-19T22:00:55.437565+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 8,
+   "items": 5,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00",
-   "filtered": 18
+   "last_ok": "2026-12-19T22:00:55.437565+00:00",
+   "filtered": 17
   },
   {
    "id": "vnexpress-phapluat",
@@ -58,7 +57,7 @@
    "status": "ok",
    "items": 4,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00",
+   "last_ok": "2026-12-19T22:00:55.437565+00:00",
    "filtered": 26
   },
   {
@@ -67,7 +66,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00"
+   "last_ok": "2026-12-19T22:00:55.437565+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +74,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00"
+   "last_ok": "2026-12-19T22:00:55.437565+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,11 +82,11 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-19T18:17:47.747643+00:00"
+   "last_ok": "2026-12-19T22:00:55.437565+00:00"
   }
  ],
  "counts": {
-  "1": 357,
+  "1": 354,
   "2": 8,
   "3": 88
  },
@@ -103,16 +102,16 @@
   "digest": {
    "status": "ok",
    "stories": 3,
-   "n_items": 39,
+   "n_items": 38,
    "note": "",
    "requests": 1,
    "model": "gemini-3.5-flash-lite"
   },
   "long": {
    "enabled": true,
-   "done": 3,
-   "failed": 6,
-   "pending": 32,
+   "done": 1,
+   "failed": 8,
+   "pending": 27,
    "requests": 1,
    "model": "gemini-3.5-flash-lite",
    "note": ""

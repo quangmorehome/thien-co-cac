@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:17:47.747643+00:00",
+ "updated": "2026-12-19T22:00:55.437565+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -27,7 +27,7 @@
    "stories": [
     {
      "title": "Tín dụng đen núp bóng cho thuê trang sức vàng ta",
-     "summary": "Công an phát hiện đường dây cho vay nặng lãi núp bóng hình thức cho thuê trang sức vàng ta tại Hưng Yên.",
+     "summary": "Công an phát hiện đường dây tín dụng đen tại Hưng Yên cho vay bằng hình thức thuê trang sức vàng với lãi suất cao gấp nhiều lần quy định.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
      "outlets": [
@@ -90,17 +90,17 @@
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 25,
+   "count": 24,
    "prev": 32,
    "week": 198,
    "days": [
     32,
     42,
-    31,
-    34,
+    29,
+    35,
     31,
     26,
-    2
+    3
    ],
    "outlets": 2,
    "important": 1,
@@ -108,18 +108,18 @@
    "keywords": [
     [
      "ông trump",
-     9
-    ],
-    [
-     "tấn công",
-     6
-    ],
-    [
-     "new york",
-     5
+     10
     ],
     [
      "trung quốc",
+     5
+    ],
+    [
+     "tên lửa",
+     5
+    ],
+    [
+     "tấn công",
      5
     ],
     [
@@ -132,15 +132,15 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 25 tin, tương đương hôm qua (32 tin).",
+    "Trong 24 giờ qua có 24 tin, tương đương hôm qua (32 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới (2 báo).",
-    "Cụm từ xuất hiện nhiều: ông trump (9), tấn công (6), new york (5), trung quốc (5)."
+    "Cụm từ xuất hiện nhiều: ông trump (10), trung quốc (5), tên lửa (5), tấn công (5)."
    ],
    "stories": [
     {
      "title": "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới",
-     "summary": "Tổng thống Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc.",
+     "summary": "Tổng thống Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc. Theo BBC: Lệnh phủ quyết của tổng thống được công bố qua thư chỉ ít phút trước khi dự luật dự kiến trở thành luật.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -149,9 +149,9 @@
      ],
      "items": [
       {
-       "id": "8837b5770cee-2",
+       "id": "6b523d90eb9f",
        "t": "2026-12-17T07:52:54+00:00",
-       "title": "Xem: Khoảnh khắc quyết định phủ quyết đạo luật Epstein vào phút chót của ông Trump được đọc trước Hạ viện",
+       "title": "Xem: Khoảnh khắc phủ quyết giờ chót của ông Trump đối với dự luật Epstein được đọc trước Hạ viện",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
       },
@@ -319,13 +319,6 @@
      ],
      "items": [
       {
-       "id": "052280b27011",
-       "t": "2026-12-16T21:30:21+00:00",
-       "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
-      },
-      {
        "id": "bdf4f48a5c3b",
        "t": "2026-12-18T01:30:09+00:00",
        "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
@@ -364,8 +357,8 @@
      "important": false
     },
     {
-     "title": "Sara Duterte: Cựu phó tổng thống Philippines cho biết bà chấp nhận phán quyết luận tội",
-     "summary": "Cựu phó tổng thống Philippines Sara Duterte cho biết bà chấp nhận phán quyết luận tội, việc này cũng khiến bà mất quyền tranh cử tổng thống.",
+     "title": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất",
+     "summary": "Cựu phó tổng thống Philippines Sara Duterte lên tiếng cho biết bà không vận động các nghị sĩ và chấp nhận phán quyết phế truất của Thượng viện.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -374,42 +367,42 @@
      ],
      "items": [
       {
-       "id": "60f2044f7157-1",
+       "id": "5034c88fe624-2",
        "t": "2026-12-17T09:07:15+00:00",
        "title": "Con gái ông Duterte bị phế truất chức Phó tổng thống Philippines",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/con-gai-ong-duterte-bi-phe-truat-chuc-pho-tong-thong-philippines-5157291.html"
       },
       {
-       "id": "60f2044f7157-5",
+       "id": "5034c88fe624-5",
        "t": "2026-12-18T01:24:40+00:00",
        "title": "Ông Trump ủng hộ liên minh Rubio - Vance tranh cử tổng thống",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ong-trump-ung-ho-lien-minh-rubio-vance-tranh-cu-tong-thong-5157419.html"
       },
       {
-       "id": "60f2044f7157-3",
+       "id": "5034c88fe624-4",
        "t": "2026-12-18T03:16:38+00:00",
        "title": "Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html"
       },
       {
-       "id": "60f2044f7157-2",
+       "id": "5034c88fe624-3",
        "t": "2026-12-18T03:45:23+00:00",
        "title": "Khối tài sản tăng hơn 1.200% khiến Phó tổng thống Philippines bị phế truất",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/khoi-tai-san-tang-hon-1-200-khien-pho-tong-thong-philippines-bi-phe-truat-5157466.html"
       },
       {
-       "id": "60f2044f7157",
+       "id": "5034c88fe624-1",
        "t": "2026-12-18T07:05:36+00:00",
        "title": "Sara Duterte: Cựu phó tổng thống Philippines cho biết bà chấp nhận phán quyết luận tội",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "60f2044f7157-4",
+       "id": "5034c88fe624",
        "t": "2026-12-18T08:23:16+00:00",
        "title": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất",
        "source": "VnExpress - Thế giới",
@@ -419,27 +412,27 @@
      "important": false
     },
     {
-     "title": "'Nút thắt cổ chai' khiến Mỹ thiếu tàu chở phi hành gia",
-     "summary": "Việc SpaceX dừng dùng tàu Dragon gây khó khăn cho các công ty vận hành trạm vũ trụ tư nhân.",
+     "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
+     "summary": "Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ USD cho các đồng minh.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "VnExpress"
+      "BBC"
      ],
      "items": [
       {
-       "id": "9f53f99ffd63",
-       "t": "2026-12-19T17:00:00+00:00",
-       "title": "'Nút thắt cổ chai' khiến Mỹ thiếu tàu chở phi hành gia",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/nut-that-co-chai-khien-my-thieu-tau-cho-phi-hanh-gia-5157355.html"
+       "id": "bf895e4f045a",
+       "t": "2026-12-19T19:12:38+00:00",
+       "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     },
     {
-     "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
-     "summary": "Tổng thống Putin nhận định quân đội Nga đang là lực lượng vũ trang phát triển nhanh chóng và bền vững nhất thế giới.",
+     "title": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
+     "summary": "Vụ UAV Nga tấn công kho vũ khí ở ngoại ô Kiev vào tháng 8 khiến Ukraine chịu tổn thất lớn về người cùng hàng nghìn bom, tên lửa.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -447,17 +440,24 @@
      ],
      "items": [
       {
-       "id": "5421f8b4763f",
-       "t": "2026-12-18T02:46:26+00:00",
-       "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
+       "id": "cff1e0143975",
+       "t": "2026-12-17T01:20:24+00:00",
+       "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-putin-quan-doi-nga-phat-trien-nhanh-nhat-the-gioi-5157427.html"
+       "url": "https://vnexpress.net/phi-doi-mirage-ukraine-phai-ban-de-sen-vi-doi-ten-lua-5156883.html"
+      },
+      {
+       "id": "d3fb14ce834b",
+       "t": "2026-12-19T18:00:00+00:00",
+       "title": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/don-tap-kich-khien-ukraine-mat-hang-nghin-qua-bom-ten-lua-5157778.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "91|25|2026-12-19T17:22:40+00:00",
+   "sig": "91|24|2026-12-19T19:12:38+00:00",
    "ai": {
     "overview": "Các tin tức quốc tế ghi nhận nhiều diễn biến đáng chú ý về xung đột, ngoại giao và chính trị toàn cầu. Nổi bật là các cáo buộc quân sự giữa các quốc gia, biến động chính trị tại một số nước và các quyết định quốc phòng quan trọng.",
     "points": [
@@ -478,17 +478,17 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 5,
-   "prev": 10,
+   "count": 7,
+   "prev": 9,
    "week": 75,
    "days": [
     14,
     16,
-    15,
+    13,
     15,
     10,
     4,
-    1
+    3
    ],
    "outlets": 2,
    "important": 1,
@@ -496,34 +496,34 @@
    "keywords": [
     [
      "tấn công",
-     7
+     6
     ],
     [
      "tên lửa",
-     4
+     5
     ],
     [
      "hòa bình",
      3
     ],
     [
-     "vụ tấn",
+     "tập kích",
      3
     ],
     [
-     "chết tàu",
+     "kế hoạch",
      2
     ],
     [
-     "công chết",
+     "thiếu nữ",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, giảm 50% so với hôm qua (10 tin).",
+    "Trong 24 giờ qua có 7 tin, tương đương hôm qua (9 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết (2 báo).",
-    "Cụm từ xuất hiện nhiều: tấn công (7), tên lửa (4), hòa bình (3), vụ tấn (3)."
+    "Cụm từ xuất hiện nhiều: tấn công (6), tên lửa (5), hòa bình (3), tập kích (3)."
    ],
    "stories": [
     {
@@ -610,13 +610,6 @@
      ],
      "items": [
       {
-       "id": "052280b27011",
-       "t": "2026-12-16T21:30:21+00:00",
-       "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
-      },
-      {
        "id": "bdf4f48a5c3b",
        "t": "2026-12-18T01:30:09+00:00",
        "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
@@ -674,6 +667,51 @@
      "important": false
     },
     {
+     "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
+     "summary": "Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ USD cho các đồng minh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "bf895e4f045a",
+       "t": "2026-12-19T19:12:38+00:00",
+       "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
+     "summary": "Vụ UAV Nga tấn công kho vũ khí ở ngoại ô Kiev vào tháng 8 khiến Ukraine chịu tổn thất lớn về người cùng hàng nghìn bom, tên lửa.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "cff1e0143975",
+       "t": "2026-12-17T01:20:24+00:00",
+       "title": "Phi đội Mirage Ukraine phải bắn dè sẻn vì đói tên lửa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phi-doi-mirage-ukraine-phai-ban-de-sen-vi-doi-ten-lua-5156883.html"
+      },
+      {
+       "id": "d3fb14ce834b",
+       "t": "2026-12-19T18:00:00+00:00",
+       "title": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/don-tap-kich-khien-ukraine-mat-hang-nghin-qua-bom-ten-lua-5157778.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
      "summary": "Tổng thống Putin nhận định quân đội Nga đang là lực lượng vũ trang phát triển nhanh chóng và bền vững nhất thế giới.",
      "impact": "Tham khảo",
@@ -691,58 +729,20 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
-     "summary": "Ảnh vệ tinh ghi nhận mái vòm trên phần đường sắt của cầu Crimea bị hư hại thêm sau cuộc tập kích bằng UAV từ Ukraine.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "f1f8ddaad7a9",
-       "t": "2026-12-19T02:54:39+00:00",
-       "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e4daf7d33d47",
-       "t": "2026-12-17T15:55:52+00:00",
-       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "29|5|2026-12-19T17:22:40+00:00",
+   "sig": "30|7|2026-12-19T19:12:38+00:00",
    "ai": {
-    "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều diễn biến căng thẳng tại các điểm nóng như Ukraine, Trung Đông và eo biển Hormuz. Các bên liên tục thực hiện các cuộc tập kích, đồng thời xuất hiện những nỗ lực ngoại giao và trao đổi tù binh quy mô lớn.",
+    "overview": "Tình hình chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng trên các mặt trận quốc tế. Các cuộc tấn công nhắm vào tàu hàng, hạ tầng giao thông và kho vũ khí tiếp tục gây tổn thất lớn.",
     "points": [
-     "Quân đội Nga tuyên bố đang áp sát ngoại ô thành phố Zaporizhzhia khoảng 2 km, trong khi Ukraine tiếp tục tập kích cầu Crimea gây tê liệt giao thông.",
-     "Bốn lính gìn giữ hòa bình Liên Hợp Quốc thiệt mạng do pháo binh Israel vô tình bắn trúng vị trí ở Cao nguyên Golan.",
-     "Hơn 2.000 tù binh chiến tranh đã được trao đổi trong cuộc trao đổi lớn nhất từ đầu cuộc chiến tại Belarus với sự tham gia của đặc phái viên Mỹ.",
-     "Eo biển Hormuz ghi nhận tần suất tấn công tàu dầu cao chưa từng thấy với ít nhất 8 tàu dầu bị tập kích trong 24 giờ."
+     "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
+     "Ukraine đã tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ và làm hư hại mái vòm.",
+     "Iran gia tăng áp lực với ít nhất tám tàu dầu bị tập kích tại eo biển Hormuz trong 24 giờ.",
+     "Bộ Ngoại giao Mỹ thông báo kế hoạch chuyển giao số vũ khí trị giá hàng tỷ USD cho các đồng minh Israel."
     ],
     "watch": [],
-    "updated": "2026-12-18T22:47:43.573444+00:00",
-    "sig": "37|11|2026-12-18T21:45:15+00:00",
+    "updated": "2026-12-19T22:00:55.437565+00:00",
+    "sig": "30|7|2026-12-19T19:12:38+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -768,33 +768,13 @@
    "keywords": [
     [
      "tấn công",
-     3
-    ],
-    [
-     "chết tàu",
-     2
-    ],
-    [
-     "công chết",
-     2
-    ],
-    [
-     "new york",
-     2
-    ],
-    [
-     "ngầm new",
-     2
-    ],
-    [
-     "tàu điện",
      2
     ]
    ],
    "assessment": [
     "Trong 24 giờ qua có 1 tin, tương đương hôm qua (2 tin).",
     "Chuyện được nhiều báo đưa nhất: Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York (2 báo).",
-    "Cụm từ xuất hiện nhiều: tấn công (3), chết tàu (2), công chết (2), new york (2)."
+    "Cụm từ xuất hiện nhiều: tấn công (2)."
    ],
    "stories": [
     {
@@ -807,13 +787,6 @@
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "052280b27011",
-       "t": "2026-12-16T21:30:21+00:00",
-       "title": "BBC Verify phân tích đoạn phim CCTV ghi lại những khoảnh khắc trước vụ tấn công chết người ở tàu điện ngầm New York",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
-      },
       {
        "id": "bdf4f48a5c3b",
        "t": "2026-12-18T01:30:09+00:00",
@@ -884,7 +857,7 @@
      "important": false
     }
    ],
-   "sig": "4|1|2026-12-19T01:05:19+00:00",
+   "sig": "3|1|2026-12-19T01:05:19+00:00",
    "ai": null
   },
   {
@@ -939,25 +912,6 @@
    ],
    "stories": [
     {
-     "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
-     "summary": "Hồ sơ tòa án hé lộ lời khai của Rihanna về vụ nổ súng tại nhà và bằng chứng nghi can dùng ChatGPT để lên kế hoạch.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "9d3aae27a893",
-       "t": "2026-12-19T00:33:50+00:00",
-       "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
      "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
      "impact": "Tham khảo",
@@ -991,6 +945,25 @@
        "title": "Cháy dãy nhà ở Cần Thơ, 5 người trong gia đình chủ tiệm điện thoại tử vong",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/chay-day-nha-o-can-tho-5-nguoi-trong-gia-dinh-chu-tiem-dien-thoai-tu-vong-5157815.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
+     "summary": "Hồ sơ tòa án hé lộ lời khai của Rihanna về vụ nổ súng tại nhà và bằng chứng nghi can dùng ChatGPT để lên kế hoạch.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "9d3aae27a893",
+       "t": "2026-12-19T00:33:50+00:00",
+       "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1143,25 +1116,6 @@
    ],
    "stories": [
     {
-     "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
-     "summary": "Honor X9e Pro là mẫu smartphone tầm trung nổi bật với dung lượng pin 11.000 mAh, hỗ trợ sạc nhanh 80W và độ bền chịu va đập.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "db939ee23e64",
-       "t": "2026-12-19T04:00:00+00:00",
-       "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/honor-x9e-pro-smartphone-tam-trung-co-pin-11-000-mah-5157835.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
      "summary": "Ảnh vệ tinh ghi nhận mái vòm trên phần đường sắt của cầu Crimea bị hư hại thêm sau cuộc tập kích bằng UAV từ Ukraine.",
      "impact": "Tham khảo",
@@ -1195,6 +1149,25 @@
        "title": "'Giai đoạn hỗn loạn của an ninh mạng đã đến' - một công cụ AI đang tăng cường sức mạnh cho hacker như thế nào",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
+     "summary": "Honor X9e Pro là mẫu smartphone tầm trung nổi bật với dung lượng pin 11.000 mAh, hỗ trợ sạc nhanh 80W và độ bền chịu va đập.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "db939ee23e64",
+       "t": "2026-12-19T04:00:00+00:00",
+       "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/honor-x9e-pro-smartphone-tam-trung-co-pin-11-000-mah-5157835.html"
       }
      ],
      "important": false
@@ -1317,14 +1290,14 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 3,
-   "prev": 5,
-   "week": 21,
+   "count": 2,
+   "prev": 6,
+   "week": 23,
    "days": [
     1,
-    3,
+    4,
     5,
-    3,
+    4,
     6,
     3,
     0
@@ -1335,7 +1308,15 @@
    "keywords": [
     [
      "ông trump",
-     4
+     5
+    ],
+    [
+     "luật epstein",
+     3
+    ],
+    [
+     "phủ quyết",
+     3
     ],
     [
      "bộ trưởng",
@@ -1346,28 +1327,20 @@
      2
     ],
     [
-     "luật epstein",
-     2
-    ],
-    [
-     "phủ quyết",
-     2
-    ],
-    [
      "quốc hội",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (5 tin).",
+    "Trong 24 giờ qua có 2 tin, giảm 67% so với hôm qua (6 tin).",
     "Chuyện được nhiều báo đưa nhất: Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein (2 báo).",
     "2 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: ông trump (4), bộ trưởng (2), hội mỹ (2), luật epstein (2)."
+    "Cụm từ xuất hiện nhiều: ông trump (5), luật epstein (3), phủ quyết (3), bộ trưởng (2)."
    ],
    "stories": [
     {
      "title": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein",
-     "summary": "Các nghị sĩ Mỹ đã đảo ngược quyết định phủ quyết của Tổng thống Trump đối với dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
+     "summary": "Các nghị sĩ Mỹ đã đảo ngược quyết định phủ quyết của Tổng thống Trump đối với dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein. Theo BBC: Lệnh phủ quyết của tổng thống được công bố qua thư chỉ ít phút trước khi dự luật dự kiến trở thành luật.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -1376,9 +1349,9 @@
      ],
      "items": [
       {
-       "id": "8837b5770cee-1",
+       "id": "6b523d90eb9f",
        "t": "2026-12-17T07:52:54+00:00",
-       "title": "Xem: Khoảnh khắc quyết định phủ quyết đạo luật Epstein vào phút chót của ông Trump được đọc trước Hạ viện",
+       "title": "Xem: Khoảnh khắc phủ quyết giờ chót của ông Trump đối với dự luật Epstein được đọc trước Hạ viện",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
       },
@@ -1540,7 +1513,7 @@
      "important": false
     }
    ],
-   "sig": "10|3|2026-12-19T02:36:10+00:00",
+   "sig": "11|2|2026-12-19T02:36:10+00:00",
    "ai": {
     "overview": "Mảng pháp luật và chính sách ghi nhận nhiều thông tin quan trọng trong nước và quốc tế thời gian gần đây. Các nội dung xoay quanh quy định pháp lý mới, các vụ án lớn và những thách thức về an ninh, chính sách đối ngoại.",
     "points": [
@@ -1819,7 +1792,7 @@
        "url": "https://vnexpress.net/phien-dich-vien-cua-ong-tap-tai-hoi-nghi-g20-gay-chu-y-5157742.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Cụm bệnh ung thư hiếm gặp xuất hiện tại quận Cam",
@@ -1963,7 +1936,7 @@
    "name": "Tin khác",
    "icon": "inbox",
    "count": 23,
-   "prev": 26,
+   "prev": 25,
    "week": 146,
    "days": [
     26,
@@ -2004,30 +1977,11 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 23 tin, tương đương hôm qua (26 tin).",
+    "Trong 24 giờ qua có 23 tin, tương đương hôm qua (25 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
     "Cụm từ xuất hiện nhiều: đề xuất (5), hậu hoàng (4), chủ tịch (3), dãy nhà (3)."
    ],
    "stories": [
-    {
-     "title": "Vé máy bay Tết cao nhất 3,5 triệu, thấp nhất 49.000 đồng",
-     "summary": "Giá vé máy bay phổ thông dịp Tết Nguyên đán dao động từ 49.000 đồng đến 3,5 triệu đồng mỗi chiều.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "43c70bd8d379",
-       "t": "2026-12-19T17:00:00+00:00",
-       "title": "Vé máy bay Tết cao nhất 3,5 triệu, thấp nhất 49.000 đồng",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/ve-may-bay-tet-cao-nhat-3-5-trieu-thap-nhat-49-000-dong-5158009.html"
-      }
-     ],
-     "important": false
-    },
     {
      "title": "Tổng Bí thư, Chủ tịch nước: 'Muốn tự chủ, chúng ta phải có thực lực'",
      "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc muốn tự chủ thì phải có thực lực và nâng cao năng lực con người.",
@@ -2078,6 +2032,25 @@
        "title": "Tổng Bí thư, Chủ tịch nước: 'Muốn tự chủ, chúng ta phải có thực lực'",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Vé máy bay Tết cao nhất 3,5 triệu, thấp nhất 49.000 đồng",
+     "summary": "Giá vé máy bay phổ thông dịp Tết Nguyên đán dao động từ 49.000 đồng đến 3,5 triệu đồng mỗi chiều.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "43c70bd8d379",
+       "t": "2026-12-19T17:00:00+00:00",
+       "title": "Vé máy bay Tết cao nhất 3,5 triệu, thấp nhất 49.000 đồng",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ve-may-bay-tet-cao-nhat-3-5-trieu-thap-nhat-49-000-dong-5158009.html"
       }
      ],
      "important": false
@@ -2140,6 +2113,25 @@
      "important": false
     },
     {
+     "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
+     "summary": "Cơ quan hành pháp EU xử phạt TikTok hơn 2 tỷ USD với cáo buộc nền tảng này thiết kế gây nghiện và có hại cho người dùng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d07657197494",
+       "t": "2026-12-17T12:35:30+00:00",
+       "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Á hậu Khánh Như: 'Tôi không vội kết hôn'",
      "summary": "Người đẹp Khánh Như nói cô cùng nam vương Tuấn Ngọc ưu tiên phát triển sự nghiệp thay vì áp lực kết hôn ở tuổi đôi mươi.",
      "impact": "Tham khảo",
@@ -2159,8 +2151,8 @@
      "important": false
     },
     {
-     "title": "Cuộc giằng co trên bàn giấy",
-     "summary": "Vào tháng 9/1986, Tổng Bí thư Trường Chinh quyết định viết lại toàn bộ văn kiện Đại hội VI khi Bộ Chính trị chưa thống nhất quan điểm.",
+     "title": "TP HCM đề xuất chi hơn 3.800 tỷ đồng hỗ trợ người thuê nhà, chủ trọ",
+     "summary": "TP HCM đề xuất chi hơn 3.800 tỷ đồng trong 5 năm để hỗ trợ tiền thuê nhà và cải tạo phòng trọ an toàn.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2168,36 +2160,17 @@
      ],
      "items": [
       {
-       "id": "700314c96ae3",
-       "t": "2026-12-17T22:00:00+00:00",
-       "title": "Cuộc giằng co trên bàn giấy",
+       "id": "bf44d7341892",
+       "t": "2026-12-19T10:15:10+00:00",
+       "title": "TP HCM đề xuất chi hơn 3.800 tỷ đồng hỗ trợ người thuê nhà, chủ trọ",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/cuoc-giang-co-tren-ban-giay-5154695.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
-     "summary": "Cơ quan hành pháp EU xử phạt TikTok hơn 2 tỷ USD với cáo buộc nền tảng này thiết kế gây nghiện và có hại cho người dùng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "d07657197494",
-       "t": "2026-12-17T12:35:30+00:00",
-       "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html"
+       "url": "https://vnexpress.net/tp-hcm-de-xuat-chi-hon-3-800-ty-dong-ho-tro-nguoi-thue-nha-chu-tro-5157994.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "71|23|2026-12-19T17:00:00+00:00",
+   "sig": "70|23|2026-12-19T17:00:00+00:00",
    "ai": null
   }
  ]
