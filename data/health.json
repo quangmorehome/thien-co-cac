@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:59:40.986255+00:00",
+ "updated": "2026-12-19T07:47:01.013409+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00"
+   "last_ok": "2026-12-19T07:47:01.013409+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,16 +16,16 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00"
+   "last_ok": "2026-12-19T07:47:01.013409+00:00"
   },
   {
    "id": "vnexpress-sohoa",
    "name": "VnExpress - Số hóa",
    "status": "ok",
-   "items": 18,
+   "items": 20,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00",
-   "filtered": 12
+   "last_ok": "2026-12-19T07:47:01.013409+00:00",
+   "filtered": 10
   },
   {
    "id": "tuoitre-thoisu",
@@ -33,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00"
+   "last_ok": "2026-12-19T07:47:01.013409+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,16 +41,16 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00"
+   "last_ok": "2026-12-19T07:47:01.013409+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 5,
+   "items": 6,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00",
-   "filtered": 17
+   "last_ok": "2026-12-19T07:47:01.013409+00:00",
+   "filtered": 16
   },
   {
    "id": "vnexpress-phapluat",
@@ -58,7 +58,7 @@
    "status": "ok",
    "items": 4,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00",
+   "last_ok": "2026-12-19T07:47:01.013409+00:00",
    "filtered": 26
   },
   {
@@ -67,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00"
+   "last_ok": "2026-12-19T07:47:01.013409+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00"
+   "last_ok": "2026-12-19T07:47:01.013409+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,36 +83,42 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-19T01:59:40.986255+00:00"
+   "last_ok": "2026-12-19T07:47:01.013409+00:00"
   }
  ],
  "counts": {
-  "1": 371,
+  "1": 374,
   "2": 8,
-  "3": 88
+  "3": 85
  },
  "warnings": [],
  "ai": {
   "enabled": true,
   "key": true,
   "model": "gemini-3.5-flash-lite",
-  "requests": 2,
-  "done": 8,
+  "requests": 3,
+  "done": 16,
   "failed": 0,
   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
   "digest": {
-   "status": "ok",
-   "stories": 5,
-   "n_items": 64,
-   "note": "",
+   "status": "failed",
+   "stories": 0,
+   "n_items": 56,
+   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
    "requests": 1,
-   "model": "gemini-3.5-flash-lite"
+   "model": null
+  },
+  "bantin": {
+   "status": "ok",
+   "stories": 42,
+   "n_items": 66,
+   "note": ""
   },
   "long": {
    "enabled": true,
-   "done": 4,
-   "failed": 5,
-   "pending": 40,
+   "done": 8,
+   "failed": 1,
+   "pending": 32,
    "requests": 3,
    "model": "gemini-3.5-flash-lite",
    "note": ""

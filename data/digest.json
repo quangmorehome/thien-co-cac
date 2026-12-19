@@ -1,4 +1,5 @@
 {
+ "method": "rule",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -41,26 +42,55 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-19T01:59:40.986255+00:00",
+ "updated": "2026-12-19T07:47:01.013409+00:00",
  "window_hours": 24,
- "n_items": 64,
- "sig": "89c836428495",
- "model": "gemini-3.5-flash-lite",
- "headline": null,
+ "n_items": 66,
+ "est_words": 1805,
+ "headline": "42 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết; 316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027; Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới.",
  "stories": [
   {
-   "title": "Đề xuất chính sách giao thông và quy định mới",
-   "summary": "Cục CSGT đề xuất hình thức cảnh cáo kèm học và kiểm tra trực tuyến thay vì phạt tiền với lỗi không đội mũ bảo hiểm lần đầu. Phó thủ tướng cũng giao Bộ Công an nghiên cứu sửa đổi nghị định để giảm phạt tiền lỗi giao thông nhẹ, trình Chính phủ trong quý I/2027.",
-   "impact": "Nên biết",
-   "impact_reason": "Các đề xuất liên quan trực tiếp đến mức phạt và quy định xử lý vi phạm giao thông của người dân.",
-   "sector": "phap-luat",
+   "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
+   "summary": "Ukraine đã tấn công cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ, trong khi mức độ thiệt hại chưa rõ ràng.",
    "section": 1,
+   "sector": "quoc-te",
+   "say": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết. Ukraine đã tấn công cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ, trong khi mức độ thiệt hại chưa rõ ràng. Các báo đưa tin: BBC, VnExpress.",
+   "words": 48,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+   "outlets": [
+    "BBC",
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a23ede57b57a-1",
+     "t": "2026-12-18T08:29:13+00:00",
+     "title": "Ukraine tiếp tục tập kích cầu Crimea khiến giao thông tê liệt",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ukraine-tiep-tuc-tap-kich-cau-crimea-khien-giao-thong-te-liet-5157657.html"
+    },
+    {
+     "id": "a23ede57b57a",
+     "t": "2026-12-19T05:13:33+00:00",
+     "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
+   "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ ngày 1/1/2027.",
+   "section": 1,
+   "sector": "doi-song",
+   "say": "316 vị trí việc làm viên chức dự kiến áp dụng từ ngày 1 tháng 1 năm 2027. Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ ngày ngày 1 tháng 1 năm 2027. Theo VnExpress.",
+   "words": 52,
+   "impact": "Cần hành động",
+   "impact_reason": "Có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể",
    "outlets": [
     "VnExpress"
    ],
-   "important": true,
-   "say": "Đề xuất chính sách giao thông và quy định mới. Cục cảnh sát giao thông đề xuất hình thức cảnh cáo kèm học và kiểm tra trực tuyến thay vì phạt tiền với lỗi không đội mũ bảo hiểm lần đầu. Phó thủ tướng cũng giao Bộ Công an nghiên cứu sửa đổi nghị định để giảm phạt tiền lỗi giao thông nhẹ, trình Chính phủ trong quý I/2027. Theo VnExpress.",
-   "words": 71,
    "items": [
     {
      "id": "19733c1ce51e",
@@ -75,44 +105,965 @@
      "title": "Đề xuất cảnh cáo thay phạt tiền với lỗi không đội mũ bảo hiểm lần đầu",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/de-xuat-canh-cao-thay-phat-tien-voi-loi-khong-doi-mu-bao-hiem-lan-dau-5157773.html"
+    },
+    {
+     "id": "7303ca3c67c7",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html"
     }
-   ]
+   ],
+   "important": true
   },
   {
-   "title": "Kỷ luật cán bộ và tình hình chính trị quốc tế",
-   "summary": "Ban Bí thư quyết định khai trừ Đảng đối với ông Nguyễn Tri Thức cùng hai cựu lãnh đạo Bình Phước là ông Lê Hoàng Lâm và ông Huỳnh Anh Minh. Tại Philippines, cựu Phó tổng thống Sara Duterte đã chấp nhận phán quyết phế truất của Thượng viện sau khi khối tài sản tăng bất thường và vướng vào các tranh chấp chính trị.",
-   "impact": "Nên biết",
-   "impact_reason": "Các quyết định kỷ luật cán bộ cấp cao và biến động chính trị quốc tế có thể tác động đến đời sống chính trị xã hội.",
-   "sector": "quoc-te",
+   "title": "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới",
+   "summary": "Tổng thống Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc.",
    "section": 1,
+   "sector": "quoc-te",
+   "say": "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới. Tổng thống Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc. Theo VnExpress.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
-   "important": true,
-   "say": "Kỷ luật cán bộ và tình hình chính trị quốc tế. Ban Bí thư quyết định khai trừ Đảng đối với ông Nguyễn Tri Thức cùng hai cựu lãnh đạo Bình Phước là ông Lê Hoàng Lâm và ông Huỳnh Anh Minh. Tại Philippines, cựu Phó tổng thống Sara Duterte đã chấp nhận phán quyết phế truất của Thượng viện sau khi khối tài sản tăng bất thường và vướng vào các tranh chấp chính trị. Theo VnExpress.",
-   "words": 78,
    "items": [
     {
-     "id": "d0e8cea154c0",
-     "t": "2026-12-18T03:16:38+00:00",
-     "title": "Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines",
+     "id": "452184312f3e",
+     "t": "2026-12-18T22:00:00+00:00",
+     "title": "Cuộc đấu giữa ông Trump và quốc hội Mỹ về đạo luật Epstein",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html"
+     "url": "https://vnexpress.net/cuoc-dau-giua-ong-trump-va-quoc-hoi-my-ve-dao-luat-epstein-5157423.html"
     },
     {
-     "id": "8fddc9e4ac45",
-     "t": "2026-12-18T03:45:23+00:00",
-     "title": "Khối tài sản tăng hơn 1.200% khiến Phó tổng thống Philippines bị phế truất",
+     "id": "a4f71c120d07",
+     "t": "2026-12-18T23:50:07+00:00",
+     "title": "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/khoi-tai-san-tang-hon-1-200-khien-pho-tong-thong-philippines-bi-phe-truat-5157466.html"
+     "url": "https://vnexpress.net/ong-trump-du-tinh-gap-lanh-dao-trieu-tien-vao-nam-toi-5157794.html"
     },
+    {
+     "id": "4f76d6053c29",
+     "t": "2026-12-19T02:36:10+00:00",
+     "title": "Ông Trump: Các nghị sĩ xin lỗi tôi vì bác quyền phủ quyết đạo luật Epstein",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-trump-cac-nghi-si-xin-loi-toi-vi-bac-quyen-phu-quyet-dao-luat-epstein-5157810.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines",
+   "summary": "Bà Sara Duterte của Philippines đối mặt với bản án phế truất sau quá trình biến động chính trị.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines. Bà Sara Duterte của Philippines đối mặt với bản án phế truất sau quá trình biến động chính trị. Theo VnExpress.",
+   "words": 33,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "9c049e44ac83",
+     "t": "2026-12-19T04:00:00+00:00",
+     "title": "Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
+   "summary": "Honor X9e Pro là mẫu smartphone tầm trung nổi bật với dung lượng pin 11.000 mAh, hỗ trợ sạc nhanh 80W và độ bền chịu va đập.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "say": "Honor X9e Pro, smartphone tầm trung có pin 11000 mAh. Honor X9e Pro là mẫu smartphone tầm trung nổi bật với dung lượng pin 11000 mAh, hỗ trợ sạc nhanh 80W và độ bền chịu va đập. Theo VnExpress.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "db939ee23e64",
+     "t": "2026-12-19T04:00:00+00:00",
+     "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/honor-x9e-pro-smartphone-tam-trung-co-pin-11-000-mah-5157835.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Nhật Bản phê duyệt tăng chi tiêu quốc phòng lớn để đối phó với 'ý thức khủng hoảng mạnh mẽ'",
+   "summary": "Nhật Bản đã phê duyệt kế hoạch tăng chi tiêu quốc phòng do coi Trung Quốc là thách thức chiến lược lớn nhất, khiến Bắc Kinh lên tiếng phản ứng.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Nhật Bản phê duyệt tăng chi tiêu quốc phòng lớn để đối phó với 'ý thức khủng hoảng mạnh mẽ'. Nhật Bản đã phê duyệt kế hoạch tăng chi tiêu quốc phòng do coi Trung Quốc là thách thức chiến lược lớn nhất, khiến Bắc Kinh lên tiếng phản ứng. Theo BBC.",
+   "words": 52,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "bd0755e5894a",
+     "t": "2026-12-19T03:10:23+00:00",
+     "title": "Nhật Bản phê duyệt tăng chi tiêu quốc phòng lớn để đối phó với 'ý thức khủng hoảng mạnh mẽ'",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
+   "summary": "Ảnh vệ tinh ghi nhận mái vòm trên phần đường sắt của cầu Crimea bị hư hại thêm sau cuộc tập kích bằng UAV từ Ukraine.",
+   "section": 1,
+   "sector": "chien-su",
+   "say": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích. Ảnh vệ tinh ghi nhận mái vòm trên phần đường sắt của cầu Crimea bị hư hại thêm sau cuộc tập kích bằng UAV từ Ukraine. Theo VnExpress.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f1f8ddaad7a9",
+     "t": "2026-12-19T02:54:39+00:00",
+     "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Rào cản khi truy xuất nguồn gốc nông sản",
+   "summary": "Nhiều doanh nghiệp và nông hộ vẫn gặp khó khăn khi truy xuất nguồn gốc nông sản do phần mềm phức tạp và thiếu kết nối trước thời điểm quy định có hiệu lực.",
+   "section": 1,
+   "sector": "phap-luat",
+   "say": "Rào cản khi truy xuất nguồn gốc nông sản. Nhiều doanh nghiệp và nông hộ vẫn gặp khó khăn khi truy xuất nguồn gốc nông sản do phần mềm phức tạp và thiếu kết nối trước thời điểm quy định có hiệu lực. Theo VnExpress.",
+   "words": 45,
+   "impact": "Cần hành động",
+   "impact_reason": "Có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "91629315bfd0",
+     "t": "2026-12-18T10:21:40+00:00",
+     "title": "Rào cản khi truy xuất nguồn gốc nông sản",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/rao-can-khi-truy-xuat-nguon-goc-nong-san-5157668.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
+   "summary": "Hồ sơ tòa án hé lộ lời khai của Rihanna về vụ nổ súng tại nhà và bằng chứng nghi can dùng ChatGPT để lên kế hoạch.",
+   "section": 1,
+   "sector": "xay-dung",
+   "say": "'Tinh thần vừa tuột khỏi cơ thể tôi', Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới. Hồ sơ tòa án hé lộ lời khai của Rihanna về vụ nổ súng tại nhà và bằng chứng nghi can dùng chát gi pi ti để lên kế hoạch. Theo BBC.",
+   "words": 58,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "9d3aae27a893",
+     "t": "2026-12-19T00:33:50+00:00",
+     "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Lực lượng gìn giữ hòa bình Liên Hợp Quốc rút khỏi Lebanon trong năm tới",
+   "summary": "Hội đồng Bảo an Liên Hợp Quốc thông qua nghị quyết cho phép phái bộ gìn giữ hòa bình tại Lebanon tiếp tục một số hoạt động.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Lực lượng gìn giữ hòa bình Liên Hợp Quốc rút khỏi Lebanon trong năm tới. Hội đồng Bảo an Liên Hợp Quốc thông qua nghị quyết cho phép phái bộ gìn giữ hòa bình tại Lebanon tiếp tục một số hoạt động. Theo BBC.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "52bd824d3c89",
+     "t": "2026-12-18T19:57:35+00:00",
+     "title": "Lực lượng gìn giữ hòa bình Liên Hợp Quốc rút khỏi Lebanon trong năm tới",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
+   "summary": "Doanh nghiệp quốc phòng Mỹ mở lại dây chuyền sản xuất UAV MQ-9 Reaper do tổn thất trong xung đột Trung Đông.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'. Doanh nghiệp quốc phòng Mỹ mở lại dây chuyền sản xuất UAV MQ-9 Reaper do tổn thất trong xung đột Trung Đông. Theo VnExpress.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "4a4eac7636bc",
+     "t": "2026-12-18T18:00:00+00:00",
+     "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ton-that-nang-ne-buoc-my-hoi-sinh-day-chuyen-uav-than-chet-5156872.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ",
+   "summary": "Video ghi lại cảnh Ngoại trưởng Trung Quốc Vương Nghị chạy bộ tại Miami bên lề Hội nghị G20.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ. Video ghi lại cảnh Ngoại trưởng Trung Quốc Vương Nghị chạy bộ tại Miami bên lề Hội nghị G20. Theo VnExpress.",
+   "words": 34,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "54a4b66820e4",
+     "t": "2026-12-18T14:26:09+00:00",
+     "title": "Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ngoai-truong-trung-quoc-gay-chu-y-voi-video-chay-bo-o-my-5157764.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất",
+   "summary": "Cựu phó tổng thống Philippines Sara Duterte cho biết đã chấp nhận phán quyết của Thượng viện sau khi bị phế truất.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất. Cựu phó tổng thống Philippines Sara Duterte cho biết đã chấp nhận phán quyết của Thượng viện sau khi bị phế truất. Theo VnExpress.",
+   "words": 35,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
      "id": "5034c88fe624",
      "t": "2026-12-18T08:23:16+00:00",
      "title": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/sara-duterte-lan-dau-len-tieng-sau-khi-bi-phe-truat-5157623.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi",
+   "summary": "Ủy ban điều tra cho biết các nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công tại lễ hội người Do Thái.",
+   "section": 1,
+   "sector": "chien-su",
+   "say": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi. Ủy ban điều tra cho biết các nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công tại lễ hội người Do Thái. Theo BBC.",
+   "words": 53,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "89d7209eb0dd",
+     "t": "2026-12-18T08:22:27+00:00",
+     "title": "Ủy ban điều tra bài Do Thái kết luận nguồn lực chống khủng bố bổ sung không thể ngăn chặn vụ tấn công Bondi",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Lang Lang phô diễn 'đôi tay ma thuật' trong đêm độc tấu",
+   "summary": "\"Thần đồng piano\" Lang Lang chinh phục khán giả bằng kỹ thuật điêu luyện, đưa người nghe qua nhiều cung bậc cảm xúc của âm nhạc cổ điển phương Tây.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Lang Lang phô diễn 'đôi tay ma thuật' trong đêm độc tấu. Thần đồng piano Lang Lang chinh phục khán giả bằng kỹ thuật điêu luyện, đưa người nghe qua nhiều cung bậc cảm xúc của âm nhạc cổ điển phương Tây. Theo VnExpress.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c9ffa8d32dc9",
+     "t": "2026-12-19T07:00:00+00:00",
+     "title": "Lang Lang phô diễn 'đôi tay ma thuật' trong đêm độc tấu",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/lang-lang-pho-dien-doi-tay-ma-thuat-trong-dem-doc-tau-5157931.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Đường vành đai uốn lượn qua rừng thông Đà Lạt hoàn thành",
+   "summary": "Đường vành đai dài 7,5 km qua rừng thông Đà Lạt với vốn đầu tư 870 tỷ đồng đã hoàn thành để giảm ùn tắc.",
+   "section": 1,
+   "sector": "tin-khac",
+   "say": "Đường vành đai uốn lượn qua rừng thông Đà Lạt hoàn thành. Đường vành đai dài 7,5 ki lô mét qua rừng thông Đà Lạt với vốn đầu tư 870 tỷ đồng đã hoàn thành để giảm ùn tắc. Theo VnExpress.",
+   "words": 42,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "841141d847f5",
+     "t": "2026-12-19T06:35:28+00:00",
+     "title": "Đường vành đai uốn lượn qua rừng thông Đà Lạt hoàn thành",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/duong-vanh-dai-uon-luon-qua-rung-thong-ho-tuyen-lam-da-lat-5157910.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Huế thuê thần đèn di dời biệt thự Pháp hơn 100 tuổi",
+   "summary": "Chính quyền TP Huế dự kiến thuê thần đèn di dời biệt thự Pháp hơn 100 tuổi sang khu đất đối diện.",
+   "section": 1,
+   "sector": "tin-khac",
+   "say": "Huế thuê thần đèn di dời biệt thự Pháp hơn 100 tuổi. Chính quyền TP Huế dự kiến thuê thần đèn di dời biệt thự Pháp hơn 100 tuổi sang khu đất đối diện. Theo VnExpress.",
+   "words": 36,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7d9556c2ff31",
+     "t": "2026-12-19T05:40:32+00:00",
+     "title": "Huế thuê thần đèn di dời biệt thự Pháp hơn 100 tuổi",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hue-thue-than-den-di-doi-biet-thu-phap-hon-100-tuoi-5157912.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Đề xuất giảm tuổi cấp giấy phép lái xe chuyên nghiệp",
+   "summary": "Cục Cảnh sát giao thông đề xuất giảm độ tuổi cấp giấy phép lái xe chuyên nghiệp và nâng tuổi tối đa cho tài xế xe khách.",
+   "section": 1,
+   "sector": "tin-khac",
+   "say": "Đề xuất giảm tuổi cấp giấy phép lái xe chuyên nghiệp. Cục Cảnh sát giao thông đề xuất giảm độ tuổi cấp giấy phép lái xe chuyên nghiệp và nâng tuổi tối đa cho tài xế xe khách. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d2a82894b5f5",
+     "t": "2026-12-19T05:30:01+00:00",
+     "title": "Đề xuất giảm tuổi cấp giấy phép lái xe chuyên nghiệp",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/de-xuat-giam-tuoi-cap-giay-phep-lai-xe-chuyen-nghiep-5157922.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hậu Hoàng trong ký ức người ở lại",
+   "summary": "Đồng nghiệp nhớ một Hậu Hoàng sống hướng nội, hiền lành bên cạnh hình ảnh YouTuber tràn đầy năng lượng, luôn mang đến tiếng cười cho khán giả.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Hậu Hoàng trong ký ức người ở lại. Đồng nghiệp nhớ một Hậu Hoàng sống hướng nội, hiền lành bên cạnh hình ảnh YouTuber tràn đầy năng lượng, luôn mang đến tiếng cười cho khán giả. Theo VnExpress.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7d767858f6f2",
+     "t": "2026-12-18T08:46:11+00:00",
+     "title": "Dấu ấn Hậu Hoàng tại các chương trình",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/dau-an-hau-hoang-tai-cac-chuong-trinh-5157603.html"
     },
+    {
+     "id": "e38884e1ce80",
+     "t": "2026-12-19T05:22:56+00:00",
+     "title": "Hậu Hoàng trong ký ức người ở lại",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/hau-hoang-trong-ky-uc-nguoi-o-lai-5157796.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
+   "summary": "Sự việc xảy ra trong 6 phút khiến một đầu bếp gốc Hoa tử vong sau khi lên tàu điện ngầm ở New York.",
+   "section": 1,
+   "sector": "xang-dau",
+   "say": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York. Sự việc xảy ra trong 6 phút khiến một đầu bếp gốc Hoa tử vong sau khi lên tàu điện ngầm ở New York. Theo VnExpress.",
+   "words": 43,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d2479f3674a7",
+     "t": "2026-12-18T09:53:26+00:00",
+     "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
+    },
+    {
+     "id": "5f882248a862",
+     "t": "2026-12-19T00:39:59+00:00",
+     "title": "Hàng trăm người dự tang lễ đầu bếp gốc Hoa tại New York",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/hang-tram-nguoi-du-tang-le-dau-bep-goc-hoa-tai-new-york-5157795.html"
+    },
+    {
+     "id": "296e0019499f",
+     "t": "2026-12-19T04:58:34+00:00",
+     "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cú trượt chân của tài tử từng được ngưỡng mộ 'con nhà người ta'",
+   "summary": "Trước khi bị bắt vì cáo buộc cưỡng dâm, diễn viên Trung Quốc Vinh Tử Sam giữ hình tượng vừa ngoan vừa giỏi.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Cú trượt chân của tài tử từng được ngưỡng mộ 'con nhà người ta'. Trước khi bị bắt vì cáo buộc cưỡng dâm, diễn viên Trung Quốc Vinh Tử Sam giữ hình tượng vừa ngoan vừa giỏi. Theo VnExpress.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "eb18cc4291e5",
+     "t": "2026-12-19T04:47:12+00:00",
+     "title": "Cú trượt chân của tài tử từng được ngưỡng mộ 'con nhà người ta'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/cu-truot-chan-cua-tai-tu-tung-duoc-nguong-mo-con-nha-nguoi-ta-5157537.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Dãy nhà đổ sập sau vụ cháy khiến 5 người chết ở Cần Thơ",
+   "summary": "Vụ cháy ở Cần Thơ làm năm người trong một gia đình tử vong và khiến nhiều căn nhà đổ sập, trơ khung sắt.",
+   "section": 1,
+   "sector": "tin-khac",
+   "say": "Dãy nhà đổ sập sau vụ cháy khiến 5 người chết ở Cần Thơ. Vụ cháy ở Cần Thơ làm năm người trong một gia đình tử vong và khiến nhiều căn nhà đổ sập, trơ khung sắt. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a72d56306a77",
+     "t": "2026-12-19T01:05:19+00:00",
+     "title": "Cháy dãy nhà trong chợ ở Cần Thơ, tìm kiếm 5 người mất tích",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/chay-day-nha-trong-cho-o-can-tho-tim-kiem-5-nguoi-mat-tich-5157815.html"
+    },
+    {
+     "id": "15c78217d122",
+     "t": "2026-12-19T01:05:19+00:00",
+     "title": "Cháy dãy nhà ở Cần Thơ, 5 người trong gia đình chủ tiệm điện thoại tử vong",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/chay-day-nha-o-can-tho-5-nguoi-trong-gia-dinh-chu-tiem-dien-thoai-tu-vong-5157815.html"
+    },
+    {
+     "id": "66a3a0f0a8c8",
+     "t": "2026-12-19T04:45:40+00:00",
+     "title": "Dãy nhà đổ sập sau vụ cháy khiến 5 người chết ở Cần Thơ",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/day-nha-do-sap-sau-vu-chay-khien-5-nguoi-chet-o-can-tho-5157838.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hố tử thần xẻ đôi giao lộ tại New York",
+   "summary": "Đường ống nước lâu năm tại khu Brooklyn vỡ khiến hố tử thần xuất hiện và xẻ đôi giao lộ ở New York.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Hố tử thần xẻ đôi giao lộ tại New York. Đường ống nước lâu năm tại khu Brooklyn vỡ khiến hố tử thần xuất hiện và xẻ đôi giao lộ ở New York. Theo VnExpress.",
+   "words": 35,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "215d2b60ad82",
+     "t": "2026-12-19T04:44:12+00:00",
+     "title": "Hố tử thần xẻ đôi giao lộ tại New York",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ho-tu-than-xe-doi-giao-lo-tai-new-york-5157861.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ngôi nhà bay bằng 609 quả bóng, tái hiện phim hoạt hình 'Up'",
+   "summary": "Một ngôi nhà gắn 609 quả bóng bay chứa khí heli đã chở 4 người bay trên bầu trời miền nam California khoảng 8 giờ để tái hiện phim Up.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Ngôi nhà bay bằng 609 quả bóng, tái hiện phim hoạt hình 'Up'. Một ngôi nhà gắn 609 quả bóng bay chứa khí heli đã chở 4 người bay trên bầu trời miền nam California khoảng 8 giờ để tái hiện phim Up. Theo VnExpress.",
+   "words": 45,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "73d2663fe6e1",
+     "t": "2026-12-19T03:12:09+00:00",
+     "title": "Ngôi nhà bay bằng 609 quả bóng, tái hiện phim hoạt hình 'Up'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ngoi-nha-bay-bang-609-qua-bong-tai-hien-phim-hoat-hinh-up-5157663.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Loạt thiết bị Apple ra mắt nửa đầu 2027",
+   "summary": "Apple dự kiến sẽ ra mắt 8 sản phẩm mới trong nửa đầu năm 2027, bao gồm các dòng iPhone, MacBook và iPad thế hệ mới.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "say": "Loạt thiết bị Apple ra mắt nửa đầu 2027. Apple dự kiến sẽ ra mắt 8 sản phẩm mới trong nửa đầu năm 2027, bao gồm các dòng ai phôn, MacBook và iPad thế hệ mới. Theo VnExpress.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "61341f688988",
+     "t": "2026-12-19T03:00:00+00:00",
+     "title": "Loạt thiết bị Apple ra mắt nửa đầu 2027",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/loat-thiet-bi-apple-ra-mat-nua-dau-2027-5155122.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ra mắt sách về 60 ngày đêm chiến đấu bảo vệ Hà Nội",
+   "summary": "Sách về Hà Nội những ngày đầu Toàn quốc kháng chiến cùng hồi ức của những người trực tiếp tham chiến vừa được xuất bản.",
+   "section": 1,
+   "sector": "tin-khac",
+   "say": "Ra mắt sách về 60 ngày đêm chiến đấu bảo vệ Hà Nội. Sách về Hà Nội những ngày đầu Toàn quốc kháng chiến cùng hồi ức của những người trực tiếp tham chiến vừa được xuất bản. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c8489a59b7cc",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "Hang núi phát đi Lời kêu gọi toàn quốc kháng chiến",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hang-nui-phat-di-loi-keu-goi-toan-quoc-khang-chien-5156507.html"
+    },
+    {
+     "id": "14323f1b470e",
+     "t": "2026-12-19T02:46:40+00:00",
+     "title": "Ra mắt sách về 60 ngày đêm chiến đấu bảo vệ Hà Nội",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/ra-mat-sach-ve-60-ngay-dem-chien-dau-bao-ve-ha-noi-5157182.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thiết kế hai nút giao 4 tầng phía nam TP HCM",
+   "summary": "Hai nút giao thông trên trục Nguyễn Hữu Thọ ở phía nam TP HCM được thiết kế 4 tầng với nhiều nhánh cầu uốn lượn quanh tháp biểu tượng.",
+   "section": 1,
+   "sector": "tin-khac",
+   "say": "Thiết kế hai nút giao 4 tầng phía nam Thành phố Hồ Chí Minh. Hai nút giao thông trên trục Nguyễn Hữu Thọ ở phía nam Thành phố Hồ Chí Minh được thiết kế 4 tầng với nhiều nhánh cầu uốn lượn quanh tháp biểu tượng. Theo VnExpress.",
+   "words": 48,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ade3fee9f444",
+     "t": "2026-12-19T02:40:00+00:00",
+     "title": "Thiết kế hai nút giao 4 tầng phía nam TP HCM",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/thiet-ke-hai-nut-giao-4-tang-phia-nam-tp-hcm-5157661.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hoạt động diễn xuất của Hiếu Hiền, Hứa Minh Đạt trước khi bị bắt",
+   "summary": "Hiếu Hiền nổi tiếng với \"Bỗng dưng muốn khóc\", Hứa Minh Đạt quen thuộc trên sân khấu hài và màn ảnh nhỏ trước khi bị bắt vì liên quan phim ca nhạc \"Bạn và Bè\".",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Hoạt động diễn xuất của Hiếu Hiền, Hứa Minh Đạt trước khi bị bắt. Hiếu Hiền nổi tiếng với Bỗng dưng muốn khóc, Hứa Minh Đạt quen thuộc trên sân khấu hài và màn ảnh nhỏ trước khi bị bắt vì liên quan phim ca nhạc Bạn và Bè. Theo VnExpress.",
+   "words": 51,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7c52f569badf",
+     "t": "2026-12-19T02:32:43+00:00",
+     "title": "Hoạt động diễn xuất của Hiếu Hiền, Hứa Minh Đạt trước khi bị bắt",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/hoat-dong-dien-xuat-cua-hieu-hien-hua-minh-dat-truoc-khi-bi-bat-5157533.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Khẩu súng có thể biến người thường thành xạ thủ trong vài ngày",
+   "summary": "NORINCO phát triển mẫu súng trường tích hợp trí tuệ nhân tạo có khả năng tự động chỉnh nòng và khóa mục tiêu để rút ngắn thời gian huấn luyện.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Khẩu súng có thể biến người thường thành xạ thủ trong vài ngày. NORINCO phát triển mẫu súng trường tích hợp trí tuệ nhân tạo có khả năng tự động chỉnh nòng và khóa mục tiêu để rút ngắn thời gian huấn luyện. Theo VnExpress.",
+   "words": 45,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "e11e4fa1ba72",
+     "t": "2026-12-18T13:00:00+00:00",
+     "title": "Bị bắt oan vì AI nhận diện nhầm thành tội phạm",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/bi-bat-oan-vi-ai-nhan-dien-nham-thanh-toi-pham-5157573.html"
+    },
+    {
+     "id": "14eb1ac55f59",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "Cách mạng AI trong toán học trở thành đột phá của năm",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html"
+    },
+    {
+     "id": "59dc01092d9d",
+     "t": "2026-12-18T18:00:00+00:00",
+     "title": "Tổ hợp pháo phản lực nhiệt áp do Việt Nam chế tạo",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/to-hop-phao-phan-luc-nhiet-ap-do-viet-nam-che-tao-5157215.html"
+    },
+    {
+     "id": "ca5eb6272843",
+     "t": "2026-12-19T02:15:29+00:00",
+     "title": "Khẩu súng có thể biến người thường thành xạ thủ trong vài ngày",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/khau-sung-co-the-bien-nguoi-thuong-thanh-xa-thu-trong-vai-ngay-5157734.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Sát thủ Luigi Mangione bị kết án hơn 35 năm tù vì bắn chết CEO Mỹ",
+   "summary": "Luigi Mangione bị kết án 35 năm 4 tháng tù vì sát hại CEO UnitedHealthcare Brian Thompson, vụ nổ súng từng làm rúng động giới doanh nghiệp Mỹ hồi năm 2024.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Sát thủ Luigi Mangione bị kết án hơn 35 năm tù vì bắn chết CEO Mỹ. Luigi Mangione bị kết án 35 năm 4 tháng tù vì sát hại CEO UnitedHealthcare Brian Thompson, vụ nổ súng từng làm rúng động giới doanh nghiệp Mỹ hồi năm 2024. Theo VnExpress.",
+   "words": 49,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "e749c891b1d6",
+     "t": "2026-12-19T01:50:16+00:00",
+     "title": "Sát thủ Luigi Mangione bị kết án hơn 35 năm tù vì bắn chết CEO Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/sat-thu-luigi-mangione-bi-ket-an-hon-35-nam-tu-vi-ban-chet-ceo-my-5157803.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ông Trump hòa giải hai bộ trưởng sau màn đấu tố vụ chip Nvidia",
+   "summary": "Ông Trump đã tổ chức họp kín để hòa giải mâu thuẫn giữa hai bộ trưởng sau vụ tranh cãi liên quan đến Nvidia.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "say": "Ông Trump hòa giải hai bộ trưởng sau màn đấu tố vụ chip Nvidia. Ông Trump đã tổ chức họp kín để hòa giải mâu thuẫn giữa hai bộ trưởng sau vụ tranh cãi liên quan đến Nvidia. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "396e1dc0cdf6",
+     "t": "2026-12-19T01:07:01+00:00",
+     "title": "Ông Trump hòa giải hai bộ trưởng sau màn đấu tố vụ chip Nvidia",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-trump-hoa-giai-hai-bo-truong-sau-man-dau-to-vu-chip-nvidia-5157797.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tủ áo lông thú đắt đỏ của vợ Ronaldo",
+   "summary": "Người mẫu Georgina Rodríguez thường diện đồ bó sát tôn đường cong, khoác áo lông chồn, lông cáo vài chục nghìn USD.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Tủ áo lông thú đắt đỏ của vợ Ronaldo. Người mẫu Georgina Rodríguez thường diện đồ bó sát tôn đường cong, khoác áo lông chồn, lông cáo vài chục nghìn đô la Mỹ. Theo VnExpress.",
+   "words": 35,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "040d7820d70a",
+     "t": "2026-12-19T01:02:52+00:00",
+     "title": "Tủ áo lông thú đắt đỏ của vợ Ronaldo",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/tu-ao-long-thu-dat-do-cua-vo-ronaldo-5157728.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Giải marathon trong cửa hàng Ikea",
+   "summary": "Các runner tham gia cuộc đua marathon tổ chức bên trong cửa hàng Ikea ở Croydon, Anh.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Giải marathon trong cửa hàng Ikea. Các runner tham gia cuộc đua marathon tổ chức bên trong cửa hàng Ikea ở Croydon, Anh. Theo VnExpress.",
+   "words": 25,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "0b0995457e71",
+     "t": "2026-12-19T01:00:00+00:00",
+     "title": "Giải marathon trong cửa hàng Ikea",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/giai-marathon-trong-cua-hang-ikea-5157349.html"
+    },
+    {
+     "id": "034a803f300a",
+     "t": "2026-12-19T01:00:00+00:00",
+     "title": "Mặc túi nhựa xanh, chạy marathon giữa siêu thị nội thất",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/mac-tui-nhua-xanh-chay-marathon-giua-sieu-thi-noi-that-5157349.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nhà máy thu hẹp sản xuất, bỏ đơn hàng vì thiếu lao động",
+   "summary": "Công ty Nam Thái Sơn phải thu hẹp sản xuất và bỏ đơn hàng xuất khẩu do thiếu lao động triền miên.",
+   "section": 1,
+   "sector": "doi-song",
+   "say": "Nhà máy thu hẹp sản xuất, bỏ đơn hàng vì thiếu lao động. Công ty Nam Thái Sơn phải thu hẹp sản xuất và bỏ đơn hàng xuất khẩu do thiếu lao động triền miên. Theo VnExpress.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "05a9894ab3d7",
+     "t": "2026-12-18T23:00:00+00:00",
+     "title": "Nhà máy thu hẹp sản xuất, bỏ đơn hàng vì thiếu lao động",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nha-may-thu-hep-san-xuat-bo-don-hang-vi-thieu-lao-dong-5157403.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "ICE 'thưởng Giáng sinh' cho người nhập cư tự rời khỏi Mỹ",
+   "summary": "ICE công bố khoản thưởng 3.000 USD để khuyến khích người nhập cư bất hợp pháp tự nguyện rời khỏi Mỹ.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "ICE 'thưởng Giáng sinh' cho người nhập cư tự rời khỏi Mỹ. ICE công bố khoản thưởng 3000 đô la Mỹ để khuyến khích người nhập cư bất hợp pháp tự nguyện rời khỏi Mỹ. Theo VnExpress.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f5f3d9b7b307",
+     "t": "2026-12-18T18:00:00+00:00",
+     "title": "ICE 'thưởng Giáng sinh' cho người nhập cư tự rời khỏi Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ice-thuong-giang-sinh-cho-nguoi-nhap-cu-tu-roi-khoi-my-5157621.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Rào cản với công tố viên Mỹ khi điều tra đặc vụ ICE nổ súng",
+   "summary": "Công tố viên hạt Hennepin gặp thách thức chưa từng có tiền lệ khi điều tra vụ đặc vụ di trú nổ súng bắn chết người.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Rào cản với công tố viên Mỹ khi điều tra đặc vụ ICE nổ súng. Công tố viên hạt Hennepin gặp thách thức chưa từng có tiền lệ khi điều tra vụ đặc vụ di trú nổ súng bắn chết người. Theo VnExpress.",
+   "words": 43,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c631843d7b92",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "Rào cản với công tố viên Mỹ khi điều tra đặc vụ ICE nổ súng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/rao-can-voi-cong-to-vien-my-khi-dieu-tra-dac-vu-ice-no-sung-5157426.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ",
+   "summary": "Năm 2026, điện ảnh Việt đánh dấu số lượng phim ra rạp nhiều kỷ lục, song có nhiều tác phẩm \"chết yểu\".",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ. Năm 2026, điện ảnh Việt đánh dấu số lượng phim ra rạp nhiều kỷ lục, song có nhiều tác phẩm chết yểu. Theo VnExpress.",
+   "words": 34,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "e19e2f81013b",
+     "t": "2026-12-18T17:00:00+00:00",
+     "title": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/phim-viet-2026-ra-rap-o-at-nhung-thua-lo-5156457.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tuổi thọ trung bình của người Mỹ cao chưa từng thấy",
+   "summary": "Tuổi thọ trung bình tại Mỹ đạt mốc kỷ lục 79 năm 3 tháng trong năm 2025.",
+   "section": 1,
+   "sector": "quoc-te",
+   "say": "Tuổi thọ trung bình của người Mỹ cao chưa từng thấy. Tuổi thọ trung bình tại Mỹ đạt mốc kỷ lục 79 năm 3 tháng trong năm 2025. Theo VnExpress.",
+   "words": 30,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7bd4f19c450c",
+     "t": "2026-12-18T14:00:00+00:00",
+     "title": "Tuổi thọ trung bình của người Mỹ cao chưa từng thấy",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tuoi-tho-trung-binh-cua-nguoi-my-cao-chua-tung-thay-5157548.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
+   "summary": "Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia và nhà khoa học hàng đầu để giải quyết các bài toán thực tiễn.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "say": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới ây ai Việt toàn cầu. Mạng lưới ây ai Việt Nam toàn cầu quy tụ 33 chuyên gia và nhà khoa học hàng đầu để giải quyết các bài toán thực tiễn. Theo VnExpress.",
+   "words": 43,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "21598f4007e4",
+     "t": "2026-12-18T13:23:32+00:00",
+     "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị khai trừ Đảng",
+   "summary": "Ban Bí thư quyết định khai trừ Đảng đối với ông Nguyễn Tri Thức do vi phạm trong công tác gây hậu quả rất nghiêm trọng.",
+   "section": 1,
+   "sector": "suc-khoe-giao-duc",
+   "say": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị khai trừ Đảng. Ban Bí thư quyết định khai trừ Đảng đối với ông Nguyễn Tri Thức do vi phạm trong công tác gây hậu quả rất nghiêm trọng. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
      "id": "22707e9dd83a",
      "t": "2026-12-18T12:40:22+00:00",
@@ -127,106 +1078,54 @@
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/hai-cuu-lanh-dao-binh-phuoc-bi-khai-tru-dang-5157771.html"
     }
-   ]
-  },
-  {
-   "title": "Cập nhật các sự kiện thời sự và cứu hộ trong nước",
-   "summary": "Một vụ cháy lớn đã xảy ra tại dãy nhà trong chợ ở Cần Thơ, khiến lực lượng chức năng đang khẩn trương tìm kiếm 5 người mất tích. Trong khi đó, Hà Nội quyết định giữ lại vận tải đường sắt tại ga Hà Nội và ga Giáp Bát thay vì chuyển về Phú Xuyên.",
-   "impact": "Nên biết",
-   "impact_reason": "Thông tin về vụ hỏa hoạn và quy hoạch giao thông đô thị ảnh hưởng trực tiếp đến người dân.",
-   "sector": "tin-khac",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
    ],
-   "important": true,
-   "say": "Cập nhật các sự kiện thời sự và cứu hộ trong nước. Một vụ cháy lớn đã xảy ra tại dãy nhà trong chợ ở Cần Thơ, khiến lực lượng chức năng đang khẩn trương tìm kiếm 5 người mất tích. Trong khi đó, Hà Nội quyết định giữ lại vận tải đường sắt tại ga Hà Nội và ga Giáp Bát thay vì chuyển về Phú Xuyên. Theo VnExpress.",
-   "words": 70,
-   "items": [
-    {
-     "id": "a2739a02c2c5",
-     "t": "2026-12-18T07:37:15+00:00",
-     "title": "Hà Nội bỏ đề xuất chuyển vận tải đường sắt từ ga Hà Nội về Phú Xuyên",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/ha-noi-bo-de-xuat-chuyen-van-tai-duong-sat-tu-ga-ha-noi-ve-phu-xuyen-5157606.html"
-    },
-    {
-     "id": "a72d56306a77",
-     "t": "2026-12-19T01:05:19+00:00",
-     "title": "Cháy dãy nhà trong chợ ở Cần Thơ, tìm kiếm 5 người mất tích",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/chay-day-nha-trong-cho-o-can-tho-tim-kiem-5-nguoi-mat-tich-5157815.html"
-    }
-   ]
+   "important": false
   },
   {
-   "title": "Tình hình xung đột và quốc phòng quốc tế",
-   "summary": "Ukraine đã tiến hành tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ. Trong khi đó, Bộ trưởng Quốc phòng Nga thông báo lực lượng nước này đang áp sát ngoại ô Zaporizhzhia, còn doanh nghiệp Mỹ phải mở lại dây chuyền sản xuất UAV MQ-9 Reaper do tổn thất ở Trung Đông.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tức cập nhật về các diễn biến quân sự và xung đột quốc tế.",
+   "title": "Sao quốc tế tỏa sáng với đầm thương hiệu Việt năm 2026",
+   "summary": "Lisa, Lưu Diệc Phi, Phạm Băng Băng thu hút trong váy áo cắt xẻ của các nhà thiết kế Việt tại nhiều sự kiện trong năm.",
+   "section": 3,
    "sector": "quoc-te",
-   "section": 1,
+   "say": "Sao quốc tế tỏa sáng với đầm thương hiệu Việt năm 2026. Lisa, Lưu Diệc Phi, Phạm Băng Băng thu hút trong váy áo cắt xẻ của các nhà thiết kế Việt tại nhiều sự kiện trong năm. Theo VnExpress.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
    "outlets": [
-    "BBC",
     "VnExpress"
    ],
-   "important": false,
-   "say": "Tình hình xung đột và quốc phòng quốc tế. Ukraine đã tiến hành tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ. Trong khi đó, Bộ trưởng Quốc phòng Nga thông báo lực lượng nước này đang áp sát ngoại ô Zaporizhzhia, còn doanh nghiệp Mỹ phải mở lại dây chuyền sản xuất UAV MQ-9 Reaper do tổn thất ở Trung Đông. Các báo đưa tin: BBC, VnExpress.",
-   "words": 74,
    "items": [
     {
-     "id": "8e45f6bcf2ab",
-     "t": "2026-12-18T06:57:55+00:00",
-     "title": "Nga tuyên bố áp sát ngoại ô thành phố lớn thứ 7 Ukraine",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nga-tuyen-bo-ap-sat-ngoai-o-thanh-pho-lon-thu-7-ukraine-5157600.html"
-    },
-    {
-     "id": "4a4eac7636bc",
-     "t": "2026-12-18T18:00:00+00:00",
-     "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ton-that-nang-ne-buoc-my-hoi-sinh-day-chuyen-uav-than-chet-5156872.html"
-    },
-    {
-     "id": "a23ede57b57a",
-     "t": "2026-12-18T21:45:15+00:00",
-     "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+     "id": "c60a7ab28f09",
+     "t": "2026-12-18T13:00:00+00:00",
+     "title": "Sao quốc tế tỏa sáng với đầm thương hiệu Việt năm 2026",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/sao-quoc-te-toa-sang-voi-dam-thuong-hieu-viet-nam-2026-5157323.html"
     }
-   ]
+   ],
+   "important": false
   },
   {
-   "title": "Hoạt động điều tra và pháp luật quốc tế",
-   "summary": "Hồ sơ tòa án hé lộ lời khai chi tiết của Rihanna về vụ nổ súng tại nhà riêng và nghi can dùng ChatGPT để lên kế hoạch. Ngoài ra, FBI và cảnh sát New York đã mở chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm.",
+   "title": "Con trai cao 1,8 m của Lệ Quyên diễn rap",
+   "summary": "Ca sĩ Lệ Quyên nói hạnh phúc khi thấy con trai Bo, 14 tuổi, tự tin làm MC, biểu diễn âm nhạc tại một sự kiện.",
+   "section": 3,
+   "sector": "tin-khac",
+   "say": "Con trai cao 1,8 m của Lệ Quyên diễn rap. Ca sĩ Lệ Quyên nói hạnh phúc khi thấy con trai Bo, 14 tuổi, tự tin làm MC, biểu diễn âm nhạc tại một sự kiện. Theo VnExpress.",
+   "words": 39,
    "impact": "Tham khảo",
-   "impact_reason": "Cập nhật các thông tin về vụ án và chiến dịch trấn áp tội phạm nước ngoài.",
-   "sector": "xang-dau",
-   "section": 1,
+   "impact_reason": "Tin tham khảo",
    "outlets": [
-    "BBC",
     "VnExpress"
    ],
-   "important": false,
-   "say": "Hoạt động điều tra và pháp luật quốc tế. Hồ sơ tòa án hé lộ lời khai chi tiết của Rihanna về vụ nổ súng tại nhà riêng và nghi can dùng chát gi pi ti để lên kế hoạch. Ngoài ra, FBI và cảnh sát New York đã mở chiến dịch truy quét tội phạm bạo lực trên hệ thống tàu điện ngầm. Các báo đưa tin: BBC, VnExpress.",
-   "words": 70,
    "items": [
     {
-     "id": "d2479f3674a7",
-     "t": "2026-12-18T09:53:26+00:00",
-     "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
-    },
-    {
-     "id": "9d3aae27a893",
-     "t": "2026-12-19T00:33:50+00:00",
-     "title": "'Tinh thần vừa tuột khỏi cơ thể tôi' - Rihanna chi tiết bò trên sàn khi tiếng súng bắn vào nhà ở LA trong lời khai mới",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+     "id": "09d184585b1c",
+     "t": "2026-12-18T08:04:14+00:00",
+     "title": "Con trai cao 1,8 m của Lệ Quyên diễn rap",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/con-trai-cao-1-8-m-cua-le-quyen-dien-rap-5157297.html"
     }
-   ]
+   ],
+   "important": false
   }
  ]
 }
