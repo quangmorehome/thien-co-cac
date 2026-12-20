@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-20T18:15:31.512949+00:00",
+ "updated": "2026-12-20T22:17:22.705769+00:00",
  "items": [
+  {
+   "id": "a98320f90e91",
+   "title": "Nữ nhân viên trầm cảm nặng vì sếp nam xưng hô thân mật",
+   "url": "https://vnexpress.net/nu-nhan-vien-tram-cam-nang-vi-sep-nam-xung-ho-than-mat-5158222.html",
+   "source": "VnExpress - Pháp luật",
+   "source_id": "vnexpress-phapluat",
+   "tier": "B",
+   "lang": "vi",
+   "type": 2,
+   "published": "2026-12-20T22:00:00+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
+   "certainty": "Chưa xác minh",
+   "summary": "Một nữ nhân viên họ Lâm quyết định khởi kiện nam quản lý vì bị ám ảnh tâm lý và trầm cảm nặng sau khi nhiều lần bị xưng hô thân mật.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
+   "also": [],
+   "topics": [],
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/d20218608-1797783677-4364-1797783791.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qWf7hg-2YvsnvPTOB7Lj8Q",
+   "score": 5.0,
+   "imp": false,
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết kể về một vụ việc tranh chấp cá nhân và khởi kiện tại nơi làm việc.",
+   "sectors": [
+    "tin-khac"
+   ],
+   "long_fail": 1
+  },
+  {
+   "id": "cedabd8b3c48",
+   "title": "Đường ven biển phía bắc Quảng Trị sắp hoàn thành",
+   "url": "https://vnexpress.net/duong-ven-bien-phia-bac-quang-tri-sap-hoan-thanh-5157976.html",
+   "source": "VnExpress - Thời sự",
+   "source_id": "vnexpress-thoisu",
+   "tier": "B",
+   "lang": "vi",
+   "type": 1,
+   "published": "2026-12-20T18:00:00+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
+   "certainty": "Chưa xác minh",
+   "summary": "Tuyến đường ven biển phía bắc Quảng Trị dài 80 km với tổng vốn đầu tư 2.487 tỷ đồng dự kiến thông xe kỹ thuật trước ngày 31/1/2027.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
+   "also": [],
+   "topics": [],
+   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/anh-1797676184.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cExdZydsQcX8St1xzgLjuA",
+   "score": 3.0,
+   "imp": false,
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết cung cấp thông tin về tiến độ thi công một dự án giao thông.",
+   "sectors": [
+    "tin-khac"
+   ]
+  },
   {
    "id": "e77cc20b97cd",
    "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
@@ -11,25 +66,21 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T17:01:41+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Giới chức Ukraine thông báo đã tấn công cầu Crimea hơn 20 lần, trong đó có việc dùng tên lửa Flamingo đánh vào điểm yếu của công trình.",
    "summary_by": "AI",
    "impact": "Tham khảo",
-   "also": [],
+   "also": [
+    "BBC - World"
+   ],
    "topics": [
     "chien-su"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/CuCrimea2-1797782715-1999-1797783377.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=8a8CeoAJOmCyDxJX3dDw0Q",
-   "score": 5.0,
-   "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
    "impact_reason": "Bài viết thông tin về sự kiện quân sự quốc tế không trực tiếp tác động đến người dân trong nước.",
-   "sectors": [
-    "chien-su",
-    "quoc-te"
-   ],
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_done": true,
    "long": [
     "Nhiều đợt tập kích nhắm vào công trình cầu Crimea đã diễn ra.",
     "Quân đội Ukraine tuyên bố đánh trúng công trình này hơn hai mươi lần.",
@@ -39,7 +90,21 @@
     "Các hệ thống phòng không bảo vệ công trình cũng hứng chịu thiệt hại.",
     "Phía Nga ghi nhận số lượng lớn thiết bị bay và tên lửa phóng về phía mục tiêu."
    ],
-   "long_by": "AI"
+   "long_by": "AI",
+   "also_items": [
+    {
+     "source": "BBC - World",
+     "title": "Ukraine cho biết đã xác định được nghi phạm trong vụ đánh bom xe ở Kyiv khiến tướng cấp cao thiệt mạng",
+     "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+     "t": "2026-12-19T15:59:59+00:00"
+    }
+   ],
+   "score": 7.0,
+   "imp": true,
+   "sectors": [
+    "chien-su",
+    "quoc-te"
+   ]
   },
   {
    "id": "185272c60608",
@@ -51,7 +116,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Từ ngày 1/7/2027, người chưa đủ tiền mua nhà có thể thuê nhà dài hạn không vì mục nhuận từ Quỹ nhà ở do địa phương lập.",
    "summary_by": "AI",
@@ -59,14 +124,9 @@
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/dji-jpg-1797481342-3964-1797481624.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f7fh9SXtwCS9CZik-T5jLg",
-   "score": 6.0,
-   "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
    "impact_reason": "Bài viết đề cập đến quy định mới có hiệu lực kèm mốc thời gian liên quan đến quyền lợi thuê nhà của người dân.",
-   "sectors": [
-    "xay-dung"
-   ],
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_done": true,
    "long": [
     "Quỹ nhà ở địa phương được lập ra nhằm giúp người chưa đủ tiền mua nhà.",
     "Chính sách này bắt đầu có hiệu lực từ thời điểm giữa năm hai nghìn không trăm hai mươi bảy.",
@@ -76,7 +136,12 @@
     "Người dân có thể trả tiền thuê định kỳ thay vì phải huy động khoản tiền lớn.",
     "Doanh nghiệp đầu tư nhà cho thuê cũng nhận được nhiều ưu đãi về thủ tục và đất đai."
    ],
-   "long_by": "AI"
+   "long_by": "AI",
+   "score": 6.0,
+   "imp": false,
+   "sectors": [
+    "xay-dung"
+   ]
   },
   {
    "id": "4ffb79f3778d",
@@ -88,7 +153,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Ngày 18/12, Quỹ Hy vọng và chính quyền địa phương đã khởi công cầu Hy vọng số 500 tại xã Vĩnh Hưng, tỉnh Tây Ninh.",
    "summary_by": "AI",
@@ -96,11 +161,11 @@
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/a-nh-ma-n-hi-nh-lu-c-179775204-6095-3486-1797752058.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=j1VnBHes2Eiu_zrqfqgkkQ",
+   "impact_reason": "Bài viết ghi nhận sự kiện khởi công cầu dân sinh tại địa phương.",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_done": true,
    "score": 3.0,
    "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
-   "impact_reason": "Bài viết ghi nhận sự kiện khởi công cầu dân sinh tại địa phương.",
    "sectors": [
     "tin-khac"
    ]
@@ -115,7 +180,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Chân váy dáng cột, họa tiết da động vật, ren được nhiều người chọn vì bắt mắt và dễ phối.",
    "summary_by": "nguồn",
@@ -128,7 +193,17 @@
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
+   ],
+   "long": [
+    "Năm kiểu chân váy được nhiều người chọn mặc trong mùa đông năm nay.",
+    "Chân váy họa tiết da động vật mang lại vẻ đẹp hoang dã và sang trọng.",
+    "Chân váy kẻ được lăng xê với chất liệu tweed và họa tiết tartan.",
+    "Chân váy dáng cột giúp tạo hiệu ứng kéo dài chân vô cùng hiệu quả.",
+    "Chân váy ren được đẩy mạnh trong mùa lạnh theo hướng hiện đại và phóng khoáng.",
+    "Chân váy xếp ly có nhiều biến tấu đa dạng từ dáng ngắn đến midi và maxi.",
+    "Các thiết kế có thể phối cùng áo len, áo khoác dáng dài hoặc bốt da."
+   ],
+   "long_by": "AI"
   },
   {
    "id": "04c3d567025f",
@@ -140,7 +215,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-20T16:23:27+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Hơn 150.000 người ủng hộ Hezbollah đã tham gia cuộc biểu tình ở Beirut theo nguồn tin an ninh.",
    "summary_by": "AI",
@@ -150,16 +225,10 @@
     "chinh-tri"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
-   "score": 5.0,
-   "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
-   "impact_reason": "Bài viết đưa tin về sự kiện biểu tình chính trị quốc tế.",
    "title_vi": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
-   "sectors": [
-    "phap-luat",
-    "quoc-te"
-   ],
+   "impact_reason": "Bài viết đưa tin về sự kiện biểu tình chính trị quốc tế.",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_done": true,
    "long": [
     "Đông đảo người ủng hộ lực lượng Hezbollah đã tham gia biểu tình tại thủ đô.",
     "Sự việc diễn ra ở khu vực trung tâm Beirut giữa bối cảnh căng thẳng leo thang.",
@@ -167,7 +236,13 @@
     "Thỏa thuận liên quan do phía nước ngoài làm trung gian từ đầu năm nay.",
     "Lực lượng Hezbollah phản đối quyết định trên và tổ chức biểu tình kéo dài."
    ],
-   "long_by": "AI"
+   "long_by": "AI",
+   "score": 5.0,
+   "imp": false,
+   "sectors": [
+    "phap-luat",
+    "quoc-te"
+   ]
   },
   {
    "id": "daffa6237b6b",
@@ -179,7 +254,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-20T15:50:30+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Các dịch vụ qua cầu Crimea đã bị đình chỉ để giới chức kiểm tra thiệt hại sau các cuộc không kích mới.",
    "summary_by": "AI",
@@ -189,17 +264,10 @@
     "chien-su"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-   "score": 5.0,
-   "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
-   "impact_reason": "Bài viết thông tin về tình hình giao thông và xung đột quốc tế.",
    "title_vi": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
-   "sectors": [
-    "chien-su",
-    "doi-song",
-    "quoc-te"
-   ],
+   "impact_reason": "Bài viết thông tin về tình hình giao thông và xung đột quốc tế.",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_done": true,
    "long": [
     "Ukraine mở chiến dịch không kích nhắm vào cây cầu huyết mạch nối Nga với bán đảo Crimea.",
     "Hoạt động giao thông đường sắt qua công trình này đã bị đình chỉ hoàn toàn.",
@@ -209,7 +277,14 @@
     "Việc cắt đứt tuyến đường này là mục tiêu chiến lược quan trọng của quân đội Ukraine.",
     "Các cơ quan chức năng đang kiểm tra mức độ thiệt hại thực tế trên toàn bộ công trình."
    ],
-   "long_by": "AI"
+   "long_by": "AI",
+   "score": 4.0,
+   "imp": false,
+   "sectors": [
+    "chien-su",
+    "doi-song",
+    "quoc-te"
+   ]
   },
   {
    "id": "41b01f79cffc",
@@ -221,14 +296,15 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-20T15:29:13+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Phó tổng thống đã phát biểu tại hội nghị AmericaFest do Turning Point USA tổ chức và đối mặt với tiếng la ó từ những kẻ quấy rối.",
    "summary_by": "AI",
    "impact": "Tham khảo",
    "also": [],
    "topics": [
-    "chinh-tri"
+    "chinh-tri",
+    "chien-su"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
    "title_vi": "Vance đáp trả người la ó khi bị phản đối tại hội nghị bảo thủ",
@@ -245,7 +321,7 @@
     "Phó Tổng thống kêu gọi những người ủng hộ tiếp tục đồng hành."
    ],
    "long_by": "AI",
-   "score": 5.0,
+   "score": 6.0,
    "imp": false,
    "sectors": [
     "quoc-te"
@@ -261,7 +337,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T15:00:08+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Nhân viên thủy cung tại Brazil duy trì truyền thống Giáng sinh bằng cách mặc đồ ông già Noel lặn xuống bể cho cá mập ăn.",
    "summary_by": "AI",
@@ -269,11 +345,11 @@
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/Settop-1797777898-3092-1797778193.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=LdcA4PbOwPVPXuPk6Lf0CA&t=image",
-   "score": 3.0,
-   "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
    "impact_reason": "Bài viết kể về một câu chuyện thú vị dịp Giáng sinh.",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_done": true,
+   "score": 2.0,
+   "imp": false,
    "sectors": [
     "quoc-te"
    ]
@@ -288,7 +364,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T14:02:18+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Hàng nghìn khán giả concert \"Sao nhập ngũ\" dành phút tưởng niệm YouTuber Hậu Hoàng, tại đêm diễn tối 20/12, ở TP HCM.",
    "summary_by": "nguồn",
@@ -297,11 +373,20 @@
    "topics": [],
    "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/20/khangiatuongnhohauhoang-179777-6248-3899-1797775199.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lfUPBxegHnSZT2Ej_EtOFA",
    "src": "Hàng nghìn khán giả concert \"Sao nhập ngũ\" dành phút tưởng niệm YouTuber Hậu Hoàng, tại đêm diễn tối 20/12, ở TP HCM.",
-   "score": 3.0,
+   "score": 2.0,
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
+   ],
+   "long": [
+    "Khán giả và nghệ sĩ dành phút tưởng niệm YouTuber Hậu Hoàng tại concert ở TP HCM.",
+    "Sự kiện diễn ra vào tối 20/12 với sự tham gia của hàng nghìn người.",
+    "Youther qua đời ở tuổi 31 sau thời gian điều trị ung thư máu.",
+    "Nhiều nghệ sĩ xúc động nhắc về kỷ niệm đẹp và năng lượng tích cực của cô.",
+    "Hậu Hoàng từng ghi dấu ấn lớn qua các chương trình truyền hình và video triệu view.",
+    "Đồng nghiệp cùng người hâm mộ sẽ mãi nhớ về nụ cười và những giá trị cô để lại."
+   ],
+   "long_by": "AI"
   },
   {
    "id": "b6d0a7268f1e",
@@ -313,7 +398,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T13:32:49+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Chú mèo điếc tên Donut đã lập kỷ lục thế giới về tiếng kêu meo meo lớn nhất ở mức 82,7 decibel.",
    "summary_by": "AI",
@@ -321,11 +406,11 @@
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/Donut-1797772157-3447-1797772490.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=1IpDpYOsX5k91o7zV-mQSQ",
-   "score": 3.0,
-   "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
    "impact_reason": "Bài viết chia sẻ thông tin về kỷ lục thế giới của động vật.",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_done": true,
+   "score": 2.0,
+   "imp": false,
    "sectors": [
     "quoc-te"
    ]
@@ -340,7 +425,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-20T13:11:23+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Chính phủ Maldives công bố các tài liệu từ thế kỷ 16 để làm căn cứ cho yêu sách lịch sử đối với Quần đảo Chagos.",
    "summary_by": "AI",
@@ -350,15 +435,10 @@
     "chinh-tri"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
-   "score": 5.0,
-   "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
-   "impact_reason": "Bài viết đề cập đến tranh chấp chủ quyền và tài liệu lịch sử quốc tế.",
    "title_vi": "Maldives cho biết có tài liệu chứng minh yêu sách lịch sử đối với Quần đảo Chagos",
-   "sectors": [
-    "quoc-te"
-   ],
+   "impact_reason": "Bài viết đề cập đến tranh chấp chủ quyền và tài liệu lịch sử quốc tế.",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_done": true,
    "long": [
     "Chính quyền Maldives công bố nhiều tài liệu cổ chứng minh chủ quyền lịch sử tại quần đảo Chagos.",
     "Các tài liệu này có niên đại kéo dài từ thế kỷ mười sáu đến giai đoạn sau đó.",
@@ -368,7 +448,12 @@
     "Nhiều thư từ của các nhà thám hiểm và sultan thời xưa được mang ra làm bằng chứng.",
     "Chính phủ Maldives yêu cầu phía Anh xem xét lại các dữ liệu lịch sử trước khi bàn giao."
    ],
-   "long_by": "AI"
+   "long_by": "AI",
+   "score": 4.0,
+   "imp": false,
+   "sectors": [
+    "quoc-te"
+   ]
   },
   {
    "id": "e657dee99b2e",
@@ -380,7 +465,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T12:06:11+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Viettel Campuchia khởi công trung tâm dữ liệu Ta Khmau với công suất 7,5 MW và quy mô thiết kế 750 tủ rack.",
    "summary_by": "AI",
@@ -409,7 +494,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T12:01:34+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Ukraine triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, nhưng công trình dường như vẫn đứng vững.",
    "summary_by": "AI",
@@ -422,13 +507,6 @@
    "impact_reason": "Bài viết thông tin về một diễn biến quân sự tại khu vực cầu Crimea.",
    "ai_model": "gemini-3.5-flash-lite",
    "ai_done": true,
-   "long_fail": 1,
-   "score": 4.0,
-   "imp": false,
-   "sectors": [
-    "chien-su",
-    "quoc-te"
-   ],
    "long": [
     "Quân đội Ukraine thực hiện cuộc tập kích quy mô lớn nhắm vào cây cầu Crimea quan trọng.",
     "Nhà chức trách do Nga bổ nhiệm tại khu vực thông báo giao thông bị tạm dừng.",
@@ -438,7 +516,14 @@
     "Nhiều mảnh vỡ từ thiết bị bị bắn hạ rơi xuống khu vực xung quanh cây cầu.",
     "Công tác khắc phục và dọn dẹp dự kiến kéo dài nhằm đảm bảo an toàn."
    ],
-   "long_by": "AI"
+   "long_by": "AI",
+   "long_fail": 1,
+   "score": 4.0,
+   "imp": false,
+   "sectors": [
+    "chien-su",
+    "quoc-te"
+   ]
   },
   {
    "id": "68d4a571fecb",
@@ -450,7 +535,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T12:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Sức hút của Kylie Jenner và Timothée Chalamet đến từ sự tương phản giữa vẻ quyến rũ và nét bất cần.",
    "summary_by": "nguồn",
@@ -463,7 +548,14 @@
    "imp": false,
    "sectors": [
     "quoc-te"
-   ]
+   ],
+   "long": [
+    "Kylie Jenner và Timothée Chalamet nằm trong danh sách uyên ương mặc đẹp nhất thế giới.",
+    "Sức hút của cặp đôi đến từ sự tương phản phong cách.",
+    "Một bên sở hữu vẻ ngoài quyến rũ đầy thu hút.",
+    "Bên còn lại mang đến nét bất cần đặc trưng."
+   ],
+   "long_by": "AI"
   },
   {
    "id": "7fbb21e53bd4",
@@ -475,7 +567,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T11:50:07+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Chuyên gia cấp cao Neel Nanda của Google từ chức và cảnh báo cuộc đua công nghệ có thể dẫn đến thảm họa AI.",
    "summary_by": "AI",
@@ -504,7 +596,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T11:46:23+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Gia đình và đội cứu hộ đã tìm thấy người đàn ông 48 tuổi dưới gầm cầu trong tình trạng kiệt sức sau 5 ngày mất tích.",
    "summary_by": "AI",
@@ -531,7 +623,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-20T11:14:22+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Nhiều người đã xuống đường ở Tel Aviv theo lời kêu gọi của cựu thủ tướng Benjamin Netanyahu, khiến hàng chục người bị thương trong các cuộc biểu tình bạo lực.",
    "summary_by": "AI",
@@ -583,7 +675,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T10:14:15+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Người mẫu Võ Hoàng Yến trở lại bàn DJ sau nhiều năm, kết hợp ca sĩ Minh Hằng khuấy động chung kết The Face Vietnam 2026.",
    "summary_by": "nguồn",
@@ -608,7 +700,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-20T09:37:08+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Iran cấm bán trò chơi GTA 6 do có nội dung bạo lực, khỏa thân và các mối quan hệ không theo chuẩn mực.",
    "summary_by": "AI",
@@ -649,7 +741,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T08:30:53+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Thiếu niên từng gây tranh cãi thu hút sự chú ý khi tuyên bố được ông Macron mời thực tập tại Điện Elysee.",
    "summary_by": "AI",
@@ -676,7 +768,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T08:19:05+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Nhà sáng tạo nội dung Khoai Lang Thang ra MV \"Lang thang\" gửi gắm thông điệp sống trọn vẹn, dám bước ra khỏi vùng an toàn.",
    "summary_by": "nguồn",
@@ -701,7 +793,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T07:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Làn sóng sa thải khiến nhiều nhân sự công nghệ gặp khó khăn và phải chuyển hướng mở startup hoặc theo đuổi đam mê.",
    "summary_by": "AI",
@@ -730,7 +822,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T06:30:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Họa sĩ Vương Linh khắc họa những biến chuyển màu sắc của cây cối trong loạt tranh ở triển lãm cá nhân.",
    "summary_by": "nguồn",
@@ -755,7 +847,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T05:00:38+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Cao tốc Bắc Kạn - Cao Bằng dài 82 km với tổng vốn đầu tư 29.300 tỷ đồng chính thức được khởi công.",
    "summary_by": "AI",
@@ -782,7 +874,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T04:59:04+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Trấn Thành khóc khi thấy Hồng Ngọc tái xuất tại \"Ca sĩ mặt nạ\", nói ngưỡng mộ giọng hát và nguồn năng lượng của đàn chị.",
    "summary_by": "nguồn",
@@ -807,7 +899,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T04:46:33+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Một nữ phóng viên đang phát sóng trực tiếp về tội phạm tại Rio de Janeiro thì bị cướp đi xe máy giật mất điện thoại.",
    "summary_by": "AI",
@@ -836,7 +928,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T04:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Một nhà nghiên cứu Trung Quốc dùng mô hình GPT-6.3 Astra của OpenAI để tạo ra thuật toán có thể bẻ khóa mật mã bảo vệ nhiều hệ thống Intenet và Bitcoin mà không cần máy tính lượng tử.",
    "summary_by": "nguồn",
@@ -864,7 +956,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T03:54:18+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Một đặc nhiệm Mỹ tham gia vụ bắt cựu tổng thống Venezuela đã bị kết tội gian lận qua mạng sau khi thắng cá cược hơn 400.000 USD.",
    "summary_by": "AI",
@@ -894,7 +986,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T03:30:34+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Trong phim tài liệu \"Timberlake\" (Apple TV), Justin Timberlake bác bỏ việc gây áp lực để Britney Spears phá thai, đồng thời kể lại mối tình của cả hai.",
    "summary_by": "nguồn",
@@ -919,7 +1011,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T03:17:58+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Sáng 20/12, vụ cháy buồng điện ở tầng hầm chung cư Samsora Riverside đã khiến hàng trăm cư dân phải sơ tán do khói đen lan rộng.",
    "summary_by": "AI",
@@ -946,7 +1038,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T03:15:54+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Các lãnh đạo dự hội nghị G20 đã nhận được những món quà mang dấu ấn của ông Trump như bộ gậy golf, mũ MAGA và cặp da khắc tên.",
    "summary_by": "AI",
@@ -976,7 +1068,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T03:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Người trẻ được hỗ trợ vốn việc làm, ưu đãi mua nhà ở xã hội, chế độ thai sản, trợ cấp sinh con và giảm chi phí khi kết hôn, sinh con.",
    "summary_by": "AI",
@@ -1006,7 +1098,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T03:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Trung tâm hội nghị Anya Center tại Quy Nhơn có tổng đầu tư gần 300 tỷ đồng với kiến trúc cảm hứng từ bó tre và hàng nghìn cây xanh.",
    "summary_by": "AI",
@@ -1019,7 +1111,7 @@
    "impact_reason": "Bài viết cung cấp thông tin về công trình kiến trúc mới.",
    "ai_model": "gemini-3.5-flash-lite",
    "ai_done": true,
-   "long_fail": 1,
+   "long_fail": 2,
    "score": 4.0,
    "imp": false,
    "sectors": [
@@ -1036,7 +1128,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T02:45:54+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Tùng Dương đánh dấu 25 năm ca hát bằng concert tại sân vận động Mỹ Đình, cho thấy tham vọng mở rộng quy mô biểu diễn, chinh phục cột mốc, tối 19/12.",
    "summary_by": "nguồn",
@@ -1061,7 +1153,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T02:27:01+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Cảnh sát đã giải cứu thành công người đàn ông 33 tuổi bị rơi xuống giếng sâu 25 m và mắc kẹt trong khoảng 30 phút.",
    "summary_by": "AI",
@@ -1088,7 +1180,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T02:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Theo các chuyên gia, Việt Nam cần thêm đội ngũ kỹ sư AI đủ năng lực huấn luyện mô hình ngôn ngữ lớn để làm chủ công nghệ lõi.",
    "summary_by": "AI",
@@ -1117,7 +1209,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T01:59:01+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Sử thi \"The Odyssey\" ăn khách trở lại nhờ cơn sốt phim chuyển thể, sách về Công nương Diana hé lộ nhiều bí mật hoàng gia.",
    "summary_by": "nguồn",
@@ -1142,7 +1234,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T01:34:06+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Không khí lạnh làm nhiệt độ miền Bắc giảm sâu, vùng núi xuống dưới 8 độ và thấp nhất tại Mẫu Sơn là 0 độ C.",
    "summary_by": "AI",
@@ -1169,7 +1261,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T00:50:43+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Quán quân The Face Vietnam Thư Thor bất ngờ khi bạn trai cầu hôn trên sân khấu ngay sau khi cô vừa giành chiến thắng cuộc thi.",
    "summary_by": "nguồn",
@@ -1194,7 +1286,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-20T00:40:14+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Chương trình nghệ thuật chính luận \"Niềm tin thắng lợi\" tái hiện câu chuyện toàn dân đồng lòng kháng chiến chống Pháp.",
    "summary_by": "AI",
@@ -1221,7 +1313,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-20T00:16:54+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Cựu Thủ tướng Benjamin Netanyahu kêu gọi biểu tình toàn quốc để lật đổ Gadi Eisenkot mới đắc cử.",
    "summary_by": "AI",
@@ -1259,7 +1351,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-20T00:15:06+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Bà Melania yêu cầu một nghị sĩ Cộng hòa xin lỗi vì suy đoán ông Trump bác dự luật Epstein nhằm chặn thông tin bất lợi.",
    "summary_by": "AI",
@@ -1286,7 +1378,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T23:37:33+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới tại Tel Aviv, dẫn đến đụng độ và bắt giữ.",
    "summary_by": "AI",
@@ -1305,7 +1397,18 @@
    "sectors": [
     "phap-luat",
     "quoc-te"
-   ]
+   ],
+   "long": [
+    "Hàng nghìn người ủng hộ cựu thủ tướng biểu tình tại Tel Aviv.",
+    "Sự việc diễn ra ngày 19 tháng 12 phản đối chính phủ mới thành lập.",
+    "Biến cố khiến hai mươi chín cảnh sát bị thương và hơn hai mươi người bị bắt.",
+    "Cựu thủ tướng kêu gọi xuống đường nhằm lật đổ tân lãnh đạo.",
+    "Chính phủ mới dựa vào sự ủng hộ của đảng Arab thiểu số.",
+    "Nhiều thành viên quá khích tấn công tài xế và người đi đường.",
+    "Lãnh đạo mới kêu gọi người dân bình tĩnh và kiềm chế bạo lực.",
+    "Cựu thủ tướng tuyên bố tiếp tục đấu tranh trên mọi mặt trận."
+   ],
+   "long_by": "AI"
   },
   {
    "id": "85b987025d77",
@@ -1317,7 +1420,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-19T23:05:29+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Cái chết của cố vấn học tập Lee Jin-woo phản ánh tầm quan trọng lớn lao của các kỳ thi đối với giới trẻ Hàn Quốc.",
    "summary_by": "AI",
@@ -1347,7 +1450,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T23:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Các doanh nghiệp muốn tuyển lao động phổ thông nước ngoài để giải quyết thiếu hụt nhân công, nhưng chuyên gia cảnh báo rủi ro.",
    "summary_by": "AI",
@@ -1374,7 +1477,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T22:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Thủ tướng Burnham muốn xóa bỏ Thượng viện Anh, cơ quan lịch sử 700 năm có cơ chế bổ nhiệm quý tộc trọn đời.",
    "summary_by": "AI",
@@ -1397,7 +1500,7 @@
     "Chính phủ sẽ tiếp tục đối mặt với tranh cãi về cải cách."
    ],
    "long_by": "AI",
-   "score": 4.0,
+   "score": 3.0,
    "imp": false,
    "sectors": [
     "quoc-te"
@@ -1413,7 +1516,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T22:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Anthropic chi 100 triệu USD tài trợ các nhà khoa học kiểm chứng các giả thuyết sinh học do AI Claude đề xuất.",
    "summary_by": "AI",
@@ -1426,7 +1529,7 @@
    "impact_reason": "Thông tin về hoạt động đầu tư và nghiên cứu công nghệ khoa học.",
    "ai_model": "gemini-3.5-flash-lite",
    "ai_done": true,
-   "score": 2.0,
+   "score": 1.0,
    "imp": false,
    "sectors": [
     "tin-khac"
@@ -1442,7 +1545,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-19T19:12:38+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ USD cho các đồng minh.",
    "summary_by": "AI",
@@ -1467,7 +1570,7 @@
     "Tổng thống có quyền tiếp tục giao hàng bất chấp sự phản đối từ các nghị sĩ."
    ],
    "long_by": "AI",
-   "score": 4.0,
+   "score": 3.0,
    "imp": false,
    "sectors": [
     "quoc-te",
@@ -1484,7 +1587,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T18:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Vụ UAV Nga tấn công kho vũ khí ở ngoại ô Kiev vào tháng 8 khiến Ukraine chịu tổn thất lớn về người cùng hàng nghìn bom, tên lửa.",
    "summary_by": "AI",
@@ -1527,7 +1630,7 @@
    "lang": "en",
    "type": 1,
    "published": "2026-12-19T17:22:40+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
    "summary_by": "AI",
@@ -1570,7 +1673,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Giá vé máy bay phổ thông dịp Tết Nguyên đán dao động từ 49.000 đồng đến 3,5 triệu đồng mỗi chiều.",
    "summary_by": "AI",
@@ -1598,7 +1701,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "SpaceX ngừng dùng tàu Dragon phát triển tên lửa Starship khiến các công ty vận hành trạm vũ trụ tư nhân thiếu phương tiện chở người.",
    "summary_by": "AI",
@@ -1664,7 +1767,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Từ cuốn sổ gạo, tấm tem phiếu ở Hà Nội đến tờ áp phích cải lương được nâng niu ở TP HCM, những kỷ vật thời bao cấp lưu giữ ký ức về một giai đoạn thiếu thốn mà đậm tình người.",
    "summary_by": "nguồn",
@@ -1690,7 +1793,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Món mì nóng cùng trứng luộc, nắm cơm onigiri ở thế giới Ghibli được Hayao Miyazaki khắc họa tỉ mỉ, trở thành dấu ấn trong tác phẩm hoạt hình.",
    "summary_by": "nguồn",
@@ -1716,7 +1819,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Cô gái 1,48 m Thư Thor và người mẫu 1,82 m Hương Nguyên cùng đoạt quán quân The Face Vietnam mùa thứ năm.",
    "summary_by": "nguồn",
@@ -1732,47 +1835,6 @@
    ]
   },
   {
-   "id": "099878422194",
-   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC - World",
-   "source_id": "bbc-world",
-   "tier": "B",
-   "lang": "en",
-   "type": 1,
-   "published": "2026-12-19T15:59:59+00:00",
-   "fetched": "2026-12-20T13:12:11.728260+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "Giới chức Ukraine thông báo đã xác định nghi phạm liên quan đến vụ đánh bom xe khiến một tướng cấp cao tử vong.",
-   "summary_by": "AI",
-   "impact": "Tham khảo",
-   "also": [],
-   "topics": [
-    "chien-su"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-   "title_vi": "Ukraine cho biết đã xác định được nghi phạm trong vụ đánh bom xe ở Kyiv khiến tướng cấp cao thiệt mạng",
-   "impact_reason": "Bài viết cập nhật thông tin về một cuộc điều tra tội phạm chiến tranh.",
-   "ai_model": "gemini-3.5-flash-lite",
-   "ai_done": true,
-   "long": [
-    "Cơ quan an ninh phát hiện nghi phạm vụ đánh bom xe khiến tướng thiệt mạng.",
-    "Sự việc diễn ra tại thủ đô Kyiv vào tuần trước bởi một cái bẫy tinh vi.",
-    "Nghi phạm là nam giới gốc Nga, từng cư trú tại vùng Donetsk.",
-    "Đối tượng đã rời khỏi lãnh thổ sang Ba Lan rồi đến Belarus trước khi nổ.",
-    "Hành động do cơ quan tình báo Moskva chỉ đạo thông qua vỏ bọc hội thảo.",
-    "Chiếc xe gắn thiết bị theo dõi từ xa và kích nổ nhắm vào quan chức quân đội.",
-    "Cảnh sát cùng viện kiểm sát đang tiếp tục phối hợp điều tra vụ án."
-   ],
-   "long_by": "AI",
-   "score": 3.0,
-   "imp": false,
-   "sectors": [
-    "chien-su",
-    "quoc-te"
-   ]
-  },
-  {
    "id": "e40f16873368",
    "title": "Cụm bệnh ung thư hiếm gặp xuất hiện tại quận Cam",
    "url": "https://vnexpress.net/cum-benh-ung-thu-hiem-gap-xuat-hien-tai-quan-cam-5157854.html",
@@ -1782,7 +1844,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T14:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Khu vực Ladera Ranch, quận Cam ghi nhận số ca ung thư xương hiếm gặp ở người trẻ cao gấp 7,5 lần bình thường.",
    "summary_by": "AI",
@@ -1810,7 +1872,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T13:03:23+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Một nam du khách Hàn Quốc đã ngã xuống mép vực khi đang tham quan tại khu vực Lầu Ông Hoàng.",
    "summary_by": "AI",
@@ -1837,7 +1899,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T13:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Phiên dịch viên Tôn Ninh của ông Tập Cận Bình thu hút sự chú ý tại hội nghị G20 nhờ biểu cảm ngoại giao.",
    "summary_by": "AI",
@@ -1868,7 +1930,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T12:26:19+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Người đẹp Khánh Như nói cô cùng nam vương Tuấn Ngọc ưu tiên phát triển sự nghiệp thay vì áp lực kết hôn ở tuổi đôi mươi.",
    "summary_by": "nguồn",
@@ -1894,7 +1956,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T10:55:35+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Nhà leo núi Jost Kobusch lên kế hoạch đơn độc chinh phục đỉnh Everest trong mùa đông qua cung đường hiểm trở.",
    "summary_by": "AI",
@@ -1921,7 +1983,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T10:15:10+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "TP HCM đề xuất chi hơn 3.800 tỷ đồng trong 5 năm để hỗ trợ tiền thuê nhà và cải tạo phòng trọ an toàn.",
    "summary_by": "AI",
@@ -1948,7 +2010,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T09:27:53+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Khoảnh khắc diễn viên Margaret Qualley \"đi giày như không\" tới buổi quảng bá phim hay Justin Bieber mặc quần đùi lên sân khấu hút nhiều bình luận.",
    "summary_by": "nguồn",
@@ -1974,7 +2036,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T08:51:18+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Thiên vương Hong Kong Lưu Đức Hoa công khai hình ảnh ngày cưới, cảm ơn bạn đời - Chu Lệ Thiên - tại liveshow.",
    "summary_by": "nguồn",
@@ -2000,7 +2062,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T08:42:04+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Một trung tá lục quân Mỹ đã bị bắt sau khi gửi thư xin làm gián điệp cho Nga.",
    "summary_by": "AI",
@@ -2030,7 +2092,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T08:25:30+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc muốn tự chủ thì phải có thực lực và nâng cao năng lực con người.",
    "summary_by": "AI",
@@ -2060,7 +2122,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T07:56:41+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Ca sĩ Võ Hạ Trâm được cổ vũ khi vừa thể hiện nốt cao vừa treo người giữa phố đi bộ Nguyễn Huệ, trước hàng nghìn khán giả.",
    "summary_by": "nguồn",
@@ -2086,7 +2148,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T07:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "\"Thần đồng piano\" Lang Lang chinh phục khán giả bằng kỹ thuật điêu luyện, đưa người nghe qua nhiều cung bậc cảm xúc của âm nhạc cổ điển phương Tây.",
    "summary_by": "nguồn",
@@ -2122,7 +2184,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T06:35:28+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Đường vành đai dài 7,5 km qua rừng thông Đà Lạt với vốn đầu tư 870 tỷ đồng đã hoàn thành để giảm ùn tắc.",
    "summary_by": "AI",
@@ -2149,7 +2211,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T05:40:32+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Chính quyền TP Huế dự kiến thuê thần đèn di dời biệt thự Pháp hơn 100 tuổi sang khu đất đối diện.",
    "summary_by": "AI",
@@ -2176,7 +2238,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T05:30:01+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Cục Cảnh sát giao thông đề xuất giảm độ tuổi cấp giấy phép lái xe chuyên nghiệp và nâng tuổi tối đa cho tài xế xe khách.",
    "summary_by": "AI",
@@ -2203,7 +2265,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T05:22:56+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Đồng nghiệp nhớ một Hậu Hoàng sống hướng nội, hiền lành bên cạnh hình ảnh YouTuber tràn đầy năng lượng, luôn mang đến tiếng cười cho khán giả.",
    "summary_by": "nguồn",
@@ -2271,7 +2333,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T04:47:12+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Trước khi bị bắt vì cáo buộc cưỡng dâm, diễn viên Trung Quốc Vinh Tử Sam giữ hình tượng vừa ngoan vừa giỏi.",
    "summary_by": "nguồn",
@@ -2323,7 +2385,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T04:45:40+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Vụ cháy ở Cần Thơ làm 5 người trong một gia đình tử vong và khiến 6 căn nhà đổ sập, trơ khung sắt.",
    "summary_by": "AI",
@@ -2350,7 +2412,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T04:44:12+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Đường ống nước lâu năm tại khu Brooklyn vỡ khiến hố tử thần xuất hiện và xẻ đôi giao lộ ở New York.",
    "summary_by": "AI",
@@ -2377,7 +2439,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T04:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Bà Sara Duterte của Philippines đối mặt với bản án phế truất sau quá trình biến động chính trị.",
    "summary_by": "AI",
@@ -2416,7 +2478,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T04:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Honor X9e Pro là mẫu smartphone tầm trung nổi bật với dung lượng pin 11.000 mAh, hỗ trợ sạc nhanh 80W và độ bền chịu va đập.",
    "summary_by": "AI",
@@ -2456,7 +2518,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T03:12:09+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Một ngôi nhà gắn 609 quả bóng bay chứa khí heli đã chở 4 người bay trên bầu trời miền nam California khoảng 8 giờ để tái hiện phim Up.",
    "summary_by": "AI",
@@ -2524,7 +2586,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T03:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Apple dự kiến sẽ ra mắt 8 sản phẩm mới trong nửa đầu năm 2027, bao gồm các dòng iPhone, MacBook và iPad thế hệ mới.",
    "summary_by": "AI",
@@ -2553,7 +2615,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T02:54:39+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Ảnh vệ tinh ghi nhận mái vòm trên phần đường sắt của cầu Crimea bị hư hại thêm sau cuộc tập kích bằng UAV từ Ukraine.",
    "summary_by": "AI",
@@ -2596,7 +2658,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T02:46:40+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Sách về Hà Nội những ngày đầu Toàn quốc kháng chiến cùng hồi ức của những người trực tiếp tham chiến vừa được xuất bản.",
    "summary_by": "nguồn",
@@ -2621,7 +2683,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T02:40:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Hai nút giao thông trên trục Nguyễn Hữu Thọ ở phía nam TP HCM được thiết kế 4 tầng với nhiều nhánh cầu uốn lượn quanh tháp biểu tượng.",
    "summary_by": "AI",
@@ -2648,7 +2710,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T02:36:10+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Tổng thống Trump cho biết các nghị sĩ Cộng hòa đã gọi điện xin lỗi vì bác quyền phủ quyết của ông đối với đạo luật công khai hồ sơ Epstein.",
    "summary_by": "AI",
@@ -2679,7 +2741,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T02:32:43+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Hiếu Hiền nổi tiếng với \"Bỗng dưng muốn khóc\", Hứa Minh Đạt quen thuộc trên sân khấu hài và màn ảnh nhỏ trước khi bị bắt vì liên quan phim ca nhạc \"Bạn và Bè\".",
    "summary_by": "nguồn",
@@ -2704,7 +2766,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T02:15:29+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "NORINCO phát triển mẫu súng trường tích hợp trí tuệ nhân tạo có khả năng tự động chỉnh nòng và khóa mục tiêu để rút ngắn thời gian huấn luyện.",
    "summary_by": "AI",
@@ -2733,7 +2795,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T01:50:16+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Luigi Mangione bị kết án hơn 35 năm tù vì hành vi bắn chết CEO UnitedHealthcare Brian Thompson.",
    "summary_by": "AI",
@@ -2760,7 +2822,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T01:07:01+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Ông Trump đã tổ chức họp kín để hòa giải mâu thuẫn giữa hai bộ trưởng sau vụ tranh cãi liên quan đến Nvidia.",
    "summary_by": "AI",
@@ -2818,7 +2880,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T01:05:19+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Vụ cháy sáu căn nhà ở chợ Trung An, phường Trung Nhứt khiến năm người trong gia đình chủ tiệm điện thoại tử vong.",
    "summary_by": "AI",
@@ -2847,7 +2909,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-19T01:02:52+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Người mẫu Georgina Rodríguez thường diện đồ bó sát tôn đường cong, khoác áo lông chồn, lông cáo vài chục nghìn USD.",
    "summary_by": "nguồn",
@@ -2899,7 +2961,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T01:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Các runner tham gia cuộc đua marathon mặc túi nhựa xanh và chạy qua các khu vực giường, bàn, ghế sofa tại cửa hàng Ikea.",
    "summary_by": "AI",
@@ -2926,7 +2988,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-19T00:39:59+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Hàng trăm người đã tham dự tang lễ của một đầu bếp gốc Hoa tại New York.",
    "summary_by": "AI",
@@ -2996,7 +3058,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T23:50:07+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Tổng thống Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc.",
    "summary_by": "AI",
@@ -3037,7 +3099,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T23:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Công ty Nam Thái Sơn phải thu hẹp sản xuất và bỏ đơn hàng xuất khẩu do thiếu lao động triền miên.",
    "summary_by": "AI",
@@ -3064,7 +3126,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T22:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Ông Trump phủ quyết đạo luật công bố hồ sơ Epstein và vấp phải sự phản kháng từ lưỡng viện Mỹ.",
    "summary_by": "AI",
@@ -3078,7 +3140,7 @@
    "ai_model": "gemini-3.5-flash-lite",
    "ai_done": true,
    "long_fail": 2,
-   "score": 3.0,
+   "score": 2.0,
    "imp": false,
    "sectors": [
     "phap-luat",
@@ -3120,7 +3182,7 @@
     "Nhiều ngôi làng bị tàn phá và hàng trăm người phải sơ tán."
    ],
    "long_by": "AI",
-   "score": 3.0,
+   "score": 2.0,
    "imp": false,
    "sectors": [
     "quoc-te"
@@ -3193,7 +3255,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T18:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Tổ hợp pháo phản lực phóng loạt PNA-2 do Việt Nam chế tạo có khả năng khai hỏa 18 quả đạn và tích hợp nhiều tính năng.",
    "summary_by": "AI",
@@ -3220,7 +3282,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ ngày 1/1/2027.",
    "summary_by": "AI",
@@ -3259,7 +3321,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "80 năm trước, từ hang Trầm, Đài Tiếng nói Việt Nam đã phát đi Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh.",
    "summary_by": "AI",
@@ -3313,7 +3375,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Tạp chí Science vinh danh bước chuyển mình của ngành toán học nhờ trí tuệ nhân tạo là đột phá nghiên cứu quan trọng nhất năm 2026.",
    "summary_by": "AI",
@@ -3371,7 +3433,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-18T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Năm 2026, điện ảnh Việt đánh dấu số lượng phim ra rạp nhiều kỷ lục, song có nhiều tác phẩm \"chết yểu\".",
    "summary_by": "nguồn",
@@ -3462,7 +3524,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T13:28:09+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Cục CSGT đề xuất áp dụng hình thức cảnh cáo kèm theo việc học và kiểm tra kiến thức trực tuyến thay vì phạt tiền đối với người đi xe máy lần đầu không đội mũ bảo hiểm.",
    "summary_by": "AI",
@@ -3489,7 +3551,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T13:23:32+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia và nhà khoa học hàng đầu để giải quyết các bài toán thực tiễn.",
    "summary_by": "AI",
@@ -3518,7 +3580,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T13:21:46+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Ban Bí thư quyết định khai trừ Đảng đối với ông Lê Hoàng Lâm và ông Huỳnh Anh Minh.",
    "summary_by": "AI",
@@ -3574,7 +3636,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-18T13:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Lisa, Lưu Diệc Phi, Phạm Băng Băng thu hút trong váy áo cắt xẻ của các nhà thiết kế Việt tại nhiều sự kiện trong năm.",
    "summary_by": "nguồn",
@@ -3626,7 +3688,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T12:40:22+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Ban Bí thư quyết định khai trừ Đảng đối với ông Nguyễn Tri Thức do vi phạm trong công tác gây hậu quả rất nghiêm trọng.",
    "summary_by": "AI",
@@ -3653,7 +3715,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T12:39:10+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Phó thủ tướng giao Bộ Công an nghiên cứu sửa đổi nghị định để giảm phạt tiền lỗi giao thông nhẹ, trình Chính phủ trong quý I/2027.",
    "summary_by": "AI",
@@ -3693,7 +3755,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T12:39:10+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Startup nhân sự Deel vấp phải chỉ trích khi giới thiệu dịch vụ hỗ trợ doanh nghiệp sa thải nhân viên.",
    "summary_by": "AI",
@@ -3816,7 +3878,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T10:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Samsung ra mắt tủ lạnh 4 cánh dung tích 596 lít tích hợp ngăn Cool Select+ cho phép chỉnh nhiệt độ linh hoạt.",
    "summary_by": "AI",
@@ -4201,7 +4263,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T07:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Nhà đồng sáng lập Anthropic dự báo tốc độ phát triển AI năm 2027 và cảnh báo hệ lụy nếu thiếu cơ chế kiểm soát.",
    "summary_by": "AI",
@@ -4392,7 +4454,7 @@
    "lang": "vi",
    "type": 2,
    "published": "2026-12-18T04:50:23+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Công an phát hiện đường dây tín dụng đen tại Hưng Yên cho vay bằng hình thức thuê trang sức vàng với lãi suất cao gấp nhiều lần quy định.",
    "summary_by": "AI",
@@ -4703,7 +4765,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T03:23:30+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "CT Group và đối tác Mỹ đã ký biên bản ghi nhớ để nghiên cứu đầu tư trung tâm dữ liệu công suất 10,16 MW tại Cần Thơ.",
    "summary_by": "AI",
@@ -4784,7 +4846,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-18T03:08:06+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Một kỹ sư phần mềm thừa nhận đã dùng trí tuệ nhân tạo để hoàn thành toàn bộ chương trình cao đẳng và nhận bằng.",
    "summary_by": "AI",
@@ -4872,7 +4934,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-18T02:36:06+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "YouTuber Hậu Hoàng qua đời ở tuổi 31 sau thời gian điều trị ung thư máu, lưu lại trong khán giả hình ảnh nhà sáng tạo nội dung giàu năng lượng tích cực.",
    "summary_by": "nguồn",
@@ -4897,7 +4959,7 @@
    "lang": "vi",
    "type": 2,
    "published": "2026-12-18T02:29:36+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Lê Thị Mỹ Trinh mang vàng của cha mẹ chồng đi bán và cầm cố để đánh bạc rồi mua đồ giả thay thế.",
    "summary_by": "AI",
@@ -5076,6 +5138,12 @@
      "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
      "url": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html",
      "t": "2026-12-19T04:58:34+00:00"
+    },
+    {
+     "source": "VnExpress - Thế giới",
+     "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
+     "url": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html",
+     "t": "2026-12-19T04:58:34+00:00"
     }
    ],
    "long": [
@@ -5153,7 +5221,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-18T00:48:22+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "YouTuber Hậu Hoàng qua đời ở tuổi 31 sau gần một tháng thông tin cô điều trị ung thư máu được công khai.",
    "summary_by": "nguồn",
@@ -5312,6 +5380,12 @@
      "title": "Xem: Khoảnh khắc quyền phủ quyết phút chót của ông Trump đối với dự luật Epstein được đọc trước Hạ viện",
      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
      "t": "2026-12-17T07:52:54+00:00"
+    },
+    {
+     "source": "BBC - World",
+     "title": "Xem: Khoảnh khắc lệnh phủ quyết phút chót của ông Trump đối với dự luật Epstein được đọc trước Hạ viện",
+     "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+     "t": "2026-12-17T07:52:54+00:00"
     }
    ]
   },
@@ -5325,7 +5399,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-17T23:39:41+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Nền tảng nội bộ tại Anthropic có số lượng tác nhân AI chạy cùng lúc lớn gấp nhiều lần số nhân viên của công ty.",
    "summary_by": "AI",
@@ -5385,7 +5459,7 @@
    "lang": "vi",
    "type": 2,
    "published": "2026-12-17T23:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Bộ luật Hình sự 2026 quy định luật sư phải chịu trách nhiệm hình sự nếu không tố giác thân chủ chuẩn bị thực hiện các tội nghiêm trọng.",
    "summary_by": "AI",
@@ -5675,7 +5749,7 @@
    "lang": "vi",
    "type": 3,
    "published": "2026-12-17T17:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Paul Atreides từng được người Fremen tôn sùng như vị cứu tinh, nhưng khi trở thành Hoàng đế, anh lại dẫn dắt cuộc thánh chiến đẩy vũ trụ vào chiến tranh.",
    "summary_by": "nguồn",
@@ -6004,7 +6078,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-17T12:35:30+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Cơ quan hành pháp EU xử phạt TikTok hơn 2 tỷ USD với cáo buộc nền tảng này thiết kế gây nghiện và có hại cho người dùng.",
    "summary_by": "AI",
@@ -6184,7 +6258,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-17T11:00:00+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Siri AI hỗ trợ tìm kiếm thông tin chính xác theo mô tả trên iPhone nhưng cũng làm dấy lên câu hỏi về bảo mật quyền riêng tư.",
    "summary_by": "AI",
@@ -6433,37 +6507,6 @@
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
-  },
-  {
-   "id": "6b523d90eb9f",
-   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-   "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC - World",
-   "source_id": "bbc-world",
-   "tier": "B",
-   "lang": "en",
-   "type": 1,
-   "published": "2026-12-17T07:52:54+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "Lệnh phủ quyết được thông báo qua thư của tổng thống vào 20 phút trước khi dự luật dự kiến trở thành luật.",
-   "summary_by": "AI",
-   "impact": "Tham khảo",
-   "also": [],
-   "topics": [
-    "chinh-tri"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
-   "score": 2.0,
-   "imp": false,
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
-   "impact_reason": "Bài viết tường thuật lại một sự kiện chính trị mà không tạo ra nghĩa vụ hay chi phí trực tiếp cho người đọc.",
-   "title_vi": "Xem: Khoảnh khắc lệnh phủ quyết phút chót của ông Trump đối với dự luật Epstein được đọc trước Hạ viện",
-   "sectors": [
-    "quoc-te",
-    "phap-luat"
    ]
   },
   {
@@ -7353,7 +7396,7 @@
    "lang": "vi",
    "type": 1,
    "published": "2026-12-17T01:58:32+00:00",
-   "fetched": "2026-12-20T18:15:31.512949+00:00",
+   "fetched": "2026-12-20T22:17:22.705769+00:00",
    "certainty": "Chưa xác minh",
    "summary": "Apple ký thỏa thuận trị giá 8,5 tỷ USD với Micron để mua chip nhớ sản xuất tại Mỹ.",
    "summary_by": "AI",
@@ -11115,35 +11158,6 @@
    ]
   },
   {
-   "id": "0a47c1e9e2d9",
-   "title": "Thực đơn ba món ông Trump chiêu đãi quan khách dự G20",
-   "url": "https://vnexpress.net/thuc-don-ba-mon-ong-trump-chieu-dai-quan-khach-du-g20-5156212.html",
-   "source": "VnExpress - Thế giới",
-   "source_id": "vnexpress-thegioi",
-   "tier": "B",
-   "lang": "vi",
-   "type": 1,
-   "published": "2026-12-15T02:45:45+00:00",
-   "fetched": "2026-12-15T21:33:38.631371+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "Tổng thống Mỹ thết đãi khách dự hội nghị G20 bữa tối ba món gồm hải sản, thịt bò và tráng miệng táo tại Mar-a-Lago.",
-   "summary_by": "AI",
-   "impact": "Tham khảo",
-   "also": [],
-   "topics": [
-    "chinh-tri"
-   ],
-   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/ap26348857633346-1797300601-8475-1797301071.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zXscZWO4-jOsmg26T35FcQ",
-   "score": 2.0,
-   "imp": false,
-   "sectors": [
-    "quoc-te"
-   ],
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
-   "impact_reason": "Bài viết chỉ nêu thông tin về thực đơn chiêu đãi khách tại hội nghị G20."
-  },
-  {
    "id": "1e9e61ba33c7",
    "title": "Phim 18+ của Song Hye Kyo gây tranh luận",
    "url": "https://vnexpress.net/phim-18-cua-song-hye-kyo-gay-tranh-luan-5155944.html",
@@ -11551,37 +11565,6 @@
    "impact_reason": "Bài viết ghi nhận phát biểu của tổng thống về quan hệ thương mại, không chứa quy định hay chi phí cụ thể."
   },
   {
-   "id": "0e69bff3be67",
-   "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-   "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC - World",
-   "source_id": "bbc-world",
-   "tier": "B",
-   "lang": "en",
-   "type": 1,
-   "published": "2026-12-14T23:08:01+00:00",
-   "fetched": "2026-12-17T01:22:07.788986+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "Aapple Wong đang tiến hành kiện cậu thiếu niên, cha mẹ, nhà trường và chính quyền Malaysia.",
-   "summary_by": "AI",
-   "impact": "Tham khảo",
-   "also": [],
-   "topics": [
-    "chinh-tri"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b0/live/3645bc60-e89f-11f1-88cb-d14f0511e6fd.png",
-   "score": 2.0,
-   "imp": false,
-   "sectors": [
-    "suc-khoe-giao-duc",
-    "quoc-te"
-   ],
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
-   "impact_reason": "Bài viết thông tin về một vụ kiện cá nhân liên quan đến pháp lý và không áp dụng nghĩa vụ cho người đọc.",
-   "title_vi": "Học sinh nam sát hại một bé gái rồi được tuyên trắng án do tâm thần, mẹ nạn nhân nay đang khởi kiện"
-  },
-  {
    "id": "ec6a11ed9df0",
    "title": "Loạt resort hoang tàn dọc biển Kê Gà",
    "url": "https://vnexpress.net/loat-resort-hoang-tan-doc-bien-ke-ga-5155746.html",
@@ -11686,10 +11669,11 @@
    "impact": "Tham khảo",
    "also": [],
    "topics": [
+    "chinh-tri",
     "chien-su"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
-   "score": 2.0,
+   "score": 4.0,
    "imp": false,
    "sectors": [
     "quoc-te",
@@ -11813,36 +11797,6 @@
    "impact_reason": "Bài viết cảnh báo về xu hướng công nghệ mới."
   },
   {
-   "id": "233c64a773b1",
-   "title": "Diplomacy and Trump branding collide at G20 summit",
-   "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC - World",
-   "source_id": "bbc-world",
-   "tier": "B",
-   "lang": "en",
-   "type": 1,
-   "published": "2026-12-14T21:38:18+00:00",
-   "fetched": "2026-12-16T09:46:59.541788+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "Hội nghị thượng đỉnh G20 thường niên diễn ra tại khu nghỉ dưỡng golf Trump National Doral Miami ở Nam Florida của tổng thống Mỹ.",
-   "summary_by": "AI",
-   "impact": "Tham khảo",
-   "also": [],
-   "topics": [
-    "chinh-tri"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
-   "score": 2.0,
-   "imp": false,
-   "sectors": [
-    "quoc-te"
-   ],
-   "ai_done": true,
-   "ai_model": "gemini-3.5-flash-lite",
-   "impact_reason": "Bài viết thông tin về địa điểm và sự kiện ngoại giao.",
-   "title_vi": "Ngoại giao và thương hiệu Trump va chạm tại hội nghị thượng đỉnh G20"
-  },
-  {
    "id": "3ab69f70bd2d",
    "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
    "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
@@ -11885,22 +11839,24 @@
    "published": "2026-12-14T18:20:46+00:00",
    "fetched": "2026-12-17T08:19:38.811984+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Apple phát hành bản iOS 27.3 bản chính thức, bổ sung tiếng Việt cho Siri AI và làm mới hoàn toàn ứng dụng Sức khỏe sử dụng Apple Intelligence.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Apple phát hành iOS 27.3 chính thức, cập nhật tiếng Việt cho Siri AI và làm mới ứng dụng Sức khỏe.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "cong-nghe"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/a1-1797271697-9917-1797271727.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fgSYQigUV9I4BAiRp-C5Rw",
-   "src": "Apple phát hành bản iOS 27.3 bản chính thức, bổ sung tiếng Việt cho Siri AI và làm mới hoàn toàn ứng dụng Sức khỏe sử dụng Apple Intelligence.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "cong-nghe",
     "phap-luat",
     "suc-khoe-giao-duc"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết thông báo về bản cập nhật phần mềm công nghệ mới."
   },
   {
    "id": "5f259319c8b9",
@@ -11914,22 +11870,25 @@
    "published": "2026-12-14T18:16:02+00:00",
    "fetched": "2026-12-15T01:23:47.636623+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Tổng thống Colombia cho biết có ít nhất 13 người thiệt mạng trong một vụ tấn công có vũ trang chưa rõ nhóm nào nhận trách nhiệm.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "chinh-tri",
     "chien-su"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg",
-   "src": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
    "score": 4.0,
    "imp": false,
    "sectors": [
     "quoc-te",
     "chien-su"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết đưa tin về sự việc an ninh quốc tế xảy ra tại nước ngoài.",
+   "title_vi": "Ít nhất 13 người thiệt mạng trong cuộc tấn công có vũ trang tại Colombia, tổng thống cho biết"
   },
   {
    "id": "86f3b1c17caf",
@@ -11943,20 +11902,24 @@
    "published": "2026-12-14T18:07:22+00:00",
    "fetched": "2026-12-15T01:23:47.636623+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Phân tích ảnh vệ tinh cho thấy hơn 2.000 tòa nhà bị hư hại hoặc phá hủy trong vụ nổ nhà máy chất nổ tại Serbia.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "cong-nghe"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3254/live/c05f9d70-f7e1-11f1-a11e-7d1d67700488.jpg",
-   "src": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
    "score": 0.0,
    "imp": false,
    "sectors": [
+    "cong-nghe",
     "quoc-te"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết thông tin về mức độ thiệt hại của một vụ tai nạn quốc tế.",
+   "title_vi": "Ảnh vệ tinh hé lộ mức độ thiệt hại do vụ nổ ở Serbia"
   },
   {
    "id": "c75d2a49c951",
@@ -11970,22 +11933,25 @@
    "published": "2026-12-14T18:06:30+00:00",
    "fetched": "2026-12-15T01:23:47.636623+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Báo cáo cho thấy Nigeria đứng thứ hai thế giới về số ca tử vong do xung đột sau Ukraine, gây lo ngại trước thềm bầu cử.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "chinh-tri",
     "chien-su"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg",
-   "src": "Violence has also raised concerns ahead of the January 2027 presidential election.",
    "score": 4.0,
    "imp": false,
    "sectors": [
     "quoc-te",
     "chien-su"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết đề cập đến báo cáo về tình hình xung đột tại một quốc gia khác.",
+   "title_vi": "Nigeria là quốc gia xung đột chết chóc nhiều thứ hai thế giới sau Ukraine, theo báo cáo"
   },
   {
    "id": "9940f8c3ae43",
@@ -11999,18 +11965,20 @@
    "published": "2026-12-14T17:00:00+00:00",
    "fetched": "2026-12-16T09:46:59.541788+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Một số đoạn trên đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng sẽ chuyển thành một chiều từ 19/12 để thi công metro.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Bốn đoạn đường quanh vòng xoay Dân Chủ chuyển sang đi một chiều từ ngày 19/12 để phục vụ thi công metro.",
+   "summary_by": "AI",
+   "impact": "Nên biết",
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/z477078641261271f6bfbce7453568-7679-7165-1797250592.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=b_cgF22lH2IGSGd3eNcngA",
-   "src": "Một số đoạn trên đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng sẽ chuyển thành một chiều từ 19/12 để thi công metro.",
    "score": 3.0,
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết thông báo thay đổi quy định giao thông đường một chiều có kèm theo thời gian cụ thể."
   },
   {
    "id": "92c03f99adc8",
@@ -12024,22 +11992,24 @@
    "published": "2026-12-14T17:00:00+00:00",
    "fetched": "2026-12-15T21:33:38.631371+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Hai phát súng khiến thủ tướng Rabin thiệt mạng đánh dấu bước ngoặt trên chính trường Israel, làm tiêu tan kỳ vọng về một thỏa thuận hòa bình với Palestine.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Vụ ám sát thủ tướng Rabin năm 1995 đã tạo ra bước ngoặt lớn trên chính trường Israel và tác động đến thỏa thuận hòa bình.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "chinh-tri",
     "chien-su"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/afp-apw2000072028208-v1-highre-6314-6925-1796896365.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PyV-Ej-SnhQZQ5eVNhIs0Q",
-   "src": "Hai phát súng khiến thủ tướng Rabin thiệt mạng đánh dấu bước ngoặt trên chính trường Israel, làm tiêu tan kỳ vọng về một thỏa thuận hòa bình với Palestine.",
    "score": 4.0,
    "imp": false,
    "sectors": [
     "chien-su",
     "quoc-te"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết cung cấp thông tin lịch sử về một sự kiện chính trị trong quá khứ."
   },
   {
    "id": "16f1a50e8f2b",
@@ -12053,20 +12023,22 @@
    "published": "2026-12-14T17:00:00+00:00",
    "fetched": "2026-12-18T06:29:12.101971+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Dù đã phá giải hàng loạt vấn đề toán học thuộc hàng khó nhất, AI vẫn chưa thể chinh phục một số bài toán mở về đa thức, số nguyên tố sinh đôi và hình học đại số.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "AI vẫn chưa thể chinh phục một số bài toán mở về đa thức, số nguyên tố sinh đôi và hình học đại số.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "cong-nghe"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/VNEMath2-1797242975-7988-1797243008.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=N4-lYlAURd4rp8VTjPfbuQ",
-   "src": "Dù đã phá giải hàng loạt vấn đề toán học thuộc hàng khó nhất, AI vẫn chưa thể chinh phục một số bài toán mở về đa thức, số nguyên tố sinh đôi và hình học đại số.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết cung cấp thông tin mang tính cập nhật về năng lực của trí tuệ nhân tạo trong toán học."
   },
   {
    "id": "f3d2b58a1029",
@@ -12119,7 +12091,8 @@
    "sectors": [
     "chien-su",
     "quoc-te"
-   ]
+   ],
+   "ai_fail": 1
   },
   {
    "id": "22a6fce6075a",
@@ -12147,7 +12120,8 @@
    "sectors": [
     "chien-su",
     "quoc-te"
-   ]
+   ],
+   "ai_fail": 1
   },
   {
    "id": "8c95861f2ea2",
@@ -12161,21 +12135,23 @@
    "published": "2026-12-14T15:37:47+00:00",
    "fetched": "2026-12-15T21:33:38.631371+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Bộ Quốc phòng Nga cho biết quân đội nước này sẽ ngừng giao tranh với lực lượng Ukraine vào dịp Giáng sinh, Năm mới và Giáng sinh Chính thống giáo.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Bộ Quốc phòng Nga cho biết quân đội sẽ ngừng giao tranh với lực lượng Ukraine vào dịp Giáng sinh, Năm mới và Giáng sinh Chính thống giáo.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "chien-su"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/afp-e2cl29f-v1-highres-ukraine-4439-3122-1797262307.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YNKixov1Y5OQlerXsDfNDw",
-   "src": "Bộ Quốc phòng Nga cho biết quân đội nước này sẽ ngừng giao tranh với lực lượng Ukraine vào dịp Giáng sinh, Năm mới và Giáng sinh Chính thống giáo.",
    "score": 2.0,
    "imp": false,
    "sectors": [
     "chien-su",
     "quoc-te"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết thông tin về tình hình chiến sự và lệnh ngừng bắn quốc tế."
   },
   {
    "id": "3215d4c9617a",
@@ -12189,18 +12165,20 @@
    "published": "2026-12-14T15:08:40+00:00",
    "fetched": "2026-12-16T09:46:59.541788+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Sở Xây dựng đề nghị UBND thành phố lùi mốc hoàn thành dự án vành đai 1, đoạn Hoàng Cầu - Voi Phục, đến hết quý I/2027, chậm ba tháng so với kế hoạch.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Sở Xây dựng đề nghị lùi mốc hoàn thành dự án vành đai 1, đoạn Hoàng Cầu - Voi Phục, đến hết quý I/2027.",
+   "summary_by": "AI",
+   "impact": "Nên biết",
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/V1nutgiao-1797258936-4131-1797259391.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=grp3B5UwEUaQqZPlqxm8JA",
-   "src": "Sở Xây dựng đề nghị UBND thành phố lùi mốc hoàn thành dự án vành đai 1, đoạn Hoàng Cầu - Voi Phục, đến hết quý I/2027, chậm ba tháng so với kế hoạch.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "xay-dung"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Thay đổi tiến độ dự án giao thông có thể tác động gián tiếp đến việc đi lại của người dân."
   },
   {
    "id": "2ff2dbb10a08",
@@ -12214,18 +12192,20 @@
    "published": "2026-12-14T14:17:45+00:00",
    "fetched": "2026-12-15T01:23:47.636623+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Tòa Tokyo tuyên tử hình \"Luffy\", thủ lĩnh một băng nhóm chuyên tuyển người thực hiện hàng loạt vụ cướp tại Nhật, khiến một nạn nhân thiệt mạng.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Tòa Tokyo tuyên tử hình 'Luffy', thủ lĩnh băng nhóm chuyên tuyển người cướp tài sản khiến một nạn nhân thiệt mạng.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/1648833bd-ac68d75-1797255318-7951-1797257127.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=02JpaEZYE-vv_JiOBie3zw",
-   "src": "Tòa Tokyo tuyên tử hình \"Luffy\", thủ lĩnh một băng nhóm chuyên tuyển người thực hiện hàng loạt vụ cướp tại Nhật, khiến một nạn nhân thiệt mạng.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "quoc-te"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết đưa tin về một bản án hình sự tại Nhật Bản."
   },
   {
    "id": "1dec072e82fb",
@@ -12264,18 +12244,20 @@
    "published": "2026-12-14T13:01:57+00:00",
    "fetched": "2026-12-16T09:46:59.541788+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Cảnh sát xác định hệ thống cảnh báo tại đường ngang nơi tài xế ôtô vượt chắn ở xã Núi Thành gặp sự cố, cần chắn hạ suốt 8 phút dù không có tàu chạy qua.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Cảnh sát xác định hệ thống cảnh báo tại đường ngang ở xã Núi Thành gặp sự cố khiến chắn hạ suốt 8 phút không có tàu.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/d-1797247572-8972-1797247582.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YU4eZWVY18CM5YN0dx4V2w",
-   "src": "Cảnh sát xác định hệ thống cảnh báo tại đường ngang nơi tài xế ôtô vượt chắn ở xã Núi Thành gặp sự cố, cần chắn hạ suốt 8 phút dù không có tàu chạy qua.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết thông tin về sự cố kỹ thuật giao thông đường sắt đã được cơ quan chức năng xác minh."
   },
   {
    "id": "97329b86f257",
@@ -12289,20 +12271,22 @@
    "published": "2026-12-14T12:53:17+00:00",
    "fetched": "2026-12-15T01:23:47.636623+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Thủ tướng Lecornu phải trải qua 4 cuộc bỏ phiếu bất tín nhiệm tại quốc hội Pháp trong một ngày, khi tìm cách thông qua kế hoạch ngân sách 2027.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Thủ tướng Lecornu phải trải qua 4 cuộc bỏ phiếu bất tín nhiệm tại quốc hội Pháp khi tìm cách thông qua kế hoạch ngân sách.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "chinh-tri"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/afp-aa-v1-highres-frenchparlia-6047-6713-1797251429.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9_bYZVcWZKnnKpoN6HRxYQ",
-   "src": "Thủ tướng Lecornu phải trải qua 4 cuộc bỏ phiếu bất tín nhiệm tại quốc hội Pháp trong một ngày, khi tìm cách thông qua kế hoạch ngân sách 2027.",
    "score": 2.0,
    "imp": false,
    "sectors": [
     "quoc-te"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết cập nhật diễn biến chính trị quốc tế tại Pháp."
   },
   {
    "id": "231ae0b62dc0",
@@ -12316,20 +12300,22 @@
    "published": "2026-12-14T12:00:00+00:00",
    "fetched": "2026-12-17T08:19:38.811984+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Huawei dự kiến trong 5 năm tới sẽ xuất xưởng ​chip Ascend tăng gấp 10 lần, nhấn mạnh nỗ lực tự chủ công nghệ của Trung Quốc.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Huawei dự kiến trong 5 năm tới sẽ xuất xưởng chip Ascend tăng gấp 10 lần, thể hiện nỗ lực tự chủ công nghệ của Trung Quốc.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "cong-nghe"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/dsc06158-jpg-1797238161-2650-1797238169.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mXtdE3NTWds8U0-xXLWhFg",
-   "src": "Huawei dự kiến trong 5 năm tới sẽ xuất xưởng ​chip Ascend tăng gấp 10 lần, nhấn mạnh nỗ lực tự chủ công nghệ của Trung Quốc.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "cong-nghe"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết thông tin về kế hoạch xuất xưởng chip của Huawei, không ảnh hưởng trực tiếp đến người dân."
   },
   {
    "id": "5a92acc66f6c",
@@ -12368,20 +12354,22 @@
    "published": "2026-12-14T10:46:06+00:00",
    "fetched": "2026-12-16T09:46:59.541788+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Con khỉ nặng khoảng 10 kg bất ngờ lao xuống khu dân cư ở phường Hoa Lư, tấn công bé trai 4 tuổi đang đạp xe khiến em bị thương ở đầu, phải cấp cứu.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Một bé trai 4 tuổi đang đạp xe đã bị con khỉ nặng khoảng 10 kg tấn công ở khu dân cư và phải nhập viện cấp cứu.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "chien-su"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/khi-duoi-lon-1797243702-3753-1797243752.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=5OFZXiK4eXRaMo73wlBXQg",
-   "src": "Con khỉ nặng khoảng 10 kg bất ngờ lao xuống khu dân cư ở phường Hoa Lư, tấn công bé trai 4 tuổi đang đạp xe khiến em bị thương ở đầu, phải cấp cứu.",
    "score": 2.0,
    "imp": false,
    "sectors": [
     "chien-su"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết tường thuật vụ việc khỉ tấn công người, mang tính chất thông tin sự việc."
   },
   {
    "id": "be9148596bb0",
@@ -12395,18 +12383,20 @@
    "published": "2026-12-14T10:28:57+00:00",
    "fetched": "2026-12-16T09:46:59.541788+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Đang biểu diễn đưa tay phải vào miệng cá sấu nặng khoảng 100 kg, nam diễn viên bất ngờ bị con vật ngoạm chặt, phải nhập viện.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Nam diễn viên xiếc bị cá sấu nặng khoảng 100 kg ngoạm chặt tay phải khi đang biểu diễn và phải nhập viện.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/ca-sau-1797242750-3068-1797242766.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=VKYWp-ljnWzMvrhiAbyfjg",
-   "src": "Đang biểu diễn đưa tay phải vào miệng cá sấu nặng khoảng 100 kg, nam diễn viên bất ngờ bị con vật ngoạm chặt, phải nhập viện.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết ghi nhận sự cố tai nạn nghề nghiệp của diễn viên xiếc."
   },
   {
    "id": "d9dda4451321",
@@ -12420,21 +12410,23 @@
    "published": "2026-12-14T10:02:43+00:00",
    "fetched": "2026-12-15T01:23:47.636623+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Từ vụ bắt giữ Tổng thống Venezuela Nicolas Maduro, âm mưu tấn công ông Donald Trump cho đến thảm họa lũ lụt ở Nepal, chùm ảnh tiêu biểu năm 2026 của Reuters khắc họa những biến cố lớn của thế giới cùng lời kể từ chính người bấm máy.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Chùm ảnh tiêu biểu năm 2026 của Reuters khắc họa các biến cố lớn trên thế giới như vụ bắt giữ Tổng thống Venezuela Nicolas Maduro và lũ lụt ở Nepal.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "chinh-tri",
     "chien-su"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/gaza-1797223607.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=08Pm9W6wQ9dSMatg_8kgXw",
-   "src": "Từ vụ bắt giữ Tổng thống Venezuela Nicolas Maduro, âm mưu tấn công ông Donald Trump cho đến thảm họa lũ lụt ở Nepal, chùm ảnh tiêu biểu năm 2026 của Reuters khắc họa những biến cố lớn của thế giới cùng lời kể từ chính người bấm máy.",
    "score": 4.0,
    "imp": false,
    "sectors": [
     "quoc-te"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết giới thiệu chùm ảnh sự kiện thế giới."
   },
   {
    "id": "48fc7bf0d334",
@@ -12448,22 +12440,25 @@
    "published": "2026-12-14T09:15:49+00:00",
    "fetched": "2026-12-14T10:10:35.922197+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Thủ tướng tuyên bố sẽ đòi lệnh ngừng bắn ngay lập tức ở Ukraine trong bất kỳ cuộc gặp nào với tổng thống Nga.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "chinh-tri",
     "chien-su"
    ],
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
-   "src": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
    "score": 4.0,
    "imp": false,
    "sectors": [
     "quoc-te",
     "chien-su"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết đề cập đến tuyên bố ngoại giao của lãnh đạo chính phủ.",
+   "title_vi": "Burnham sẽ chất vấn Putin nếu ông tham gia G20 qua video"
   },
   {
    "id": "9d9f29427325",
@@ -12477,21 +12472,23 @@
    "published": "2026-12-14T09:00:33+00:00",
    "fetched": "2026-12-15T21:33:38.631371+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Thủ tướng Lê Minh Hưng cho biết Chính phủ đang triển khai đồng bộ các giải pháp về việc làm, thu nhập, nhà ở để người trẻ yên tâm kết hôn và sinh con.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Thủ tướng Lê Minh Hưng cho biết Chính phủ đang triển khai các giải pháp về việc làm, thu nhập và nhà ở để hỗ trợ người trẻ.",
+   "summary_by": "AI",
+   "impact": "Nên biết",
    "also": [],
    "topics": [
     "chinh-tri",
     "kinh-te"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/wm31-wm31-base64-1797238578-5081-1797238798.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_BB_oVkWE6e4Y54WlfdFpA",
-   "src": "Thủ tướng Lê Minh Hưng cho biết Chính phủ đang triển khai đồng bộ các giải pháp về việc làm, thu nhập, nhà ở để người trẻ yên tâm kết hôn và sinh con.",
    "score": 4.0,
    "imp": false,
    "sectors": [
     "phap-luat"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết thông tin về các giải pháp chính sách của Chính phủ liên quan đến đời sống người trẻ."
   },
   {
    "id": "2b054116bf99",
@@ -12530,18 +12527,20 @@
    "published": "2026-12-14T08:33:24+00:00",
    "fetched": "2026-12-15T01:23:47.636623+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Sau hơn nửa thế kỷ cất giữ, 14 thành viên gia đình Wallington đã tụ họp để thưởng thức chiếc bánh pudding Giáng sinh.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Sau hơn nửa thế kỷ cất giữ, 14 thành viên gia đình Wallington tại Anh đã tụ họp để ăn chiếc bánh pudding Giáng sinh 52 năm tuổi.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/5a5c7dc0f25c11f196a0edd3735fea-6354-4911-1797225438.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=g4_z2EhKiVt1naC-ypvjPQ",
-   "src": "Sau hơn nửa thế kỷ cất giữ, 14 thành viên gia đình Wallington đã tụ họp để thưởng thức chiếc bánh pudding Giáng sinh.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "quoc-te"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết kể về một câu chuyện gia đình thú vị và đời thường."
   },
   {
    "id": "d5416322f7b4",
@@ -12555,20 +12554,22 @@
    "published": "2026-12-14T08:31:27+00:00",
    "fetched": "2026-12-17T01:58:00.159414+00:00",
    "certainty": "Chưa xác minh",
-   "summary": "Huawei Cloud cung cấp hơn 5.000 tài sản chung và hơn 1.000 tài sản chuyên ngành thông qua AgentArts và phiên bản mã nguồn mở openJiuwen.",
-   "summary_by": "nguồn",
-   "impact": null,
+   "summary": "Huawei Cloud cung cấp hơn 6.000 tài nguyên gồm tài sản chung và chuyên ngành thông qua AgentArts cùng phiên bản mã nguồn mở openJiuwen.",
+   "summary_by": "AI",
+   "impact": "Tham khảo",
    "also": [],
    "topics": [
     "cong-nghe"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/image-1797235423-8374-1797235564.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LQzidZq8lMCgF8JgORevsg",
-   "src": "Huawei Cloud cung cấp hơn 5.000 tài sản chung và hơn 1.000 tài sản chuyên ngành thông qua AgentArts và phiên bản mã nguồn mở openJiuwen.",
    "score": 0.0,
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
+   ],
+   "ai_done": true,
+   "ai_model": "gemini-3.5-flash-lite",
+   "impact_reason": "Bài viết cung cấp thông tin công nghệ về hệ sinh thái đám mây AI của Huawei."
   },
   {
    "id": "f233d44062eb",
@@ -13449,17 +13450,34 @@
    "summary": "Mỹ triển khai nhiều biện pháp bảo vệ, tiến hành đợt siết chặt an ninh chưa từng có tại hạt Miami-Dade nhằm chuẩn bị cho hội nghị thượng đỉnh G20.",
    "summary_by": "nguồn",
    "impact": null,
-   "also": [],
+   "also": [
+    "BBC - World",
+    "VnExpress - Thế giới"
+   ],
    "topics": [
     "chinh-tri"
    ],
    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/afp-e2eg2gb-v1-highres-1797207-5602-5535-1797207806.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=33MNhp06m0vNwGofKV8adw",
    "src": "Mỹ triển khai nhiều biện pháp bảo vệ, tiến hành đợt siết chặt an ninh chưa từng có tại hạt Miami-Dade nhằm chuẩn bị cho hội nghị thượng đỉnh G20.",
-   "score": 2.0,
+   "score": 4.0,
    "imp": false,
    "sectors": [
     "quoc-te",
     "chien-su"
+   ],
+   "also_items": [
+    {
+     "source": "BBC - World",
+     "title": "Ngoại giao và thương hiệu Trump va chạm tại hội nghị thượng đỉnh G20",
+     "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+     "t": "2026-12-14T21:38:18+00:00"
+    },
+    {
+     "source": "VnExpress - Thế giới",
+     "title": "Thực đơn ba món ông Trump chiêu đãi quan khách dự G20",
+     "url": "https://vnexpress.net/thuc-don-ba-mon-ong-trump-chieu-dai-quan-khach-du-g20-5156212.html",
+     "t": "2026-12-15T02:45:45+00:00"
+    }
    ]
   },
   {
@@ -13592,119 +13610,6 @@
    "imp": false,
    "sectors": [
     "tin-khac"
-   ]
-  },
-  {
-   "id": "919a3e978400",
-   "title": "Đổi Mới: Cuộc trường chinh vượt thoát giáo điều",
-   "url": "https://vnexpress.net/doi-moi-cuoc-truong-chinh-vuot-thoat-giao-dieu-5154682.html",
-   "source": "VnExpress - Thời sự",
-   "source_id": "vnexpress-thoisu",
-   "tier": "B",
-   "lang": "vi",
-   "type": 1,
-   "published": "2026-12-13T22:00:00+00:00",
-   "fetched": "2026-12-15T01:23:47.636623+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "Đổi mới không đột ngột xuất hiện vào năm 1986 mà từ những cuộc “xé rào” âm thầm hơn hai thập kỷ trước đó trên đồng ruộng, rồi vào xí nghiệp và lan ra chợ, đánh dấu cột mốc mới tại Đại hội VI.",
-   "summary_by": "nguồn",
-   "impact": null,
-   "also": [],
-   "topics": [
-    "chinh-tri"
-   ],
-   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/20261213modautop3-1797177745-8032-1797180031.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=gBjPv_d0SmBX7v47j8DPRg&t=image",
-   "src": "Đổi mới không đột ngột xuất hiện vào năm 1986 mà từ những cuộc “xé rào” âm thầm hơn hai thập kỷ trước đó trên đồng ruộng, rồi vào xí nghiệp và lan ra chợ, đánh dấu cột mốc mới tại Đại hội VI.",
-   "score": 2.0,
-   "imp": false,
-   "sectors": [
-    "tin-khac"
-   ]
-  },
-  {
-   "id": "7704f2f640ea",
-   "title": "Áp lực bủa vây tân Thủ tướng Israel",
-   "url": "https://vnexpress.net/ap-luc-bua-vay-tan-thu-tuong-israel-5155290.html",
-   "source": "VnExpress - Thế giới",
-   "source_id": "vnexpress-thegioi",
-   "tier": "B",
-   "lang": "vi",
-   "type": 1,
-   "published": "2026-12-13T22:00:00+00:00",
-   "fetched": "2026-12-15T01:23:47.636623+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "Ông Eisenkot đối mặt loạt thách thức khi chèo lái Israel giữa lúc khu vực chìm trong xung đột, nội bộ chia rẽ còn quan hệ với đồng minh rạn nứt.",
-   "summary_by": "nguồn",
-   "impact": null,
-   "also": [],
-   "topics": [
-    "chinh-tri",
-    "chien-su"
-   ],
-   "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/afp-d8kz93e-v1-highres-israelp-6726-1375-1797053679.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Cd5BLKHXHMemUkBe-N-IeA",
-   "src": "Ông Eisenkot đối mặt loạt thách thức khi chèo lái Israel giữa lúc khu vực chìm trong xung đột, nội bộ chia rẽ còn quan hệ với đồng minh rạn nứt.",
-   "score": 4.0,
-   "imp": false,
-   "sectors": [
-    "chien-su",
-    "quoc-te"
-   ]
-  },
-  {
-   "id": "02ecface52ef",
-   "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC - World",
-   "source_id": "bbc-world",
-   "tier": "B",
-   "lang": "en",
-   "type": 1,
-   "published": "2026-12-13T19:22:18+00:00",
-   "fetched": "2026-12-14T05:37:41.845024+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
-   "summary_by": "nguồn",
-   "impact": null,
-   "also": [],
-   "topics": [
-    "chien-su"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
-   "src": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
-   "score": 2.0,
-   "imp": false,
-   "sectors": [
-    "chien-su",
-    "quoc-te"
-   ]
-  },
-  {
-   "id": "a88112d681bf",
-   "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-   "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC - World",
-   "source_id": "bbc-world",
-   "tier": "B",
-   "lang": "en",
-   "type": 1,
-   "published": "2026-12-13T18:45:13+00:00",
-   "fetched": "2026-12-14T10:10:35.922197+00:00",
-   "certainty": "Chưa xác minh",
-   "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-   "summary_by": "nguồn",
-   "impact": null,
-   "also": [],
-   "topics": [
-    "chinh-tri",
-    "chien-su"
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
-   "src": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-   "score": 4.0,
-   "imp": false,
-   "sectors": [
-    "quoc-te",
-    "chien-su"
    ]
   }
  ]
