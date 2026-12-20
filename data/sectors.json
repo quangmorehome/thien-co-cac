@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:12:11.728260+00:00",
+ "updated": "2026-12-20T18:15:31.512949+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -9,13 +9,13 @@
    "prev": 0,
    "week": 9,
    "days": [
-    0,
     3,
     0,
     2,
     3,
     0,
-    1
+    1,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -109,52 +109,52 @@
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 20,
+   "count": 22,
    "prev": 26,
-   "week": 212,
+   "week": 188,
    "days": [
-    32,
     42,
     29,
-    34,
+    35,
     31,
     26,
-    18
+    24,
+    1
    ],
    "outlets": 2,
-   "important": 1,
+   "important": 0,
    "action": 0,
    "keywords": [
     [
      "ông trump",
-     8
+     7
     ],
     [
-     "tấn công",
-     5
+     "biểu tình",
+     4
+    ],
+    [
+     "cầu crimea",
+     4
     ],
     [
      "trung quốc",
      4
     ],
     [
-     "biểu tình",
-     3
+     "tấn công",
+     4
     ],
     [
-     "hàng nghìn",
-     3
-    ],
-    [
-     "hòa bình",
+     "chính phủ",
      3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 20 tin, tương đương hôm qua (26 tin).",
+    "Trong 24 giờ qua có 22 tin, tương đương hôm qua (26 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực (2 báo).",
-    "Cụm từ xuất hiện nhiều: ông trump (8), tấn công (5), trung quốc (4), biểu tình (3)."
+    "Cụm từ xuất hiện nhiều: ông trump (7), biểu tình (4), cầu crimea (4), trung quốc (4)."
    ],
    "stories": [
     {
@@ -187,6 +187,82 @@
        "title": "Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Maldives cho biết có tài liệu chứng minh yêu sách lịch sử đối với Quần đảo Chagos",
+     "summary": "Chính phủ Maldives công bố các tài liệu từ thế kỷ 16 để làm căn cứ cho yêu sách lịch sử đối với Quần đảo Chagos. Theo VnExpress: Giới chức Ukraine thông báo đã tấn công cầu Crimea hơn 20 lần, trong đó có việc dùng tên lửa Flamingo đánh vào điểm yếu của công trình.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "bdf4f48a5c3b",
+       "t": "2026-12-18T01:30:09+00:00",
+       "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "bdf4f48a5c3b-4",
+       "t": "2026-12-18T09:53:26+00:00",
+       "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
+      },
+      {
+       "id": "bdf4f48a5c3b-3",
+       "t": "2026-12-18T19:55:02+00:00",
+       "title": "Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở New York",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "f1f8ddaad7a9",
+       "t": "2026-12-19T02:54:39+00:00",
+       "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
+      },
+      {
+       "id": "bdf4f48a5c3b-5",
+       "t": "2026-12-19T04:58:34+00:00",
+       "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html"
+      },
+      {
+       "id": "099878422194",
+       "t": "2026-12-19T15:59:59+00:00",
+       "title": "Ukraine cho biết đã xác định được nghi phạm trong vụ đánh bom xe ở Kyiv khiến tướng cấp cao thiệt mạng",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "3fb64add803e",
+       "t": "2026-12-20T12:01:34+00:00",
+       "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html"
+      },
+      {
+       "id": "300b5b98c334",
+       "t": "2026-12-20T13:11:23+00:00",
+       "title": "Maldives cho biết có tài liệu chứng minh yêu sách lịch sử đối với Quần đảo Chagos",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "e77cc20b97cd",
+       "t": "2026-12-20T17:01:41+00:00",
+       "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html"
       }
      ],
      "important": true
@@ -282,73 +358,6 @@
      "important": true
     },
     {
-     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "19d5fb45d90c",
-       "t": "2026-12-19T17:22:40+00:00",
-       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
-     "summary": "Thiếu nữ là một trong ba thanh thiếu niên bị buộc tội liên quan đến vụ đánh đập tử vong đầu bếp người Trung Quốc Jacky Liang trên tàu điện ngầm ở Thành phố New York.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "bdf4f48a5c3b",
-       "t": "2026-12-18T01:30:09+00:00",
-       "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "bdf4f48a5c3b-2",
-       "t": "2026-12-18T09:53:26+00:00",
-       "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
-      },
-      {
-       "id": "bdf4f48a5c3b-1",
-       "t": "2026-12-18T19:55:02+00:00",
-       "title": "Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở New York",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "bdf4f48a5c3b-3",
-       "t": "2026-12-19T04:58:34+00:00",
-       "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html"
-      },
-      {
-       "id": "099878422194",
-       "t": "2026-12-19T15:59:59+00:00",
-       "title": "Ukraine cho biết đã xác định được nghi phạm trong vụ đánh bom xe ở Kyiv khiến tướng cấp cao thiệt mạng",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất",
      "summary": "Cựu phó tổng thống Philippines Sara Duterte lên tiếng cho biết bà không vận động các nghị sĩ và chấp nhận phán quyết phế truất của Thượng viện.",
      "impact": "Nên biết",
@@ -404,34 +413,8 @@
      "important": false
     },
     {
-     "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
-     "summary": "Ukraine triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, nhưng công trình dường như vẫn đứng vững.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "f1f8ddaad7a9",
-       "t": "2026-12-19T02:54:39+00:00",
-       "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
-      },
-      {
-       "id": "3fb64add803e",
-       "t": "2026-12-20T12:01:34+00:00",
-       "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Iran cấm bán GTA 6 vì bạo lực và khỏa thân",
-     "summary": "Iran cấm bán trò chơi GTA 6 do có nội dung bạo lực, khỏa thân và các mối quan hệ không theo chuẩn mực.",
+     "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
+     "summary": "Hơn 150.000 người ủng hộ Hezbollah đã tham gia cuộc biểu tình ở Beirut theo nguồn tin an ninh.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -439,11 +422,30 @@
      ],
      "items": [
       {
-       "id": "4c839b131579",
-       "t": "2026-12-20T09:37:08+00:00",
-       "title": "Iran cấm bán GTA 6 vì bạo lực và khỏa thân",
+       "id": "04c3d567025f",
+       "t": "2026-12-20T16:23:27+00:00",
+       "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+     "summary": "Các dịch vụ qua cầu Crimea đã bị đình chỉ để giới chức kiểm tra thiệt hại sau các cuộc không kích mới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "daffa6237b6b",
+       "t": "2026-12-20T15:50:30+00:00",
+       "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -459,29 +461,49 @@
      "items": [
       {
        "id": "41b01f79cffc",
-       "t": "2026-12-20T04:15:07+00:00",
+       "t": "2026-12-20T15:29:13+00:00",
        "title": "Vance đáp trả người la ó khi bị phản đối tại hội nghị bảo thủ",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
+    },
+    {
+     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "19d5fb45d90c",
+       "t": "2026-12-19T17:22:40+00:00",
+       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "78|20|2026-12-20T12:01:34+00:00",
+   "sig": "80|22|2026-12-20T17:01:41+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến đáng chú ý từ biểu tình bạo lực tại Israel, các cuộc tập kích quân sự liên quan đến Ukraine và Nga, cho đến những động thái ngoại giao và chính trị tại Mỹ, Anh và Pháp.",
+    "overview": "Các tin tức quốc tế ghi nhận nhiều diễn biến đáng chú ý từ chiến sự, biểu tình chính trị cho đến các vấn đề ngoại giao và pháp lý tại nhiều khu vực. Tình hình thế giới tiếp tục chịu tác động từ các cuộc đụng độ quân sự và căng thẳng nội bộ ở một số quốc gia.",
     "points": [
-     "Hàng nghìn người ủng hộ cựu thủ tướng Benjamin Netanyahu đã xuống đường biểu tình phản đối chính phủ mới ở Tel Aviv, dẫn đến bạo lực và nhiều người bị thương.",
-     "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này, làm gia tăng căng thẳng khu vực.",
-     "Ukraine triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, khiến dịch vụ tàu hỏa tạm đình chỉ dù công trình dường như vẫn đứng vững.",
-     "Quốc hội Mỹ đã đảo ngược quyết định phủ quyết của Tổng thống Trump đối với dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein."
+     "Ukraine thông báo đã tấn công cầu Crimea hơn 20 lần, trong đó có việc dùng tên lửa Flamingo đánh vào điểm yếu của công trình này.",
+     "Hàng chục người đã bị thương trong các cuộc biểu tình chống chính phủ biến thành bạo lực ở Tel Aviv theo lời kêu gọi của cựu thủ tướng.",
+     "Romania buộc tội Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
+     "Quốc hội Mỹ đã đảo ngược quyết định phủ quyết của Tổng thống đối với dự luật yêu cầu Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein."
     ],
     "watch": [
-     "Ông Trump dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc."
+     "Các dịch vụ qua cầu Crimea đã bị đình chỉ để giới chức kiểm tra thiệt hại sau các cuộc không kích mới.",
+     "Tổng thống dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc."
     ],
-    "updated": "2026-12-20T13:12:11.728260+00:00",
-    "sig": "78|20|2026-12-20T12:01:34+00:00",
+    "updated": "2026-12-20T18:15:31.512949+00:00",
+    "sig": "80|22|2026-12-20T17:01:41+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -489,25 +511,29 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 7,
-   "prev": 3,
-   "week": 78,
+   "count": 6,
+   "prev": 6,
+   "week": 66,
    "days": [
-    14,
     16,
     13,
     15,
     10,
     4,
-    6
+    7,
+    1
    ],
    "outlets": 2,
-   "important": 1,
+   "important": 0,
    "action": 0,
    "keywords": [
     [
+     "cầu crimea",
+     4
+    ],
+    [
      "tấn công",
-     5
+     4
     ],
     [
      "tập kích",
@@ -518,23 +544,19 @@
      2
     ],
     [
-     "chính phủ",
+     "tuyên bố",
      2
     ],
     [
-     "cầu crimea",
-     2
-    ],
-    [
-     "hòa bình",
+     "tên lửa",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 7 tin, tăng 133% so với hôm qua (3 tin).",
+    "Trong 24 giờ qua có 6 tin, tương đương hôm qua (6 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực (2 báo).",
-    "Cụm từ xuất hiện nhiều: tấn công (5), tập kích (3), bạo lực (2), chính phủ (2)."
+    "Cụm từ xuất hiện nhiều: cầu crimea (4), tấn công (4), tập kích (3), bạo lực (2)."
    ],
    "stories": [
     {
@@ -565,27 +587,8 @@
      "important": true
     },
     {
-     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "19d5fb45d90c",
-       "t": "2026-12-19T17:22:40+00:00",
-       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Thẩm phán ra lệnh thả thiếu nữ 15 tuổi bị bắt sau vụ tấn công chết người trên tàu điện ngầm New York",
-     "summary": "Thiếu nữ là một trong ba thanh thiếu niên bị buộc tội liên quan đến vụ đánh đập tử vong đầu bếp người Trung Quốc Jacky Liang trên tàu điện ngầm ở Thành phố New York.",
+     "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
+     "summary": "Giới chức Ukraine thông báo đã tấn công cầu Crimea hơn 20 lần, trong đó có việc dùng tên lửa Flamingo đánh vào điểm yếu của công trình. Theo BBC: Thiếu nữ là một trong ba thanh thiếu niên bị buộc tội liên quan đến vụ đánh đập tử vong đầu bếp người Trung Quốc Jacky Liang trên tàu điện ngầm ở Thành phố New York.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -601,21 +604,28 @@
        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "bdf4f48a5c3b-2",
+       "id": "bdf4f48a5c3b-3",
        "t": "2026-12-18T09:53:26+00:00",
        "title": "FBI mở chiến dịch 'nghiền nát tội phạm' ở tàu điện ngầm New York",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/fbi-mo-chien-dich-nghien-nat-toi-pham-o-tau-dien-ngam-new-york-5157666.html"
       },
       {
-       "id": "bdf4f48a5c3b-1",
+       "id": "bdf4f48a5c3b-2",
        "t": "2026-12-18T19:55:02+00:00",
        "title": "Đầu bếp Trung Quốc Liang Jie Cai, người thiệt mạng trong vụ tấn công tàu điện ngầm, được tưởng nhớ tại lễ tưởng niệm ở New York",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "bdf4f48a5c3b-3",
+       "id": "f1f8ddaad7a9",
+       "t": "2026-12-19T02:54:39+00:00",
+       "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
+      },
+      {
+       "id": "bdf4f48a5c3b-4",
        "t": "2026-12-19T04:58:34+00:00",
        "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
        "source": "VnExpress - Thế giới",
@@ -627,25 +637,6 @@
        "title": "Ukraine cho biết đã xác định được nghi phạm trong vụ đánh bom xe ở Kyiv khiến tướng cấp cao thiệt mạng",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
-     "summary": "Ukraine triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, nhưng công trình dường như vẫn đứng vững.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "f1f8ddaad7a9",
-       "t": "2026-12-19T02:54:39+00:00",
-       "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
       },
       {
        "id": "3fb64add803e",
@@ -653,13 +644,20 @@
        "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html"
+      },
+      {
+       "id": "e77cc20b97cd",
+       "t": "2026-12-20T17:01:41+00:00",
+       "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html"
       }
      ],
-     "important": false
+     "important": true
     },
     {
-     "title": "Iran cấm bán GTA 6 vì bạo lực và khỏa thân",
-     "summary": "Iran cấm bán trò chơi GTA 6 do có nội dung bạo lực, khỏa thân và các mối quan hệ không theo chuẩn mực.",
+     "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+     "summary": "Các dịch vụ qua cầu Crimea đã bị đình chỉ để giới chức kiểm tra thiệt hại sau các cuộc không kích mới.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -667,11 +665,30 @@
      ],
      "items": [
       {
-       "id": "4c839b131579",
-       "t": "2026-12-20T09:37:08+00:00",
-       "title": "Iran cấm bán GTA 6 vì bạo lực và khỏa thân",
+       "id": "daffa6237b6b",
+       "t": "2026-12-20T15:50:30+00:00",
+       "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "19d5fb45d90c",
+       "t": "2026-12-19T17:22:40+00:00",
+       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -696,6 +713,25 @@
      "important": false
     },
     {
+     "title": "Iran cấm bán GTA 6 vì bạo lực và khỏa thân",
+     "summary": "Iran cấm bán trò chơi GTA 6 do có nội dung bạo lực, khỏa thân và các mối quan hệ không theo chuẩn mực.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "4c839b131579",
+       "t": "2026-12-20T09:37:08+00:00",
+       "title": "Iran cấm bán GTA 6 vì bạo lực và khỏa thân",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
      "summary": "Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ USD cho các đồng minh.",
      "impact": "Tham khảo",
@@ -715,8 +751,8 @@
      "important": false
     },
     {
-     "title": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
-     "summary": "Vụ UAV Nga tấn công kho vũ khí ở ngoại ô Kiev vào tháng 8 khiến Ukraine chịu tổn thất lớn về người cùng hàng nghìn bom, tên lửa.",
+     "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
+     "summary": "Tổng thống Putin nhận định quân đội Nga đang là lực lượng vũ trang phát triển nhanh chóng và bền vững nhất thế giới.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -724,30 +760,30 @@
      ],
      "items": [
       {
-       "id": "d3fb14ce834b",
-       "t": "2026-12-19T18:00:00+00:00",
-       "title": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
+       "id": "5421f8b4763f",
+       "t": "2026-12-18T02:46:26+00:00",
+       "title": "Ông Putin: Quân đội Nga phát triển nhanh nhất thế giới",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/don-tap-kich-khien-ukraine-mat-hang-nghin-qua-bom-ten-lua-5157778.html"
+       "url": "https://vnexpress.net/ong-putin-quan-doi-nga-phat-trien-nhanh-nhat-the-gioi-5157427.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "23|7|2026-12-20T12:01:34+00:00",
+   "sig": "22|6|2026-12-20T17:01:41+00:00",
    "ai": {
-    "overview": "Tình hình chiến sự và an ninh thế giới ghi nhận nhiều diễn biến căng thẳng, nổi bật là các cuộc tập kích quy mô lớn nhắm vào cơ sở hạ tầng, giao tranh trên biển cùng các bất ổn chính trị trong nước. Các quốc gia và tổ chức quốc tế đang phải đối mặt với nhiều thách thức an ninh truyền thống lẫn phi truyền thống.",
+    "overview": "Tình hình chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng với các cuộc tấn công liên tục nhắm vào cầu Crimea, các vụ tập kích tàu hàng và tàu dầu, cùng các bất ổn chính trị tại Israel. Tổng cộng có hàng chục tin tức được cập nhật trong những ngày gần đây phản ánh các điểm nóng quân sự trên thế giới.",
     "points": [
-     "Ukraine đã triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, khiến công trình hư hại phần mái vòm đường sắt.",
-     "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng nước thuộc chủ quyền của quốc gia thành viên NATO này.",
-     "Hàng chục người đã bị thương trong các cuộc biểu tình chống chính phủ biến thành bạo lực tại Tel Aviv theo lời kêu gọi của cựu thủ tướng Israel.",
-     "Ít nhất 8 tàu dầu đã bị tập kích tại eo biển Hormuz trong 24 giờ, đánh dấu tần suất tấn công cao chưa từng thấy từ Iran."
+     "Ukraine đã triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, khiến giao thông đường sắt phải đình chỉ để kiểm tra thiệt hại.",
+     "Nhiều người biểu tình chống chính phủ tại Tel Aviv theo lời kêu gọi của cựu thủ tướng Benjamin Netanyahu đã khiến hàng chục người bị thương.",
+     "Romania buộc tội Nga tấn công ba tàu hàng nằm trong vùng nước thuộc quốc gia thành viên NATO này.",
+     "Iran ghi nhận tần suất tấn công tàu dầu cao chưa từng thấy với ít nhất 8 tàu bị tập kích tại eo biển Hormuz trong 24 giờ."
     ],
     "watch": [
-     "Tổng thống Mỹ dự định gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc."
+     "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc."
     ],
-    "updated": "2026-12-20T13:12:11.728260+00:00",
-    "sig": "23|7|2026-12-20T12:01:34+00:00",
+    "updated": "2026-12-20T18:15:31.512949+00:00",
+    "sig": "22|6|2026-12-20T17:01:41+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -759,13 +795,13 @@
    "prev": 1,
    "week": 7,
    "days": [
-    1,
-    1,
+    2,
     0,
     1,
     2,
     1,
-    1
+    1,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -892,54 +928,45 @@
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 2,
+   "count": 3,
    "prev": 2,
    "week": 16,
    "days": [
-    1,
     2,
     0,
     7,
     2,
     2,
-    2
+    2,
+    1
    ],
    "outlets": 1,
    "important": 0,
-   "action": 0,
-   "keywords": [
-    [
-     "khởi công",
-     2
-    ],
-    [
-     "đường sắt",
-     2
-    ]
-   ],
+   "action": 1,
+   "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
-    "Cụm từ xuất hiện nhiều: khởi công (2), đường sắt (2)."
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (2 tin).",
+    "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ."
    ],
    "stories": [
     {
-     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
+     "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
+     "summary": "Từ ngày 1/7/2027, người chưa đủ tiền mua nhà có thể thuê nhà dài hạn không vì mục nhuận từ Quỹ nhà ở do địa phương lập.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC"
+      "VnExpress"
      ],
      "items": [
       {
-       "id": "e4daf7d33d47",
-       "t": "2026-12-17T15:55:52+00:00",
-       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+       "id": "185272c60608",
+       "t": "2026-12-20T17:00:00+00:00",
+       "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html"
       }
      ],
-     "important": false
+     "important": true
     },
     {
      "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng",
@@ -1037,21 +1064,14 @@
      "important": false
     },
     {
-     "title": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027",
-     "summary": "Bộ trưởng Xây dựng yêu cầu nghiên cứu phân chia dự án đường sắt tốc độ cao Bắc Nam và phấn đấu khởi công vào cuối năm 2027.",
+     "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
+     "summary": "Ngành đường sắt Việt Nam đặt mục tiêu cần hơn 105.000 lao động đến năm 2035 cho các dự án.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "82fa90f413b7",
-       "t": "2026-12-17T14:10:32+00:00",
-       "title": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/phan-dau-khoi-cong-duong-sat-toc-do-cao-cuoi-nam-2027-5157381.html"
-      },
       {
        "id": "6559562b1b0e",
        "t": "2026-12-18T08:04:51+00:00",
@@ -1063,7 +1083,7 @@
      "important": false
     }
    ],
-   "sig": "8|2|2026-12-20T05:00:38+00:00",
+   "sig": "7|3|2026-12-20T17:00:00+00:00",
    "ai": null
   },
   {
@@ -1071,16 +1091,16 @@
    "name": "Công nghệ",
    "icon": "memory",
    "count": 5,
-   "prev": 6,
-   "week": 44,
+   "prev": 5,
+   "week": 39,
    "days": [
-    4,
-    7,
+    6,
     5,
     8,
     10,
     5,
-    5
+    5,
+    0
    ],
    "outlets": 1,
    "important": 0,
@@ -1112,10 +1132,48 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (6 tin).",
+    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (5 tin).",
     "Cụm từ xuất hiện nhiều: công nghệ (4), chip nvidia (2), dữ liệu (2), kỹ sư (2)."
    ],
    "stories": [
+    {
+     "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
+     "summary": "Honor X9e Pro là mẫu smartphone tầm trung nổi bật với dung lượng pin 11.000 mAh, hỗ trợ sạc nhanh 80W và độ bền chịu va đập.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "db939ee23e64",
+       "t": "2026-12-19T04:00:00+00:00",
+       "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/honor-x9e-pro-smartphone-tam-trung-co-pin-11-000-mah-5157835.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
+     "summary": "Ảnh vệ tinh ghi nhận mái vòm trên phần đường sắt của cầu Crimea bị hư hại thêm sau cuộc tập kích bằng UAV từ Ukraine.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "f1f8ddaad7a9",
+       "t": "2026-12-19T02:54:39+00:00",
+       "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Viettel xây trung tâm dữ liệu tại Campuchia",
      "summary": "Viettel Campuchia khởi công trung tâm dữ liệu Ta Khmau với công suất 7,5 MW và quy mô thiết kế 750 tủ rack.",
@@ -1157,44 +1215,6 @@
        "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
        "source": "VnExpress - Số hóa",
        "url": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
-     "summary": "Honor X9e Pro là mẫu smartphone tầm trung nổi bật với dung lượng pin 11.000 mAh, hỗ trợ sạc nhanh 80W và độ bền chịu va đập.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "db939ee23e64",
-       "t": "2026-12-19T04:00:00+00:00",
-       "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/honor-x9e-pro-smartphone-tam-trung-co-pin-11-000-mah-5157835.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
-     "summary": "Ảnh vệ tinh ghi nhận mái vòm trên phần đường sắt của cầu Crimea bị hư hại thêm sau cuộc tập kích bằng UAV từ Ukraine.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "f1f8ddaad7a9",
-       "t": "2026-12-19T02:54:39+00:00",
-       "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
       }
      ],
      "important": false
@@ -1298,20 +1318,20 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 2,
+   "count": 3,
    "prev": 3,
-   "week": 24,
+   "week": 25,
    "days": [
-    1,
     4,
     5,
-    3,
+    4,
     6,
     3,
-    2
+    3,
+    0
    ],
    "outlets": 2,
-   "important": 1,
+   "important": 0,
    "action": 2,
    "keywords": [
     [
@@ -1319,16 +1339,12 @@
      4
     ],
     [
-     "chính phủ",
+     "biểu tình",
      3
     ],
     [
-     "biểu tình",
-     2
-    ],
-    [
-     "bộ trưởng",
-     2
+     "chính phủ",
+     3
     ],
     [
      "hội mỹ",
@@ -1337,14 +1353,18 @@
     [
      "luật epstein",
      2
+    ],
+    [
+     "phủ quyết",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (3 tin).",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (3 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Chuyện được nhiều báo đưa nhất: Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực (2 báo).",
     "2 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: ông trump (4), chính phủ (3), biểu tình (2), bộ trưởng (2)."
+    "Cụm từ xuất hiện nhiều: ông trump (4), biểu tình (3), chính phủ (3), hội mỹ (2)."
    ],
    "stories": [
     {
@@ -1416,6 +1436,25 @@
      "important": true
     },
     {
+     "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
+     "summary": "Hơn 150.000 người ủng hộ Hezbollah đã tham gia cuộc biểu tình ở Beirut theo nguồn tin an ninh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "04c3d567025f",
+       "t": "2026-12-20T16:23:27+00:00",
+       "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
      "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
      "summary": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới tại Tel Aviv, dẫn đến đụng độ và bắt giữ.",
      "impact": "Tham khảo",
@@ -1430,25 +1469,6 @@
        "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/hang-nghin-nguoi-ung-ho-ong-netanyahu-bieu-tinh-phan-doi-chinh-phu-moi-5158062.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-     "summary": "Kế hoạch thúc đẩy xây dựng 3.000 nhà cho người định cư của chính phủ Israel đã vấp phải sự chỉ trích từ phía Palestine và các nhóm hòa bình.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e4daf7d33d47",
-       "t": "2026-12-17T15:55:52+00:00",
-       "title": "Chính phủ mới của Israel bị lên án vì thúc đẩy kế hoạch xây dựng 3.000 ngôi nhà cho người định cư",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1530,7 +1550,7 @@
      "important": false
     }
    ],
-   "sig": "12|2|2026-12-20T11:14:22+00:00",
+   "sig": "11|3|2026-12-20T16:23:27+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1552,19 +1572,19 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 2,
-   "prev": 2,
-   "week": 20,
+   "count": 3,
+   "prev": 1,
+   "week": 21,
    "days": [
-    0,
     4,
     4,
     4,
     4,
     2,
-    2
+    3,
+    0
    ],
-   "outlets": 1,
+   "outlets": 2,
    "important": 0,
    "action": 1,
    "keywords": [
@@ -1574,6 +1594,10 @@
     ],
     [
      "dự kiến",
+     2
+    ],
+    [
+     "giao thông",
      2
     ],
     [
@@ -1587,21 +1611,37 @@
     [
      "vị trí",
      2
-    ],
-    [
-     "áp dụng",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (1 tin).",
+    "2 báo cùng đưa tin về mảng này.",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: lao động (3), dự kiến (2), kiến áp (2), nhà máy (2)."
+    "Cụm từ xuất hiện nhiều: lao động (3), dự kiến (2), giao thông (2), kiến áp (2)."
    ],
    "stories": [
     {
-     "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
-     "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ ngày 1/1/2027.",
+     "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+     "summary": "Các dịch vụ qua cầu Crimea đã bị đình chỉ để giới chức kiểm tra thiệt hại sau các cuộc không kích mới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "daffa6237b6b",
+       "t": "2026-12-20T15:50:30+00:00",
+       "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Dự kiến áp dụng 797 vị trí việc làm công chức từ 1/1/2027",
+     "summary": "Bộ Nội vụ đề xuất áp dụng danh mục 797 vị trí việc làm công chức từ năm 2027.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1728,7 +1768,7 @@
      "important": false
     }
    ],
-   "sig": "8|2|2026-12-20T03:00:00+00:00",
+   "sig": "9|3|2026-12-20T15:50:30+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1748,24 +1788,24 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 1,
-   "prev": 1,
+   "count": 0,
+   "prev": 2,
    "week": 12,
    "days": [
-    1,
-    1,
+    2,
     1,
     3,
     4,
     2,
+    0,
     0
    ],
-   "outlets": 1,
+   "outlets": 0,
    "important": 0,
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (1 tin)."
+    "Hôm nay chưa có tin nào thuộc mảng này."
    ],
    "stories": [
     {
@@ -1883,24 +1923,24 @@
      "important": false
     }
    ],
-   "sig": "6|1|2026-12-19T14:00:00+00:00",
+   "sig": "6|0|2026-12-19T14:00:00+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 15,
-   "prev": 26,
-   "week": 157,
+   "count": 16,
+   "prev": 24,
+   "week": 137,
    "days": [
-    26,
     25,
     22,
     20,
     25,
     24,
-    15
+    19,
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -1908,15 +1948,11 @@
    "keywords": [
     [
      "hậu hoàng",
-     4
+     5
     ],
     [
      "đề xuất",
      4
-    ],
-    [
-     "chủ tịch",
-     3
     ],
     [
      "dãy nhà",
@@ -1929,12 +1965,16 @@
     [
      "the face",
      3
+    ],
+    [
+     "tp hcm",
+     3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 15 tin, giảm 42% so với hôm qua (26 tin).",
+    "Trong 24 giờ qua có 16 tin, giảm 33% so với hôm qua (24 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: hậu hoàng (4), đề xuất (4), chủ tịch (3), dãy nhà (3)."
+    "Cụm từ xuất hiện nhiều: hậu hoàng (5), đề xuất (4), dãy nhà (3), hà nội (3)."
    ],
    "stories": [
     {
@@ -1952,6 +1992,159 @@
        "title": "Trung tâm hội nghị kiến trúc 'bó tre' bên biển Quy Nhơn",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/trung-tam-hoi-nghi-kien-truc-bo-tre-ben-bien-quy-nhon-5156840.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Khởi công cầu Hy vọng thứ 500",
+     "summary": "Ngày 18/12, Quỹ Hy vọng và chính quyền địa phương đã khởi công cầu Hy vọng số 500 tại xã Vĩnh Hưng, tỉnh Tây Ninh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4ffb79f3778d",
+       "t": "2026-12-20T17:00:00+00:00",
+       "title": "Khởi công cầu Hy vọng thứ 500",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/khoi-cong-cau-hy-vong-thu-500-5158149.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "5 kiểu chân váy mùa đông tôn dáng",
+     "summary": "Chân váy dáng cột, họa tiết da động vật, ren được nhiều người chọn vì bắt mắt và dễ phối.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "55ff25816de6",
+       "t": "2026-12-20T17:00:00+00:00",
+       "title": "5 kiểu chân váy mùa đông tôn dáng",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/5-kieu-chan-vay-mua-dong-ton-dang-5158172.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Khán giả concert 'Sao nhập ngũ' tưởng nhớ Hậu Hoàng",
+     "summary": "Hàng nghìn khán giả concert \"Sao nhập ngũ\" dành phút tưởng niệm YouTuber Hậu Hoàng, tại đêm diễn tối 20/12, ở TP HCM.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "cebc709c59a3",
+       "t": "2026-12-18T00:48:22+00:00",
+       "title": "Hậu Hoàng qua đời ở tuổi 31",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/hau-hoang-qua-doi-o-tuoi-31-5156935.html"
+      },
+      {
+       "id": "c5f1ceef668f",
+       "t": "2026-12-18T02:36:06+00:00",
+       "title": "Cuộc đời ngắn ngủi và tươi đẹp của Hậu Hoàng",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/cuoc-doi-ngan-ngui-va-tuoi-dep-cua-hau-hoang-5157439.html"
+      },
+      {
+       "id": "7d767858f6f2",
+       "t": "2026-12-18T08:46:11+00:00",
+       "title": "Dấu ấn Hậu Hoàng tại các chương trình",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/dau-an-hau-hoang-tai-cac-chuong-trinh-5157603.html"
+      },
+      {
+       "id": "e38884e1ce80",
+       "t": "2026-12-19T05:22:56+00:00",
+       "title": "Hậu Hoàng trong ký ức người ở lại",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/hau-hoang-trong-ky-uc-nguoi-o-lai-5157796.html"
+      },
+      {
+       "id": "47ffc0cb65b7",
+       "t": "2026-12-19T07:56:41+00:00",
+       "title": "Võ Hạ Trâm treo cao người hát giữa phố đi bộ",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/vo-ha-tram-treo-cao-nguoi-hat-giua-pho-di-bo-5157899.html"
+      },
+      {
+       "id": "74b3b7d33c08",
+       "t": "2026-12-20T08:19:05+00:00",
+       "title": "Khoai Lang Thang thử sức với ca hát",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/khoai-lang-thang-thu-suc-voi-ca-hat-5157983.html"
+      },
+      {
+       "id": "bbb02ee12881",
+       "t": "2026-12-20T14:02:18+00:00",
+       "title": "Khán giả concert 'Sao nhập ngũ' tưởng nhớ Hậu Hoàng",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/khan-gia-concert-sao-nhap-ngu-tuong-nho-hau-hoang-5158195.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Tổng Bí thư, Chủ tịch nước: 'Muốn tự chủ, chúng ta phải có thực lực'",
+     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc muốn tự chủ thì phải có thực lực và nâng cao năng lực con người.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "00553f07768f",
+       "t": "2026-12-18T03:30:57+00:00",
+       "title": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/lanh-dao-dang-nha-nuoc-vao-lang-vieng-chu-tich-ho-chi-minh-5157494.html"
+      },
+      {
+       "id": "207aa9566a28",
+       "t": "2026-12-18T05:06:08+00:00",
+       "title": "'Lũy hoa' - ký ức Hà Nội ngày Toàn quốc kháng chiến",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/luy-hoa-ky-uc-ha-noi-ngay-toan-quoc-khang-chien-5157404.html"
+      },
+      {
+       "id": "c8489a59b7cc",
+       "t": "2026-12-18T17:00:00+00:00",
+       "title": "Hang núi phát đi Lời kêu gọi toàn quốc kháng chiến",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/hang-nui-phat-di-loi-keu-goi-toan-quoc-khang-chien-5156507.html"
+      },
+      {
+       "id": "14323f1b470e",
+       "t": "2026-12-19T02:46:40+00:00",
+       "title": "Ra mắt sách về 60 ngày đêm chiến đấu bảo vệ Hà Nội",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/ra-mat-sach-ve-60-ngay-dem-chien-dau-bao-ve-ha-noi-5157182.html"
+      },
+      {
+       "id": "077dcf0afa5b",
+       "t": "2026-12-19T08:25:30+00:00",
+       "title": "Tổng Bí thư, Chủ tịch nước: 'Muốn tự chủ, chúng ta phải có thực lực'",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html"
+      },
+      {
+       "id": "b23ce273085d",
+       "t": "2026-12-20T00:40:14+00:00",
+       "title": "'Niềm tin thắng lợi' tôn vinh sức mạnh toàn dân",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/niem-tin-thang-loi-ton-vinh-suc-manh-toan-dan-5158032.html"
       }
      ],
      "important": false
@@ -1997,8 +2190,8 @@
      "important": false
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước: 'Muốn tự chủ, chúng ta phải có thực lực'",
-     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc muốn tự chủ thì phải có thực lực và nâng cao năng lực con người.",
+     "title": "Thư Thor nhận lời cầu hôn trên sân khấu The Face",
+     "summary": "Quán quân The Face Vietnam Thư Thor bất ngờ khi bạn trai cầu hôn trên sân khấu ngay sau khi cô vừa giành chiến thắng cuộc thi.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2006,60 +2199,39 @@
      ],
      "items": [
       {
-       "id": "f18b64762c41",
-       "t": "2026-12-17T15:57:55+00:00",
-       "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Văn phòng Chủ tịch nước phải tinh, gọn, mạnh",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-to-lam-van-phong-chu-tich-nuoc-phai-tinh-gon-manh-5157384.html"
-      },
-      {
-       "id": "00553f07768f",
-       "t": "2026-12-18T03:30:57+00:00",
-       "title": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/lanh-dao-dang-nha-nuoc-vao-lang-vieng-chu-tich-ho-chi-minh-5157494.html"
-      },
-      {
-       "id": "207aa9566a28",
-       "t": "2026-12-18T05:06:08+00:00",
-       "title": "'Lũy hoa' - ký ức Hà Nội ngày Toàn quốc kháng chiến",
+       "id": "85aa68fa641c",
+       "t": "2026-12-19T17:00:00+00:00",
+       "title": "The Face Vietnam 2026 trao hai giải quán quân",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/luy-hoa-ky-uc-ha-noi-ngay-toan-quoc-khang-chien-5157404.html"
+       "url": "https://vnexpress.net/the-face-vietnam-2026-trao-hai-giai-quan-quan-5158039.html"
       },
       {
-       "id": "c8489a59b7cc",
-       "t": "2026-12-18T17:00:00+00:00",
-       "title": "Hang núi phát đi Lời kêu gọi toàn quốc kháng chiến",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/hang-nui-phat-di-loi-keu-goi-toan-quoc-khang-chien-5156507.html"
-      },
-      {
-       "id": "14323f1b470e",
-       "t": "2026-12-19T02:46:40+00:00",
-       "title": "Ra mắt sách về 60 ngày đêm chiến đấu bảo vệ Hà Nội",
+       "id": "5ce7f3f53100",
+       "t": "2026-12-19T17:00:00+00:00",
+       "title": "Thí sinh 1,48 m và 1,82 m cùng đoạt quán quân The Face Vietnam",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/ra-mat-sach-ve-60-ngay-dem-chien-dau-bao-ve-ha-noi-5157182.html"
+       "url": "https://vnexpress.net/thi-sinh-1-48-m-va-1-82-m-cung-doat-quan-quan-the-face-vietnam-5158039.html"
       },
       {
-       "id": "077dcf0afa5b",
-       "t": "2026-12-19T08:25:30+00:00",
-       "title": "Tổng Bí thư, Chủ tịch nước: 'Muốn tự chủ, chúng ta phải có thực lực'",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html"
+       "id": "bf8ec4ffdcdc",
+       "t": "2026-12-20T00:50:43+00:00",
+       "title": "Thư Thor nhận lời cầu hôn trên sân khấu The Face",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/thu-thor-nhan-loi-cau-hon-tren-san-khau-the-face-5158067.html"
       },
       {
-       "id": "b23ce273085d",
-       "t": "2026-12-20T00:40:14+00:00",
-       "title": "'Niềm tin thắng lợi' tôn vinh sức mạnh toàn dân",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/niem-tin-thang-loi-ton-vinh-suc-manh-toan-dan-5158032.html"
+       "id": "00a9b3c204ce",
+       "t": "2026-12-20T10:14:15+00:00",
+       "title": "Võ Hoàng Yến tái xuất làm DJ",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/vo-hoang-yen-tai-xuat-lam-dj-5158123.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Hồng Ngọc khiến Trấn Thành khóc",
-     "summary": "Trấn Thành khóc khi thấy Hồng Ngọc tái xuất tại \"Ca sĩ mặt nạ\", nói ngưỡng mộ giọng hát và nguồn năng lượng của đàn chị.",
+     "title": "Thiên nhiên trong tranh họa sĩ Vương Linh",
+     "summary": "Họa sĩ Vương Linh khắc họa những biến chuyển màu sắc của cây cối trong loạt tranh ở triển lãm cá nhân.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2067,100 +2239,17 @@
      ],
      "items": [
       {
-       "id": "a748c0e8e18b",
-       "t": "2026-12-20T04:59:04+00:00",
-       "title": "Hồng Ngọc khiến Trấn Thành khóc",
+       "id": "d5d4ecdab7e3",
+       "t": "2026-12-20T06:30:00+00:00",
+       "title": "Thiên nhiên trong tranh họa sĩ Vương Linh",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/hong-ngoc-khien-tran-thanh-khoc-5158100.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Justin Timberlake phản bác hồi ký Britney Spears",
-     "summary": "Trong phim tài liệu \"Timberlake\" (Apple TV), Justin Timberlake bác bỏ việc gây áp lực để Britney Spears phá thai, đồng thời kể lại mối tình của cả hai.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "79573b1cfafb",
-       "t": "2026-12-20T03:30:34+00:00",
-       "title": "Justin Timberlake phản bác hồi ký Britney Spears",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/justin-timberlake-phan-bac-hoi-ky-britney-spears-5157845.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "'Cú liều' của Tùng Dương",
-     "summary": "Tùng Dương đánh dấu 25 năm ca hát bằng concert tại sân vận động Mỹ Đình, cho thấy tham vọng mở rộng quy mô biểu diễn, chinh phục cột mốc, tối 19/12.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "7f3a15191ae0",
-       "t": "2026-12-20T02:45:54+00:00",
-       "title": "'Cú liều' của Tùng Dương",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/cu-lieu-cua-tung-duong-5158072.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Cứu người đàn ông rơi xuống giếng sâu 25 m",
-     "summary": "Cảnh sát đã giải cứu thành công người đàn ông 33 tuổi bị rơi xuống giếng sâu 25 m và mắc kẹt trong khoảng 30 phút.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "ce650ab9cee8",
-       "t": "2026-12-20T02:27:01+00:00",
-       "title": "Cứu người đàn ông rơi xuống giếng sâu 25 m",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/cuu-nguoi-dan-ong-roi-xuong-gieng-sau-25-m-5158085.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Miền Bắc rét nhất 0 độ C",
-     "summary": "Không khí lạnh làm nhiệt độ miền Bắc giảm sâu, vùng núi xuống dưới 8 độ và thấp nhất tại Mẫu Sơn là 0 độ C.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "c63d37db1dec",
-       "t": "2026-12-18T02:48:55+00:00",
-       "title": "Không khí lạnh tăng cường, vùng núi có thể xuất hiện băng giá",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/khong-khi-lanh-tang-cuong-vung-nui-co-the-xuat-hien-bang-gia-5157458.html"
-      },
-      {
-       "id": "d5c825f8ccb1",
-       "t": "2026-12-20T01:34:06+00:00",
-       "title": "Miền Bắc rét nhất 0 độ C",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/mien-bac-ret-nhat-0-do-c-5158074.html"
+       "url": "https://vnexpress.net/thien-nhien-trong-tranh-hoa-si-vuong-linh-5155702.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "66|15|2026-12-20T11:46:23+00:00",
+   "sig": "67|16|2026-12-20T17:00:00+00:00",
    "ai": null
   }
  ]
