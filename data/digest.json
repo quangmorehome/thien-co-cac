@@ -41,25 +41,70 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-19T22:00:55.437565+00:00",
+ "updated": "2026-12-20T00:50:00.650809+00:00",
  "window_hours": 24,
- "n_items": 38,
- "sig": "535f9b6ba3e6",
+ "n_items": 41,
+ "sig": "341301345b68",
  "model": "gemini-3.5-flash-lite",
  "headline": null,
  "stories": [
   {
-   "title": "Vụ cháy dãy nhà tại Cần Thơ làm 5 người tử vong",
-   "summary": "Một vụ cháy lớn xảy ra tại dãy nhà trong chợ ở Cần Thơ khiến lực lượng chức năng tìm kiếm người mất tích. Sau đó, cơ quan chức năng xác nhận vụ cháy sáu căn nhà ở chợ Trung An làm năm người trong một gia đình chủ tiệm điện thoại tử vong, đồng thời làm dãy nhà đổ sập, trơ khung sắt.",
+   "title": "Cập nhật chiến sự Ukraine và quan hệ quốc tế",
+   "summary": "Vụ tấn công bằng UAV của Nga vào kho vũ khí ở ngoại ô Kiev hồi tháng 8 đã khiến Ukraine tổn thất lớn về bom và tên lửa. Tiếp đó, Ukraine đã tập kích cầu nối Nga với Crimea, khiến dịch vụ tàu hỏa tạm đình chỉ và làm hư hại mái vòm phần đường sắt theo ghi nhận từ ảnh vệ tinh. Trong diễn biến khác, Romania cáo buộc Nga tấn công ba tàu hàng trong vùng biển của quốc gia thành viên NATO này.",
    "impact": "Tham khảo",
-   "impact_reason": "Cập nhật thông tin về vụ hỏa hoạn nghiêm trọng tại Cần Thơ.",
+   "impact_reason": "Cập nhật thông tin về tình hình chiến sự giữa Nga và Ukraine cũng như các diễn biến liên quan đến NATO.",
+   "sector": "chien-su",
+   "section": 1,
+   "outlets": [
+    "BBC",
+    "VnExpress"
+   ],
+   "important": false,
+   "say": "Cập nhật chiến sự Ukraine và quan hệ quốc tế. Vụ tấn công bằng UAV của Nga vào kho vũ khí ở ngoại ô Kiev hồi tháng 8 đã khiến Ukraine tổn thất lớn về bom và tên lửa. Tiếp đó, Ukraine đã tập kích cầu nối Nga với Crimea, khiến dịch vụ tàu hỏa tạm đình chỉ và làm hư hại mái vòm phần đường sắt theo ghi nhận từ ảnh vệ tinh. Trong diễn biến khác, Romania cáo buộc Nga tấn công ba tàu hàng trong vùng biển của quốc gia thành viên Na tô này. Các báo đưa tin: BBC, VnExpress.",
+   "words": 104,
+   "items": [
+    {
+     "id": "f1f8ddaad7a9",
+     "t": "2026-12-19T02:54:39+00:00",
+     "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
+    },
+    {
+     "id": "a23ede57b57a",
+     "t": "2026-12-19T05:13:33+00:00",
+     "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "19d5fb45d90c",
+     "t": "2026-12-19T17:22:40+00:00",
+     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "d3fb14ce834b",
+     "t": "2026-12-19T18:00:00+00:00",
+     "title": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/don-tap-kich-khien-ukraine-mat-hang-nghin-qua-bom-ten-lua-5157778.html"
+    }
+   ]
+  },
+  {
+   "title": "Hỏa hoạn nghiêm trọng tại Cần Thơ làm 5 người tử vong",
+   "summary": "Một vụ cháy lớn xảy ra tại dãy nhà trong khu chợ ở Cần Thơ khiến lực lượng chức năng phải tìm kiếm các nạn nhân mất tích. Vụ hỏa hoạn tại sáu căn nhà ở chợ Trung An đã làm năm người trong một gia đình chủ tiệm điện thoại tử vong, đồng thời làm dãy nhà đổ sập và trơ khung sắt.",
+   "impact": "Tham khảo",
+   "impact_reason": "Thông tin về vụ hỏa hoạn thương tâm xảy ra tại địa phương.",
    "sector": "tin-khac",
    "section": 1,
    "outlets": [
     "VnExpress"
    ],
    "important": false,
-   "say": "Vụ cháy dãy nhà tại Cần Thơ làm 5 người tử vong. Một vụ cháy lớn xảy ra tại dãy nhà trong chợ ở Cần Thơ khiến lực lượng chức năng tìm kiếm người mất tích. Sau đó, cơ quan chức năng xác nhận vụ cháy sáu căn nhà ở chợ Trung An làm năm người trong một gia đình chủ tiệm điện thoại tử vong, đồng thời làm dãy nhà đổ sập, trơ khung sắt. Theo VnExpress.",
+   "say": "Hỏa hoạn nghiêm trọng tại Cần Thơ làm 5 người tử vong. Một vụ cháy lớn xảy ra tại dãy nhà trong khu chợ ở Cần Thơ khiến lực lượng chức năng phải tìm kiếm các nạn nhân mất tích. Vụ hỏa hoạn tại sáu căn nhà ở chợ Trung An đã làm năm người trong một gia đình chủ tiệm điện thoại tử vong, đồng thời làm dãy nhà đổ sập và trơ khung sắt. Theo VnExpress.",
    "words": 78,
    "items": [
     {
@@ -93,85 +138,39 @@
    ]
   },
   {
-   "title": "Xung đột Nga - Ukraine và các diễn biến quân sự quốc tế",
-   "summary": "Ukraine đã tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ và ảnh hưởng đến cấu trúc cầu, trong khi ảnh vệ tinh ghi nhận mái vòm đường sắt bị hư hại. Trước đó, vụ UAV Nga tấn công kho vũ khí ở ngoại ô Kiev vào tháng 8 đã khiến Ukraine chịu tổn thất lớn về bom và tên lửa. Ngoài ra, Romania cáo buộc Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO này.",
+   "title": "Ồn ào chính trị liên quan đến đạo luật Epstein và các vấn đề quốc tế",
+   "summary": "Tổng thống Trump cho biết các nghị sĩ Cộng hòa đã gọi điện xin lỗi vì bác quyền phủ quyết của ông đối với đạo luật công khai hồ sơ Epstein, sau khi bà Melania yêu cầu một nghị sĩ xin lỗi vì suy đoán liên quan. Tại Tel Aviv, hàng nghìn người ủng hộ ông Netanyahu đã biểu tình phản đối chính phủ mới dẫn đến đụng độ và bắt giữ.",
    "impact": "Tham khảo",
-   "impact_reason": "Cập nhật các diễn biến mới liên quan đến chiến sự giữa Nga và Ukraine.",
-   "sector": "chien-su",
-   "section": 1,
-   "outlets": [
-    "BBC",
-    "VnExpress"
-   ],
-   "important": false,
-   "say": "Xung đột Nga, Ukraine và các diễn biến quân sự quốc tế. Ukraine đã tập kích cầu nối Nga với Crimea khiến dịch vụ tàu hỏa tạm đình chỉ và ảnh hưởng đến cấu trúc cầu, trong khi ảnh vệ tinh ghi nhận mái vòm đường sắt bị hư hại. Trước đó, vụ UAV Nga tấn công kho vũ khí ở ngoại ô Kiev vào tháng 8 đã khiến Ukraine chịu tổn thất lớn về bom và tên lửa. Ngoài ra, Romania cáo buộc Nga tấn công ba tàu hàng trong vùng nước của quốc gia Na tô này. Các báo đưa tin: BBC, VnExpress.",
-   "words": 105,
-   "items": [
-    {
-     "id": "f1f8ddaad7a9",
-     "t": "2026-12-19T02:54:39+00:00",
-     "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html"
-    },
-    {
-     "id": "a23ede57b57a",
-     "t": "2026-12-19T05:13:33+00:00",
-     "title": "Ukraine tập kích cầu nối Nga với Crimea, quan chức do Moskva bổ nhiệm cho biết",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "19d5fb45d90c",
-     "t": "2026-12-19T17:22:40+00:00",
-     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "d3fb14ce834b",
-     "t": "2026-12-19T18:00:00+00:00",
-     "title": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/don-tap-kich-khien-ukraine-mat-hang-nghin-qua-bom-ten-lua-5157778.html"
-    }
-   ]
-  },
-  {
-   "title": "Tin tức quốc tế và các vụ việc đáng chú ý",
-   "summary": "Luigi Mangione bị kết án hơn 35 năm tù vì hành vi bắn chết CEO UnitedHealthcare Brian Thompson. Trong khi đó, Nhật Bản đã phê duyệt kế hoạch tăng chi tiêu quốc phòng lớn để đối phó với thách thức chiến lược từ Trung Quốc, và Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ USD cho các đồng minh.",
-   "impact": "Tham khảo",
-   "impact_reason": "Cung cấp thông tin về các phán quyết pháp lý và chính sách quốc phòng quốc tế.",
+   "impact_reason": "Cập nhật các diễn biến chính trị quốc tế và đời sống chính trị của các nhân vật nổi tiếng.",
    "sector": "quoc-te",
    "section": 1,
    "outlets": [
-    "BBC",
     "VnExpress"
    ],
    "important": false,
-   "say": "Tin tức quốc tế và các vụ việc đáng chú ý. Luigi Mangione bị kết án hơn 35 năm tù vì hành vi bắn chết CEO UnitedHealthcare Brian Thompson. Trong khi đó, Nhật Bản đã phê duyệt kế hoạch tăng chi tiêu quốc phòng lớn để đối phó với thách thức chiến lược từ Trung Quốc, và Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ đô la Mỹ cho các đồng minh. Các báo đưa tin: BBC, VnExpress.",
-   "words": 86,
+   "say": "Ồn ào chính trị liên quan đến đạo luật Epstein và các vấn đề quốc tế. Tổng thống Trump cho biết các nghị sĩ Cộng hòa đã gọi điện xin lỗi vì bác quyền phủ quyết của ông đối với đạo luật công khai hồ sơ Epstein, sau khi bà Melania yêu cầu một nghị sĩ xin lỗi vì suy đoán liên quan. Tại Tel Aviv, hàng nghìn người ủng hộ ông Netanyahu đã biểu tình phản đối chính phủ mới dẫn đến đụng độ và bắt giữ. Theo VnExpress.",
+   "words": 90,
    "items": [
     {
-     "id": "e749c891b1d6",
-     "t": "2026-12-19T01:50:16+00:00",
-     "title": "Sát thủ Luigi Mangione bị kết án hơn 35 năm tù vì bắn chết CEO Mỹ",
+     "id": "4f76d6053c29",
+     "t": "2026-12-19T02:36:10+00:00",
+     "title": "Ông Trump: Các nghị sĩ xin lỗi tôi vì bác quyền phủ quyết đạo luật Epstein",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/sat-thu-luigi-mangione-bi-ket-an-hon-35-nam-tu-vi-ban-chet-ceo-my-5157803.html"
+     "url": "https://vnexpress.net/ong-trump-cac-nghi-si-xin-loi-toi-vi-bac-quyen-phu-quyet-dao-luat-epstein-5157810.html"
     },
     {
-     "id": "bd0755e5894a",
-     "t": "2026-12-19T03:10:23+00:00",
-     "title": "Nhật Bản phê duyệt tăng chi tiêu quốc phòng lớn để đối phó với 'ý thức khủng hoảng mạnh mẽ'",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+     "id": "c2bfd737df69",
+     "t": "2026-12-19T23:37:33+00:00",
+     "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/hang-nghin-nguoi-ung-ho-ong-netanyahu-bieu-tinh-phan-doi-chinh-phu-moi-5158062.html"
     },
     {
-     "id": "bf895e4f045a",
-     "t": "2026-12-19T19:12:38+00:00",
-     "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+     "id": "c4c1b55642a8",
+     "t": "2026-12-20T00:15:06+00:00",
+     "title": "Bà Melania yêu cầu nghị sĩ Cộng hòa xin lỗi vì bình luận liên quan Epstein",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ba-melania-yeu-cau-nghi-si-cong-hoa-xin-loi-vi-binh-luan-lien-quan-epstein-5158065.html"
     }
    ]
   }
