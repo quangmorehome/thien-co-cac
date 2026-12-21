@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T04:29:20.824821+00:00",
+ "updated": "2026-12-21T08:45:33.622743+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
-   "count": 0,
+   "count": 2,
    "prev": 1,
-   "week": 9,
+   "week": 11,
    "days": [
     3,
     0,
@@ -15,31 +15,50 @@
     3,
     0,
     1,
-    0
+    2
    ],
-   "outlets": 0,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Hôm nay chưa có tin nào thuộc mảng này."
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (1 tin)."
    ],
    "stories": [
     {
-     "title": "Tín dụng đen núp bóng cho thuê trang sức vàng ta",
-     "summary": "Công an phát hiện đường dây tín dụng đen tại Hưng Yên cho vay bằng hình thức thuê trang sức vàng với lãi suất cao gấp nhiều lần quy định.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+     "title": "Doanh nghiệp Nhật muốn nới trần giờ làm thêm",
+     "summary": "Doanh nghiệp Nhật Bản kiến nghị nới trần giờ làm thêm do tình trạng cạnh tranh nhân lực và biến động lao động lớn.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
      "outlets": [
       "VnExpress"
      ],
      "items": [
       {
-       "id": "fea1b15bd3cf",
-       "t": "2026-12-18T04:50:23+00:00",
-       "title": "Tín dụng đen núp bóng cho thuê trang sức vàng ta",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/tin-dung-den-nup-bong-cho-thue-trang-suc-vang-ta-5157578.html"
+       "id": "392e0ae3d1db",
+       "t": "2026-12-21T05:01:39+00:00",
+       "title": "Doanh nghiệp Nhật muốn nới trần giờ làm thêm",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/doanh-nghiep-nhat-muon-noi-tran-gio-lam-them-5158408.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Tái diễn khai thác vàng trái phép trong rừng Pù Luông",
+     "summary": "Hoạt động khai thác vàng trái phép với nhiều bể ủ đất và máy móc lại tái diễn trong vùng lõi khu bảo tồn thiên nhiên Pù Luông.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "76fe4b33418e",
+       "t": "2026-12-21T04:45:32+00:00",
+       "title": "Tái diễn khai thác vàng trái phép trong rừng Pù Luông",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tai-dien-khai-thac-vang-trai-phep-trong-rung-pu-luong-5158370.html"
       }
      ],
      "important": false
@@ -64,24 +83,24 @@
      "important": false
     }
    ],
-   "sig": "2|0|2026-12-20T04:00:00+00:00",
+   "sig": "3|2|2026-12-21T05:01:39+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 20,
-   "prev": 19,
-   "week": 188,
+   "count": 22,
+   "prev": 17,
+   "week": 192,
    "days": [
     38,
     28,
-    34,
+    35,
     31,
     25,
-    23,
-    9
+    21,
+    14
    ],
    "outlets": 2,
    "important": 1,
@@ -89,11 +108,7 @@
    "keywords": [
     [
      "ông trump",
-     9
-    ],
-    [
-     "biểu tình",
-     4
+     8
     ],
     [
      "chính phủ",
@@ -108,20 +123,24 @@
      3
     ],
     [
-     "hàng nghìn",
+     "tập kích",
+     3
+    ],
+    [
+     "đạo luật",
      3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 20 tin, tương đương hôm qua (19 tin).",
+    "Trong 24 giờ qua có 22 tin, tương đương hôm qua (17 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực (2 báo).",
-    "Cụm từ xuất hiện nhiều: ông trump (9), biểu tình (4), chính phủ (4), cầu crimea (4)."
+    "Chuyện được nhiều báo đưa nhất: Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ (2 báo).",
+    "Cụm từ xuất hiện nhiều: ông trump (8), chính phủ (4), cầu crimea (4), cộng hòa (3)."
    ],
    "stories": [
     {
-     "title": "Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực",
-     "summary": "Nhiều người đã xuống đường ở Tel Aviv theo lời kêu gọi của cựu thủ tướng Benjamin Netanyahu, khiến hàng chục người bị thương trong các cuộc biểu tình bạo lực.",
+     "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+     "summary": "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -130,25 +149,46 @@
      ],
      "items": [
       {
-       "id": "88eaac5f3c68",
+       "id": "c2bfd737df69",
+       "t": "2026-12-19T23:37:33+00:00",
+       "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/hang-nghin-nguoi-ung-ho-ong-netanyahu-bieu-tinh-phan-doi-chinh-phu-moi-5158062.html"
+      },
+      {
+       "id": "081756538a7f-4",
        "t": "2026-12-20T00:16:54+00:00",
        "title": "Xem: Lý do hàng nghìn người biểu tình xuống đường ở Tel Aviv",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "e50a62df7837-1",
+       "id": "081756538a7f-2",
        "t": "2026-12-20T10:16:03+00:00",
        "title": "Tân Thủ tướng Israel tuyên bố không khuất phục trước làn sóng biểu tình",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/tan-thu-tuong-israel-tuyen-bo-khong-khuat-phuc-truoc-lan-song-bieu-tinh-5158163.html"
       },
       {
-       "id": "e50a62df7837",
+       "id": "081756538a7f-1",
        "t": "2026-12-20T11:14:22+00:00",
        "title": "Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "081756538a7f",
+       "t": "2026-12-21T03:58:15+00:00",
+       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
+      },
+      {
+       "id": "081756538a7f-3",
+       "t": "2026-12-21T04:12:53+00:00",
+       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
       }
      ],
      "important": true
@@ -173,59 +213,87 @@
      "important": true
     },
     {
-     "title": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất",
-     "summary": "Cựu phó tổng thống Philippines Sara Duterte lên tiếng cho biết bà không vận động các nghị sĩ và chấp nhận phán quyết phế truất của Thượng viện.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "Châu Âu thấp thỏm khi Mỹ - Nga thảo luận kiến trúc an ninh mới",
+     "summary": "Việc Mỹ và Nga thảo luận về kiến trúc an ninh mới khiến châu Âu lo ngại mất tiếng nói.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "5034c88fe624-2",
-       "t": "2026-12-17T09:07:15+00:00",
-       "title": "Con gái ông Duterte bị phế truất chức Phó tổng thống Philippines",
+       "id": "d8b6421ca80b",
+       "t": "2026-12-21T02:44:03+00:00",
+       "title": "Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/con-gai-ong-duterte-bi-phe-truat-chuc-pho-tong-thong-philippines-5157291.html"
+       "url": "https://vnexpress.net/chau-au-lo-my-tiet-lo-ke-hoach-tac-chien-cua-ukraine-cho-nga-5158246.html"
       },
       {
-       "id": "5034c88fe624-5",
-       "t": "2026-12-18T01:24:40+00:00",
-       "title": "Ông Trump ủng hộ liên minh Rubio - Vance tranh cử tổng thống",
+       "id": "f40e8032e49e",
+       "t": "2026-12-21T07:24:39+00:00",
+       "title": "Châu Âu thấp thỏm khi Mỹ - Nga thảo luận kiến trúc an ninh mới",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-ung-ho-lien-minh-rubio-vance-tranh-cu-tong-thong-5157419.html"
-      },
-      {
-       "id": "5034c88fe624-4",
-       "t": "2026-12-18T03:16:38+00:00",
-       "title": "Lời đe dọa ám sát châm ngòi cho đà sụp đổ của Phó tổng thống Philippines",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/loi-de-doa-am-sat-cham-ngoi-cho-da-sup-do-cua-pho-tong-thong-philippines-5157322.html"
-      },
-      {
-       "id": "5034c88fe624-3",
-       "t": "2026-12-18T03:45:23+00:00",
-       "title": "Khối tài sản tăng hơn 1.200% khiến Phó tổng thống Philippines bị phế truất",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/khoi-tai-san-tang-hon-1-200-khien-pho-tong-thong-philippines-bi-phe-truat-5157466.html"
-      },
-      {
-       "id": "5034c88fe624-1",
-       "t": "2026-12-18T07:05:36+00:00",
-       "title": "Sara Duterte: Cựu phó tổng thống Philippines cho biết bà chấp nhận phán quyết luận tội",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "5034c88fe624",
-       "t": "2026-12-18T08:23:16+00:00",
-       "title": "Sara Duterte lần đầu lên tiếng sau khi bị phế truất",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/sara-duterte-lan-dau-len-tieng-sau-khi-bi-phe-truat-5157623.html"
+       "url": "https://vnexpress.net/chau-au-thap-thom-khi-my-nga-thao-luan-kien-truc-an-ninh-moi-5158250.html"
       }
      ],
      "important": true
+    },
+    {
+     "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
+     "summary": "Video ghi lại hình ảnh chiến đấu cơ F-16 của Ukraine tại Bỉ bị thủng lỗ lớn do mảnh UAV.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d394ac7c145f",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+     "summary": "Các dịch vụ qua cầu Crimea đã bị đình chỉ để giới chức kiểm tra thiệt hại sau các cuộc không kích mới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "daffa6237b6b",
+       "t": "2026-12-21T06:32:34+00:00",
+       "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Con trai tổng thống Guinea Xích Đạo được phóng thích sau khi hoàn trả tiền bán máy bay",
+     "summary": "Con trai tổng thống Guinea Xích Đạo được tự do sau khi trả lại tiền bán máy bay, trong bối cảnh nhiều người thân từng đối mặt với cáo buộc tham ô.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "254805639631",
+       "t": "2026-12-21T06:10:07+00:00",
+       "title": "Con trai tổng thống Guinea Xích Đạo được phóng thích sau khi hoàn trả tiền bán máy bay",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Quốc hội Mỹ lần đầu không thông qua được đạo luật quốc phòng sau 65 năm",
@@ -236,20 +304,6 @@
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "7d5f2ef306e3",
-       "t": "2026-12-18T04:37:50+00:00",
-       "title": "Khoảnh khắc ông Trump trêu chọc lãnh đạo nữ tại hội nghị G20",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/khoanh-khac-ong-trump-treu-choc-lanh-dao-nu-tai-hoi-nghi-g20-5157518.html"
-      },
-      {
-       "id": "54a4b66820e4",
-       "t": "2026-12-18T14:26:09+00:00",
-       "title": "Ngoại trưởng Trung Quốc gây chú ý với video chạy bộ ở Mỹ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ngoai-truong-trung-quoc-gay-chu-y-voi-video-chay-bo-o-my-5157764.html"
-      },
       {
        "id": "452184312f3e",
        "t": "2026-12-18T22:00:00+00:00",
@@ -272,13 +326,6 @@
        "url": "https://vnexpress.net/ong-trump-cac-nghi-si-xin-loi-toi-vi-bac-quyen-phu-quyet-dao-luat-epstein-5157810.html"
       },
       {
-       "id": "0a0f56d6624f",
-       "t": "2026-12-19T13:00:00+00:00",
-       "title": "Phiên dịch viên của ông Tập tại hội nghị G20 gây chú ý",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phien-dich-vien-cua-ong-tap-tai-hoi-nghi-g20-gay-chu-y-5157742.html"
-      },
-      {
        "id": "c4c1b55642a8",
        "t": "2026-12-20T00:15:06+00:00",
        "title": "Bà Melania yêu cầu nghị sĩ Cộng hòa xin lỗi vì bình luận liên quan Epstein",
@@ -291,13 +338,6 @@
        "title": "Những món quà ông Trump tặng các lãnh đạo tại G20",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/nhung-mon-qua-ong-trump-tang-cac-lanh-dao-tai-g20-5157849.html"
-      },
-      {
-       "id": "8a2b2405a950",
-       "t": "2026-12-20T08:30:53+00:00",
-       "title": "Thiếu niên 'đòi phí mãi lộ' khuấy đảo chính trường Pháp",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thieu-nien-doi-phi-mai-lo-khuay-dao-chinh-truong-phap-5158153.html"
       },
       {
        "id": "ecadaf05663e",
@@ -324,44 +364,6 @@
      "important": false
     },
     {
-     "title": "Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'",
-     "summary": "Các nước châu Âu ngần ngại chia sẻ kế hoạch tác chiến của Ukraine cho Mỹ vì lo ngại rò rỉ thông tin cho Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "d8b6421ca80b",
-       "t": "2026-12-21T02:44:03+00:00",
-       "title": "Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/chau-au-lo-my-tiet-lo-ke-hoach-tac-chien-cua-ukraine-cho-nga-5158246.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
-     "summary": "Hai người đã thiệt mạng, bao gồm một người được cho là chuyên gia cấp cao, trong vụ nổ ôtô tại thành phố Safadasht gần thủ đô Iran.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1613b48a25cb",
-       "t": "2026-12-20T23:51:20+00:00",
-       "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/chuyen-gia-cap-cao-thiet-mang-trong-vu-no-xe-gan-thu-do-iran-5158236.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
      "summary": "Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ USD cho các đồng minh.",
      "impact": "Tham khảo",
@@ -379,39 +381,24 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "19d5fb45d90c",
-       "t": "2026-12-19T17:22:40+00:00",
-       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "69|20|2026-12-21T03:30:58+00:00",
+   "sig": "67|22|2026-12-21T07:24:39+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến căng thẳng từ các cuộc xung đột quân sự, biểu tình bạo lực tại nhiều khu vực cho đến các biến động chính trị nội bộ ở các nước. Các xung đột tiếp tục leo thang qua các đợt tập kích quy mô lớn và tranh chấp chủ quyền.",
+    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến căng thẳng từ xung đột, biểu tình chính trị cho đến các vấn đề ngoại giao và an ninh toàn cầu. Các sự kiện nổi bật xoay quanh các cuộc tập kích quân sự, bất ổn nội chính tại một số quốc gia và các động thái điều chỉnh trong quan hệ quốc tế.",
     "points": [
-     "Ukraine triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, khiến giao thông đường sắt phải đình chỉ để kiểm tra thiệt hại.",
-     "Hàng chục người bị thương trong các cuộc biểu tình bạo lực chống chính phủ ở Tel Aviv theo lời kêu gọi của cựu thủ tướng Benjamin Netanyahu.",
-     "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
-     "Thượng viện Mỹ đã phê duyệt hơn 100 đề cử nhân sự của ông Trump trong đêm khi phe Cộng hòa đua bỏ phiếu trước khi đổi chủ."
+     "Ukraine thông báo đã thực hiện nhiều cuộc không kích nhằm vào cầu Crimea, khiến dịch vụ giao thông đường sắt phải đình chỉ để giới chức kiểm tra thiệt hại.",
+     "Quốc hội Mỹ lần đầu tiên không thông qua được dự luật ủy quyền quốc phòng thường niên sau nhiều thập kỷ, gây chú ý lớn trong giới chính trị.",
+     "Cư dân Tel Aviv trải qua đêm kinh hoàng khi các cuộc biểu tình chống chính phủ tại đây biến thành bạo loạn và đụng độ.",
+     "Romania đưa ra cáo buộc Nga tấn công ba tàu hàng nằm trong vùng nước thuộc chủ quyền của quốc gia thành viên NATO này.",
+     "Bộ Ngoại giao Mỹ thông báo kế hoạch chuyển giao gói vũ khí trị giá hàng tỷ USD cho đồng minh, vấp phải phản ứng phẫn nộ từ đảng viên Dân chủ."
     ],
-    "watch": [],
-    "updated": "2026-12-21T01:58:30.573113+00:00",
-    "sig": "71|19|2026-12-21T00:35:14+00:00",
+    "watch": [
+     "Giới chức tiến hành kiểm tra thiệt hại tại cầu Crimea sau các cuộc không kích và đình chỉ giao thông đường sắt.",
+     "Tổng thống Trump dự tính có cuộc gặp với lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc."
+    ],
+    "updated": "2026-12-21T08:45:33.622743+00:00",
+    "sig": "67|22|2026-12-21T07:24:39+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -419,20 +406,20 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 7,
-   "prev": 4,
-   "week": 67,
+   "count": 9,
+   "prev": 3,
+   "week": 69,
    "days": [
     16,
     13,
     15,
     10,
     3,
-    6,
-    4
+    5,
+    7
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
@@ -444,7 +431,7 @@
      3
     ],
     [
-     "bạo lực",
+     "châu âu",
      2
     ],
     [
@@ -452,24 +439,24 @@
      2
     ],
     [
-     "tuyên bố",
+     "tên lửa",
      2
     ],
     [
-     "tên lửa",
+     "ukraine tập",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 7 tin, tăng 75% so với hôm qua (4 tin).",
+    "Trong 24 giờ qua có 9 tin, tăng 200% so với hôm qua (3 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực (2 báo).",
-    "Cụm từ xuất hiện nhiều: cầu crimea (4), tập kích (3), bạo lực (2), kế hoạch (2)."
+    "Chuyện được nhiều báo đưa nhất: Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ (2 báo).",
+    "Cụm từ xuất hiện nhiều: cầu crimea (4), tập kích (3), châu âu (2), kế hoạch (2)."
    ],
    "stories": [
     {
-     "title": "Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực",
-     "summary": "Nhiều người đã xuống đường ở Tel Aviv theo lời kêu gọi của cựu thủ tướng Benjamin Netanyahu, khiến hàng chục người bị thương trong các cuộc biểu tình bạo lực.",
+     "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+     "summary": "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -478,25 +465,46 @@
      ],
      "items": [
       {
-       "id": "e50a62df7837-1",
+       "id": "081756538a7f-4",
+       "t": "2026-12-20T00:16:54+00:00",
+       "title": "Xem: Lý do hàng nghìn người biểu tình xuống đường ở Tel Aviv",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "081756538a7f-2",
        "t": "2026-12-20T10:16:03+00:00",
        "title": "Tân Thủ tướng Israel tuyên bố không khuất phục trước làn sóng biểu tình",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/tan-thu-tuong-israel-tuyen-bo-khong-khuat-phuc-truoc-lan-song-bieu-tinh-5158163.html"
       },
       {
-       "id": "e50a62df7837",
+       "id": "081756538a7f-1",
        "t": "2026-12-20T11:14:22+00:00",
        "title": "Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "081756538a7f",
+       "t": "2026-12-21T03:58:15+00:00",
+       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
+      },
+      {
+       "id": "081756538a7f-3",
+       "t": "2026-12-21T04:12:53+00:00",
+       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
       }
      ],
      "important": true
     },
     {
-     "title": "Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'",
-     "summary": "Các nước châu Âu ngần ngại chia sẻ kế hoạch tác chiến của Ukraine cho Mỹ vì lo ngại rò rỉ thông tin cho Nga.",
+     "title": "Châu Âu thấp thỏm khi Mỹ - Nga thảo luận kiến trúc an ninh mới",
+     "summary": "Việc Mỹ và Nga thảo luận về kiến trúc an ninh mới khiến châu Âu lo ngại mất tiếng nói.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -509,13 +517,20 @@
        "title": "Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/chau-au-lo-my-tiet-lo-ke-hoach-tac-chien-cua-ukraine-cho-nga-5158246.html"
+      },
+      {
+       "id": "f40e8032e49e",
+       "t": "2026-12-21T07:24:39+00:00",
+       "title": "Châu Âu thấp thỏm khi Mỹ - Nga thảo luận kiến trúc an ninh mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chau-au-thap-thom-khi-my-nga-thao-luan-kien-truc-an-ninh-moi-5158250.html"
       }
      ],
      "important": true
     },
     {
-     "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
-     "summary": "Hai người đã thiệt mạng, bao gồm một người được cho là chuyên gia cấp cao, trong vụ nổ ôtô tại thành phố Safadasht gần thủ đô Iran.",
+     "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
+     "summary": "Video ghi lại hình ảnh chiến đấu cơ F-16 của Ukraine tại Bỉ bị thủng lỗ lớn do mảnh UAV.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -523,52 +538,14 @@
      ],
      "items": [
       {
-       "id": "1613b48a25cb",
-       "t": "2026-12-20T23:51:20+00:00",
-       "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
+       "id": "d394ac7c145f",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/chuyen-gia-cap-cao-thiet-mang-trong-vu-no-xe-gan-thu-do-iran-5158236.html"
+       "url": "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html"
       }
      ],
      "important": true
-    },
-    {
-     "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
-     "summary": "Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ USD cho các đồng minh.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "bf895e4f045a",
-       "t": "2026-12-19T19:12:38+00:00",
-       "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "19d5fb45d90c",
-       "t": "2026-12-19T17:22:40+00:00",
-       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     },
     {
      "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
@@ -581,10 +558,67 @@
      "items": [
       {
        "id": "daffa6237b6b",
-       "t": "2026-12-20T22:19:15+00:00",
+       "t": "2026-12-21T06:32:34+00:00",
        "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
+     "summary": "Bộ Ngoại giao Mỹ thông báo kế hoạch bán số vũ khí trị giá hàng tỷ USD cho các đồng minh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "bf895e4f045a",
+       "t": "2026-12-19T19:12:38+00:00",
+       "title": "Đảng viên Dân chủ hàng đầu 'phẫn nộ' trước kế hoạch chuyển giao 6 tỷ USD vũ khí của Mỹ cho Israel",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+     "summary": "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "19d5fb45d90c",
+       "t": "2026-12-19T17:22:40+00:00",
+       "title": "Romania buộc tội Nga tấn công ba tàu hàng trong vùng nước của quốc gia NATO",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
+     "summary": "Hai người đã thiệt mạng, bao gồm một người được cho là chuyên gia cấp cao, trong vụ nổ ôtô tại thành phố Safadasht gần thủ đô Iran.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1613b48a25cb",
+       "t": "2026-12-20T23:51:20+00:00",
+       "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chuyen-gia-cap-cao-thiet-mang-trong-vu-no-xe-gan-thu-do-iran-5158236.html"
       }
      ],
      "important": false
@@ -621,42 +655,20 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Iran cấm bán GTA 6 vì bạo lực và khỏa thân",
-     "summary": "Iran cấm bán trò chơi GTA 6 do có nội dung bạo lực, khỏa thân và các mối quan hệ không theo chuẩn mực.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "4c839b131579",
-       "t": "2026-12-20T09:37:08+00:00",
-       "title": "Iran cấm bán GTA 6 vì bạo lực và khỏa thân",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "15|7|2026-12-21T02:44:03+00:00",
+   "sig": "15|9|2026-12-21T07:24:39+00:00",
    "ai": {
-    "overview": "Tình hình chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng với các cuộc tập kích nhắm vào cầu Crimea, xung đột tại Ukraine và các vụ bạo lực biểu tình. Bên cạnh đó, các động thái ngoại giao và quân sự từ các nước lớn cũng thu hút sự chú ý.",
+    "overview": "Tình hình chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng với các cuộc tập kích quy mô lớn nhắm vào cầu Crimea, những lo ngại của châu Âu liên quan đến Mỹ và Nga, cùng các vụ bạo loạn và sự cố an ninh tại nhiều khu vực.",
     "points": [
-     "Ukraine đã thực hiện các cuộc không kích và phóng hơn 200 UAV cùng tên lửa nhằm vào cầu Crimea, khiến dịch vụ đường sắt phải đình chỉ để kiểm tra thiệt hại.",
-     "Biểu tình chống chính phủ tại Tel Aviv do cựu thủ tướng Benjamin Netanyahu kêu gọi đã biến thành bạo lực và làm hàng chục người bị thương.",
-     "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng biển của quốc gia thành viên NATO này, gây lo ngại về an ninh khu vực.",
-     "Hai người thiệt mạng, bao gồm một người được cho là chuyên gia cấp cao, trong vụ nổ ôtô tại thành phố Safadasht gần thủ đô Iran."
+     "Ukraine đã thực hiện các cuộc tập kích quy mô lớn bằng hơn 200 UAV và tên lửa nhằm vào cầu Crimea, khiến giao thông đường sắt bị đình chỉ và gây hư hại công trình, điều này rất đáng chú ý vì thể hiện cường độ tấn công liên tục của Ukraine.",
+     "Châu Âu tỏ ra thấp thỏm và lo ngại mất tiếng nói khi Mỹ và Nga thảo luận về kiến trúc an ninh mới, đồng thời ngần ngại chia sẻ kế hoạch tác chiến vì sợ rò rỉ thông tin.",
+     "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng nước của quốc gia thành viên NATO này, đánh dấu một diễn biến an ninh nhạy cảm trong khu vực.",
+     "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn, phản ánh tình hình bất ổn nội địa tại Israel."
     ],
-    "watch": [
-     "Giới chức kiểm tra thiệt hại cầu Crimea sau các cuộc không kích mới để quyết định việc khôi phục giao thông đường sắt.",
-     "Kế hoạch gặp lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc của ông Trump."
-    ],
-    "updated": "2026-12-21T01:58:30.573113+00:00",
-    "sig": "17|6|2026-12-20T23:51:20+00:00",
+    "watch": [],
+    "updated": "2026-12-21T08:45:33.622743+00:00",
+    "sig": "15|9|2026-12-21T07:24:39+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -665,8 +677,8 @@
    "name": "Xăng dầu - năng lượng",
    "icon": "local_gas_station",
    "count": 1,
-   "prev": 0,
-   "week": 7,
+   "prev": 1,
+   "week": 8,
    "days": [
     2,
     0,
@@ -674,7 +686,7 @@
     2,
     1,
     1,
-    0
+    1
    ],
    "outlets": 1,
    "important": 0,
@@ -686,10 +698,29 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, mảng này vừa có tin trở lại sau một ngày trống.",
+    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (1 tin).",
     "Cụm từ xuất hiện nhiều: điện thoại (2)."
    ],
    "stories": [
+    {
+     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "60534e23d30d",
+       "t": "2026-12-21T04:26:23+00:00",
+       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Phóng viên bị cướp điện thoại trên sóng trực tiếp khi đưa tin về tội phạm",
      "summary": "Một nữ phóng viên đang phát sóng trực tiếp về tội phạm tại Rio de Janeiro thì bị cướp đi xe máy giật mất điện thoại.",
@@ -729,15 +760,15 @@
      "important": false
     }
    ],
-   "sig": "2|1|2026-12-20T04:46:33+00:00",
+   "sig": "3|1|2026-12-21T04:26:23+00:00",
    "ai": null
   },
   {
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 2,
-   "prev": 1,
+   "count": 1,
+   "prev": 2,
    "week": 16,
    "days": [
     2,
@@ -753,7 +784,7 @@
    "action": 1,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (1 tin).",
+    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (2 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ."
    ],
    "stories": [
@@ -870,36 +901,17 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
-     "summary": "Ngành đường sắt Việt Nam đặt mục tiêu cần hơn 105.000 lao động đến năm 2035 cho các dự án.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6559562b1b0e",
-       "t": "2026-12-18T08:04:51+00:00",
-       "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/viet-nam-can-hon-100-000-lao-dong-cho-cac-du-an-duong-sat-5157626.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "7|2|2026-12-20T17:00:00+00:00",
+   "sig": "6|1|2026-12-20T17:00:00+00:00",
    "ai": null
   },
   {
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 6,
-   "prev": 1,
+   "count": 4,
+   "prev": 3,
    "week": 41,
    "days": [
     6,
@@ -916,7 +928,7 @@
    "keywords": [
     [
      "công nghệ",
-     3
+     2
     ],
     [
      "điện thoại",
@@ -924,8 +936,8 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 6 tin, tăng 500% so với hôm qua (1 tin).",
-    "Cụm từ xuất hiện nhiều: công nghệ (3), điện thoại (2)."
+    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (3 tin).",
+    "Cụm từ xuất hiện nhiều: công nghệ (2), điện thoại (2)."
    ],
    "stories": [
     {
@@ -1005,44 +1017,6 @@
      "important": false
     },
     {
-     "title": "Nhân sự công nghệ chật vật mưu sinh sau mất việc",
-     "summary": "Làn sóng sa thải khiến nhiều nhân sự công nghệ gặp khó khăn và phải chuyển hướng mở startup hoặc theo đuổi đam mê.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6666abbb8103",
-       "t": "2026-12-20T07:00:00+00:00",
-       "title": "Nhân sự công nghệ chật vật mưu sinh sau mất việc",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/nhan-su-cong-nghe-chat-vat-muu-sinh-sau-mat-viec-5157718.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Phóng viên bị cướp điện thoại trên sóng trực tiếp khi đưa tin về tội phạm",
-     "summary": "Một nữ phóng viên đang phát sóng trực tiếp về tội phạm tại Rio de Janeiro thì bị cướp đi xe máy giật mất điện thoại.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "069b57d9789c",
-       "t": "2026-12-20T04:46:33+00:00",
-       "title": "Phóng viên bị cướp điện thoại trên sóng trực tiếp khi đưa tin về tội phạm",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phong-vien-bi-cuop-dien-thoai-tren-song-truc-tiep-khi-dua-tin-ve-toi-pham-5158119.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
      "summary": "Honor X9e Pro là mẫu smartphone tầm trung nổi bật với dung lượng pin 11.000 mAh, hỗ trợ sạc nhanh 80W và độ bền chịu va đập.",
      "impact": "Tham khảo",
@@ -1079,9 +1053,47 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Nhân sự công nghệ chật vật mưu sinh sau mất việc",
+     "summary": "Làn sóng sa thải khiến nhiều nhân sự công nghệ gặp khó khăn và phải chuyển hướng mở startup hoặc theo đuổi đam mê.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6666abbb8103",
+       "t": "2026-12-20T07:00:00+00:00",
+       "title": "Nhân sự công nghệ chật vật mưu sinh sau mất việc",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/nhan-su-cong-nghe-chat-vat-muu-sinh-sau-mat-viec-5157718.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Phóng viên bị cướp điện thoại trên sóng trực tiếp khi đưa tin về tội phạm",
+     "summary": "Một nữ phóng viên đang phát sóng trực tiếp về tội phạm tại Rio de Janeiro thì bị cướp đi xe máy giật mất điện thoại.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "069b57d9789c",
+       "t": "2026-12-20T04:46:33+00:00",
+       "title": "Phóng viên bị cướp điện thoại trên sóng trực tiếp khi đưa tin về tội phạm",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phong-vien-bi-cuop-dien-thoai-tren-song-truc-tiep-khi-dua-tin-ve-toi-pham-5158119.html"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "17|6|2026-12-21T03:41:33+00:00",
+   "sig": "15|4|2026-12-21T03:41:33+00:00",
    "ai": {
     "overview": "Mảng công nghệ ghi nhận nhiều biến động trong các ngày gần đây với 41 tin, trong đó có các bước tiến lớn về trí tuệ nhân tạo, sự dịch chuyển nhân sự và các thách thức từ thị trường phần cứng. Các thông tin nổi bật xoay quanh các thành tựu của OpenAI, những cảnh báo rủi ro về AI và các dự án đầu tư hạ tầng dữ liệu.",
     "points": [
@@ -1100,17 +1112,17 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 5,
+   "count": 6,
    "prev": 1,
-   "week": 27,
+   "week": 29,
    "days": [
     4,
     5,
-    3,
+    4,
     6,
     3,
-    3,
-    3
+    2,
+    5
    ],
    "outlets": 2,
    "important": 1,
@@ -1121,10 +1133,6 @@
      5
     ],
     [
-     "biểu tình",
-     3
-    ],
-    [
      "ông trump",
      3
     ],
@@ -1133,25 +1141,29 @@
      3
     ],
     [
-     "hội mỹ",
+     "biểu tình",
      2
     ],
     [
-     "luật epstein",
+     "giao thông",
+     2
+    ],
+    [
+     "hội mỹ",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, tăng 400% so với hôm qua (1 tin).",
+    "Trong 24 giờ qua có 6 tin, tăng 500% so với hôm qua (1 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực (2 báo).",
+    "Chuyện được nhiều báo đưa nhất: Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ (2 báo).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: chính phủ (5), biểu tình (3), ông trump (3), đạo luật (3)."
+    "Cụm từ xuất hiện nhiều: chính phủ (5), ông trump (3), đạo luật (3), biểu tình (2)."
    ],
    "stories": [
     {
-     "title": "Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực",
-     "summary": "Nhiều người đã xuống đường ở Tel Aviv theo lời kêu gọi của cựu thủ tướng Benjamin Netanyahu, khiến hàng chục người bị thương trong các cuộc biểu tình bạo lực.",
+     "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+     "summary": "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -1160,18 +1172,46 @@
      ],
      "items": [
       {
-       "id": "e50a62df7837-1",
+       "id": "c2bfd737df69",
+       "t": "2026-12-19T23:37:33+00:00",
+       "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/hang-nghin-nguoi-ung-ho-ong-netanyahu-bieu-tinh-phan-doi-chinh-phu-moi-5158062.html"
+      },
+      {
+       "id": "081756538a7f-4",
+       "t": "2026-12-20T00:16:54+00:00",
+       "title": "Xem: Lý do hàng nghìn người biểu tình xuống đường ở Tel Aviv",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "081756538a7f-2",
        "t": "2026-12-20T10:16:03+00:00",
        "title": "Tân Thủ tướng Israel tuyên bố không khuất phục trước làn sóng biểu tình",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/tan-thu-tuong-israel-tuyen-bo-khong-khuat-phuc-truoc-lan-song-bieu-tinh-5158163.html"
       },
       {
-       "id": "e50a62df7837",
+       "id": "081756538a7f-1",
        "t": "2026-12-20T11:14:22+00:00",
        "title": "Hàng chục người bị thương khi biểu tình chống chính phủ ở Israel biến thành bạo lực",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "081756538a7f",
+       "t": "2026-12-21T03:58:15+00:00",
+       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
+      },
+      {
+       "id": "081756538a7f-3",
+       "t": "2026-12-21T04:12:53+00:00",
+       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
       }
      ],
      "important": true
@@ -1229,6 +1269,25 @@
      "important": true
     },
     {
+     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "60534e23d30d",
+       "t": "2026-12-21T04:26:23+00:00",
+       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Khối Chính phủ dự kiến giảm gần 13.000 biên chế",
      "summary": "Khối Chính phủ dự kiến giảm 12.862 biên chế đến năm 2031, tập trung chủ yếu ở nhóm viên chức.",
      "impact": "Tham khảo",
@@ -1262,25 +1321,6 @@
        "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
-     "summary": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới tại Tel Aviv, dẫn đến đụng độ và bắt giữ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "c2bfd737df69",
-       "t": "2026-12-19T23:37:33+00:00",
-       "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/hang-nghin-nguoi-ung-ho-ong-netanyahu-bieu-tinh-phan-doi-chinh-phu-moi-5158062.html"
       }
      ],
      "important": false
@@ -1324,7 +1364,7 @@
      "important": false
     }
    ],
-   "sig": "12|5|2026-12-21T03:30:58+00:00",
+   "sig": "12|6|2026-12-21T04:26:23+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1346,9 +1386,9 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 2,
+   "count": 4,
    "prev": 2,
-   "week": 22,
+   "week": 24,
    "days": [
     4,
     4,
@@ -1356,35 +1396,69 @@
     4,
     2,
     2,
-    2
+    4
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
-     "lao động",
-     4
+     "giao thông",
+     3
     ],
     [
-     "giao thông",
-     2
+     "lao động",
+     3
     ],
     [
      "nhà máy",
      2
-    ],
-    [
-     "đường sắt",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
+    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (2 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: lao động (4), giao thông (2), nhà máy (2), đường sắt (2)."
+    "Cụm từ xuất hiện nhiều: giao thông (3), lao động (3), nhà máy (2)."
    ],
    "stories": [
+    {
+     "title": "Thủ tướng: Cải cách tiền lương phải tạo động lực làm việc",
+     "summary": "Thủ tướng yêu cầu đánh giá tính khả thi trả lương theo vị trí việc làm để tạo động lực làm việc cho cán bộ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "2ae741a10816",
+       "t": "2026-12-21T07:19:34+00:00",
+       "title": "Thủ tướng: Cải cách tiền lương phải tạo động lực làm việc",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/thu-tuong-cai-cach-tien-luong-phai-tao-dong-luc-lam-viec-5158456.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+     "summary": "Các dịch vụ qua cầu Crimea đã bị đình chỉ để giới chức kiểm tra thiệt hại sau các cuộc không kích mới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "daffa6237b6b",
+       "t": "2026-12-21T06:32:34+00:00",
+       "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
      "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ ngày 1/1/2027.",
@@ -1405,20 +1479,20 @@
      "important": true
     },
     {
-     "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
-     "summary": "Các dịch vụ qua cầu Crimea đã bị đình chỉ để giới chức kiểm tra thiệt hại sau các cuộc không kích mới.",
+     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC"
+      "VnExpress"
      ],
      "items": [
       {
-       "id": "daffa6237b6b",
-       "t": "2026-12-20T22:19:15+00:00",
-       "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+       "id": "60534e23d30d",
+       "t": "2026-12-21T04:26:23+00:00",
+       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
       }
      ],
      "important": false
@@ -1462,27 +1536,8 @@
      "important": false
     },
     {
-     "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
-     "summary": "Phó thủ tướng giao Bộ Công an nghiên cứu sửa đổi nghị định để giảm phạt tiền lỗi giao thông nhẹ, trình Chính phủ trong quý I/2027.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "19733c1ce51e",
-       "t": "2026-12-18T12:39:10+00:00",
-       "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nhà máy muốn tuyển lao động nước ngoài để giải cơn khát nhân công",
-     "summary": "Các doanh nghiệp muốn tuyển lao động phổ thông nước ngoài để giải quyết thiếu hụt nhân công, nhưng chuyên gia cảnh báo rủi ro.",
+     "title": "Nhà máy thu hẹp sản xuất, bỏ đơn hàng vì thiếu lao động",
+     "summary": "Công ty Nam Thái Sơn phải thu hẹp sản xuất và bỏ đơn hàng xuất khẩu do thiếu lao động triền miên.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1507,8 +1562,8 @@
      "important": false
     },
     {
-     "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
-     "summary": "Ngành đường sắt Việt Nam đặt mục tiêu cần hơn 105.000 lao động đến năm 2035 cho các dự án.",
+     "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+     "summary": "Phó thủ tướng giao Bộ Công an nghiên cứu sửa đổi nghị định để giảm phạt tiền lỗi giao thông nhẹ, trình Chính phủ trong quý I/2027.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1516,17 +1571,17 @@
      ],
      "items": [
       {
-       "id": "6559562b1b0e",
-       "t": "2026-12-18T08:04:51+00:00",
-       "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
+       "id": "19733c1ce51e",
+       "t": "2026-12-18T12:39:10+00:00",
+       "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/viet-nam-can-hon-100-000-lao-dong-cho-cac-du-an-duong-sat-5157626.html"
+       "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "8|2|2026-12-21T03:54:55+00:00",
+   "sig": "9|4|2026-12-21T07:19:34+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1688,9 +1743,9 @@
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 17,
-   "prev": 27,
-   "week": 146,
+   "count": 20,
+   "prev": 20,
+   "week": 152,
    "days": [
     25,
     22,
@@ -1698,22 +1753,14 @@
     25,
     24,
     19,
-    11
+    17
    ],
    "outlets": 1,
    "important": 0,
    "action": 1,
    "keywords": [
     [
-     "đề xuất",
-     4
-    ],
-    [
      "dãy nhà",
-     3
-    ],
-    [
-     "hà nội",
      3
     ],
     [
@@ -1725,14 +1772,22 @@
      3
     ],
     [
-     "tp hcm",
+     "đề xuất",
      3
+    ],
+    [
+     "bắc rét",
+     2
+    ],
+    [
+     "chết thơ",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 17 tin, giảm 37% so với hôm qua (27 tin).",
+    "Trong 24 giờ qua có 20 tin, tương đương hôm qua (20 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: đề xuất (4), dãy nhà (3), hà nội (3), hậu hoàng (3)."
+    "Cụm từ xuất hiện nhiều: dãy nhà (3), hậu hoàng (3), the face (3), đề xuất (3)."
    ],
    "stories": [
     {
@@ -1744,13 +1799,6 @@
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "c4e3d3669767",
-       "t": "2026-12-18T06:45:21+00:00",
-       "title": "Thời tiết TP HCM và Nam Bộ gần 35 độ C dịp Giáng sinh",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/thoi-tiet-tp-hcm-va-nam-bo-gan-35-do-c-dip-giang-sinh-5157596.html"
-      },
       {
        "id": "d5c825f8ccb1",
        "t": "2026-12-20T01:34:06+00:00",
@@ -1785,7 +1833,7 @@
        "url": "https://vnexpress.net/sau-rieng-mien-tay-va-canh-bac-tien-ty-5156252.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Nữ nhân viên trầm cảm nặng vì sếp nam xưng hô thân mật",
@@ -1840,8 +1888,8 @@
      "important": false
     },
     {
-     "title": "'Avengers: Doomsday', bước hụt của Marvel",
-     "summary": "Bom tấn Avengers: Doomsday quy tụ dàn anh hùng nhưng bị đánh giá thiếu chiều sâu cảm xúc do quá nhiều nhân vật.",
+     "title": "Giới lập trình Việt xáo trộn vì AI năm 2026",
+     "summary": "Sự phát triển của AI tự động hóa vào năm 2026 đang làm xáo trộn và tái định hình vai trò của lập trình viên tại Việt Nam.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1849,18 +1897,18 @@
      ],
      "items": [
       {
-       "id": "ee9e1fe5a4ef",
-       "t": "2026-12-21T03:31:19+00:00",
-       "title": "'Avengers: Doomsday', bước hụt của Marvel",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/giai-tri/phim/thu-vien-phim/avengers-doomsday-947"
+       "id": "8bd6f7dfd24c",
+       "t": "2026-12-21T07:11:13+00:00",
+       "title": "Giới lập trình Việt xáo trộn vì AI năm 2026",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/gioi-lap-trinh-viet-xao-tron-vi-ai-nam-2026-5156280.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Đan Trường, Hoàng Thùy Linh thắng cúp Asia Top Awards",
-     "summary": "Đan Trường và Hoàng Thùy Linh giành giải thưởng tại Asia Top Awards 2026.",
+     "title": "Ảnh Giáng sinh dân dã của gia đình Thái tử William",
+     "summary": "Gia đình Thái tử William và Vương phi Kate chụp ảnh theo phong cách đời thường làm thiệp Giáng sinh.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1868,37 +1916,18 @@
      ],
      "items": [
       {
-       "id": "43b057b9970c",
-       "t": "2026-12-21T03:19:28+00:00",
-       "title": "Đan Trường, Hoàng Thùy Linh thắng cúp Asia Top Awards",
+       "id": "897fba820168",
+       "t": "2026-12-21T05:43:17+00:00",
+       "title": "Ảnh Giáng sinh dân dã của gia đình Thái tử William",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/dan-truong-hoang-thuy-linh-thang-cup-asia-top-awards-5158262.html"
+       "url": "https://vnexpress.net/anh-giang-sinh-dan-da-cua-gia-dinh-thai-tu-william-5158442.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Giai nhân 'Hồng lâu mộng' qua đời",
-     "summary": "Diễn viên An Văn, người đóng vai Tình Văn trong Hồng lâu mộng 1987, qua đời ở tuổi 58 vì ung thư.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "8f373b25673a",
-       "t": "2026-12-21T02:02:53+00:00",
-       "title": "Giai nhân 'Hồng lâu mộng' qua đời",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/giai-nhan-hong-lau-mong-qua-doi-5158271.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Shayne Ward hát cùng khán giả Việt bản hit thập niên 2000",
-     "summary": "Ca sĩ Shayne Ward biểu diễn và hòa giọng cùng khán giả Việt các bản hit thập niên 2000 trong concert.",
+     "title": "Nghệ sĩ Hương Lan, Ngọc Sơn hòa giọng cùng sao Gen Z",
+     "summary": "Danh ca Hương Lan và Ngọc Sơn cùng nhiều sao trẻ biểu diễn tại \"V Concert 2026\" trước hơn 30.000 khán giả.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1911,12 +1940,45 @@
        "title": "Shayne Ward hát cùng khán giả Việt bản hit thập niên 2000",
        "source": "VnExpress - Giải trí",
        "url": "https://vnexpress.net/shayne-ward-hat-cung-khan-gia-viet-ban-hit-thap-nien-2000-5158194.html"
+      },
+      {
+       "id": "70c01cec0816",
+       "t": "2026-12-21T05:39:52+00:00",
+       "title": "Nghệ sĩ Hương Lan, Ngọc Sơn hòa giọng cùng sao Gen Z",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/nghe-si-huong-lan-ngoc-son-hoa-giong-cung-sao-gen-z-5158387.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Con gái Lưu Đức Hoa lần đầu lộ diện",
+     "summary": "Lưu Hướng Huệ, con gái 14 tuổi của Lưu Đức Hoa, lần đầu bỏ khẩu trang lộ diện khi xem liveshow của cha.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "08dce0ab6f34",
+       "t": "2026-12-19T08:51:18+00:00",
+       "title": "Lưu Đức Hoa quỳ gối tỏ tình với vợ",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/luu-duc-hoa-quy-goi-to-tinh-voi-vo-5157961.html"
+      },
+      {
+       "id": "a6fe5521d279",
+       "t": "2026-12-21T04:24:19+00:00",
+       "title": "Con gái Lưu Đức Hoa lần đầu lộ diện",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/con-gai-luu-duc-hoa-lan-dau-lo-dien-5158374.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "66|17|2026-12-21T03:31:19+00:00",
+   "sig": "63|20|2026-12-21T07:11:13+00:00",
    "ai": null
   }
  ]
