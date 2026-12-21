@@ -41,48 +41,18 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-21T01:58:30.573113+00:00",
+ "updated": "2026-12-21T04:29:20.824821+00:00",
  "window_hours": 24,
- "n_items": 33,
- "sig": "5f02d0a1822c",
+ "n_items": 35,
+ "sig": "a9003f901bc7",
  "model": "gemini-3.5-flash-lite",
- "headline": "Thượng viện Mỹ duyệt nhân sự gấp trước khi đổi chủ, trong khi Ukraine mở đợt tập kích lớn nhằm vào cầu Crimea và vụ nổ xe ở Iran khiến hai người thiệt mạng.",
+ "headline": null,
  "stories": [
   {
-   "title": "Vụ kiện lao động và chính sách nhà ở mới",
-   "summary": "Một nữ nhân viên quyết định khởi kiện nam quản lý vì bị ám ảnh tâm lý sau nhiều lần bị xưng hô thân mật. Trong khi đó, từ ngày 1/7/2027, người chưa đủ tiền mua nhà có thể thuê nhà dài hạn không vì mục nhuận từ Quỹ nhà ở do địa phương lập.",
-   "impact": "Cần hành động",
-   "impact_reason": "Đưa ra quy định cụ thể về thời gian thành lập Quỹ nhà ở từ ngày 1/7/2027 cho người chưa đủ tiền mua nhà.",
-   "sector": "xay-dung",
-   "section": 2,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": true,
-   "say": "Vụ kiện lao động và chính sách nhà ở mới. Một nữ nhân viên quyết định khởi kiện nam quản lý vì bị ám ảnh tâm lý sau nhiều lần bị xưng hô thân mật. Trong khi đó, từ ngày ngày 1 tháng 7 năm 2027, người chưa đủ tiền mua nhà có thể thuê nhà dài hạn không vì mục nhuận từ Quỹ nhà ở do địa phương lập. Theo VnExpress.",
-   "words": 72,
-   "items": [
-    {
-     "id": "185272c60608",
-     "t": "2026-12-20T17:00:00+00:00",
-     "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html"
-    },
-    {
-     "id": "a98320f90e91",
-     "t": "2026-12-20T22:00:00+00:00",
-     "title": "Nữ nhân viên trầm cảm nặng vì sếp nam xưng hô thân mật",
-     "source": "VnExpress - Pháp luật",
-     "url": "https://vnexpress.net/nu-nhan-vien-tram-cam-nang-vi-sep-nam-xung-ho-than-mat-5158222.html"
-    }
-   ]
-  },
-  {
-   "title": "Diễn biến chiến sự và quốc tế nổi bật",
-   "summary": "Ukraine triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, tuyên bố đã đánh trúng công trình này hơn 20 lần khiến giao thông đường sắt bị đình chỉ để kiểm tra thiệt hại. Tại Iran, một vụ nổ ôtô gần thủ đô đã khiến hai người thiệt mạng, bao gồm một chuyên gia cấp cao.",
+   "title": "Tình hình xung đột Ukraine và các diễn biến quốc tế",
+   "summary": "Ukraine triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, tuyên bố đánh trúng công trình này hơn 20 lần khiến dịch vụ qua cầu phải tạm đình chỉ để kiểm tra thiệt hại. Trong khi đó, các nước châu Âu ngần ngại chia sẻ kế hoạch tác chiến của Ukraine cho Mỹ vì lo ngại rò rỉ thông tin cho Nga, và Quốc hội Mỹ lần đầu tiên không thông qua được dự luật ủy quyền quốc phòng thường niên sau 65 năm.",
    "impact": "Tham khảo",
-   "impact_reason": "Cập nhật các sự kiện xung đột quốc tế và vụ nổ ở nước ngoài.",
+   "impact_reason": "Cập nhật các sự kiện quân sự và ngoại giao quốc tế lớn.",
    "sector": "chien-su",
    "section": 1,
    "outlets": [
@@ -90,8 +60,17 @@
     "VnExpress"
    ],
    "important": false,
-   "say": "Diễn biến chiến sự và quốc tế nổi bật. Ukraine triển khai hơn 200 UAV và tên lửa tập kích cầu Crimea, tuyên bố đã đánh trúng công trình này hơn 20 lần khiến giao thông đường sắt bị đình chỉ để kiểm tra thiệt hại. Tại Iran, một vụ nổ ôtô gần thủ đô đã khiến hai người thiệt mạng, bao gồm một chuyên gia cấp cao. Các báo đưa tin: BBC, VnExpress.",
-   "words": 74,
+   "lines": [
+    "Quốc hội Mỹ lần đầu tiên không thông qua đạo luật quốc phòng thường niên sau nhiều thập kỷ.",
+    "Thượng viện chỉ đạt năm mươi sáu phiếu thuận, thiếu số lượng cần thiết để phê chuẩn.",
+    "Gói ngân sách trị giá khoảng một nghìn một trăm năm mươi tỷ USD bị đình trệ.",
+    "Sự việc khiến việc tăng lương cho quân nhân và các dự án cơ sở hạ tầng bị hoãn.",
+    "Đảng Dân chủ yêu cầu hạn chế hoạt động quân sự nhắm vào Iran để đổi lấy phiếu.",
+    "Bất đồng giữa các bên khiến nỗ lực đàm phán phút chót thất bại hoàn toàn.",
+    "Thượng viện đã bước vào kỳ nghỉ lễ và chỉ họp lại khi đảng Dân chủ nắm quyền."
+   ],
+   "say": "Tình hình xung đột Ukraine và các diễn biến quốc tế. Quốc hội Mỹ lần đầu tiên không thông qua đạo luật quốc phòng thường niên sau nhiều thập kỷ. Thượng viện chỉ đạt năm mươi sáu phiếu thuận, thiếu số lượng cần thiết để phê chuẩn. Gói ngân sách trị giá khoảng một nghìn một trăm năm mươi tỷ đô la Mỹ bị đình trệ. Sự việc khiến việc tăng lương cho quân nhân và các dự án cơ sở hạ tầng bị hoãn. Đảng Dân chủ yêu cầu hạn chế hoạt động quân sự nhắm vào Iran để đổi lấy phiếu. Bất đồng giữa các bên khiến nỗ lực đàm phán phút chót thất bại hoàn toàn. Thượng viện đã bước vào kỳ nghỉ lễ và chỉ họp lại khi đảng Dân chủ nắm quyền.",
+   "words": 137,
    "items": [
     {
      "id": "3fb64add803e",
@@ -115,41 +94,63 @@
      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "id": "1613b48a25cb",
-     "t": "2026-12-20T23:51:20+00:00",
-     "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
+     "id": "d8b6421ca80b",
+     "t": "2026-12-21T02:44:03+00:00",
+     "title": "Châu Âu lo Mỹ 'tiết lộ kế hoạch tác chiến của Ukraine cho Nga'",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/chuyen-gia-cap-cao-thiet-mang-trong-vu-no-xe-gan-thu-do-iran-5158236.html"
+     "url": "https://vnexpress.net/chau-au-lo-my-tiet-lo-ke-hoach-tac-chien-cua-ukraine-cho-nga-5158246.html"
+    },
+    {
+     "id": "8326f2e95e7c",
+     "t": "2026-12-21T03:30:58+00:00",
+     "title": "Quốc hội Mỹ lần đầu không thông qua được đạo luật quốc phòng sau 65 năm",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/quoc-hoi-my-lan-dau-khong-thong-qua-duoc-dao-luat-quoc-phong-sau-65-nam-5158264.html"
     }
    ]
   },
   {
-   "title": "Biến động chính trị và nhân sự tại Mỹ",
-   "summary": "Thượng viện Mỹ đã phê duyệt hơn 100 đề cử nhân sự của ông Trump trong đêm khi phe Cộng hòa đua bỏ phiếu trước khi đảng Dân chủ nắm đa số. Trong khi đó, các nghị sĩ Cộng hòa liên tiếp đi ngược mong muốn của ông Trump, cho thấy ảnh hưởng của ông đang suy giảm.",
-   "impact": "Tham khảo",
-   "impact_reason": "Phản ánh tình hình chính trị nhân sự tại Thượng viện Mỹ.",
-   "sector": "quoc-te",
+   "title": "Tác động và cột mốc mới của công nghệ Trí tuệ nhân tạo",
+   "summary": "OpenAI thông báo tác nhân của họ đã chinh phục giả thuyết Birch và Swinnerton-Dyer, bài toán chưa có lời giải gần một thế kỷ. Tuy nhiên, làn sóng phát triển này cũng đi kèm lo ngại khi chuyên gia cấp cao Neel Nanda của Google từ chức và cảnh báo thảm họa AI, trong khi nhiều bằng chứng cho thấy trí tuệ nhân tạo đang thu hẹp cơ hội việc làm của giới trẻ và khiến nhân sự công nghệ chật vật mưu sinh.",
+   "impact": "Nên biết",
+   "impact_reason": "Phản ánh xu hướng công nghệ lớn ảnh hưởng đến thị trường việc làm và đời sống.",
+   "sector": "cong-nghe",
    "section": 1,
    "outlets": [
     "VnExpress"
    ],
-   "important": false,
-   "say": "Biến động chính trị và nhân sự tại Mỹ. Thượng viện Mỹ đã phê duyệt hơn 100 đề cử nhân sự của ông Trump trong đêm khi phe Cộng hòa đua bỏ phiếu trước khi đảng Dân chủ nắm đa số. Trong khi đó, các nghị sĩ Cộng hòa liên tiếp đi ngược mong muốn của ông Trump, cho thấy ảnh hưởng của ông đang suy giảm. Theo VnExpress.",
-   "words": 69,
+   "important": true,
+   "lines": null,
+   "say": "Tác động và cột mốc mới của công nghệ Trí tuệ nhân tạo. Âu pần ây ai thông báo tác nhân của họ đã chinh phục giả thuyết Birch và Swinnerton-Dyer, bài toán chưa có lời giải gần một thế kỷ. Tuy nhiên, làn sóng phát triển này cũng đi kèm lo ngại khi chuyên gia cấp cao Neel Nanda của Google từ chức và cảnh báo thảm họa ây ai, trong khi nhiều bằng chứng cho thấy trí tuệ nhân tạo đang thu hẹp cơ hội việc làm của giới trẻ và khiến nhân sự công nghệ chật vật mưu sinh.",
+   "words": 102,
    "items": [
     {
-     "id": "ecadaf05663e",
-     "t": "2026-12-20T22:00:00+00:00",
-     "title": "Ảnh hưởng của ông Trump với đảng Cộng hòa suy giảm",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/anh-huong-cua-ong-trump-voi-dang-cong-hoa-suy-giam-5157694.html"
+     "id": "6666abbb8103",
+     "t": "2026-12-20T07:00:00+00:00",
+     "title": "Nhân sự công nghệ chật vật mưu sinh sau mất việc",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/nhan-su-cong-nghe-chat-vat-muu-sinh-sau-mat-viec-5157718.html"
     },
     {
-     "id": "561724107670",
-     "t": "2026-12-21T00:35:14+00:00",
-     "title": "Thượng viện Mỹ duyệt hơn 100 ứng viên của ông Trump trước giờ 'đổi chủ'",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/thuong-vien-my-duyet-hon-100-ung-vien-cua-ong-trump-truoc-gio-doi-chu-5158248.html"
+     "id": "7fbb21e53bd4",
+     "t": "2026-12-20T11:50:07+00:00",
+     "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html"
+    },
+    {
+     "id": "1fa9e90736f0",
+     "t": "2026-12-20T22:00:00+00:00",
+     "title": "Nỗi lo AI cướp việc của người trẻ dần thành hiện thực",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/noi-lo-ai-cuop-viec-cua-nguoi-tre-dan-thanh-hien-thuc-5158142.html"
+    },
+    {
+     "id": "6eac5b57254b",
+     "t": "2026-12-21T03:41:33+00:00",
+     "title": "OpenAI tuyên bố giải thêm một bài toán triệu USD",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/openai-tuyen-bo-giai-them-mot-bai-toan-trieu-usd-5158317.html"
     }
    ]
   }
