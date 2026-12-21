@@ -107,7 +107,7 @@ def build(items, root, now):
         stories = sorted((dl.story_of(g, now) for g in dl.cluster(recent)), key=lambda s: -s["score"])[:8]
         for k, s in enumerate(stories):
             s["important"] = (k < 3 and s["score"] >= 5) or s["impact"] == "Cần hành động"
-            for x in ("score", "say", "words", "section", "sector"): s.pop(x, None)
+            for x in ("score", "say", "words", "section", "sector", "lines"): s.pop(x, None)
         best = max(((s["title"], len(s["outlets"])) for s in stories), key=lambda t: t[1], default=None)
         action = sum(1 for i, a in zip(its, ages) if a <= 72 and (i.get("impact") == "Cần hành động" or (dl.EFFECT.search((i.get("title_vi") or i["title"]) + " " + (i.get("summary") or "")) and dl.LAW.search(i["title"]))))
         kws = keywords(recent)

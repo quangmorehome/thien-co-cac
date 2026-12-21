@@ -98,6 +98,7 @@ def story_of(g, now):
     title = best.get("title_vi") or best["title"]
     ss = sentences(best.get("summary") or "")
     summ = " ".join(ss[:2])[:300] if ss else title
+    base = summ   # bản dùng để ĐỌC: không chèn câu "Theo <báo>"
     for o in g[1:]:  # thêm một câu của báo khác nếu nói thêm điều gì mới
         if outlet(o["source"]) != outlet(best["source"]) and o.get("summary"):
             s2 = sentences(o["summary"])[0]
@@ -118,10 +119,12 @@ def story_of(g, now):
         for a in i.get("also_items", []):
             ent.setdefault(a["url"], {"id": i["id"] + "-" + str(len(ent)), "t": a["t"], "title": a["title"], "source": a["source"], "url": a["url"]})
     sec = min((i["type"] for i in g), key=lambda x: {2: 0, 1: 1, 3: 2}.get(x, 3))
-    who = ("Các báo đưa tin: " + ", ".join(outs) + ".") if len(outs) >= 2 else ("Theo " + outs[0] + ".") if outs else ""
-    say = speakable(title.rstrip(".") + ". " + summ + " " + who)
+    src = best if best.get("long") else next((i for i in g if i.get("long")), None)
+    lines = list(src["long"]) if src else None   # tóm tắt dài 7-10 dòng do AI viết, nếu đã có
+    body = " ".join(l if l[-1:] in ".!?" else l + "." for l in lines) if lines else base
+    say = speakable(title.rstrip(".") + ". " + body)   # không đọc tên báo (đã thấy trên trang)
     sector = next((x for i in g for x in (i.get("sectors") or [])), "tin-khac")
-    return {"title": title[:120], "summary": summ, "section": sec, "sector": sector, "say": say, "words": words(say), "impact": imp, "impact_reason": why, "outlets": outs, "score": max(i.get("score", 0) + 1.5 * (len(outs) - 1) for i in g),
+    return {"title": title[:120], "summary": summ, "section": sec, "sector": sector, "lines": lines, "say": say, "words": words(say), "impact": imp, "impact_reason": why, "outlets": outs, "score": max(i.get("score", 0) + 1.5 * (len(outs) - 1) for i in g),
             "items": sorted(ent.values(), key=lambda x: x["t"])}
 
 

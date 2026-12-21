@@ -119,7 +119,10 @@ def build(items, root, now, sleep=time.sleep):
         s["section"] = min((i["type"] for i in its), key=lambda x: {2: 0, 1: 1, 3: 2}.get(x, 3))
         outs = sorted({i["source"].split(" - ")[0] for i in its})
         s["outlets"] = outs; s["important"] = s["impact"] != "Tham khảo"
-        s["say"] = speakable(s["title"].rstrip(".") + ". " + s["summary"] + " " + (("Các báo đưa tin: " + ", ".join(outs) + ".") if len(outs) >= 2 else "Theo " + outs[0] + "."))
+        src = next((i for i in sorted(its, key=lambda i: -i.get("score", 0)) if i.get("long")), None)
+        s["lines"] = list(src["long"]) if src else None
+        body = " ".join(l if l[-1:] in ".!?" else l + "." for l in s["lines"]) if s["lines"] else s["summary"]
+        s["say"] = speakable(s["title"].rstrip(".") + ". " + body)   # không đọc tên báo
         s["words"] = len(s["say"].split())
         s["items"] = [{"id": i["id"], "t": i["published"], "title": i.get("title_vi") or i["title"], "source": i["source"], "url": i["url"]} for i in its]
     try:

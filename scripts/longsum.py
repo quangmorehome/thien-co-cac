@@ -19,7 +19,7 @@ QUY TẮC TUYỆT ĐỐI:
 3. "lines": từ 7 đến 10 dòng, mỗi dòng một ý, tối đa 28 từ, theo thứ tự: chuyện gì xảy ra, ở đâu và khi nào, ai liên quan, số liệu chính, nguyên nhân, hệ quả hoặc phản ứng, điều sắp tới. Nếu bài quá ngắn không đủ ý thì viết ít dòng hơn (tối thiểu 3 dòng), không bịa thêm.
 4. Bỏ qua phần không phải nội dung bài (đường dẫn đọc thêm, quảng cáo, chú thích ảnh, bình luận).
 5. Chỉ trả về MỘT mảng JSON, không thêm chữ nào khác: [{"id": "...", "lines": ["...", "..."]}], mỗi bài một phần tử, đúng id đã cho."""
-DEFAULTS = {"enabled": True, "per_batch": 3, "max_requests_per_run": 3, "max_pages_per_run": 9, "min_lines": 3, "max_lines": 10,
+DEFAULTS = {"enabled": True, "per_batch": 3, "max_requests_per_run": 4, "max_pages_per_run": 12, "min_lines": 3, "max_lines": 10,
             "max_chars": 4500, "verbatim_words": 10, "top_per_type": 40, "max_age_hours": 48}
 
 
@@ -110,7 +110,7 @@ def run(items, root, now, fetch=None, sleep=time.sleep):
         best[it["type"]] = best.get(it["type"], 0) + 1; it["_rank"] = best[it["type"]]
     cand = [i for i in items if not i.get("long") and i.get("long_fail", 0) < 2 and i["_rank"] <= int(cfg["top_per_type"])
             and i["url"].startswith(("http://", "https://")) and (now - ai_pdate(i["published"])).total_seconds() <= cfg["max_age_hours"] * 3600]
-    cand.sort(key=lambda i: (prio.get(i["type"], 3), -i.get("score", 0)))
+    cand.sort(key=lambda i: -i.get("score", 0))  # theo điểm quan trọng, vì bản tin và bản đọc xếp theo điểm
     rep["pending"] = len(cand)
     st = ai._load_state(root, now.strftime("%Y-%m-%d")); docs = []
     for it in cand[: int(cfg["max_pages_per_run"])]:

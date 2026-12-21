@@ -31,8 +31,8 @@
   "long": {
     "enabled": true,
     "per_batch": 3,
-    "max_requests_per_run": 3,
-    "max_pages_per_run": 9,
+    "max_requests_per_run": 4,
+    "max_pages_per_run": 12,
     "min_lines": 3,
     "max_lines": 10,
     "max_chars": 4500,

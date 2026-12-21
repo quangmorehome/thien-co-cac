@@ -2326,6 +2326,8 @@ function switchDeskCat(idx) {
       p.append(row('Tốc độ:', [1, 1.25, 1.5, 2].map(r => mk((r === 1 ? '1' : String(r).replace('.', ',')) + 'x', () => { P.rate = r; savePrefs(); if (TTS.playing) { const sg = TTS.q[TTS.pos]; if (sg && sg.file && AU && !AU.error) AU.playbackRate = r; else playSeg(TTS.pos); } renderPlayers(); }, P.rate === r))));
       if (!vs.nu && !vs.nam) p.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Giọng AI chưa sẵn sàng, đang dùng giọng trong máy. Giọng AI cần bước bật thêm (xem Cấm Địa).'));
       if (kind === 'may' && (!hasTTS() || !TTS.voice)) p.append(el('p', 'font-label text-label-md text-error', !hasTTS() ? 'Trình duyệt này không hỗ trợ đọc thành tiếng.' : 'Thiết bị này chưa có giọng đọc tiếng Việt. iPhone: Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, thêm Tiếng Việt. Máy tính: dùng Microsoft Edge, hoặc thêm giọng tiếng Việt trong Cài đặt Windows, mục Giọng nói. Sau đó tải lại trang.'));
+      const nL = (d.stories || []).filter(st => st.lines && st.lines.length).length, nS = (d.stories || []).length;
+      if (nS && nL < nS / 2) p.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Nhiều tin chỉ đọc được 2-3 dòng vì chưa có tóm tắt dài (' + nL + '/' + nS + ' tin đã có). Tóm tắt dài cần khóa AI (xem Cấm Địa) và được làm dần mỗi giờ.'));
       const ps = el('p', 'font-label text-label-md text-on-surface-variant', statText()); ps.dataset.role = 'pstat'; p.append(ps);
     });
   }
@@ -2349,7 +2351,9 @@ function switchDeskCat(idx) {
           sm.append(el('span', 'flex-none font-label text-label-sm text-on-surface-variant', secNames(d)[s.sector] || ''));
           sm.append(el('span', BADGE + 'flex-none ' + (IMPACT_CLS[s.impact] || IMPACT_CLS['Tham khảo']), s.impact), el('span', 'font-body text-body-md text-on-surface font-semibold', s.title));
           const body = el('div', 'flex flex-col gap-gutter-sm pt-gutter-sm');
-          body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', s.summary), el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + s.impact_reason + (s.outlets && s.outlets.length > 1 ? ' · Báo đưa: ' + s.outlets.join(', ') : '')));
+          if (s.lines && s.lines.length) { const bl = el('div', 'flex flex-col gap-gutter-xs'); s.lines.forEach(t => bl.append(el('p', 'font-body text-body-md text-on-surface text-pretty', '• ' + t))); body.append(bl); }
+          else body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', s.summary));
+          body.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + s.impact_reason + (s.outlets && s.outlets.length > 1 ? ' · Báo đưa: ' + s.outlets.join(', ') : '')));
           (s.items || []).forEach(x => body.append(tline(x.t, itemLink(x))));
           det.append(sm, body); c.append(det);
         });

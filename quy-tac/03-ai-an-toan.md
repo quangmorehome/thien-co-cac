@@ -78,3 +78,9 @@ AI được suy luận về tương lai nhưng kết quả bắt buộc mang nh�
 - `scripts/sectors.py`: gắn mỗi tin vào tối đa 3 mảng bằng từ khóa (định nghĩa ở `filters.json`, mục `sectors`, sửa được không cần code), thống kê (24 giờ, hôm qua, 7 ngày, số báo), đánh giá nhanh bằng quy tắc (chỉ nêu số liệu, không dự đoán), diễn biến chính của mảng. Ghi `data/sectors.json`.
 - AI phân tích từng mảng (tùy chọn, cần khóa): tối đa 2 mảng mỗi lượt, chỉ dựa vào tin của mảng, hậu kiểm số liệu và tên riêng, không link, mục "cần theo dõi" chỉ gồm việc các tin đã nhắc là sắp diễn ra.
 - Phân loại bằng từ khóa có sai sót; một tin có thể thuộc nhiều mảng.
+
+## 14. Bản đọc thành tiếng: dùng tóm tắt dài, không đọc tên báo (cập nhật 2026-12-13)
+- Chữ để đọc của mỗi diễn biến (trường `say` trong `digest.json`) gồm tiêu đề và **các dòng tóm tắt dài 7-10 dòng** của bài chính (hoặc của bài khác trong cùng chuyện nếu bài chính chưa có). Chưa có tóm tắt dài thì dùng tối đa 2 câu tóm tắt của báo. Trang ghi rõ số tin đã có tóm tắt dài khi bản đọc còn ngắn.
+- **Không đọc tên báo.** Tên báo vẫn hiện trên trang (dòng "Báo đưa") và trong dòng thời gian có link bài gốc.
+- Thứ tự mỗi lượt chạy: tóm tắt dài chạy **trước**, rồi mới dựng bản tin, nên bản tin và bản đọc luôn dùng tóm tắt của chính lượt đó. Tóm tắt dài được ưu tiên theo điểm quan trọng, vì bản tin cũng xếp theo điểm.
+- Mỗi lượt xử lý tối đa 12 bài (4 lời gọi AI, mỗi lời gọi 3 bài), nên các mục đầy dần trong vài giờ đầu.
