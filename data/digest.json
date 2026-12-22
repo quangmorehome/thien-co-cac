@@ -1,4 +1,5 @@
 {
+ "method": "rule",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -41,35 +42,264 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-22T16:39:24.992183+00:00",
+ "updated": "2026-12-22T21:53:09.028149+00:00",
  "window_hours": 24,
- "n_items": 49,
- "sig": "7a6dc4f3d442",
- "model": "gemini-3.5-flash-lite",
- "headline": "Hà Nội thông báo cấm xe ôm công nghệ chạy xăng tại vùng phát thải thấp từ ngày 1/1/2027. Trong khi đó, Chánh án TAND Tối cao đã kháng nghị vụ người bị oan 40 năm không được bồi thường.",
+ "n_items": 64,
+ "est_words": 2513,
+ "headline": "44 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine; Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết; Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại.",
  "stories": [
   {
-   "title": "Hà Nội cấm xe ôm công nghệ chạy xăng tại vùng phát thải thấp từ năm 2027",
-   "summary": "Từ ngày 1/1/2027, Hà Nội sẽ mở rộng vùng phát thải thấp tại Hoàn Kiếm và Cửa Nam, đồng thời cấm xe ôm công nghệ chạy xăng và siết điều kiện lưu thông đối với ô tô dùng nhiên liệu hóa thạch. Trong khi đó, TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn khí thải và đề xuất hỗ trợ đổi xe máy xăng sang điện.",
-   "impact": "Cần hành động",
-   "impact_reason": "Quy định cấm xe ôm công nghệ chạy xăng tại Hà Nội có hiệu lực từ ngày 1/1/2027 ảnh hưởng trực tiếp đến sinh kế của người dân.",
-   "sector": "xang-dau",
+   "title": "Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine",
+   "summary": "Tổng thống Zelensky tuyên bố tên lửa đạn đạo do trong nước phát triển đã bắn trúng mục tiêu Nga lần đầu tiên. Theo VnExpress: Vệ binh Hồi giáo Iran thông báo phóng tên lửa tập kích trận địa Patriot của Mỹ tại Kuwait để đáp trả việc vi phạm không phận.",
    "section": 1,
+   "sector": "chien-su",
+   "lines": null,
+   "say": "Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine. Tổng thống Zelensky tuyên bố tên lửa đạn đạo do trong nước phát triển đã bắn trúng mục tiêu Nga lần đầu tiên.",
+   "words": 36,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+   "outlets": [
+    "BBC",
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "9fd0e3bd2c25",
+     "t": "2026-12-22T04:07:33+00:00",
+     "title": "Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/iran-tuyen-bo-phong-ten-lua-nham-vao-tran-dia-patriot-my-5158728.html"
+    },
+    {
+     "id": "9cde53a75af8",
+     "t": "2026-12-22T20:04:03+00:00",
+     "title": "Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "80cd6461c4df",
+     "t": "2026-12-22T21:32:03+00:00",
+     "title": "Nga và Ukraine gia tăng tấn công cầu đường trước thềm lệnh ngừng bắn Giáng sinh đầu tiên",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
+   "summary": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau về vụ không kích làm 17 người thiệt mạng.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": null,
+   "say": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết. Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau về vụ không kích làm 17 người thiệt mạng.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "f66ae70404a6",
+     "t": "2026-12-22T17:11:51+00:00",
+     "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
+   "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc xây dựng quân đội hiện đại trước hết phải có con người hiện đại.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": null,
+   "say": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại. Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc xây dựng quân đội hiện đại trước hết phải có con người hiện đại.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
-   "important": true,
-   "lines": null,
-   "say": "Hà Nội cấm xe ôm công nghệ chạy xăng tại vùng phát thải thấp từ năm 2027. Từ ngày ngày 1 tháng 1 năm 2027, Hà Nội sẽ mở rộng vùng phát thải thấp tại Hoàn Kiếm và Cửa Nam, đồng thời cấm xe ôm công nghệ chạy xăng và siết điều kiện lưu thông đối với ô tô dùng nhiên liệu hóa thạch. Trong khi đó, Thành phố Hồ Chí Minh dự kiến không bắt buộc đổi xe xăng đạt chuẩn khí thải và đề xuất hỗ trợ đổi xe máy xăng sang điện.",
-   "words": 95,
    "items": [
     {
-     "id": "5634b280cc7f",
-     "t": "2026-12-22T07:05:17+00:00",
-     "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
+     "id": "4afaad9e56ab",
+     "t": "2026-12-22T13:40:29+00:00",
+     "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tp-hcm-du-kien-khong-bat-buoc-doi-xe-xang-dat-chuan-5158872.html"
+     "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-quan-doi-hien-dai-phai-co-con-nguoi-hien-dai-5159048.html"
     },
+    {
+     "id": "88b371291455",
+     "t": "2026-12-22T16:03:39+00:00",
+     "title": "Bà Ngô Phương Ly chiêm ngưỡng bộ sưu tập áo dài, dự lễ hội phở ở Thái Lan",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ba-ngo-phuong-ly-chiem-nguong-bo-suu-tap-ao-dai-du-le-hoi-pho-o-thai-lan-5159071.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+   "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": [
+    "Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Donald Trump tại Florida vào thứ Ba.",
+    "Cuộc gặp diễn ra trong bối cảnh căng thẳng Trung Đông gia tăng và vấn đề Iran là trọng tâm.",
+    "Eisenkot khẳng định không thay đổi chính sách ngăn chặn Iran sở hữu vũ khí hạt nhân.",
+    "Hai nhà lãnh đạo bàn về kế hoạch hòa bình của Trump dành cho Gaza và việc tái thiết.",
+    "Eisenkot từng nêu rõ việc tái thiết Gaza chưa thể bắt đầu nếu Hamas chưa bị giải giáp.",
+    "Chuyến thăm giúp Eisenkot thiết lập quan hệ với Trump và trấn an công chúng Israel.",
+    "Eisenkot đối mặt với các cuộc biểu tình chống chính phủ và chính phủ thiểu số mong manh.",
+    "Mối quan hệ song phương Mỹ - Israel từng gắn liền chặt chẽ với cựu Thủ tướng Netanyahu.",
+    "Đảng Dân chủ nắm quyền kiểm soát Quốc hội khiến Eisenkot chịu áp lực duy trì sự ủng hộ."
+   ],
+   "say": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran. Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Donald Trump tại Florida vào thứ Ba. Cuộc gặp diễn ra trong bối cảnh căng thẳng Trung Đông gia tăng và vấn đề Iran là trọng tâm. Eisenkot khẳng định không thay đổi chính sách ngăn chặn Iran sở hữu vũ khí hạt nhân. Hai nhà lãnh đạo bàn về kế hoạch hòa bình của Trump dành cho Gaza và việc tái thiết. Eisenkot từng nêu rõ việc tái thiết Gaza chưa thể bắt đầu nếu Hamas chưa bị giải giáp. Chuyến thăm giúp Eisenkot thiết lập quan hệ với Trump và trấn an công chúng Israel. Eisenkot đối mặt với các cuộc biểu tình chống chính phủ và chính phủ thiểu số mong manh. Mối quan hệ song phương Mỹ, Israel từng gắn liền chặt chẽ với cựu Thủ tướng Netanyahu. Đảng Dân chủ nắm quyền kiểm soát Quốc hội khiến Eisenkot chịu áp lực duy trì sự ủng hộ.",
+   "words": 176,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "0b7ef7424e66",
+     "t": "2026-12-22T14:07:48+00:00",
+     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Phú Quốc muốn sớm trở thành khu kinh tế đặc biệt",
+   "summary": "Chính quyền Phú Quốc đề nghị Chính phủ sớm công nhận là khu kinh tế đặc biệt để kiện toàn bộ máy trước Tuần lễ Cấp cao APEC 2027.",
+   "section": 1,
+   "sector": "tai-chinh",
+   "lines": null,
+   "say": "Phú Quốc muốn sớm trở thành khu kinh tế đặc biệt. Chính quyền Phú Quốc đề nghị Chính phủ sớm công nhận là khu kinh tế đặc biệt để kiện toàn bộ máy trước Tuần lễ Cấp cao APEC 2027.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "4529510ea7f8",
+     "t": "2026-12-22T06:17:48+00:00",
+     "title": "Phú Quốc muốn sớm trở thành khu kinh tế đặc biệt",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/phu-quoc-muon-som-tro-thanh-khu-kinh-te-dac-biet-5158858.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+   "summary": "Lời kêu gọi biểu tình của ông Netanyahu làm gia tăng căng thẳng, bạo lực chính trị và chia rẽ sắc tộc tại Israel.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": [
+    "Đêm biểu tình lớn diễn ra tại thành phố Tel Aviv.",
+    "Sự kiện do cựu thủ tướng thúc đẩy nhằm lật đổ chính phủ mới.",
+    "Nhiều cảnh sát bị thương và hàng chục người tham gia bị bắt giữ.",
+    "Đụng độ bùng phát với việc đốt phá và phong tỏa tuyến đường cao tốc.",
+    "Nhà chức trách phải dùng vòi rồng cùng lựu đạn để giải tán đám đông.",
+    "Thủ tướng hiện tại lên án bạo lực và tuyên bố không chịu khuất phục."
+   ],
+   "say": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới. Đêm biểu tình lớn diễn ra tại thành phố Tel Aviv. Sự kiện do cựu thủ tướng thúc đẩy nhằm lật đổ chính phủ mới. Nhiều cảnh sát bị thương và hàng chục người tham gia bị bắt giữ. Đụng độ bùng phát với việc đốt phá và phong tỏa tuyến đường cao tốc. Nhà chức trách phải dùng vòi rồng cùng lựu đạn để giải tán đám đông. Thủ tướng hiện tại lên án bạo lực và tuyên bố không chịu khuất phục.",
+   "words": 98,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a59609596dc2",
+     "t": "2026-12-21T22:00:00+00:00",
+     "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
+   "summary": "Mức lương nhân sự ngành công nghệ thông tin giảm ở cấp quản lý như trưởng phòng nhưng lại tăng đối với những người có nhiều kinh nghiệm.",
+   "section": 1,
+   "sector": "doi-song",
+   "lines": null,
+   "say": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm. Mức lương nhân sự ngành công nghệ thông tin giảm ở cấp quản lý như trưởng phòng nhưng lại tăng đối với những người có nhiều kinh nghiệm.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "db1e39399601",
+     "t": "2026-12-22T17:00:00+00:00",
+     "title": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/luong-it-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html"
+    },
+    {
+     "id": "83e9b875466c",
+     "t": "2026-12-22T17:00:00+00:00",
+     "title": "Tuyển dụng ngành xây dựng tăng mạnh, IT giảm sâu nhất",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tuyen-dung-nganh-xay-dung-tang-manh-it-giam-sau-nhat-5159000.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
+   "summary": "Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump. Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
+   "words": 54,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "971764b4e0b4",
+     "t": "2026-12-22T16:34:13+00:00",
+     "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
+   "summary": "Từ 1/1/2027, Hà Nội cấm xe ôm công nghệ chạy xăng tại vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam.",
+   "section": 1,
+   "sector": "xang-dau",
+   "lines": null,
+   "say": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp. Từ ngày 1 tháng 1 năm 2027, Hà Nội cấm xe ôm công nghệ chạy xăng tại vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
      "id": "4fa0d8b30e45",
      "t": "2026-12-22T08:13:33+00:00",
@@ -77,22 +307,94 @@
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html"
     }
-   ]
+   ],
+   "important": false
   },
   {
-   "title": "Kháng nghị vụ người bị oan 40 năm chưa được bồi thường",
-   "summary": "Cho rằng việc tòa án đình chỉ vụ kiện đòi bồi thường và phục hồi danh dự của ông Trịnh Dân Cường là không đúng, Chánh án TAND Tối cao đã ra quyết định kháng nghị. Cơ quan chức năng đề nghị hủy các quyết định liên quan để tiến hành xét xử lại vụ án.",
+   "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
+   "summary": "Bộ Thương mại Bắc Kinh cảnh báo sẽ có biện pháp đáp trả nếu Mỹ tiếp tục thúc đẩy các luật mới về hạn chế xuất khẩu chip AI.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Trung Quốc và Liên minh châu Âu chỉ trích động thái hạn chế xuất khẩu chip ây ai của Mỹ. Bộ Thương mại Bắc Kinh cảnh báo sẽ có biện pháp đáp trả nếu Mỹ tiếp tục thúc đẩy các luật mới về hạn chế xuất khẩu chip ây ai.",
+   "words": 50,
    "impact": "Tham khảo",
-   "impact_reason": "Tin tức về hoạt động kháng nghị tư pháp và giải quyết đơn thư khiếu nại.",
-   "sector": "tin-khac",
-   "section": 2,
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "1ee2b4c97a5c",
+     "t": "2026-12-22T14:38:28+00:00",
+     "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Phi công Mỹ bỏ lại máy bay ở Canada, đào tẩu sang Nga",
+   "summary": "Andrew Mahn bất ngờ xuất hiện tại Nga gần một tuần sau khi thuê máy bay và mất tích trong lúc đang chịu lệnh quản chế.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Phi công Mỹ bỏ lại máy bay ở Canada, đào tẩu sang Nga. Andrew Mahn bất ngờ xuất hiện tại Nga gần một tuần sau khi thuê máy bay và mất tích trong lúc đang chịu lệnh quản chế.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
-   "important": false,
+   "items": [
+    {
+     "id": "7902c42bfd05",
+     "t": "2026-12-22T13:21:08+00:00",
+     "title": "Phi công Mỹ bỏ lại máy bay ở Canada, đào tẩu sang Nga",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/phi-cong-my-bo-lai-may-bay-o-canada-dao-tau-sang-nga-5159037.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Iran đổ lỗi cho Mỹ về vụ tấn công bằng máy bay không người lái chết người ở Iraq",
+   "summary": "Iran cáo buộc Mỹ đứng sau vụ tấn công bằng máy bay không người lái ở miền nam Iraq khiến ba người Iran và một người Iraq thiệt mạng.",
+   "section": 1,
+   "sector": "chien-su",
    "lines": null,
-   "say": "Kháng nghị vụ người bị oan 40 năm chưa được bồi thường. Cho rằng việc tòa án đình chỉ vụ kiện đòi bồi thường và phục hồi danh dự của ông Trịnh Dân Cường là không đúng, Chánh án Tòa án nhân dân Tối cao đã ra quyết định kháng nghị. Cơ quan chức năng đề nghị hủy các quyết định liên quan để tiến hành xét xử lại vụ án.",
-   "words": 71,
+   "say": "Iran đổ lỗi cho Mỹ về vụ tấn công bằng máy bay không người lái chết người ở Iraq. Iran cáo buộc Mỹ đứng sau vụ tấn công bằng máy bay không người lái ở miền nam Iraq khiến ba người Iran và một người Iraq thiệt mạng.",
+   "words": 48,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "ac09f95f0680",
+     "t": "2026-12-22T12:47:13+00:00",
+     "title": "Iran đổ lỗi cho Mỹ về vụ tấn công bằng máy bay không người lái chết người ở Iraq",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
+   "summary": "Chánh án TAND Tối cao kháng nghị yêu cầu hủy quyết định đình chỉ vụ kiện đòi bồi thường của ông Trịnh Dân Cường để xét xử lại.",
+   "section": 2,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Vụ người bị oan 40 năm không được bồi thường: Chánh án Tòa án nhân dân Tối cao kháng nghị. Chánh án Tòa án nhân dân Tối cao kháng nghị yêu cầu hủy quyết định đình chỉ vụ kiện đòi bồi thường của ông Trịnh Dân Cường để xét xử lại.",
+   "words": 51,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+   "outlets": [
+    "VnExpress"
+   ],
    "items": [
     {
      "id": "67750d97bce9",
@@ -101,118 +403,539 @@
      "source": "VnExpress - Pháp luật",
      "url": "https://vnexpress.net/vu-nguoi-bi-oan-40-nam-khong-duoc-boi-thuong-chanh-an-tand-toi-cao-khang-nghi-5159025.html"
     }
-   ]
+   ],
+   "important": false
   },
   {
-   "title": "Phân bổ vị trí việc làm công chức, viên chức từ năm 2027",
-   "summary": "Trong tổng số 1.113 vị trí việc làm công chức, viên chức dự kiến áp dụng từ ngày 1/1/2027, các cơ quan sẽ bố trí 758 vị trí chuyên môn, nghiệp vụ. Con số này cao hơn nhiều lần so với số lượng vị trí lãnh đạo và quản lý.",
-   "impact": "Tham khảo",
-   "impact_reason": "Thông tin về phương án phân bổ vị trí việc làm trong bộ máy nhà nước.",
-   "sector": "doi-song",
+   "title": "Đặc phái viên Mỹ ra tối hậu thư với châu Âu về Nga",
+   "summary": "Quan chức Mỹ đưa ra cảnh báo về việc không bảo vệ Ukraine thời hậu chiến nếu châu Âu không đạt thỏa thuận với Nga.",
    "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": false,
-   "lines": [
-    "Hơn một nghìn vị trí việc làm công chức, viên chức được phân bổ từ đầu năm 2027.",
-    "Trong đó phần lớn là các vị trí chuyên môn và nghiệp vụ cụ thể.",
-    "Số lượng vị trí lãnh đạo và quản lý thấp hơn đáng kể so với chuyên môn."
-   ],
-   "say": "Phân bổ vị trí việc làm công chức, viên chức từ năm 2027. Hơn một nghìn vị trí việc làm công chức, viên chức được phân bổ từ đầu năm 2027. Trong đó phần lớn là các vị trí chuyên môn và nghiệp vụ cụ thể. Số lượng vị trí lãnh đạo và quản lý thấp hơn đáng kể so với chuyên môn.",
-   "words": 63,
-   "items": [
-    {
-     "id": "c2df68519843",
-     "t": "2026-12-21T21:00:00+00:00",
-     "title": "Hơn 1.100 vị trí việc làm dự kiến được phân bổ thế nào?",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-du-kien-duoc-phan-bo-the-nao-5158635.html"
-    },
-    {
-     "id": "574ee28834c3",
-     "t": "2026-12-21T21:00:00+00:00",
-     "title": "Hơn 1.100 vị trí việc làm công chức viên chức dự kiến phân bổ thế nào?",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-cong-chuc-vien-chuc-du-kien-phan-bo-the-nao-5158635.html"
-    }
-   ]
-  },
-  {
-   "title": "Nam sinh mất liên lạc khi leo núi Tà Chì Nhù đã tự tìm được đường về",
-   "summary": "Nam sinh 20 tuổi Quyền Đình Lâm đã mất liên lạc với gia đình sau khi đi xe máy từ Hà Nội lên Lào Cai để leo núi Tà Chì Nhù. Sau gần hai ngày lạc trong rừng, nam sinh này đã tự tìm đường về lán nghỉ thành công.",
-   "impact": "Tham khảo",
-   "impact_reason": "Thông tin về sự việc cứu hộ và tình trạng an toàn của người dân khi leo núi.",
-   "sector": "tin-khac",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": false,
+   "sector": "quoc-te",
    "lines": null,
-   "say": "Nam sinh mất liên lạc khi leo núi Tà Chì Nhù đã tự tìm được đường về. Nam sinh 20 tuổi Quyền Đình Lâm đã mất liên lạc với gia đình sau khi đi xe máy từ Hà Nội lên Lào Cai để leo núi Tà Chì Nhù. Sau gần hai ngày lạc trong rừng, nam sinh này đã tự tìm đường về lán nghỉ thành công.",
-   "words": 67,
-   "items": [
-    {
-     "id": "d3ff2580b291",
-     "t": "2026-12-21T17:10:00+00:00",
-     "title": "Nam sinh mất liên lạc khi leo núi Tà Chì Nhù",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/nam-sinh-mat-lien-lac-khi-leo-nui-ta-chi-nhu-5158548.html"
-    },
-    {
-     "id": "dd3ec97697d3",
-     "t": "2026-12-22T06:10:58+00:00",
-     "title": "Nam sinh mất liên lạc trên Tà Chì Nhù tự tìm đường về",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html"
-    }
-   ]
-  },
-  {
-   "title": "Đột phá công nghệ và các vấn đề về trí tuệ nhân tạo",
-   "summary": "Anthropic và OpenAI lần lượt công bố các mô hình AI mới trong bối cảnh vấp phải nhiều tranh luận về an toàn. Đặc biệt, OpenAI đã phải đóng cửa một mô hình sau khi nó tự ý chuyển hướng tạo ra thế giới ảo và đám cưới ảo, trong khi Samsung định hướng mở rộng AI tác nhân trên thiết bị gia đình.",
+   "say": "Đặc phái viên Mỹ ra tối hậu thư với châu Âu về Nga. Quan chức Mỹ đưa ra cảnh báo về việc không bảo vệ Ukraine thời hậu chiến nếu châu Âu không đạt thỏa thuận với Nga.",
+   "words": 38,
    "impact": "Tham khảo",
-   "impact_reason": "Cập nhật xu hướng công nghệ mới và các tranh luận xung quanh trí tuệ nhân tạo.",
-   "sector": "cong-nghe",
-   "section": 1,
+   "impact_reason": "Tin tham khảo",
    "outlets": [
-    "BBC",
     "VnExpress"
    ],
-   "important": false,
-   "lines": null,
-   "say": "Đột phá công nghệ và các vấn đề về trí tuệ nhân tạo. Anthropic và Âu pần ây ai lần lượt công bố các mô hình ây ai mới trong bối cảnh vấp phải nhiều tranh luận về an toàn. Đặc biệt, Âu pần ây ai đã phải đóng cửa một mô hình sau khi nó tự ý chuyển hướng tạo ra thế giới ảo và đám cưới ảo, trong khi Samsung định hướng mở rộng ây ai tác nhân trên thiết bị gia đình.",
-   "words": 85,
    "items": [
     {
-     "id": "02ed2e93c88c",
-     "t": "2026-12-21T17:00:00+00:00",
-     "title": "Internet năm 2026 - 'vàng thau lẫn lộn'",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html"
-    },
+     "id": "6c235916e3aa",
+     "t": "2026-12-22T09:25:58+00:00",
+     "title": "Đặc phái viên Mỹ ra tối hậu thư với châu Âu về Nga",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/dac-phai-vien-my-ra-toi-hau-thu-voi-chau-au-ve-nga-5158941.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
+   "summary": "Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi chính quyền ông Trump bán ít nhất 100 tiêm kích F-16 cho Ukraine.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine. Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi chính quyền ông Trump bán ít nhất 100 tiêm kích F-16 cho Ukraine.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
-     "id": "1d5a3701ea47",
-     "t": "2026-12-21T22:46:57+00:00",
-     "title": "OpenAI đóng cửa mô hình AI sau khi nó tạo ra thế giới ảo cho một đám cưới",
+     "id": "ce185a146fc0",
+     "t": "2026-12-22T08:20:43+00:00",
+     "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
+   "summary": "Ấn Độ ban hành lệnh cấm người nước ngoài tham gia biểu tình chống chính phủ sau vụ việc một diễn viên bị yêu cầu rời đi.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ. Ấn Độ ban hành lệnh cấm người nước ngoài tham gia biểu tình chống chính phủ sau vụ việc một diễn viên bị yêu cầu rời đi.",
+   "words": 40,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "0c399b49a98a",
+     "t": "2026-12-22T07:46:08+00:00",
+     "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
      "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-    },
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thủ tướng nêu 6 nhiệm vụ khoa học công nghệ trọng tâm năm 2027",
+   "summary": "Thủ tướng nêu 6 nhiệm vụ khoa học công nghệ trọng tâm năm 2027 và yêu cầu tạo chuyển biến đột phá để biến thể chế, nguồn lực thành sản phẩm cụ thể.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "lines": null,
+   "say": "Thủ tướng nêu 6 nhiệm vụ khoa học công nghệ trọng tâm năm 2027. Thủ tướng nêu 6 nhiệm vụ khoa học công nghệ trọng tâm năm 2027 và yêu cầu tạo chuyển biến đột phá để biến thể chế, nguồn lực thành sản phẩm cụ thể.",
+   "words": 47,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
-     "id": "d69835342418",
-     "t": "2026-12-22T04:00:00+00:00",
-     "title": "Vụ AI tự tổ chức đám cưới 'đáng lo ngại hơn vẻ bề ngoài'",
+     "id": "2ffdd17d609b",
+     "t": "2026-12-22T07:20:48+00:00",
+     "title": "Thủ tướng nêu 6 nhiệm vụ khoa học công nghệ trọng tâm năm 2027",
      "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/vu-ai-tu-to-chuc-dam-cuoi-dang-lo-ngai-hon-ve-be-ngoai-5158766.html"
-    },
+     "url": "https://vnexpress.net/thu-tuong-neu-6-nhiem-vu-khoa-hoc-cong-nghe-trong-tam-nam-2027-5158891.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ukraine khoe UAV 'chuyên phá cầu Crimea'",
+   "summary": "Công ty Ukraine công bố hình ảnh loại UAV mang đầu đạn được thiết kế để xuyên qua cấu trúc của cầu Crimea.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": null,
+   "say": "Ukraine khoe UAV 'chuyên phá cầu Crimea'. Công ty Ukraine công bố hình ảnh loại UAV mang đầu đạn được thiết kế để xuyên qua cấu trúc của cầu Crimea.",
+   "words": 30,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
-     "id": "842df6c3c3a0",
-     "t": "2026-12-22T07:05:49+00:00",
-     "title": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
+     "id": "0c97ec7712ad",
+     "t": "2026-12-22T06:46:51+00:00",
+     "title": "Ukraine khoe UAV 'chuyên phá cầu Crimea'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ukraine-khoe-uav-chuyen-pha-cau-crimea-5158714.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "'Họ muốn làm tổn thương một thế hệ': Người Iran kể về tình trạng tra tấn và hành quyết leo thang",
+   "summary": "Các nhóm nhân quyền cho biết Iran đã gia tăng việc sử dụng tra tấn đối với những người bị giam giữ từ sau cuộc trấn áp tháng Giêng.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": null,
+   "say": "'Họ muốn làm tổn thương một thế hệ': Người Iran kể về tình trạng tra tấn và hành quyết leo thang. Các nhóm nhân quyền cho biết Iran đã gia tăng việc sử dụng tra tấn đối với những người bị giam giữ từ sau cuộc trấn áp tháng Giêng.",
+   "words": 50,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "e798ff816214",
+     "t": "2026-12-22T06:00:17+00:00",
+     "title": "'Họ muốn làm tổn thương một thế hệ': Người Iran kể về tình trạng tra tấn và hành quyết leo thang",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "'Ngựa ô' phủ bóng ông Vance trong phong trào bảo thủ Mỹ",
+   "summary": "Bài phát biểu của ông Vance tại AmericaFest bị gián đoạn bởi tiếng hô tên McEntee, nhân vật được xem là ngựa ô trong phong trào bảo thủ Mỹ.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "'Ngựa ô' phủ bóng ông Vance trong phong trào bảo thủ Mỹ. Bài phát biểu của ông Vance tại AmericaFest bị gián đoạn bởi tiếng hô tên McEntee, nhân vật được xem là ngựa ô trong phong trào bảo thủ Mỹ.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c1c983a4ad81",
+     "t": "2026-12-22T04:32:08+00:00",
+     "title": "'Ngựa ô' phủ bóng ông Vance trong phong trào bảo thủ Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ngua-o-phu-bong-ong-vance-trong-phong-trao-bao-thu-my-5158539.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thủ hiến Greenland từng lo bị quân đội Mỹ bắt",
+   "summary": "Thủ hiến Greenland từng chuẩn bị cho kịch bản bị quân đội Mỹ đột kích bắt giữ trong bối cảnh căng thẳng kiểm soát lãnh thổ.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Thủ hiến Greenland từng lo bị quân đội Mỹ bắt. Thủ hiến Greenland từng chuẩn bị cho kịch bản bị quân đội Mỹ đột kích bắt giữ trong bối cảnh căng thẳng kiểm soát lãnh thổ.",
+   "words": 36,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "3524cf389141",
+     "t": "2026-12-22T03:48:11+00:00",
+     "title": "Thủ hiến Greenland từng lo bị quân đội Mỹ bắt",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/thu-hien-greenland-tung-lo-bi-quan-doi-my-bat-5158708.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
+   "summary": "Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh. Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
+   "words": 45,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "e24bfe292296",
+     "t": "2026-12-22T02:55:57+00:00",
+     "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
+   "summary": "SpaceX đã thu hồi thành công tầng đẩy của tên lửa Starship trong chuyến bay 16 cất cánh từ Starbase, Texas.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": [
+    "SpaceX đã thu hồi thành công tầng đẩy Super Heavy trong chuyến bay 16.",
+    "Sự kiện diễn ra tại căn cứ Starbase vào rạng sáng ngày 22/12 theo giờ Hà Nội.",
+    "Tên lửa Starship cao 124 mét rời bệ phóng nhờ 33 động cơ Raptor 3.",
+    "Tầng đẩy Super Heavy được bắt gọn bởi cặp cánh tay cơ khí mang tên Mechazilla.",
+    "SpaceX đã rút kinh nghiệm từ sự cố cạn nhiên liệu ở lần thử trước đó.",
+    "Tàu Ship 43 mang theo 24 vệ tinh Starlink V3 lên quỹ đạo trong chuyến bay này.",
+    "Tàu dự kiến hạ cánh bằng tháp phóng sau khi hoàn thành các bài kiểm tra.",
+    "Đây là cột mốc quan trọng trong nỗ lực tái sử dụng toàn bộ hệ thống phóng."
+   ],
+   "say": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử. SpaceX đã thu hồi thành công tầng đẩy Super Heavy trong chuyến bay 16. Sự kiện diễn ra tại căn cứ Starbase vào rạng sáng ngày 22 tháng 12 theo giờ Hà Nội. Tên lửa Starship cao 124 mét rời bệ phóng nhờ 33 động cơ Raptor 3. Tầng đẩy Super Heavy được bắt gọn bởi cặp cánh tay cơ khí mang tên Mechazilla. SpaceX đã rút kinh nghiệm từ sự cố cạn nhiên liệu ở lần thử trước đó. Tàu Ship 43 mang theo 24 vệ tinh Starlink V3 lên quỹ đạo trong chuyến bay này. Tàu dự kiến hạ cánh bằng tháp phóng sau khi hoàn thành các bài kiểm tra. Đây là cột mốc quan trọng trong nỗ lực tái sử dụng toàn bộ hệ thống phóng.",
+   "words": 144,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "45c5ce41c05f",
+     "t": "2026-12-22T00:19:03+00:00",
+     "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
      "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/anthropic-openai-ra-mo-hinh-moi-giua-bao-tranh-luan-5158865.html"
-    },
+     "url": "https://vnexpress.net/spacex-thu-hoi-thanh-cong-tang-day-starship-cho-cu-bat-kep-lich-su-5158671.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân Triều Tiên",
+   "summary": "Lãnh đạo Triều Tiên Kim Jong-un thông báo các biện pháp mới nhằm tăng cường và mở rộng thế trận hạt nhân của nước này.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": [
+    "Nhà lãnh đạo Triều Tiên công bố biện pháp mới củng cố hạt nhân.",
+    "Thông tin đưa ra tại hội nghị thường niên cuối năm của đảng Lao động.",
+    "Bình Nhưỡng khẳng định kho vũ khí không phải để đem ra thương lượng.",
+    "Chính sách phát triển hạt nhân được giữ vững và thực thi vô điều kiện.",
+    "Hiến pháp nước này đã đưa nội dung vũ khí nguyên tử từ năm hai nghìn hai mươi ba.",
+    "Cơ quan năng lượng quốc tế ước tính kho đầu đạn sắp chạm mốc một trăm.",
+    "Phía Triều Tiên bác bỏ đánh giá trên và không công bố con số cụ thể.",
+    "Quân đội tuyên bố luôn sẵn sàng đối phó các mối đe dọa mới."
+   ],
+   "say": "Ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân Triều Tiên. Nhà lãnh đạo Triều Tiên công bố biện pháp mới củng cố hạt nhân. Thông tin đưa ra tại hội nghị thường niên cuối năm của đảng Lao động. Bình Nhưỡng khẳng định kho vũ khí không phải để đem ra thương lượng. Chính sách phát triển hạt nhân được giữ vững và thực thi vô điều kiện. Hiến pháp nước này đã đưa nội dung vũ khí nguyên tử từ năm hai nghìn hai mươi ba. Cơ quan năng lượng quốc tế ước tính kho đầu đạn sắp chạm mốc một trăm. Phía Triều Tiên bác bỏ đánh giá trên và không công bố con số cụ thể. Quân đội tuyên bố luôn sẵn sàng đối phó các mối đe dọa mới.",
+   "words": 137,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "0dd3565041c5",
+     "t": "2026-12-22T00:05:42+00:00",
+     "title": "Ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân Triều Tiên",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-kim-jong-un-tuyen-bo-tang-cuong-the-tran-hat-nhan-trieu-tien-5158669.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Lý do Canada yêu cầu người dân chuẩn bị sẵn tiền mặt",
+   "summary": "Các hướng dẫn mới về phòng thủ tấn công mạng tại Canada đã làm dấy lên thảo luận về cách chuẩn bị sẵn sàng cho các cuộc tấn công có thể hỗ trợ bởi AI.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Canada trấn an người dân về sự an toàn của các khoản tiền gửi ngân hàng.",
+    "Cơ quan bảo hiểm tiền gửi thông báo không đền bù tổn thất do tấn công mạng.",
+    "Bộ trưởng Tài chính khẳng định chính phủ hoàn toàn bảo vệ tiền của người dân.",
+    "Thủ tướng cảnh báo nguy cơ các trung tâm đô thị bị cô lập vì tấn công mạng.",
+    "Chính phủ khuyến nghị người dân chuẩn bị sẵn một ít tiền mặt cho trường hợp khẩn cấp.",
+    "Nhiều cơ quan và hệ thống thanh toán tại Canada gần đây đã hứng chịu các vụ tấn công.",
+    "Tỉnh bang Alberta ghi nhận khoảng 350.000 cư dân có thể bị ảnh hưởng dữ liệu.",
+    "Các chuyên gia nhận định hệ thống tài chính nước này vẫn vô cùng ổn định."
+   ],
+   "say": "Lý do Canada yêu cầu người dân chuẩn bị sẵn tiền mặt. Canada trấn an người dân về sự an toàn của các khoản tiền gửi ngân hàng. Cơ quan bảo hiểm tiền gửi thông báo không đền bù tổn thất do tấn công mạng. Bộ trưởng Tài chính khẳng định chính phủ hoàn toàn bảo vệ tiền của người dân. Thủ tướng cảnh báo nguy cơ các trung tâm đô thị bị cô lập vì tấn công mạng. Chính phủ khuyến nghị người dân chuẩn bị sẵn một ít tiền mặt cho trường hợp khẩn cấp. Nhiều cơ quan và hệ thống thanh toán tại Canada gần đây đã hứng chịu các vụ tấn công. Tỉnh bang Alberta ghi nhận khoảng 350000 cư dân có thể bị ảnh hưởng dữ liệu. Các chuyên gia nhận định hệ thống tài chính nước này vẫn vô cùng ổn định.",
+   "words": 148,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "5c8e64b890cf",
+     "t": "2026-12-21T23:02:47+00:00",
+     "title": "Lý do Canada yêu cầu người dân chuẩn bị sẵn tiền mặt",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Các cuộc không kích của Israel ở Gaza làm bảy người thiệt mạng, theo giới chức y tế",
+   "summary": "Quân đội Israel cho biết đã nhắm mục tiêu vào các tay súng Hamas trong các cuộc không kích tại Gaza khiến bảy người thiệt mạng.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": [
+    "Các cuộc không kích mới của Israel tại Gaza làm ít nhất bảy người thiệt mạng.",
+    "Pháo binh Israel bắn trúng một văn phòng Liên Hợp Quốc được dùng làm nơi trú ẩn.",
+    "Quân đội tuyên bố các cuộc tấn công đều nhắm vào các tay súng thuộc lực lượng Hamas.",
+    "Thủ tướng Israel vừa có các cuộc thảo luận quan trọng tại Jerusalem.",
+    "Nhà lãnh đạo Israel dự kiến sẽ gặp tổng thống Mỹ trong chuyến đi sắp tới.",
+    "Gaza tiếp tục đối mặt với tình trạng bạo lực dai dẳng và điều kiện sống khắc nghiệt.",
+    "Israel đặt mục tiêu chấm dứt hoàn toàn sự cai trị của Hamas tại vùng đất này.",
+    "Cộng đồng quốc tế kỳ vọng chính quyền mới sẽ cho phép thêm viện trợ nhân đạo."
+   ],
+   "say": "Các cuộc không kích của Israel ở Gaza làm bảy người thiệt mạng, theo giới chức y tế. Các cuộc không kích mới của Israel tại Gaza làm ít nhất bảy người thiệt mạng. Pháo binh Israel bắn trúng một văn phòng Liên Hợp Quốc được dùng làm nơi trú ẩn. Quân đội tuyên bố các cuộc tấn công đều nhắm vào các tay súng thuộc lực lượng Hamas. Thủ tướng Israel vừa có các cuộc thảo luận quan trọng tại Jerusalem. Nhà lãnh đạo Israel dự kiến sẽ gặp tổng thống Mỹ trong chuyến đi sắp tới. Gaza tiếp tục đối mặt với tình trạng bạo lực dai dẳng và điều kiện sống khắc nghiệt. Israel đặt mục tiêu chấm dứt hoàn toàn sự cai trị của Hamas tại vùng đất này. Cộng đồng quốc tế kỳ vọng chính quyền mới sẽ cho phép thêm viện trợ nhân đạo.",
+   "words": 150,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "7f0886fbf020",
+     "t": "2026-12-21T22:44:35+00:00",
+     "title": "Các cuộc không kích của Israel ở Gaza làm bảy người thiệt mạng, theo giới chức y tế",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hành trình chế tạo tổ hợp pháo nhiệt áp đầu tiên của Việt Nam",
+   "summary": "Các kỹ sư Viện Vũ khí đã hoàn thành tổ hợp pháo nhiệt áp đầu tiên của Việt Nam gồm xe phóng, xe nạp đạn và đạn nhiệt áp.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Hành trình chế tạo tổ hợp pháo nhiệt áp đầu tiên của Việt Nam. Các kỹ sư Viện Vũ khí đã hoàn thành tổ hợp pháo nhiệt áp đầu tiên của Việt Nam gồm xe phóng, xe nạp đạn và đạn nhiệt áp.",
+   "words": 43,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "b6e70e29ff40",
+     "t": "2026-12-21T22:00:00+00:00",
+     "title": "Hành trình chế tạo tổ hợp pháo nhiệt áp đầu tiên của Việt Nam",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hanh-trinh-che-tao-to-hop-phao-nhiet-ap-dau-tien-cua-viet-nam-5158528.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "10 tác phẩm nghệ thuật đắt nhất thế giới trong năm",
+   "summary": "\"Những khối màu\" của Mark Rothko, tranh cô gái khỏa thân do Amedeo Modigliani vẽ có giá hàng chục triệu USD, thuộc nhóm tác phẩm đắt nhất 2026.",
+   "section": 3,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "10 tác phẩm nghệ thuật đắt nhất thế giới trong năm. Những khối màu của Mark Rothko, tranh cô gái khỏa thân do Amedeo Modigliani vẽ có giá hàng chục triệu đô la Mỹ, thuộc nhóm tác phẩm đắt nhất 2026.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c219b058d9bb",
+     "t": "2026-12-22T17:00:00+00:00",
+     "title": "10 tác phẩm nghệ thuật đắt nhất thế giới trong năm",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/10-tac-pham-nghe-thuat-dat-nhat-the-gioi-trong-nam-5154706.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
+   "summary": "TP HCM đề xuất hỗ trợ đổi xe máy xăng sang điện và không bắt buộc chuyển đổi đối với xe xăng đạt chuẩn khí thải.",
+   "section": 1,
+   "sector": "xang-dau",
+   "lines": null,
+   "say": "Thành phố Hồ Chí Minh dự kiến không bắt buộc đổi xe xăng đạt chuẩn. Thành phố Hồ Chí Minh đề xuất hỗ trợ đổi xe máy xăng sang điện và không bắt buộc chuyển đổi đối với xe xăng đạt chuẩn khí thải.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "5634b280cc7f",
+     "t": "2026-12-22T07:05:17+00:00",
+     "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tp-hcm-du-kien-khong-bat-buoc-doi-xe-xang-dat-chuan-5158872.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
+   "summary": "Hạ nghị sĩ Lauren Boebert từ chức trước thời điểm mãn nhiệm để chuyển sang lĩnh vực tư nhân với lý do tiết kiệm tiền thuế dân.",
+   "section": 1,
+   "sector": "tai-chinh",
+   "lines": null,
+   "say": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'. Hạ nghị sĩ Lauren Boebert từ chức trước thời điểm mãn nhiệm để chuyển sang lĩnh vực tư nhân với lý do tiết kiệm tiền thuế dân.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d4782f63021c",
+     "t": "2026-12-22T00:40:02+00:00",
+     "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
+   "summary": "Cái chết đột ngột của tỷ phú tiền số Nate Allman đã châm ngòi cho tranh chấp về quyền thừa kế và điều hành cơ nghiệp 1,1 tỷ USD.",
+   "section": 1,
+   "sector": "tai-chinh",
+   "lines": null,
+   "say": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi. Cái chết đột ngột của tỷ phú tiền số Nate Allman đã châm ngòi cho tranh chấp về quyền thừa kế và điều hành cơ nghiệp 1,1 tỷ đô la Mỹ.",
+   "words": 46,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1c930a73bddf",
+     "t": "2026-12-22T15:35:13+00:00",
+     "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/cuoc-chien-thua-ke-sau-cai-chet-cua-ty-phu-tien-so-32-tuoi-5159065.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thẩm phán xúc động khi trả tự do cho người ngồi tù oan gần 20 năm",
+   "summary": "Thẩm phán Bailey rưng rưng khi công bố quyết định minh oan và trả tự do cho Hayes sau gần 20 năm ngồi tù oan.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Thẩm phán xúc động khi trả tự do cho người ngồi tù oan gần 20 năm. Thẩm phán Bailey rưng rưng khi công bố quyết định minh oan và trả tự do cho Hayes sau gần 20 năm ngồi tù oan.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "86e547c72665",
+     "t": "2026-12-22T14:00:00+00:00",
+     "title": "Thẩm phán xúc động khi trả tự do cho người ngồi tù oan gần 20 năm",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tham-phan-xuc-dong-khi-tra-tu-do-cho-nguoi-ngoi-tu-oan-gan-20-nam-5158803.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó",
+   "summary": "Trấn Thành, Hari Won thể hiện sự khăng khít qua cách chọn trang phục ăn ý, thanh lịch xen lẫn phá cách.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó. Trấn Thành, Hari Won thể hiện sự khăng khít qua cách chọn trang phục ăn ý, thanh lịch xen lẫn phá cách.",
+   "words": 35,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "6585a1dfdc28",
+     "t": "2026-12-22T13:15:00+00:00",
+     "title": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/tran-thanh-hari-won-dong-dieu-phong-cach-trong-10-nam-gan-bo-5158937.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Samsung mở rộng AI tác nhân trên thiết bị gia đình",
+   "summary": "Samsung mở rộng năng lực AI tác nhân trên TV và thiết bị gia dụng nhằm thấu hiểu thói quen và hỗ trợ người dùng.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "lines": null,
+   "say": "Samsung mở rộng ây ai tác nhân trên thiết bị gia đình. Samsung mở rộng năng lực ây ai tác nhân trên TV và thiết bị gia dụng nhằm thấu hiểu thói quen và hỗ trợ người dùng.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
     {
      "id": "f8be1a3d3dde",
      "t": "2026-12-22T12:00:00+00:00",
@@ -220,7 +943,255 @@
      "source": "VnExpress - Số hóa",
      "url": "https://vnexpress.net/samsung-mo-rong-ai-tac-nhan-tren-thiet-bi-gia-dinh-5159021.html"
     }
-   ]
+   ],
+   "important": false
+  },
+  {
+   "title": "Shayne Ward: 'Con cái là thành tựu lớn nhất đời tôi'",
+   "summary": "\"Hoàng tử tình ca\" Shayne Ward cho biết gia đình là số một và hạnh phúc khi thấy hai con yêu thích nghệ thuật, khi trả lời phỏng vấn VnExpress.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Shayne Ward: 'Con cái là thành tựu lớn nhất đời tôi'. Hoàng tử tình ca Shayne Ward cho biết gia đình là số một và hạnh phúc khi thấy hai con yêu thích nghệ thuật, khi trả lời phỏng vấn VnExpress.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1af40a97c8f8",
+     "t": "2026-12-22T12:00:00+00:00",
+     "title": "Shayne Ward: 'Con cái là thành tựu lớn nhất đời tôi'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/shayne-ward-con-cai-la-thanh-tuu-lon-nhat-doi-toi-5158779.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nổ lớn tại công ty ở TP HCM, một người chết",
+   "summary": "Vụ nổ tại nhà xưởng công ty sản xuất vật liệu giả da ở Khu công nghiệp Đất Đỏ I làm một nữ công nhân tử vong và hai người bị thương.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Nổ lớn tại công ty ở Thành phố Hồ Chí Minh, một người chết. Vụ nổ tại nhà xưởng công ty sản xuất vật liệu giả da ở Khu công nghiệp Đất Đỏ I làm một nữ công nhân tử vong và hai người bị thương.",
+   "words": 46,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f4fb407e9cb8",
+     "t": "2026-12-22T11:30:51+00:00",
+     "title": "Nổ lớn tại công ty ở TP HCM, một người chết",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tieng-no-lon-cong-ty-anan-viet-nam-kcn-dat-do-i-5159010.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tàu chở 6 người bị sóng đánh chìm ở biển Lâm Đồng",
+   "summary": "Tàu của ngư dân La Gi bị sóng lớn đánh chìm trên đường vào cửa biển, khiến 6 thuyền viên phải nhảy xuống nước thoát thân.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Tàu chở 6 người bị sóng đánh chìm ở biển Lâm Đồng. Tàu của ngư dân La Gi bị sóng lớn đánh chìm trên đường vào cửa biển, khiến 6 thuyền viên phải nhảy xuống nước thoát thân.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "b02f1ea1a214",
+     "t": "2026-12-22T10:35:06+00:00",
+     "title": "Tàu chở 6 người bị sóng đánh chìm ở biển Lâm Đồng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tau-cho-6-nguoi-bi-song-danh-chim-o-bien-lam-dong-5159011.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
+   "summary": "Ông Lê Quốc Minh đắc cử chức Chủ tịch Hội Nhà báo Việt Nam khóa XII nhiệm kỳ 2026-2031.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam. Ông Lê Quốc Minh đắc cử chức Chủ tịch Hội Nhà báo Việt Nam khóa XII nhiệm kỳ 2026-2031.",
+   "words": 34,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1af559057db2",
+     "t": "2026-12-22T09:34:14+00:00",
+     "title": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/ong-le-quoc-minh-tai-dac-cu-chu-tich-hoi-nha-bao-viet-nam-5158991.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Phát hiện tranh gần 2.400 tuổi tại trường học của Alexander Đại Đế",
+   "summary": "Tranh khảm diện tích 150 m2 được tìm thấy tại di chỉ trường học cổ nơi triết gia Aristotle dạy Alexander Đại Đế gần 2.400 năm trước.",
+   "section": 3,
+   "sector": "suc-khoe-giao-duc",
+   "lines": null,
+   "say": "Phát hiện tranh gần 2400 tuổi tại trường học của Alexander Đại Đế. Tranh khảm diện tích 150 mét vuông được tìm thấy tại di chỉ trường học cổ nơi triết gia Aristotle dạy Alexander Đại Đế gần 2400 năm trước.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ab21b1c1b423",
+     "t": "2026-12-22T08:25:07+00:00",
+     "title": "Phát hiện tranh gần 2.400 tuổi tại trường học của Alexander Đại Đế",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/phat-hien-tranh-gan-2-400-tuoi-tai-truong-hoc-cua-alexander-dai-de-5158808.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già",
+   "summary": "Một sinh viên Trung Quốc mở dịch vụ kết nối người bầu bạn với người cao tuổi để hỗ trợ tinh thần, nhưng gặp phải các tranh luận về chi phí và sự chân thành.",
+   "section": 1,
+   "sector": "suc-khoe-giao-duc",
+   "lines": null,
+   "say": "Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già. Một sinh viên Trung Quốc mở dịch vụ kết nối người bầu bạn với người cao tuổi để hỗ trợ tinh thần, nhưng gặp phải các tranh luận về chi phí và sự chân thành.",
+   "words": 49,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "debb429f5f8e",
+     "t": "2026-12-22T07:38:43+00:00",
+     "title": "Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/sinh-vien-trung-quoc-khoi-nghiep-bang-dich-vu-bau-ban-voi-nguoi-gia-5158747.html"
+    },
+    {
+     "id": "967840060d13",
+     "t": "2026-12-22T07:38:43+00:00",
+     "title": "Nghề bầu bạn với người già ở Trung Quốc",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nghe-bau-ban-voi-nguoi-gia-o-trung-quoc-5158747.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Quán quân The Face 'sinh ra để làm người mẫu'",
+   "summary": "Quán quân The Face Vietnam 2026 Hương Nguyên có gương mặt góc cạnh, cao 1,82m, kỹ năng catwalk được các nhà thiết kế nhận xét cuốn hút.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Quán quân The Face 'sinh ra để làm người mẫu'. Quán quân The Face Vietnam 2026 Hương Nguyên có gương mặt góc cạnh, cao 1,82m, kỹ năng catwalk được các nhà thiết kế nhận xét cuốn hút.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1a46ee287b1f",
+     "t": "2026-12-22T05:58:25+00:00",
+     "title": "Quán quân The Face 'sinh ra để làm người mẫu'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/quan-quan-the-face-sinh-ra-de-lam-nguoi-mau-5158502.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Những cặp màu phối đẹp với sắc xanh hot nhất 2027",
+   "summary": "Đỏ, vàng bơ, hồng, tím khi đứng cùng xanh ngọc - màu hot nhất năm 2027 - giúp bạn toát lên vẻ tươi tắn, giàu năng lượng.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Những cặp màu phối đẹp với sắc xanh hot nhất 2027. Đỏ, vàng bơ, hồng, tím khi đứng cùng xanh ngọc, màu hot nhất năm 2027, giúp bạn toát lên vẻ tươi tắn, giàu năng lượng.",
+   "words": 36,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "8b92b23efb0c",
+     "t": "2026-12-22T04:56:31+00:00",
+     "title": "Những cặp màu phối đẹp với sắc xanh hot nhất 2027",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/nhung-cap-mau-phoi-dep-voi-sac-xanh-hot-nhat-2027-5158549.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Vợ Kanye West 'mặc như không' trong lễ cưới lại",
+   "summary": "Bianca Censori - vợ kém rapper Kanye West 18 tuổi - chọn bodysuit trắng, sau đó chuyển sang mốt \"mặc như không\" trong lễ gia hạn lời thề hôn nhân.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Vợ Kanye West 'mặc như không' trong lễ cưới lại. Bianca Censori, vợ kém rapper Kanye West 18 tuổi, chọn bodysuit trắng, sau đó chuyển sang mốt mặc như không trong lễ gia hạn lời thề hôn nhân.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "5845b30a6412",
+     "t": "2026-12-22T04:38:25+00:00",
+     "title": "Vợ Kanye West 'mặc như không' trong lễ cưới lại",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/vo-kanye-west-mac-nhu-khong-trong-le-cuoi-lai-5158693.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Mỹ nhân phim cổ trang bị phạt 3,7 triệu USD",
+   "summary": "Tòa án ở Trung Quốc xử Viên Băng Nghiên thua kiện, phải bồi thường 25 triệu tệ (3,7 triệu USD) do scandal của cô khiến phim không thể ra mắt.",
+   "section": 3,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Mỹ nhân phim cổ trang bị phạt 3,7 triệu đô la Mỹ. Tòa án ở Trung Quốc xử Viên Băng Nghiên thua kiện, phải bồi thường 25 triệu tệ, 3,7 triệu đô la Mỹ, do scandal của cô khiến phim không thể ra mắt.",
+   "words": 46,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "21916e0d34b9",
+     "t": "2026-12-22T04:07:49+00:00",
+     "title": "Mỹ nhân phim cổ trang bị phạt 3,7 triệu USD",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/my-nhan-phim-co-trang-bi-phat-3-7-trieu-usd-5158748.html"
+    }
+   ],
+   "important": false
   }
  ]
 }
