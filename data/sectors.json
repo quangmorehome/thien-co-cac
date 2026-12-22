@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T08:45:15.677933+00:00",
+ "updated": "2026-12-22T16:39:24.992183+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
    "count": 4,
-   "prev": 2,
-   "week": 12,
+   "prev": 3,
+   "week": 13,
    "days": [
     0,
     2,
@@ -15,45 +15,16 @@
     0,
     1,
     3,
-    3
+    4
    ],
-   "outlets": 2,
-   "important": 1,
+   "outlets": 1,
+   "important": 0,
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (2 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo)."
+    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (3 tin)."
    ],
    "stories": [
-    {
-     "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
-     "summary": "Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng \"biện pháp kiên quyết\".",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "db1f9af627a8",
-       "t": "2026-12-21T10:12:12+00:00",
-       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
-      },
-      {
-       "id": "db1f9af627a8-1",
-       "t": "2026-12-22T06:54:51+00:00",
-       "title": "Quốc hội Mỹ thông qua các hạn chế xuất khẩu chip AI sau bê bối Nvidia",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
     {
      "title": "Phú Quốc muốn sớm trở thành khu kinh tế đặc biệt",
      "summary": "Chính quyền Phú Quốc đề nghị Chính phủ sớm công nhận là khu kinh tế đặc biệt để kiện toàn bộ máy trước Tuần lễ Cấp cao APEC 2027.",
@@ -74,6 +45,25 @@
      "important": true
     },
     {
+     "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
+     "summary": "Cái chết đột ngột của Nate Allman châm ngòi tranh chấp về quyền thừa kế và điều hành cơ nghiệp 1,1 tỷ USD.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1c930a73bddf",
+       "t": "2026-12-22T15:35:13+00:00",
+       "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cuoc-chien-thua-ke-sau-cai-chet-cua-ty-phu-tien-so-32-tuoi-5159065.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
      "summary": "Hạ nghị sĩ Lauren Boebert từ chức trước thời điểm mãn nhiệm để chuyển sang lĩnh vực tư nhân với lý do tiết kiệm tiền thuế dân.",
      "impact": "Tham khảo",
@@ -88,6 +78,25 @@
        "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+     "summary": "Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng \"biện pháp kiên quyết\".",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "db1f9af627a8",
+       "t": "2026-12-21T10:12:12+00:00",
+       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
       }
      ],
      "important": false
@@ -169,16 +178,16 @@
      "important": false
     }
    ],
-   "sig": "7|4|2026-12-22T06:17:48+00:00",
+   "sig": "8|4|2026-12-22T15:35:13+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 32,
-   "prev": 25,
-   "week": 189,
+   "count": 34,
+   "prev": 26,
+   "week": 201,
    "days": [
     28,
     34,
@@ -186,15 +195,19 @@
     25,
     23,
     26,
-    22
+    34
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
      "chính phủ",
      6
+    ],
+    [
+     "trung quốc",
+     5
     ],
     [
      "tuyên bố",
@@ -211,49 +224,17 @@
     [
      "thủ tướng",
      4
-    ],
-    [
-     "trung quốc",
-     4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 32 tin, tương đương hôm qua (25 tin).",
+    "Trong 24 giờ qua có 34 tin, tăng 31% so với hôm qua (26 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo).",
-    "Cụm từ xuất hiện nhiều: chính phủ (6), tuyên bố (5), cầu crimea (4), cộng hòa (4)."
+    "Cụm từ xuất hiện nhiều: chính phủ (6), trung quốc (5), tuyên bố (5), cầu crimea (4)."
    ],
    "stories": [
     {
-     "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
-     "summary": "Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng \"biện pháp kiên quyết\".",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "db1f9af627a8",
-       "t": "2026-12-21T10:12:12+00:00",
-       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
-      },
-      {
-       "id": "db1f9af627a8-1",
-       "t": "2026-12-22T06:54:51+00:00",
-       "title": "Quốc hội Mỹ thông qua các hạn chế xuất khẩu chip AI sau bê bối Nvidia",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
-     "summary": "Mức độ bảo vệ dành cho Phó thủ tướng Israel Yair Golan được nâng lên cấp cao nhất do nguy cơ bị người biểu tình cực hữu ám sát.",
+     "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+     "summary": "Lời kêu gọi biểu tình của ông Netanyahu làm gia tăng căng thẳng, bạo lực chính trị và chia rẽ sắc tộc tại Israel.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -306,6 +287,96 @@
      "important": true
     },
     {
+     "title": "Phi công Mỹ bỏ lại máy bay ở Canada, đào tẩu sang Nga",
+     "summary": "Andrew Mahn bất ngờ xuất hiện tại Nga gần một tuần sau khi thuê máy bay rồi mất tích khi đang chịu lệnh quản chế.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "7902c42bfd05",
+       "t": "2026-12-22T13:21:08+00:00",
+       "title": "Phi công Mỹ bỏ lại máy bay ở Canada, đào tẩu sang Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phi-cong-my-bo-lai-may-bay-o-canada-dao-tau-sang-nga-5159037.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
+     "summary": "Nhiều ý kiến cho rằng chính quyền mới sẽ tốt cho kinh tế, trong khi số khác đánh giá chính quyền này quá hữu khuynh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "6b9b56d5bfa3",
+       "t": "2026-12-21T00:27:51+00:00",
+       "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Đặc phái viên Mỹ ra tối hậu thư với châu Âu về Nga",
+     "summary": "Quan chức Mỹ cảnh báo nước này sẽ không cân nhắc bảo vệ Ukraine thời hậu chiến nếu châu Âu không đạt thỏa thuận với Nga.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6c235916e3aa",
+       "t": "2026-12-22T09:25:58+00:00",
+       "title": "Đặc phái viên Mỹ ra tối hậu thư với châu Âu về Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/dac-phai-vien-my-ra-toi-hau-thu-voi-chau-au-ve-nga-5158941.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
+     "summary": "Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi bán ít nhất 100 tiêm kích F-16 cho Ukraine, đề nghị chính quyền ông Trump nhanh chóng thực hiện điều này.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d394ac7c145f",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html"
+      },
+      {
+       "id": "6114585fb844",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Xuất hiện video loạt F-16 Ukraine nằm xưởng, chờ bảo dưỡng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/xuat-hien-video-loat-f-16-ukraine-nam-xuong-cho-bao-duong-5158447.html"
+      },
+      {
+       "id": "ce185a146fc0",
+       "t": "2026-12-22T08:20:43+00:00",
+       "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Ukraine khoe UAV 'chuyên phá cầu Crimea'",
      "summary": "Công ty Ukraine công bố hình ảnh loại UAV mang đầu đạn được thiết kế để xuyên qua cấu trúc của cầu Crimea.",
      "impact": "Tham khảo",
@@ -322,7 +393,7 @@
        "url": "https://vnexpress.net/ukraine-khoe-uav-chuyen-pha-cau-crimea-5158714.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "'Họ muốn làm tổn thương một thế hệ': Người Iran kể về tình trạng tra tấn và hành quyết leo thang",
@@ -361,95 +432,20 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ",
-     "summary": "Vệ binh Hồi giáo Iran thông báo phóng tên lửa tập kích trận địa Patriot của Mỹ tại Kuwait để đáp trả việc vi phạm không phận.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "3fb64add803e",
-       "t": "2026-12-20T12:01:34+00:00",
-       "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html"
-      },
-      {
-       "id": "e77cc20b97cd",
-       "t": "2026-12-20T17:01:41+00:00",
-       "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html"
-      },
-      {
-       "id": "9fd0e3bd2c25",
-       "t": "2026-12-22T04:07:33+00:00",
-       "title": "Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/iran-tuyen-bo-phong-ten-lua-nham-vao-tran-dia-patriot-my-5158728.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Thủ hiến Greenland từng lo bị quân đội Mỹ bắt",
-     "summary": "Thủ hiến Greenland từng chuẩn bị cho kịch bản bị quân đội Mỹ đột kích bắt giữ trong bối cảnh căng thẳng kiểm soát lãnh thổ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "3524cf389141",
-       "t": "2026-12-22T03:48:11+00:00",
-       "title": "Thủ hiến Greenland từng lo bị quân đội Mỹ bắt",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thu-hien-greenland-tung-lo-bi-quan-doi-my-bat-5158708.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-     "summary": "Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e24bfe292296",
-       "t": "2026-12-22T02:55:57+00:00",
-       "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "73|32|2026-12-22T07:38:43+00:00",
+   "sig": "75|34|2026-12-22T15:35:13+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến căng thẳng từ xung đột, biểu tình chính trị cho đến các vấn đề ngoại giao và an ninh toàn cầu. Các sự kiện nổi bật xoay quanh các cuộc tập kích quân sự, bất ổn nội chính tại một số quốc gia và các động thái điều chỉnh trong quan hệ quốc tế.",
+    "overview": "Tình hình quốc tế ghi nhận nhiều điểm nóng về chính trị và xung đột. Các cuộc biểu tình, bạo loạn tại Israel và căng thẳng leo thang giữa các quốc gia thu hút sự chú ý.",
     "points": [
-     "Ukraine thông báo đã thực hiện nhiều cuộc không kích nhằm vào cầu Crimea, khiến dịch vụ giao thông đường sắt phải đình chỉ để giới chức kiểm tra thiệt hại.",
-     "Quốc hội Mỹ lần đầu tiên không thông qua được dự luật ủy quyền quốc phòng thường niên sau nhiều thập kỷ, gây chú ý lớn trong giới chính trị.",
-     "Cư dân Tel Aviv trải qua đêm kinh hoàng khi các cuộc biểu tình chống chính phủ tại đây biến thành bạo loạn và đụng độ.",
-     "Romania đưa ra cáo buộc Nga tấn công ba tàu hàng nằm trong vùng nước thuộc chủ quyền của quốc gia thành viên NATO này.",
-     "Bộ Ngoại giao Mỹ thông báo kế hoạch chuyển giao gói vũ khí trị giá hàng tỷ USD cho đồng minh, vấp phải phản ứng phẫn nộ từ đảng viên Dân chủ."
+     "Cựu thủ tướng Israel kêu gọi lật đổ chính phủ mới, dẫn đến biểu tình bạo loạn và đụng độ với cảnh sát tại Tel Aviv.",
+     "Iran thông báo phóng tên lửa tập kích trận địa Patriot của Mỹ tại Kuwait nhằm đáp trả việc vi phạm không phận.",
+     "Đặc phái viên Mỹ đưa ra tối hậu thư yêu cầu châu Âu đạt thỏa thuận với Nga nếu không muốn mất sự bảo vệ thời hậu chiến.",
+     "Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi chính quyền nhanh chóng bán ít nhất 100 tiêm kích F-16 cho Ukraine."
     ],
-    "watch": [
-     "Giới chức tiến hành kiểm tra thiệt hại tại cầu Crimea sau các cuộc không kích và đình chỉ giao thông đường sắt.",
-     "Tổng thống Trump dự tính có cuộc gặp với lãnh đạo Triều Tiên vào năm tới và đề cập đến việc giảm quân số Mỹ ở Hàn Quốc."
-    ],
-    "updated": "2026-12-21T08:45:33.622743+00:00",
-    "sig": "67|22|2026-12-21T07:24:39+00:00",
+    "watch": [],
+    "updated": "2026-12-22T16:39:24.992183+00:00",
+    "sig": "75|34|2026-12-22T15:35:13+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -457,9 +453,9 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 10,
-   "prev": 11,
-   "week": 65,
+   "count": 13,
+   "prev": 10,
+   "week": 70,
    "days": [
     13,
     15,
@@ -467,10 +463,10 @@
     3,
     6,
     10,
-    8
+    13
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 2,
    "action": 0,
    "keywords": [
     [
@@ -482,31 +478,50 @@
      4
     ],
     [
+     "16 ukraine",
+     3
+    ],
+    [
      "chính phủ",
+     3
+    ],
+    [
+     "kêu gọi",
      3
     ],
     [
      "tên lửa",
      3
-    ],
-    [
-     "16 ukraine",
-     2
-    ],
-    [
-     "châu âu",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 10 tin, tương đương hôm qua (11 tin).",
+    "Trong 24 giờ qua có 13 tin, tăng 30% so với hôm qua (10 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: cầu crimea (4), tuyên bố (4), chính phủ (3), tên lửa (3)."
+    "Cụm từ xuất hiện nhiều: cầu crimea (4), tuyên bố (4), 16 ukraine (3), chính phủ (3)."
    ],
    "stories": [
     {
-     "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
-     "summary": "Mức độ bảo vệ dành cho Phó thủ tướng Israel Yair Golan được nâng lên cấp cao nhất do nguy cơ bị người biểu tình cực hữu ám sát.",
+     "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
+     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh xây dựng quân đội hiện đại trước hết phải có con người hiện đại, bởi vũ khí có thể mua sắm, công nghệ có thể chuyển giao, nhưng trí tuệ, bản lĩnh phải tự rèn luyện.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4afaad9e56ab",
+       "t": "2026-12-22T13:40:29+00:00",
+       "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-quan-doi-hien-dai-phai-co-con-nguoi-hien-dai-5159048.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+     "summary": "Lời kêu gọi biểu tình của ông Netanyahu làm gia tăng căng thẳng, bạo lực chính trị và chia rẽ sắc tộc tại Israel.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -545,6 +560,58 @@
      "important": true
     },
     {
+     "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+     "summary": "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "081756538a7f",
+       "t": "2026-12-21T03:58:15+00:00",
+       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
+     "summary": "Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi bán ít nhất 100 tiêm kích F-16 cho Ukraine, đề nghị chính quyền ông Trump nhanh chóng thực hiện điều này.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d394ac7c145f",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html"
+      },
+      {
+       "id": "6114585fb844",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Xuất hiện video loạt F-16 Ukraine nằm xưởng, chờ bảo dưỡng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/xuat-hien-video-loat-f-16-ukraine-nam-xuong-cho-bao-duong-5158447.html"
+      },
+      {
+       "id": "ce185a146fc0",
+       "t": "2026-12-22T08:20:43+00:00",
+       "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Ukraine khoe UAV 'chuyên phá cầu Crimea'",
      "summary": "Công ty Ukraine công bố hình ảnh loại UAV mang đầu đạn được thiết kế để xuyên qua cấu trúc của cầu Crimea.",
      "impact": "Tham khảo",
@@ -561,7 +628,7 @@
        "url": "https://vnexpress.net/ukraine-khoe-uav-chuyen-pha-cau-crimea-5158714.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "'Họ muốn làm tổn thương một thế hệ': Người Iran kể về tình trạng tra tấn và hành quyết leo thang",
@@ -580,7 +647,7 @@
        "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ",
@@ -633,77 +700,20 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-     "summary": "Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e24bfe292296",
-       "t": "2026-12-22T02:55:57+00:00",
-       "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
-     "summary": "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "081756538a7f",
-       "t": "2026-12-21T03:58:15+00:00",
-       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân Triều Tiên",
-     "summary": "Lãnh đạo Triều Tiên Kim Jong-un thông báo các biện pháp mới nhằm tăng cường và mở rộng thế trận hạt nhân của nước này.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "0dd3565041c5",
-       "t": "2026-12-22T00:05:42+00:00",
-       "title": "Ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân Triều Tiên",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-kim-jong-un-tuyen-bo-tang-cuong-the-tran-hat-nhan-trieu-tien-5158669.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "24|10|2026-12-22T06:46:51+00:00",
+   "sig": "26|13|2026-12-22T13:40:29+00:00",
    "ai": {
-    "overview": "Tình hình chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng với các cuộc tập kích quy mô lớn nhắm vào cầu Crimea, những lo ngại của châu Âu liên quan đến Mỹ và Nga, cùng các vụ bạo loạn và sự cố an ninh tại nhiều khu vực.",
+    "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều diễn biến căng thẳng tại các điểm nóng như Israel, Ukraine, Iran và bán đảo Triều Tiên. Trong nước, lãnh đạo cấp cao nhấn mạnh tầm quan trọng của con người trong công cuộc xây dựng quân đội hiện đại.",
     "points": [
-     "Ukraine đã thực hiện các cuộc tập kích quy mô lớn bằng hơn 200 UAV và tên lửa nhằm vào cầu Crimea, khiến giao thông đường sắt bị đình chỉ và gây hư hại công trình, điều này rất đáng chú ý vì thể hiện cường độ tấn công liên tục của Ukraine.",
-     "Châu Âu tỏ ra thấp thỏm và lo ngại mất tiếng nói khi Mỹ và Nga thảo luận về kiến trúc an ninh mới, đồng thời ngần ngại chia sẻ kế hoạch tác chiến vì sợ rò rỉ thông tin.",
-     "Romania cáo buộc Nga tấn công ba tàu hàng nằm trong vùng nước của quốc gia thành viên NATO này, đánh dấu một diễn biến an ninh nhạy cảm trong khu vực.",
-     "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn, phản ánh tình hình bất ổn nội địa tại Israel."
+     "Cựu thủ tướng Israel kêu gọi lật đổ chính phủ mới, châm ngòi cho các cuộc biểu tình biến thành bạo loạn và đẩy mức độ bảo vệ Phó thủ tướng lên cấp cao nhất.",
+     "Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi bán ít nhất 100 tiêm kích F-16 cho Ukraine, trong bối cảnh nước này liên tục tập kích cầu Crimea bằng UAV và tên lửa.",
+     "Vệ binh Hồi giáo Iran thông báo phóng tên lửa tập kích trận địa Patriot của Mỹ tại Kuwait nhằm đáp trả việc vi phạm không phận.",
+     "Lãnh đạo Triều Tiên Kim Jong-un thông báo các biện pháp mới nhằm tăng cường và mở rộng thế trận hạt nhân của nước này."
     ],
     "watch": [],
-    "updated": "2026-12-21T08:45:33.622743+00:00",
-    "sig": "15|9|2026-12-21T07:24:39+00:00",
+    "updated": "2026-12-22T16:39:24.992183+00:00",
+    "sig": "26|13|2026-12-22T13:40:29+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -711,9 +721,9 @@
    "id": "xang-dau",
    "name": "Xăng dầu - năng lượng",
    "icon": "local_gas_station",
-   "count": 3,
-   "prev": 1,
-   "week": 9,
+   "count": 2,
+   "prev": 3,
+   "week": 10,
    "days": [
     0,
     1,
@@ -721,7 +731,7 @@
     1,
     1,
     3,
-    1
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -733,11 +743,30 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (1 tin).",
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (3 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
     "Cụm từ xuất hiện nhiều: tp hcm (2)."
    ],
    "stories": [
+    {
+     "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
+     "summary": "Từ 1/1/2027, Hà Nội mở rộng vùng phát thải thấp tại Hoàn Kiếm và Cửa Nam, cấm xe ôm công nghệ chạy xăng, đồng thời siết điều kiện lưu thông đối với ôtô sử dụng nhiên liệu hóa thạch.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4fa0d8b30e45",
+       "t": "2026-12-22T08:13:33+00:00",
+       "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
      "summary": "TP HCM đề xuất hỗ trợ đổi xe máy xăng sang điện và không bắt buộc chuyển đổi đối với xe xăng đạt chuẩn khí thải.",
@@ -753,6 +782,25 @@
        "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/tp-hcm-du-kien-khong-bat-buoc-doi-xe-xang-dat-chuan-5158872.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "60534e23d30d",
+       "t": "2026-12-21T04:26:23+00:00",
+       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
       }
      ],
      "important": false
@@ -796,25 +844,6 @@
      "important": false
     },
     {
-     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
-     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "60534e23d30d",
-       "t": "2026-12-21T04:26:23+00:00",
-       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Phóng viên bị cướp điện thoại trên sóng trực tiếp khi đưa tin về tội phạm",
      "summary": "Một nữ phóng viên đang phát sóng trực tiếp về tội phạm tại Rio de Janeiro thì bị cướp đi xe máy giật mất điện thoại.",
      "impact": "Tham khảo",
@@ -834,7 +863,7 @@
      "important": false
     }
    ],
-   "sig": "5|3|2026-12-22T07:05:17+00:00",
+   "sig": "6|2|2026-12-22T08:13:33+00:00",
    "ai": null
   },
   {
@@ -971,9 +1000,9 @@
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 7,
+   "count": 8,
    "prev": 5,
-   "week": 43,
+   "week": 46,
    "days": [
     5,
     8,
@@ -981,7 +1010,7 @@
     5,
     5,
     5,
-    5
+    8
    ],
    "outlets": 2,
    "important": 0,
@@ -989,7 +1018,7 @@
    "keywords": [
     [
      "công nghệ",
-     3
+     4
     ],
     [
      "mô hình",
@@ -1005,35 +1034,26 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 7 tin, tương đương hôm qua (5 tin).",
+    "Trong 24 giờ qua có 8 tin, tăng 60% so với hôm qua (5 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo).",
-    "Cụm từ xuất hiện nhiều: công nghệ (3), mô hình (2), trung quốc (2), tuyên bố (2)."
+    "Cụm từ xuất hiện nhiều: công nghệ (4), mô hình (2), trung quốc (2), tuyên bố (2)."
    ],
    "stories": [
     {
-     "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
-     "summary": "Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng \"biện pháp kiên quyết\".",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
+     "summary": "Từ 1/1/2027, Hà Nội mở rộng vùng phát thải thấp tại Hoàn Kiếm và Cửa Nam, cấm xe ôm công nghệ chạy xăng, đồng thời siết điều kiện lưu thông đối với ôtô sử dụng nhiên liệu hóa thạch.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "db1f9af627a8",
-       "t": "2026-12-21T10:12:12+00:00",
-       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
-      },
-      {
-       "id": "db1f9af627a8-1",
-       "t": "2026-12-22T06:54:51+00:00",
-       "title": "Quốc hội Mỹ thông qua các hạn chế xuất khẩu chip AI sau bê bối Nvidia",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+       "id": "4fa0d8b30e45",
+       "t": "2026-12-22T08:13:33+00:00",
+       "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html"
       }
      ],
      "important": true
@@ -1055,7 +1075,45 @@
        "url": "https://vnexpress.net/thu-tuong-neu-6-nhiem-vu-khoa-hoc-cong-nghe-trong-tam-nam-2027-5158891.html"
       }
      ],
-     "important": true
+     "important": false
+    },
+    {
+     "title": "Samsung mở rộng AI tác nhân trên thiết bị gia đình",
+     "summary": "Samsung định hướng mở rộng năng lực AI tác nhân trên TV và thiết bị gia dụng, hướng đến thấu hiểu thói quen, chủ động hỗ trợ và kết nối các hoạt động trong ngôi nhà.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "f8be1a3d3dde",
+       "t": "2026-12-22T12:00:00+00:00",
+       "title": "Samsung mở rộng AI tác nhân trên thiết bị gia đình",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/samsung-mo-rong-ai-tac-nhan-tren-thiet-bi-gia-dinh-5159021.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+     "summary": "Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng \"biện pháp kiên quyết\".",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "db1f9af627a8",
+       "t": "2026-12-21T10:12:12+00:00",
+       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già",
@@ -1132,47 +1190,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Loạt nước châu Á chạy đua đưa robot vào đời sống",
-     "summary": "Nhiều nước châu Á đang đẩy mạnh triển khai robot vào đời thực để ứng phó với tình trạng già hóa dân số và thiếu hụt lao động.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "9971a6712db2",
-       "t": "2026-12-21T12:42:45+00:00",
-       "title": "Loạt nước châu Á chạy đua đưa robot vào đời sống",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/loat-nuoc-chau-a-chay-dua-dua-robot-vao-doi-song-5158620.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "AI của OpenAI 'kết hôn, có con' ngoài kịch bản thử nghiệm",
-     "summary": "OpenAI phải dừng thử nghiệm nội bộ sau khi các tác nhân AI theo đuổi mục đích riêng ngoài kịch bản như kết hôn và có con.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "15730b75f15f",
-       "t": "2026-12-21T08:30:00+00:00",
-       "title": "AI của OpenAI 'kết hôn, có con' ngoài kịch bản thử nghiệm",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ai-cua-openai-ket-hon-co-con-ngoai-kich-ban-thu-nghiem-5158446.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "15|7|2026-12-22T07:38:43+00:00",
+   "sig": "17|8|2026-12-22T12:00:00+00:00",
    "ai": {
     "overview": "Mảng công nghệ ghi nhận nhiều biến động trong các ngày gần đây với 41 tin, trong đó có các bước tiến lớn về trí tuệ nhân tạo, sự dịch chuyển nhân sự và các thách thức từ thị trường phần cứng. Các thông tin nổi bật xoay quanh các thành tựu của OpenAI, những cảnh báo rủi ro về AI và các dự án đầu tư hạ tầng dữ liệu.",
     "points": [
@@ -1192,7 +1212,7 @@
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
    "count": 2,
-   "prev": 7,
+   "prev": 6,
    "week": 27,
    "days": [
     5,
@@ -1233,7 +1253,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, giảm 71% so với hôm qua (7 tin).",
+    "Trong 24 giờ qua có 2 tin, giảm 67% so với hôm qua (6 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Cụm từ xuất hiện nhiều: chính phủ (7), ông netanyahu (3), biểu tình (2), gọi lật (2)."
    ],
@@ -1279,25 +1299,6 @@
      "important": true
     },
     {
-     "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-     "summary": "Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e24bfe292296",
-       "t": "2026-12-22T02:55:57+00:00",
-       "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
      "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
      "summary": "Nhiều ý kiến cho rằng chính quyền mới sẽ tốt cho kinh tế, trong khi số khác đánh giá chính quyền này quá hữu khuynh.",
      "impact": "Tham khảo",
@@ -1315,6 +1316,25 @@
       }
      ],
      "important": true
+    },
+    {
+     "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
+     "summary": "Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "e24bfe292296",
+       "t": "2026-12-22T02:55:57+00:00",
+       "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Quốc hội Mỹ lần đầu không thông qua được đạo luật quốc phòng sau 65 năm",
@@ -1355,25 +1375,6 @@
      "important": false
     },
     {
-     "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
-     "summary": "Hơn 150.000 người ủng hộ Hezbollah đã tham gia cuộc biểu tình ở Beirut theo nguồn tin an ninh.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "04c3d567025f",
-       "t": "2026-12-20T16:23:27+00:00",
-       "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
      "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
      "impact": "Tham khảo",
@@ -1388,6 +1389,25 @@
        "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
+     "summary": "Hơn 150.000 người ủng hộ Hezbollah đã tham gia cuộc biểu tình ở Beirut theo nguồn tin an ninh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "04c3d567025f",
+       "t": "2026-12-20T16:23:27+00:00",
+       "title": "Những người ủng hộ Hezbollah biểu tình ở Beirut giữa lúc bế tắc với chính phủ Lebanon",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1415,8 +1435,8 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 4,
-   "prev": 3,
+   "count": 3,
+   "prev": 4,
    "week": 23,
    "days": [
     4,
@@ -1427,8 +1447,8 @@
     4,
     3
    ],
-   "outlets": 2,
-   "important": 2,
+   "outlets": 1,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
@@ -1457,14 +1477,13 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (3 tin).",
-    "2 báo cùng đưa tin về mảng này.",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (4 tin).",
     "Cụm từ xuất hiện nhiều: 100 vị (2), dự kiến (2), giao thông (2), kiến phân (2)."
    ],
    "stories": [
     {
-     "title": "Hơn 1.100 vị trí việc làm dự kiến được phân bổ thế nào?",
-     "summary": "Trong hơn 1.100 vị trí việc làm công chức, viên chức từ năm 2027, số vị trí chuyên môn, nghiệp vụ cao hơn nhiều số lãnh đạo.",
+     "title": "Hơn 1.100 vị trí việc làm công chức viên chức dự kiến phân bổ thế nào?",
+     "summary": "Trong 1.113 vị trí việc làm công chức, viên chức dự kiến áp dụng từ 1/1/2027, có 758 vị trí chuyên môn, nghiệp vụ, gần gấp ba số vị trí lãnh đạo, quản lý.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1472,18 +1491,18 @@
      ],
      "items": [
       {
-       "id": "c2df68519843",
-       "t": "2026-12-21T21:00:00+00:00",
-       "title": "Hơn 1.100 vị trí việc làm dự kiến được phân bổ thế nào?",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-du-kien-duoc-phan-bo-the-nao-5158635.html"
-      },
-      {
        "id": "574ee28834c3",
        "t": "2026-12-21T21:00:00+00:00",
        "title": "Hơn 1.100 vị trí việc làm công chức viên chức dự kiến phân bổ thế nào?",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-cong-chuc-vien-chuc-du-kien-phan-bo-the-nao-5158635.html"
+      },
+      {
+       "id": "c2df68519843",
+       "t": "2026-12-21T21:00:00+00:00",
+       "title": "Hơn 1.100 vị trí việc làm dự kiến được phân bổ thế nào?",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-du-kien-duoc-phan-bo-the-nao-5158635.html"
       }
      ],
      "important": true
@@ -1622,7 +1641,7 @@
      "important": false
     }
    ],
-   "sig": "9|4|2026-12-22T04:51:00+00:00",
+   "sig": "9|3|2026-12-22T04:51:00+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1643,8 +1662,8 @@
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
    "count": 5,
-   "prev": 0,
-   "week": 15,
+   "prev": 2,
+   "week": 17,
    "days": [
     1,
     3,
@@ -1652,18 +1671,22 @@
     2,
     0,
     2,
-    3
+    5
    ],
    "outlets": 2,
    "important": 0,
    "action": 0,
    "keywords": [
     [
-     "học sinh",
+     "trung quốc",
+     3
+    ],
+    [
+     "bầu già",
      2
     ],
     [
-     "trung quốc",
+     "học sinh",
      2
     ],
     [
@@ -1672,10 +1695,10 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, mảng này vừa có tin trở lại sau một ngày trống.",
+    "Trong 24 giờ qua có 5 tin, tăng 150% so với hôm qua (2 tin).",
     "Cao hơn bình thường: trung bình 6 ngày trước là 2 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: học sinh (2), trung quốc (2), viên trung (2)."
+    "Cụm từ xuất hiện nhiều: trung quốc (3), bầu già (2), học sinh (2), viên trung (2)."
    ],
    "stories": [
     {
@@ -1693,6 +1716,25 @@
        "title": "Các cuộc không kích của Israel ở Gaza làm bảy người thiệt mạng, theo giới chức y tế",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Phát hiện tranh gần 2.400 tuổi tại trường học của Alexander Đại Đế",
+     "summary": "Tranh khảm diện tích 150 m2 được tìm thấy tại di chỉ trường học cổ nơi triết gia Aristotle dạy Alexander Đại Đế gần 2.400 năm trước.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "ab21b1c1b423",
+       "t": "2026-12-22T08:25:07+00:00",
+       "title": "Phát hiện tranh gần 2.400 tuổi tại trường học của Alexander Đại Đế",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/phat-hien-tranh-gan-2-400-tuoi-tai-truong-hoc-cua-alexander-dai-de-5158808.html"
       }
      ],
      "important": false
@@ -1719,6 +1761,13 @@
        "title": "Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/sinh-vien-trung-quoc-khoi-nghiep-bang-dich-vu-bau-ban-voi-nguoi-gia-5158747.html"
+      },
+      {
+       "id": "967840060d13",
+       "t": "2026-12-22T07:38:43+00:00",
+       "title": "Nghề bầu bạn với người già ở Trung Quốc",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nghe-bau-ban-voi-nguoi-gia-o-trung-quoc-5158747.html"
       }
      ],
      "important": false
@@ -1760,47 +1809,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Phiên dịch viên của ông Tập tại hội nghị G20 gây chú ý",
-     "summary": "Phiên dịch viên Tôn Ninh của ông Tập Cận Bình thu hút sự chú ý tại hội nghị G20 nhờ biểu cảm ngoại giao.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "0a0f56d6624f",
-       "t": "2026-12-19T13:00:00+00:00",
-       "title": "Phiên dịch viên của ông Tập tại hội nghị G20 gây chú ý",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phien-dich-vien-cua-ong-tap-tai-hoi-nghi-g20-gay-chu-y-5157742.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Cụm bệnh ung thư hiếm gặp xuất hiện tại quận Cam",
-     "summary": "Khu vực Ladera Ranch, quận Cam ghi nhận số ca ung thư xương hiếm gặp ở người trẻ cao gấp 7,5 lần bình thường.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "e40f16873368",
-       "t": "2026-12-19T14:00:00+00:00",
-       "title": "Cụm bệnh ung thư hiếm gặp xuất hiện tại quận Cam",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/cum-benh-ung-thu-hiem-gap-xuat-hien-tai-quan-cam-5157854.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "7|5|2026-12-22T07:38:43+00:00",
+   "sig": "7|5|2026-12-22T08:25:07+00:00",
    "ai": null
   },
   {
@@ -1808,8 +1819,8 @@
    "name": "Tin khác",
    "icon": "inbox",
    "count": 21,
-   "prev": 23,
-   "week": 151,
+   "prev": 27,
+   "week": 158,
    "days": [
     22,
     20,
@@ -1817,7 +1828,7 @@
     24,
     19,
     27,
-    14
+    21
    ],
    "outlets": 1,
    "important": 0,
@@ -1828,11 +1839,11 @@
      4
     ],
     [
-     "năm 2026",
+     "quán quân",
      3
     ],
     [
-     "quán quân",
+     "yêu thích",
      3
     ],
     [
@@ -1844,15 +1855,34 @@
      2
     ],
     [
-     "bắc rét",
+     "bill gates",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 21 tin, tương đương hôm qua (23 tin).",
-    "Cụm từ xuất hiện nhiều: the face (4), năm 2026 (3), quán quân (3), đàn ông (3)."
+    "Trong 24 giờ qua có 21 tin, tương đương hôm qua (27 tin).",
+    "Cụm từ xuất hiện nhiều: the face (4), quán quân (3), yêu thích (3), đàn ông (3)."
    ],
    "stories": [
+    {
+     "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
+     "summary": "Cho rằng việc tòa án đình chỉ vụ kiện đòi bồi thường, phục hồi danh dự của ông Trịnh Dân Cường là không đúng, Chánh án TAND Tối cao đề nghị hủy các quyết định để xét xử lại.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "67750d97bce9",
+       "t": "2026-12-22T11:21:45+00:00",
+       "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
+       "source": "VnExpress - Pháp luật",
+       "url": "https://vnexpress.net/vu-nguoi-bi-oan-40-nam-khong-duoc-boi-thuong-chanh-an-tand-toi-cao-khang-nghi-5159025.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
      "summary": "SpaceX đã thu hồi thành công tầng đẩy của tên lửa Starship trong chuyến bay 16 cất cánh từ Starbase, Texas.",
@@ -1892,32 +1922,6 @@
      "important": false
     },
     {
-     "title": "Xe tải cuốn nữ sinh, húc đổ cổng trung tâm hội nghị",
-     "summary": "Xe tải va chạm với xe đạp điện rồi húc đổ cổng trung tâm hội nghị xã Yên Trường, làm một nữ sinh lớp 9 bị đa chấn thương.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1d291fb82c0e",
-       "t": "2026-12-20T03:00:00+00:00",
-       "title": "Trung tâm hội nghị kiến trúc 'bó tre' bên biển Quy Nhơn",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/trung-tam-hoi-nghi-kien-truc-bo-tre-ben-bien-quy-nhon-5156840.html"
-      },
-      {
-       "id": "cae7b6213d3b",
-       "t": "2026-12-21T10:09:27+00:00",
-       "title": "Xe tải cuốn nữ sinh, húc đổ cổng trung tâm hội nghị",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/xe-tai-cuon-nu-sinh-huc-do-cong-trung-tam-hoi-nghi-5158588.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
      "summary": "Miền Bắc dự báo đón đợt không khí lạnh gây rét đậm, rét hại trên diện rộng từ ngày 25 đến 28/12.",
      "impact": "Tham khảo",
@@ -1944,8 +1948,8 @@
      "important": false
     },
     {
-     "title": "Nam sinh mất liên lạc trên Tà Chì Nhù tự tìm đường về",
-     "summary": "Nam sinh 20 tuổi bị mất liên lạc trên Tà Chì Nhù đã tự tìm đường về lán nghỉ thành công sau gần hai ngày lạc trong rừng.",
+     "title": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó",
+     "summary": "Trấn Thành, Hari Won thể hiện sự khăng khít qua cách chọn trang phục ăn ý, thanh lịch xen lẫn phá cách.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1953,25 +1957,18 @@
      ],
      "items": [
       {
-       "id": "d3ff2580b291",
-       "t": "2026-12-21T17:10:00+00:00",
-       "title": "Nam sinh mất liên lạc khi leo núi Tà Chì Nhù",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nam-sinh-mat-lien-lac-khi-leo-nui-ta-chi-nhu-5158548.html"
-      },
-      {
-       "id": "dd3ec97697d3",
-       "t": "2026-12-22T06:10:58+00:00",
-       "title": "Nam sinh mất liên lạc trên Tà Chì Nhù tự tìm đường về",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nam-sinh-mat-lien-lac-tren-ta-chi-nhu-tu-tim-duong-ve-5158873.html"
+       "id": "6585a1dfdc28",
+       "t": "2026-12-22T13:15:00+00:00",
+       "title": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/tran-thanh-hari-won-dong-dieu-phong-cach-trong-10-nam-gan-bo-5158937.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Quán quân The Face 'sinh ra để làm người mẫu'",
-     "summary": "Quán quân The Face Vietnam 2026 Hương Nguyên có gương mặt góc cạnh, cao 1,82m, kỹ năng catwalk được các nhà thiết kế nhận xét cuốn hút.",
+     "title": "Shayne Ward: 'Con cái là thành tựu lớn nhất đời tôi'",
+     "summary": "\"Hoàng tử tình ca\" Shayne Ward cho biết gia đình là số một và hạnh phúc khi thấy hai con yêu thích nghệ thuật, khi trả lời phỏng vấn VnExpress.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1979,46 +1976,18 @@
      ],
      "items": [
       {
-       "id": "85aa68fa641c",
-       "t": "2026-12-19T17:00:00+00:00",
-       "title": "The Face Vietnam 2026 trao hai giải quán quân",
+       "id": "1af40a97c8f8",
+       "t": "2026-12-22T12:00:00+00:00",
+       "title": "Shayne Ward: 'Con cái là thành tựu lớn nhất đời tôi'",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/the-face-vietnam-2026-trao-hai-giai-quan-quan-5158039.html"
-      },
-      {
-       "id": "5ce7f3f53100",
-       "t": "2026-12-19T17:00:00+00:00",
-       "title": "Thí sinh 1,48 m và 1,82 m cùng đoạt quán quân The Face Vietnam",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/thi-sinh-1-48-m-va-1-82-m-cung-doat-quan-quan-the-face-vietnam-5158039.html"
-      },
-      {
-       "id": "bf8ec4ffdcdc",
-       "t": "2026-12-20T00:50:43+00:00",
-       "title": "Thư Thor nhận lời cầu hôn trên sân khấu The Face",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/thu-thor-nhan-loi-cau-hon-tren-san-khau-the-face-5158067.html"
-      },
-      {
-       "id": "00a9b3c204ce",
-       "t": "2026-12-20T10:14:15+00:00",
-       "title": "Võ Hoàng Yến tái xuất làm DJ",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/vo-hoang-yen-tai-xuat-lam-dj-5158123.html"
-      },
-      {
-       "id": "1a46ee287b1f",
-       "t": "2026-12-22T05:58:25+00:00",
-       "title": "Quán quân The Face 'sinh ra để làm người mẫu'",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/quan-quan-the-face-sinh-ra-de-lam-nguoi-mau-5158502.html"
+       "url": "https://vnexpress.net/shayne-ward-con-cai-la-thanh-tuu-lon-nhat-doi-toi-5158779.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Những cặp màu phối đẹp với sắc xanh hot nhất 2027",
-     "summary": "Đỏ, vàng bơ, hồng, tím khi đứng cùng xanh ngọc - màu hot nhất năm 2027 - giúp bạn toát lên vẻ tươi tắn, giàu năng lượng.",
+     "title": "Nổ lớn tại công ty ở TP HCM, một người chết",
+     "summary": "Vụ nổ tại nhà xưởng công ty sản xuất vật liệu giả da ở Khu công nghiệp Đất Đỏ I khiến một nữ công nhân tử vong, hai người bị thương, trưa 22/12.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2026,36 +1995,43 @@
      ],
      "items": [
       {
-       "id": "8b92b23efb0c",
-       "t": "2026-12-22T04:56:31+00:00",
-       "title": "Những cặp màu phối đẹp với sắc xanh hot nhất 2027",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/nhung-cap-mau-phoi-dep-voi-sac-xanh-hot-nhat-2027-5158549.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Đường hoa Nguyễn Huệ Tết Đinh Mùi khai mạc sớm",
-     "summary": "Đường hoa Nguyễn Huệ Tết Đinh Mùi 2027 sẽ khai mạc vào tối 26 tháng Chạp và mở cửa đón khách đến hết mùng 5 Tết.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "a20a453afa92",
-       "t": "2026-12-22T04:55:20+00:00",
-       "title": "Đường hoa Nguyễn Huệ Tết Đinh Mùi khai mạc sớm",
+       "id": "f4fb407e9cb8",
+       "t": "2026-12-22T11:30:51+00:00",
+       "title": "Nổ lớn tại công ty ở TP HCM, một người chết",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/duong-hoa-nguyen-hue-tet-dinh-mui-khai-mac-som-5158846.html"
+       "url": "https://vnexpress.net/tieng-no-lon-cong-ty-anan-viet-nam-kcn-dat-do-i-5159010.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Xe tải cuốn nữ sinh, húc đổ cổng trung tâm hội nghị",
+     "summary": "Xe tải va chạm với xe đạp điện rồi húc đổ cổng trung tâm hội nghị xã Yên Trường, làm một nữ sinh lớp 9 bị đa chấn thương.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1d291fb82c0e",
+       "t": "2026-12-20T03:00:00+00:00",
+       "title": "Trung tâm hội nghị kiến trúc 'bó tre' bên biển Quy Nhơn",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/trung-tam-hoi-nghi-kien-truc-bo-tre-ben-bien-quy-nhon-5156840.html"
+      },
+      {
+       "id": "cae7b6213d3b",
+       "t": "2026-12-21T10:09:27+00:00",
+       "title": "Xe tải cuốn nữ sinh, húc đổ cổng trung tâm hội nghị",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/xe-tai-cuon-nu-sinh-huc-do-cong-trung-tam-hoi-nghi-5158588.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "64|21|2026-12-22T06:10:58+00:00",
+   "sig": "67|21|2026-12-22T13:15:00+00:00",
    "ai": null
   }
  ]
