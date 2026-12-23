@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:11:49.142422+00:00",
+ "updated": "2026-12-23T22:50:03.868705+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -60,25 +60,6 @@
      "important": true
     },
     {
-     "title": "Ngân hàng làm thủ tục xóa nợ cho vợ chồng tử nạn khi lật ghe",
-     "summary": "Ngân hàng Chính sách xã hội hỗ trợ 10 triệu đồng, làm thủ tục xóa khoản vay 50 triệu đồng của vợ chồng tử nạn trên sông Trà Khúc, để lại bốn con nhỏ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "eed69e27dec1",
-       "t": "2026-12-23T12:36:15+00:00",
-       "title": "Ngân hàng làm thủ tục xóa nợ cho vợ chồng tử nạn khi lật ghe",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html"
-      }
-     ],
-     "important": true
-    },
-    {
      "title": "Phú Quốc muốn sớm trở thành khu kinh tế đặc biệt",
      "summary": "Chính quyền Phú Quốc đề nghị Chính phủ sớm công nhận là khu kinh tế đặc biệt để kiện toàn bộ máy trước Tuần lễ Cấp cao APEC 2027.",
      "impact": "Tham khảo",
@@ -96,6 +77,25 @@
       }
      ],
      "important": true
+    },
+    {
+     "title": "Ngân hàng làm thủ tục xóa nợ cho vợ chồng tử nạn khi lật ghe",
+     "summary": "Ngân hàng xóa khoản vay 50 triệu đồng cho vợ chồng tử nạn khi lật ghe để lại bốn con nhỏ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "eed69e27dec1",
+       "t": "2026-12-23T12:36:15+00:00",
+       "title": "Ngân hàng làm thủ tục xóa nợ cho vợ chồng tử nạn khi lật ghe",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Chuỗi lẩu Trung Quốc thưởng vàng cho gần 10.000 nhân viên",
@@ -200,7 +200,7 @@
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 43,
+   "count": 39,
    "prev": 32,
    "week": 179,
    "days": [
@@ -209,11 +209,11 @@
     22,
     25,
     31,
-    45,
-    0
+    44,
+    1
    ],
    "outlets": 2,
-   "important": 2,
+   "important": 0,
    "action": 0,
    "keywords": [
     [
@@ -221,11 +221,11 @@
      8
     ],
     [
-     "ông trump",
-     8
+     "thủ tướng",
+     7
     ],
     [
-     "thủ tướng",
+     "ông trump",
      7
     ],
     [
@@ -242,12 +242,74 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 43 tin, tăng 34% so với hôm qua (32 tin).",
+    "Trong 24 giờ qua có 39 tin, tương đương hôm qua (32 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ (2 báo).",
-    "Cụm từ xuất hiện nhiều: trung quốc (8), ông trump (8), thủ tướng (7), chính phủ (6)."
+    "Chuyện được nhiều báo đưa nhất: Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran (2 báo).",
+    "Cụm từ xuất hiện nhiều: trung quốc (8), thủ tướng (7), ông trump (7), chính phủ (6)."
    ],
    "stories": [
+    {
+     "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
+     "summary": "Tổng thống Trump gặp tân Thủ tướng Israel Gadi Eisenkot, tuyên bố hai nước chưa có kế hoạch hành động quân sự mới nhằm vào Iran. Theo BBC: Tổng thống Mỹ tuyên bố chưa có kế hoạch hành động quân sự tiếp theo ở Iran sau cuộc gặp với thủ tướng mới của Israel.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "236b19dfdcf6",
+       "t": "2026-12-21T12:59:15+00:00",
+       "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html"
+      },
+      {
+       "id": "0b7ef7424e66",
+       "t": "2026-12-22T22:17:03+00:00",
+       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "f345573acd8d",
+       "t": "2026-12-23T01:51:40+00:00",
+       "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-my-israel-chua-co-ke-hoach-tan-cong-iran-5159112.html"
+      },
+      {
+       "id": "d3559da073c1",
+       "t": "2026-12-23T02:27:53+00:00",
+       "title": "Tân Thủ tướng Israel tặng ông Trump cây ôliu làm từ vỏ rocket Hamas",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html"
+      },
+      {
+       "id": "e07ed401cf34",
+       "t": "2026-12-23T07:31:45+00:00",
+       "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cu-bat-tay-gay-chu-y-giua-tong-thong-trump-va-tan-thu-tuong-israel-5159307.html"
+      },
+      {
+       "id": "413ae0305341",
+       "t": "2026-12-23T12:23:55+00:00",
+       "title": "Tân Thủ tướng Israel ngồi yên lặng khi họp báo với ông Trump",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tan-thu-tuong-israel-ngoi-yen-lang-khi-hop-bao-voi-ong-trump-5159448.html"
+      },
+      {
+       "id": "2751d19d40d6",
+       "t": "2026-12-23T15:26:37+00:00",
+       "title": "Không có kế hoạch tức thì cho hành động quân sự tiếp theo ở Iran, ông Trump nói sau cuộc gặp với ông Eisenkot",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
      "summary": "Người ủng hộ ông Netanyahu đụng độ với cảnh sát và phá hoại tài sản ở Tel Aviv sau lời kêu gọi lật đổ chính phủ mới.",
@@ -318,76 +380,28 @@
      "important": true
     },
     {
-     "title": "Tân Thủ tướng Israel ngồi yên lặng khi họp báo với ông Trump",
-     "summary": "Ông Eisenkot gây chú ý khi giữ im lặng trong phần lớn cuộc họp báo chung với ông Trump, vì muốn tránh những vấn đề chưa nắm rõ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
+     "title": "Các cuộc không kích của Nga làm ít nhất 14 người ở Ukraine thiệt mạng khi lệnh ngừng bắn Giáng sinh đến gần",
+     "summary": "Các cuộc không kích của Nga tại Ukraine làm ít nhất 14 người thiệt mạng, bao gồm một người mẹ và hai con gái, đồng thời cắt điện ở Kiev. Theo VnExpress: Hai người đã thiệt mạng, bao gồm một người được cho là chuyên gia cấp cao, trong vụ nổ ôtô tại thành phố Safadasht gần thủ đô Iran.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
+      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "ecadaf05663e",
-       "t": "2026-12-20T22:00:00+00:00",
-       "title": "Ảnh hưởng của ông Trump với đảng Cộng hòa suy giảm",
+       "id": "1613b48a25cb",
+       "t": "2026-12-20T23:51:20+00:00",
+       "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/anh-huong-cua-ong-trump-voi-dang-cong-hoa-suy-giam-5157694.html"
+       "url": "https://vnexpress.net/chuyen-gia-cap-cao-thiet-mang-trong-vu-no-xe-gan-thu-do-iran-5158236.html"
       },
       {
-       "id": "8d5fd1e95329",
-       "t": "2026-12-20T22:00:00+00:00",
-       "title": "Ngày đảng Cộng hòa phơi bày giới hạn ảnh hưởng của ông Trump",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ngay-dang-cong-hoa-phoi-bay-gioi-han-anh-huong-cua-ong-trump-5157694.html"
-      },
-      {
-       "id": "236b19dfdcf6",
-       "t": "2026-12-21T12:59:15+00:00",
-       "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html"
-      },
-      {
-       "id": "d4782f63021c",
-       "t": "2026-12-22T00:40:02+00:00",
-       "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html"
-      },
-      {
-       "id": "f345573acd8d",
-       "t": "2026-12-23T01:51:40+00:00",
-       "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-my-israel-chua-co-ke-hoach-tan-cong-iran-5159112.html"
-      },
-      {
-       "id": "d3559da073c1",
-       "t": "2026-12-23T02:27:53+00:00",
-       "title": "Tân Thủ tướng Israel tặng ông Trump cây ôliu làm từ vỏ rocket Hamas",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html"
-      },
-      {
-       "id": "7842ba953229",
-       "t": "2026-12-23T02:56:14+00:00",
-       "title": "Ông Vance bị chế giễu vì phát biểu 'lùi một bước, tiến ba bước'",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-vance-bi-che-gieu-vi-phat-bieu-lui-mot-buoc-tien-ba-buoc-5158802.html"
-      },
-      {
-       "id": "e07ed401cf34",
-       "t": "2026-12-23T07:31:45+00:00",
-       "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/cu-bat-tay-gay-chu-y-giua-tong-thong-trump-va-tan-thu-tuong-israel-5159307.html"
-      },
-      {
-       "id": "413ae0305341",
-       "t": "2026-12-23T12:23:55+00:00",
-       "title": "Tân Thủ tướng Israel ngồi yên lặng khi họp báo với ông Trump",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tan-thu-tuong-israel-ngoi-yen-lang-khi-hop-bao-voi-ong-trump-5159448.html"
+       "id": "af5ddbcad48b",
+       "t": "2026-12-23T18:43:15+00:00",
+       "title": "Các cuộc không kích của Nga làm ít nhất 14 người ở Ukraine thiệt mạng khi lệnh ngừng bắn Giáng sinh đến gần",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -417,7 +431,7 @@
        "url": "https://vnexpress.net/tong-thong-my-mua-re-cong-trinh-tram-tuoi-de-mo-rong-nha-trang-5159094.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
@@ -460,63 +474,6 @@
      "important": false
     },
     {
-     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-     "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "0b7ef7424e66",
-       "t": "2026-12-22T22:17:03+00:00",
-       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
-     "summary": "Cục diện giao tranh Nga - Ukraine sau 5 năm vẫn giằng co, ngoại giao bế tắc khiến triển vọng hòa bình năm 2027 mờ mịt.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1a82843984c3",
-       "t": "2026-12-22T22:00:00+00:00",
-       "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
-     "summary": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau về vụ không kích làm 17 người thiệt mạng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "f66ae70404a6",
-       "t": "2026-12-22T17:11:51+00:00",
-       "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
      "summary": "Thượng viện Mỹ thông qua 3 dự luật siết kiểm soát xuất khẩu chip, khiến Trung Quốc tuyên bố phản ứng kiên quyết.",
      "impact": "Nên biết",
@@ -542,9 +499,47 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Phần Lan cho biết vật thể bay không người lái bị bắn hạ sau khi vượt biên giới phía đông với Nga",
+     "summary": "Phần Lan cho biết một vật thể bay không người lái, nghi là máy bay hoặc tên lửa, đã bị bắn hạ sau khi vượt biên giới phía đông.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "ac10cc2686df",
+       "t": "2026-12-23T16:54:36+00:00",
+       "title": "Phần Lan cho biết vật thể bay không người lái bị bắn hạ sau khi vượt biên giới phía đông với Nga",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+     "summary": "Cục diện giao tranh Nga - Ukraine sau 5 năm vẫn giằng co, ngoại giao bế tắc khiến triển vọng hòa bình năm 2027 mờ mịt.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1a82843984c3",
+       "t": "2026-12-22T22:00:00+00:00",
+       "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "92|43|2026-12-23T14:29:47+00:00",
+   "sig": "95|39|2026-12-23T18:43:15+00:00",
    "ai": {
     "overview": "Tình hình quốc tế nổi bật với các diễn biến căng thẳng tại Trung Đông khi tân Thủ tướng Israel có chuyến thăm Tổng thống Mỹ và đối mặt nội loạn. Xung đột Nga - Ukraine tiếp tục leo thang với các cuộc tập kích tên lửa đạn đạo lẫn nhau.",
     "points": [
@@ -563,9 +558,9 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 24,
-   "prev": 10,
-   "week": 62,
+   "count": 21,
+   "prev": 13,
+   "week": 64,
    "days": [
     10,
     3,
@@ -573,26 +568,26 @@
     9,
     10,
     24,
-    0
+    2
    ],
    "outlets": 2,
-   "important": 2,
+   "important": 0,
    "action": 0,
    "keywords": [
+    [
+     "tên lửa",
+     6
+    ],
+    [
+     "ông trump",
+     6
+    ],
     [
      "thủ tướng",
      5
     ],
     [
-     "tên lửa",
-     5
-    ],
-    [
      "tướng israel",
-     5
-    ],
-    [
-     "ông trump",
      5
     ],
     [
@@ -605,13 +600,75 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 24 tin, tăng 140% so với hôm qua (10 tin).",
+    "Trong 24 giờ qua có 21 tin, tăng 62% so với hôm qua (13 tin).",
     "Cao hơn bình thường: trung bình 6 ngày trước là 10 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ (2 báo).",
-    "Cụm từ xuất hiện nhiều: thủ tướng (5), tên lửa (5), tướng israel (5), ông trump (5)."
+    "Chuyện được nhiều báo đưa nhất: Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (6), ông trump (6), thủ tướng (5), tướng israel (5)."
    ],
    "stories": [
+    {
+     "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
+     "summary": "Tổng thống Trump gặp tân Thủ tướng Israel Gadi Eisenkot, tuyên bố hai nước chưa có kế hoạch hành động quân sự mới nhằm vào Iran. Theo BBC: Tổng thống Mỹ tuyên bố chưa có kế hoạch hành động quân sự tiếp theo ở Iran sau cuộc gặp với thủ tướng mới của Israel.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "236b19dfdcf6",
+       "t": "2026-12-21T12:59:15+00:00",
+       "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html"
+      },
+      {
+       "id": "0b7ef7424e66",
+       "t": "2026-12-22T22:17:03+00:00",
+       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "f345573acd8d",
+       "t": "2026-12-23T01:51:40+00:00",
+       "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-my-israel-chua-co-ke-hoach-tan-cong-iran-5159112.html"
+      },
+      {
+       "id": "d3559da073c1",
+       "t": "2026-12-23T02:27:53+00:00",
+       "title": "Tân Thủ tướng Israel tặng ông Trump cây ôliu làm từ vỏ rocket Hamas",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html"
+      },
+      {
+       "id": "e07ed401cf34",
+       "t": "2026-12-23T07:31:45+00:00",
+       "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cu-bat-tay-gay-chu-y-giua-tong-thong-trump-va-tan-thu-tuong-israel-5159307.html"
+      },
+      {
+       "id": "413ae0305341",
+       "t": "2026-12-23T12:23:55+00:00",
+       "title": "Tân Thủ tướng Israel ngồi yên lặng khi họp báo với ông Trump",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tan-thu-tuong-israel-ngoi-yen-lang-khi-hop-bao-voi-ong-trump-5159448.html"
+      },
+      {
+       "id": "2751d19d40d6",
+       "t": "2026-12-23T15:26:37+00:00",
+       "title": "Không có kế hoạch tức thì cho hành động quân sự tiếp theo ở Iran, ông Trump nói sau cuộc gặp với ông Eisenkot",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
      "summary": "Người ủng hộ ông Netanyahu đụng độ với cảnh sát và phá hoại tài sản ở Tel Aviv sau lời kêu gọi lật đổ chính phủ mới.",
@@ -675,48 +732,28 @@
      "important": true
     },
     {
-     "title": "Tân Thủ tướng Israel ngồi yên lặng khi họp báo với ông Trump",
-     "summary": "Ông Eisenkot gây chú ý khi giữ im lặng trong phần lớn cuộc họp báo chung với ông Trump, vì muốn tránh những vấn đề chưa nắm rõ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
+     "title": "Các cuộc không kích của Nga làm ít nhất 14 người ở Ukraine thiệt mạng khi lệnh ngừng bắn Giáng sinh đến gần",
+     "summary": "Các cuộc không kích của Nga tại Ukraine làm ít nhất 14 người thiệt mạng, bao gồm một người mẹ và hai con gái, đồng thời cắt điện ở Kiev. Theo VnExpress: Hai người đã thiệt mạng, bao gồm một người được cho là chuyên gia cấp cao, trong vụ nổ ôtô tại thành phố Safadasht gần thủ đô Iran.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
+      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "236b19dfdcf6",
-       "t": "2026-12-21T12:59:15+00:00",
-       "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
+       "id": "1613b48a25cb",
+       "t": "2026-12-20T23:51:20+00:00",
+       "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html"
+       "url": "https://vnexpress.net/chuyen-gia-cap-cao-thiet-mang-trong-vu-no-xe-gan-thu-do-iran-5158236.html"
       },
       {
-       "id": "f345573acd8d",
-       "t": "2026-12-23T01:51:40+00:00",
-       "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-my-israel-chua-co-ke-hoach-tan-cong-iran-5159112.html"
-      },
-      {
-       "id": "d3559da073c1",
-       "t": "2026-12-23T02:27:53+00:00",
-       "title": "Tân Thủ tướng Israel tặng ông Trump cây ôliu làm từ vỏ rocket Hamas",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html"
-      },
-      {
-       "id": "e07ed401cf34",
-       "t": "2026-12-23T07:31:45+00:00",
-       "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/cu-bat-tay-gay-chu-y-giua-tong-thong-trump-va-tan-thu-tuong-israel-5159307.html"
-      },
-      {
-       "id": "413ae0305341",
-       "t": "2026-12-23T12:23:55+00:00",
-       "title": "Tân Thủ tướng Israel ngồi yên lặng khi họp báo với ông Trump",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tan-thu-tuong-israel-ngoi-yen-lang-khi-hop-bao-voi-ong-trump-5159448.html"
+       "id": "af5ddbcad48b",
+       "t": "2026-12-23T18:43:15+00:00",
+       "title": "Các cuộc không kích của Nga làm ít nhất 14 người ở Ukraine thiệt mạng khi lệnh ngừng bắn Giáng sinh đến gần",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -771,25 +808,13 @@
        "title": "Cầu trọng yếu ở Kiev tê liệt vì tên lửa đạn đạo Nga",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/cau-trong-yeu-o-kiev-te-liet-vi-ten-lua-dan-dao-nga-5159379.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-     "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
+      },
       {
-       "id": "0b7ef7424e66",
-       "t": "2026-12-22T22:17:03+00:00",
-       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+       "id": "99c93292103a",
+       "t": "2026-12-23T17:00:00+00:00",
+       "title": "Bước tiến của tên lửa tái sử dụng trong năm 2026",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/buoc-tien-cua-ten-lua-tai-su-dung-trong-nam-2026-5157751.html"
       }
      ],
      "important": false
@@ -833,8 +858,8 @@
      "important": false
     },
     {
-     "title": "Phụ nữ Iran lần đầu được cấp bằng lái xe máy",
-     "summary": "Chính sách cấp bằng lái xe máy cho phụ nữ bắt đầu được triển khai tại Iran, kỳ vọng giúp nữ giới tăng quyền tự chủ trong cuộc sống.",
+     "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
+     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc xây dựng quân đội hiện đại trước hết phải có con người hiện đại.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -842,36 +867,36 @@
      ],
      "items": [
       {
-       "id": "142c744f53e1",
-       "t": "2026-12-23T14:00:00+00:00",
-       "title": "Phụ nữ Iran lần đầu được cấp bằng lái xe máy",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phu-nu-iran-lan-dau-duoc-cap-bang-lai-xe-may-5159377.html"
+       "id": "4afaad9e56ab",
+       "t": "2026-12-22T13:40:29+00:00",
+       "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-quan-doi-hien-dai-phai-co-con-nguoi-hien-dai-5159048.html"
       }
      ],
      "important": false
     },
     {
-     "title": "'Người dân cần được cung cấp đầy đủ thông tin khi phát triển điện hạt nhân'",
-     "summary": "Theo chuyên gia, để chương trình hạt nhân thành công, rất cần sự ủng hộ của công chúng, vì thế cần truyền thông đầy đủ về lợi ích, những rủi ro cần kiểm soát và cách thức đánh giá an toàn.",
+     "title": "Cuộc tấn công chết người vào Kiev làm hư hại nhà cửa và trường học trước lệnh ngừng bắn",
+     "summary": "Một cuộc tấn công bằng tên lửa của Nga tại Kiev đã gây hư hại cho các tòa nhà dân cư và một trường mẫu giáo gần đó.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "VnExpress"
+      "BBC"
      ],
      "items": [
       {
-       "id": "cbd80ac724f8",
-       "t": "2026-12-23T11:51:58+00:00",
-       "title": "'Người dân cần được cung cấp đầy đủ thông tin khi phát triển điện hạt nhân'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/nguoi-dan-can-duoc-cung-cap-day-du-thong-tin-khi-phat-trien-dien-hat-nhan-5159352.html"
+       "id": "568ed86c03a4",
+       "t": "2026-12-23T14:08:12+00:00",
+       "title": "Cuộc tấn công chết người vào Kiev làm hư hại nhà cửa và trường học trước lệnh ngừng bắn",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "39|24|2026-12-23T14:04:51+00:00",
+   "sig": "43|21|2026-12-23T18:43:15+00:00",
    "ai": {
     "overview": "Tình hình chiến sự và an ninh quốc tế ghi nhận nhiều diễn biến căng thẳng tại các điểm nóng như Trung Đông và Đông Âu. Trong khi xung đột Nga - Ukraine tiếp tục leo thang với các đòn tập kích tên lửa vào hạ tầng trọng yếu, tình hình chính trị nội bộ Israel cũng chao đảo bởi các cuộc biểu tình và chia rẽ sâu sắc.",
     "points": [
@@ -920,7 +945,7 @@
    "stories": [
     {
      "title": "'Người dân cần được cung cấp đầy đủ thông tin khi phát triển điện hạt nhân'",
-     "summary": "Theo chuyên gia, để chương trình hạt nhân thành công, rất cần sự ủng hộ của công chúng, vì thế cần truyền thông đầy đủ về lợi ích, những rủi ro cần kiểm soát và cách thức đánh giá an toàn.",
+     "summary": "Chuyên gia cho rằng chương trình hạt nhân cần sự ủng hộ của công chúng bằng cách cung cấp đầy đủ thông tin về lợi ích, rủi ro và an toàn.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -935,7 +960,7 @@
        "url": "https://vnexpress.net/nguoi-dan-can-duoc-cung-cap-day-du-thong-tin-khi-phat-trien-dien-hat-nhan-5159352.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
@@ -976,7 +1001,7 @@
      "important": false
     },
     {
-     "title": "Phim \"mì ăn liền\" và bài học cho nền điện ảnh",
+     "title": "Phim 'mì ăn liền' và bài học cho nền điện ảnh",
      "summary": "Từng khiến khán giả chen chân mua vé rồi nhanh chóng lụi tàn, trào lưu phim \"mì ăn liền\" thập niên 1990 cho thấy cái giá của việc chạy theo số lượng.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
@@ -987,7 +1012,7 @@
       {
        "id": "cc21f852ab8f",
        "t": "2026-12-23T17:00:00+00:00",
-       "title": "Phim \"mì ăn liền\" và bài học cho nền điện ảnh",
+       "title": "Phim 'mì ăn liền' và bài học cho nền điện ảnh",
        "source": "VnExpress - Giải trí",
        "url": "https://vnexpress.net/phim-mi-an-lien-va-bai-hoc-cho-nen-dien-anh-5083820.html"
       }
@@ -1144,7 +1169,7 @@
     },
     {
      "title": "Công bố phương án tái định cư dự án Safari Ba Vì",
-     "summary": "Người dân bị thu hồi đất ở để xây dựng Công viên Safari Ba Vì dự kiến được giao đất tái định cư từ 150 đến 300 m2, hỗ trợ tạm cư tối đa 15 triệu đồng mỗi tháng.",
+     "summary": "Dự án Safari Ba Vì công bố phương án giao đất tái định cư từ 150 đến 300 m2 và hỗ trợ tạm cư tối đa 15 triệu đồng mỗi tháng cho người dân.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1227,7 +1252,7 @@
    "name": "Công nghệ",
    "icon": "memory",
    "count": 5,
-   "prev": 7,
+   "prev": 6,
    "week": 38,
    "days": [
     10,
@@ -1260,7 +1285,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (7 tin).",
+    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (6 tin).",
     "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo).",
     "Cụm từ xuất hiện nhiều: công nghệ (3), mô hình (2), trung quốc (2), tuyên bố (2)."
    ],
@@ -1396,7 +1421,7 @@
     },
     {
      "title": "Bị cha ép vào trại cai nghiện Internet vì 'không chịu lấy chồng'",
-     "summary": "Lý Tuyền là một trong nhiều phụ nữ bị gia đình ép vào trại cai nghiện Internet vì không chịu lấy chồng, chỉ ở lì trong phòng chơi game.",
+     "summary": "Lý Tuyền là một trong số phụ nữ bị gia đình ép vào trại cai nghiện Internet do không chịu lấy chồng và chỉ ở phòng chơi game.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1452,8 +1477,8 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 4,
-   "prev": 4,
+   "count": 3,
+   "prev": 3,
    "week": 24,
    "days": [
     6,
@@ -1464,7 +1489,7 @@
     4,
     0
    ],
-   "outlets": 2,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
@@ -1494,8 +1519,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (4 tin).",
-    "2 báo cùng đưa tin về mảng này.",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (3 tin).",
     "Chuyện được nhiều báo đưa nhất: Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ (2 báo).",
     "Cụm từ xuất hiện nhiều: chính phủ (7), kêu gọi (3), lật đổ (3), netanyahu kêu (3)."
    ],
@@ -1690,7 +1714,7 @@
      "important": false
     }
    ],
-   "sig": "13|4|2026-12-23T06:17:57+00:00",
+   "sig": "13|3|2026-12-23T06:17:57+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1712,9 +1736,9 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 2,
-   "prev": 5,
-   "week": 19,
+   "count": 3,
+   "prev": 3,
+   "week": 20,
    "days": [
     4,
     2,
@@ -1722,7 +1746,7 @@
     4,
     3,
     4,
-    0
+    1
    ],
    "outlets": 1,
    "important": 0,
@@ -1754,10 +1778,29 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, giảm 60% so với hôm qua (5 tin).",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (3 tin).",
     "Cụm từ xuất hiện nhiều: 100 vị (2), cấp quản (2), dự kiến (2), giao thông (2)."
    ],
    "stories": [
+    {
+     "title": "Việc làm cần tiếng Trung tăng mạnh, lương cao hơn 10-40%",
+     "summary": "Nhu cầu tuyển dụng việc làm cần tiếng Trung tăng mạnh với gần 18.700 vị trí và mức lương cao hơn 10-40% so với vị trí không yêu cầu ngoại ngữ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "946a94a736fa",
+       "t": "2026-12-23T17:00:00+00:00",
+       "title": "Việc làm cần tiếng Trung tăng mạnh, lương cao hơn 10-40%",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/viec-lam-can-tieng-trung-tang-manh-luong-cao-hon-10-40-5159371.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Hơn 1.100 vị trí việc làm công chức viên chức dự kiến phân bổ thế nào?",
      "summary": "Trong 1.113 vị trí việc làm công chức, viên chức dự kiến áp dụng từ 1/1/2027 có 758 vị trí chuyên môn, nghiệp vụ.",
@@ -1786,7 +1829,7 @@
     },
     {
      "title": "Phụ nữ Iran lần đầu được cấp bằng lái xe máy",
-     "summary": "Chính sách cấp bằng lái xe máy cho phụ nữ bắt đầu được triển khai tại Iran, kỳ vọng giúp nữ giới tăng quyền tự chủ trong cuộc sống.",
+     "summary": "Chính sách cấp bằng lái xe máy cho phụ nữ bắt đầu được triển khai tại Iran.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1801,7 +1844,7 @@
        "url": "https://vnexpress.net/phu-nu-iran-lan-dau-duoc-cap-bang-lai-xe-may-5159377.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
@@ -1904,28 +1947,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
-     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "60534e23d30d",
-       "t": "2026-12-21T04:26:23+00:00",
-       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "11|2|2026-12-23T14:00:00+00:00",
+   "sig": "12|3|2026-12-23T17:00:00+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1946,7 +1970,7 @@
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
    "count": 1,
-   "prev": 5,
+   "prev": 4,
    "week": 14,
    "days": [
     4,
@@ -1974,15 +1998,38 @@
      2
     ],
     [
+     "trường học",
+     2
+    ],
+    [
      "viên trung",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, giảm 80% so với hôm qua (5 tin).",
-    "Cụm từ xuất hiện nhiều: trung quốc (3), bầu già (2), học sinh (2), viên trung (2)."
+    "Trong 24 giờ qua có 1 tin, giảm 75% so với hôm qua (4 tin).",
+    "Cụm từ xuất hiện nhiều: trung quốc (3), bầu già (2), học sinh (2), trường học (2)."
    ],
    "stories": [
+    {
+     "title": "Cuộc tấn công chết người vào Kiev làm hư hại nhà cửa và trường học trước lệnh ngừng bắn",
+     "summary": "Một cuộc tấn công bằng tên lửa của Nga tại Kiev đã gây hư hại cho các tòa nhà dân cư và một trường mẫu giáo gần đó.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "568ed86c03a4",
+       "t": "2026-12-23T14:08:12+00:00",
+       "title": "Cuộc tấn công chết người vào Kiev làm hư hại nhà cửa và trường học trước lệnh ngừng bắn",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Các cuộc không kích của Israel ở Gaza làm bảy người thiệt mạng, theo giới chức y tế",
      "summary": "Quân đội Israel cho biết đã nhắm mục tiêu vào các tay súng Hamas trong các cuộc không kích tại Gaza khiến bảy người thiệt mạng.",
@@ -2093,7 +2140,7 @@
      "important": false
     }
    ],
-   "sig": "7|1|2026-12-22T08:25:07+00:00",
+   "sig": "8|1|2026-12-23T14:08:12+00:00",
    "ai": null
   },
   {
@@ -2102,7 +2149,7 @@
    "icon": "inbox",
    "count": 21,
    "prev": 17,
-   "week": 137,
+   "week": 138,
    "days": [
     25,
     24,
@@ -2110,7 +2157,7 @@
     26,
     22,
     21,
-    0
+    1
    ],
    "outlets": 1,
    "important": 0,
@@ -2192,6 +2239,39 @@
      "important": false
     },
     {
+     "title": "10 năm vượt điều tiếng trong hôn nhân của Trấn Thành, Hari Won",
+     "summary": "Trấn Thành luôn đứng ra bảo vệ Hari Won trước tin đồn về \"hợp đồng hôn nhân\", nói sẵn sàng nhận con nuôi nếu vợ khó có em bé.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6585a1dfdc28",
+       "t": "2026-12-22T13:15:00+00:00",
+       "title": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/tran-thanh-hari-won-dong-dieu-phong-cach-trong-10-nam-gan-bo-5158937.html"
+      },
+      {
+       "id": "0492245cd875",
+       "t": "2026-12-23T12:00:00+00:00",
+       "title": "Phong cách Phu nhân Thủ tướng Thái Lan",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/phong-cach-phu-nhan-thu-tuong-thai-lan-5158805.html"
+      },
+      {
+       "id": "a55c33fb5a06",
+       "t": "2026-12-23T17:30:00+00:00",
+       "title": "10 năm vượt điều tiếng trong hôn nhân của Trấn Thành, Hari Won",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/10-nam-vuot-dieu-tieng-trong-hon-nhan-cua-tran-thanh-hari-won-5159224.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
      "summary": "GS Trần Văn Thọ nhận định Việt Nam có cơ hội trở thành nước phát triển vào năm 2045 nếu khơi dậy nội lực và biến quyết sách thành động lực.",
      "impact": "Tham khảo",
@@ -2206,6 +2286,44 @@
        "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/gs-tran-van-tho-viet-nam-co-the-tao-ky-tich-5157388.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
+     "summary": "Chánh án TAND Tối cao kháng nghị yêu cầu hủy quyết định đình chỉ vụ kiện đòi bồi thường của ông Trịnh Dân Cường để xét xử lại.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "67750d97bce9",
+       "t": "2026-12-22T11:21:45+00:00",
+       "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
+       "source": "VnExpress - Pháp luật",
+       "url": "https://vnexpress.net/vu-nguoi-bi-oan-40-nam-khong-duoc-boi-thuong-chanh-an-tand-toi-cao-khang-nghi-5159025.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
+     "summary": "Miền Bắc dự báo đón đợt không khí lạnh gây rét đậm, rét hại trên diện rộng từ ngày 25 đến 28/12.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "b9a102dff5e1",
+       "t": "2026-12-21T02:16:24+00:00",
+       "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/mien-bac-se-ret-dam-dip-giang-sinh-5158289.html"
       }
      ],
      "important": false
@@ -2231,7 +2349,7 @@
     },
     {
      "title": "Jensen Huang lên kế hoạch cho trường hợp khẩn cấp",
-     "summary": "CEO Nvidia Jensen Huang cho biết, công ty lập kế hoạch kế nhiệm nhằm đề phòng trường hợp khẩn cấp, chẳng hạn ông bị xe buýt đâm.",
+     "summary": "CEO Nvidia Jensen Huang cho biết công ty đã lập kế hoạch kế nhiệm cho trường hợp khẩn cấp.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2254,73 +2372,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Asus mở rộng kênh bán lẻ, cải tiến sản phẩm",
-     "summary": "Asus lần đầu mở Business Store - kênh phân phối máy tính doanh nghiệp, đồng thời phát triển sản phẩm tích hợp AI, tăng độ bền, bảo mật.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "8103015f68f5",
-       "t": "2026-12-23T12:00:00+00:00",
-       "title": "Asus mở rộng kênh bán lẻ, cải tiến sản phẩm",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/asus-mo-rong-kenh-ban-le-cai-tien-san-pham-5158831.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Phong cách Phu nhân Thủ tướng Thái Lan",
-     "summary": "Bà Thananon Charnvirakul - Phu nhân Thủ tướng Thái Lan Anutin Charnvirakul - thể hiện sự tươi trẻ ở tuổi 40 bằng đầm cắt cúp hiện đại.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6585a1dfdc28",
-       "t": "2026-12-22T13:15:00+00:00",
-       "title": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/tran-thanh-hari-won-dong-dieu-phong-cach-trong-10-nam-gan-bo-5158937.html"
-      },
-      {
-       "id": "0492245cd875",
-       "t": "2026-12-23T12:00:00+00:00",
-       "title": "Phong cách Phu nhân Thủ tướng Thái Lan",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/phong-cach-phu-nhan-thu-tuong-thai-lan-5158805.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Gala nhạc Việt 2027 lấy cảm hứng sáng tác tại Saigon Mui Ne Resort",
-     "summary": "Không gian biển tại Saigon Mui Ne Resort khơi nguồn cảm hứng cho loạt ca khúc mới sẽ phát sóng trong \"Gala nhạc Việt Tết 2027\".",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "55f74c06fa25",
-       "t": "2026-12-23T12:00:00+00:00",
-       "title": "Gala nhạc Việt 2027 lấy cảm hứng sáng tác tại Saigon Mui Ne Resort",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/gala-nhac-viet-2027-lay-cam-hung-sang-tac-tai-saigon-mui-ne-resort-5159417.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "67|21|2026-12-23T12:34:25+00:00",
+   "sig": "65|21|2026-12-23T17:30:00+00:00",
    "ai": null
   }
  ]

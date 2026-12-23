@@ -41,27 +41,36 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-23T17:11:49.142422+00:00",
+ "updated": "2026-12-23T22:50:03.868705+00:00",
  "window_hours": 24,
- "n_items": 56,
- "sig": "fbe505e8879a",
+ "n_items": 58,
+ "sig": "4f83b726fc76",
  "model": "gemini-3.5-flash-lite",
- "headline": null,
+ "headline": "Các cuộc không kích của Nga tại Ukraine làm nhiều người thiệt mạng và gây mất điện ở Kiev, trong khi căng thẳng Trung Đông và các vấn đề quốc tế khác tiếp tục thu hút sự chú ý.",
  "stories": [
   {
-   "title": "Nga tập kích tên lửa đạn đạo gây thiệt hại nặng tại Ukraine",
-   "summary": "Nga đã dùng tên lửa đạn đạo tập kích Kiev, khiến cầu trọng yếu Pivnichnyi và các cơ sở năng lượng bị tê liệt, nhiều khu vực mất điện và có người thiệt mạng. Thành phố Zaporizhzhia cũng đối mặt nguy cơ bị cắt đôi sau các cuộc tập kích cầu qua sông Dnieper.",
-   "impact": "Tham khảo",
-   "impact_reason": "Cập nhật tình hình xung đột và các cuộc tập kích quân sự tại Ukraine.",
+   "title": "Xung đột Nga - Ukraine và các vụ tập kích mới nhất",
+   "summary": "Các cuộc không kích của Nga tại Ukraine làm ít nhất 14 người thiệt mạng, bao gồm một người mẹ và hai con gái, đồng thời cắt điện ở thủ đô Kiev. Một cuộc tấn công bằng tên lửa đạn đạo trước đó đã làm tê liệt cầu Pivnichnyi, gây hư hại cho nhà cửa và trường học. Trong khi đó, Phần Lan cho biết một vật thể bay không người lái đã bị bắn hạ sau khi vượt biên giới phía đông.",
+   "impact": "Nên biết",
+   "impact_reason": "Cập nhật tình hình xung đột vũ trang và an ninh quốc tế quan trọng.",
    "sector": "quoc-te",
    "section": 1,
    "outlets": [
+    "BBC",
     "VnExpress"
    ],
-   "important": false,
-   "lines": null,
-   "say": "Nga tập kích tên lửa đạn đạo gây thiệt hại nặng tại Ukraine. Nga đã dùng tên lửa đạn đạo tập kích Kiev, khiến cầu trọng yếu Pivnichnyi và các cơ sở năng lượng bị tê liệt, nhiều khu vực mất điện và có người thiệt mạng. Thành phố Zaporizhzhia cũng đối mặt nguy cơ bị cắt đôi sau các cuộc tập kích cầu qua sông Dnieper.",
-   "words": 67,
+   "important": true,
+   "lines": [
+    "Không quân Phần Lan bắn hạ một vật thể bay vượt biên giới phía đông.",
+    "Vật thể nghi là máy bay không người lái hoặc tên lửa bị tiêu diệt.",
+    "Sự việc diễn ra ở khu vực dân cư thưa thớt thuộc miền trung đất nước.",
+    "Giới chức quốc phòng xác nhận không ghi nhận thương vong hay nguy hiểm.",
+    "Chiến đấu lực lượng không quân theo dõi mục tiêu từ khu vực biên giới.",
+    "Khu vực hiện bị phong tỏa để nhà chức trách tiến hành kiểm tra xử lý.",
+    "Tổng thống Phần Lan ca ngợi phản ứng nhanh chóng và kiên quyết từ quân đội."
+   ],
+   "say": "Xung đột Nga, Ukraine và các vụ tập kích mới nhất. Không quân Phần Lan bắn hạ một vật thể bay vượt biên giới phía đông. Vật thể nghi là máy bay không người lái hoặc tên lửa bị tiêu diệt. Sự việc diễn ra ở khu vực dân cư thưa thớt thuộc miền trung đất nước. Giới chức quốc phòng xác nhận không ghi nhận thương vong hay nguy hiểm. Chiến đấu lực lượng không quân theo dõi mục tiêu từ khu vực biên giới. Khu vực hiện bị phong tỏa để nhà chức trách tiến hành kiểm tra xử lý. Tổng thống Phần Lan ca ngợi phản ứng nhanh chóng và kiên quyết từ quân đội.",
+   "words": 118,
    "items": [
     {
      "id": "94d28802fec5",
@@ -90,14 +99,35 @@
      "title": "Cầu trọng yếu ở Kiev tê liệt vì tên lửa đạn đạo Nga",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/cau-trong-yeu-o-kiev-te-liet-vi-ten-lua-dan-dao-nga-5159379.html"
+    },
+    {
+     "id": "568ed86c03a4",
+     "t": "2026-12-23T14:08:12+00:00",
+     "title": "Cuộc tấn công chết người vào Kiev làm hư hại nhà cửa và trường học trước lệnh ngừng bắn",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "ac10cc2686df",
+     "t": "2026-12-23T16:54:36+00:00",
+     "title": "Phần Lan cho biết vật thể bay không người lái bị bắn hạ sau khi vượt biên giới phía đông với Nga",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "af5ddbcad48b",
+     "t": "2026-12-23T18:43:15+00:00",
+     "title": "Các cuộc không kích của Nga làm ít nhất 14 người ở Ukraine thiệt mạng khi lệnh ngừng bắn Giáng sinh đến gần",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Cuộc gặp giữa Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel",
-   "summary": "Tân Thủ tướng Israel Gadi Eisenkot đã có cuộc gặp với Tổng thống Mỹ Donald Trump với trọng tâm thảo luận là vấn đề Iran. Hai nhà lãnh đạo đã có màn bắt tay chú ý và họp báo chung, trong bối cảnh ông Netanyahu kêu gọi biểu tình phản đối chính quyền mới.",
+   "title": "Gặp gỡ giữa Tổng thống Mỹ và Thủ tướng Israel về vấn đề Iran",
+   "summary": "Tổng thống Mỹ Donald Trump đã có cuộc gặp với tân Thủ tướng Israel Gadi Eisenkot. Ông Trump tuyên bố Mỹ và Israel chưa có kế hoạch hành động quân sự tiếp theo hoặc tấn công Iran. Trong dịp này, Thủ tướng Israel đã tặng ông Trump một cây ôliu làm từ vỏ rocket Hamas.",
    "impact": "Tham khảo",
-   "impact_reason": "Ghi nhận các diễn biến ngoại giao và chính trị giữa Mỹ và Israel.",
+   "impact_reason": "Thông tin về diễn biến ngoại giao và quan hệ đồng minh giữa Mỹ và Israel.",
    "sector": "chien-su",
    "section": 1,
    "outlets": [
@@ -106,26 +136,17 @@
    ],
    "important": false,
    "lines": [
-    "Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Donald Trump tại Florida vào thứ Ba.",
-    "Cuộc gặp diễn ra trong bối cảnh căng thẳng Trung Đông gia tăng và vấn đề Iran là trọng tâm.",
-    "Eisenkot khẳng định không thay đổi chính sách ngăn chặn Iran sở hữu vũ khí hạt nhân.",
-    "Hai nhà lãnh đạo bàn về kế hoạch hòa bình của Trump dành cho Gaza và việc tái thiết.",
-    "Eisenkot từng nêu rõ việc tái thiết Gaza chưa thể bắt đầu nếu Hamas chưa bị giải giáp.",
-    "Chuyến thăm giúp Eisenkot thiết lập quan hệ với Trump và trấn an công chúng Israel.",
-    "Eisenkot đối mặt với các cuộc biểu tình chống chính phủ và chính phủ thiểu số mong manh.",
-    "Mối quan hệ song phương Mỹ - Israel từng gắn liền chặt chẽ với cựu Thủ tướng Netanyahu.",
-    "Đảng Dân chủ nắm quyền kiểm soát Quốc hội khiến Eisenkot chịu áp lực duy trì sự ủng hộ."
+    "Thủ tướng Israel gặp Tổng thống Mỹ tại Washington vào ngày 22 tháng 12.",
+    "Lãnh đạo Israel trao tặng món quà đặc biệt cho tổng thống Mỹ.",
+    "Tác phẩm điêu khắc hình cây ôliu làm từ vỏ rocket của Hamas.",
+    "Phần đế điêu khắc lấy từ hòn đá tại dải Gaza.",
+    "Con trai thủ tướng từng tử trận tại khu vực lấy đá vào năm trước.",
+    "Món quà tượng trưng cho sự bền bỉ và liên minh vững chắc.",
+    "Thủ tướng cũng gửi tặng dầu ôliu xuất xứ từ thị trấn lịch sử."
    ],
-   "say": "Cuộc gặp giữa Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel. Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Donald Trump tại Florida vào thứ Ba. Cuộc gặp diễn ra trong bối cảnh căng thẳng Trung Đông gia tăng và vấn đề Iran là trọng tâm. Eisenkot khẳng định không thay đổi chính sách ngăn chặn Iran sở hữu vũ khí hạt nhân. Hai nhà lãnh đạo bàn về kế hoạch hòa bình của Trump dành cho Gaza và việc tái thiết. Eisenkot từng nêu rõ việc tái thiết Gaza chưa thể bắt đầu nếu Hamas chưa bị giải giáp. Chuyến thăm giúp Eisenkot thiết lập quan hệ với Trump và trấn an công chúng Israel. Eisenkot đối mặt với các cuộc biểu tình chống chính phủ và chính phủ thiểu số mong manh. Mối quan hệ song phương Mỹ, Israel từng gắn liền chặt chẽ với cựu Thủ tướng Netanyahu. Đảng Dân chủ nắm quyền kiểm soát Quốc hội khiến Eisenkot chịu áp lực duy trì sự ủng hộ.",
-   "words": 172,
+   "say": "Gặp gỡ giữa Tổng thống Mỹ và Thủ tướng Israel về vấn đề Iran. Thủ tướng Israel gặp Tổng thống Mỹ tại Washington vào ngày 22 tháng 12. Lãnh đạo Israel trao tặng món quà đặc biệt cho tổng thống Mỹ. Tác phẩm điêu khắc hình cây ôliu làm từ vỏ rocket của Hamas. Phần đế điêu khắc lấy từ hòn đá tại dải Gaza. Con trai thủ tướng từng tử trận tại khu vực lấy đá vào năm trước. Món quà tượng trưng cho sự bền bỉ và liên minh vững chắc. Thủ tướng cũng gửi tặng dầu ôliu xuất xứ từ thị trấn lịch sử.",
+   "words": 107,
    "items": [
-    {
-     "id": "0b7ef7424e66",
-     "t": "2026-12-22T22:17:03+00:00",
-     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-    },
     {
      "id": "f345573acd8d",
      "t": "2026-12-23T01:51:40+00:00",
@@ -141,20 +162,6 @@
      "url": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html"
     },
     {
-     "id": "2823d873981e",
-     "t": "2026-12-23T03:34:42+00:00",
-     "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-netanyahu-tim-cach-pha-hoai-chinh-phu-moi-cua-israel-5159110.html"
-    },
-    {
-     "id": "e9d2144ce9a1",
-     "t": "2026-12-23T04:07:55+00:00",
-     "title": "Tính toán của ông Netanyahu khi kêu gọi biểu tình lật đổ chính phủ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tinh-toan-cua-ong-netanyahu-khi-keu-goi-bieu-tinh-lat-do-chinh-phu-5158944.html"
-    },
-    {
      "id": "e07ed401cf34",
      "t": "2026-12-23T07:31:45+00:00",
      "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
@@ -167,82 +174,51 @@
      "title": "Tân Thủ tướng Israel ngồi yên lặng khi họp báo với ông Trump",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/tan-thu-tuong-israel-ngoi-yen-lang-khi-hop-bao-voi-ong-trump-5159448.html"
+    },
+    {
+     "id": "2751d19d40d6",
+     "t": "2026-12-23T15:26:37+00:00",
+     "title": "Không có kế hoạch tức thì cho hành động quân sự tiếp theo ở Iran, ông Trump nói sau cuộc gặp với ông Eisenkot",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "SpaceX lập kỳ tích bắt thành công hai tầng tên lửa Starship",
-   "summary": "SpaceX đã lần đầu tiên bắt thành công cả hai tầng tên lửa Starship khi bay trở lại Trái Đất bằng cánh tay robot. Thành tựu này đánh dấu bước tiến lớn trong hành trình chinh phục khả năng tái sử dụng hoàn toàn tên lửa.",
-   "impact": "Tham khảo",
-   "impact_reason": "Cập nhật thành tựu công nghệ hàng không vũ trụ mới của SpaceX.",
-   "sector": "chien-su",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": false,
-   "lines": [
-    "Công ty SpaceX lần đầu tiên thu hồi nguyên vẹn cả hai tầng của tên lửa Starship sau chuyến bay.",
-    "Tầng trên Ship 43 đáp gọn vào cánh tay cơ khí tại tháp phóng ở bang Texas.",
-    "Tầng đẩy Super Heavy cũng được bắt giữ thành công giữa không trung sau khi rời bệ phóng.",
-    "Chuyến bay thử nghiệm mang theo các vệ tinh Internet Starlink để kiểm tra hệ thống bảo vệ.",
-    "Nhà sáng lập Elon Musk nhấn mạnh đây là bước đột phá cốt lõi cho mục tiêu tái sử dụng.",
-    "Starship là phương tiện phóng lớn nhất từng được chế tạo nhằm phục vụ các kế hoạch không gian dài hạn."
-   ],
-   "say": "SpaceX lập kỳ tích bắt thành công hai tầng tên lửa Starship. Công ty SpaceX lần đầu tiên thu hồi nguyên vẹn cả hai tầng của tên lửa Starship sau chuyến bay. Tầng trên Ship 43 đáp gọn vào cánh tay cơ khí tại tháp phóng ở bang Texas. Tầng đẩy Super Heavy cũng được bắt giữ thành công giữa không trung sau khi rời bệ phóng. Chuyến bay thử nghiệm mang theo các vệ tinh Internet Starlink để kiểm tra hệ thống bảo vệ. Nhà sáng lập Elon Musk nhấn mạnh đây là bước đột phá cốt lõi cho mục tiêu tái sử dụng. Starship là phương tiện phóng lớn nhất từng được chế tạo nhằm phục vụ các kế hoạch không gian dài hạn.",
-   "words": 126,
-   "items": [
-    {
-     "id": "acab1f4ea3a7",
-     "t": "2026-12-22T21:40:22+00:00",
-     "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html"
-    },
-    {
-     "id": "f7163c783e30",
-     "t": "2026-12-23T05:23:24+00:00",
-     "title": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html"
-    },
-    {
-     "id": "aef7c44ee0d2",
-     "t": "2026-12-23T08:00:00+00:00",
-     "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html"
-    }
-   ]
-  },
-  {
-   "title": "Thông tin thời sự và chính sách trong nước",
-   "summary": "Ngân hàng Chính sách xã hội đã hỗ trợ và làm thủ tục xóa khoản vay cho vợ chồng tử nạn trên sông Trà Khúc. Trong khi đó, cao tốc Cao Bồ - Mai Sơn sau khi mở rộng được nâng tốc độ chạy tối đa lên 100 km/h.",
+   "title": "Tin tức thời sự và chính sách trong nước",
+   "summary": "Thủ tướng cho biết Chính phủ sẽ kiên quyết thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ. TP HCM đã tiến hành điều động và bổ nhiệm loạt lãnh đạo sở ngành. Đồng thời, dự án Safari Ba Vì công bố phương án giao đất tái định cư và hỗ trợ tạm cư cho người dân.",
    "impact": "Nên biết",
-   "impact_reason": "Cung cấp thông tin về chính sách hỗ trợ người dân và quy định giao thông mới trên cao tốc.",
-   "sector": "xay-dung",
+   "impact_reason": "Nêu các phương án tái định cư, hỗ trợ tạm cư và thay đổi nhân sự quản lý trực tiếp.",
+   "sector": "tin-khac",
    "section": 1,
    "outlets": [
     "VnExpress"
    ],
    "important": true,
    "lines": null,
-   "say": "Thông tin thời sự và chính sách trong nước. Ngân hàng Chính sách xã hội đã hỗ trợ và làm thủ tục xóa khoản vay cho vợ chồng tử nạn trên sông Trà Khúc. Trong khi đó, cao tốc Cao Bồ, Mai Sơn sau khi mở rộng được nâng tốc độ chạy tối đa lên 100 ki lô mét trên giờ.",
-   "words": 61,
+   "say": "Tin tức thời sự và chính sách trong nước. Thủ tướng cho biết Chính phủ sẽ kiên quyết thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ. Thành phố Hồ Chí Minh đã tiến hành điều động và bổ nhiệm loạt lãnh đạo sở ngành. Đồng thời, dự án Safari Ba Vì công bố phương án giao đất tái định cư và hỗ trợ tạm cư cho người dân.",
+   "words": 71,
    "items": [
     {
-     "id": "1c8f3a487ef4",
-     "t": "2026-12-23T09:20:29+00:00",
-     "title": "Cao tốc Cao Bồ - Mai Sơn cho chạy tối đa 100 km/h",
+     "id": "df9a51c23eaa",
+     "t": "2026-12-23T02:10:01+00:00",
+     "title": "TP HCM điều động, bổ nhiệm loạt lãnh đạo sở ngành",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/cao-toc-cao-bo-mai-son-cho-chay-toi-da-100-km-h-5159378.html"
+     "url": "https://vnexpress.net/tp-hcm-dieu-dong-bo-nhiem-loat-lanh-dao-so-nganh-5159135.html"
     },
     {
-     "id": "eed69e27dec1",
-     "t": "2026-12-23T12:36:15+00:00",
-     "title": "Ngân hàng làm thủ tục xóa nợ cho vợ chồng tử nạn khi lật ghe",
+     "id": "92ef02fa4bec",
+     "t": "2026-12-23T06:17:57+00:00",
+     "title": "Thủ tướng: Kiên quyết thay cán bộ không hoàn thành nhiệm vụ",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html"
+     "url": "https://vnexpress.net/thu-tuong-kien-quyet-thay-can-bo-khong-hoan-thanh-nhiem-vu-5159301.html"
+    },
+    {
+     "id": "34631c1fe57d",
+     "t": "2026-12-23T10:54:22+00:00",
+     "title": "Công bố phương án tái định cư dự án Safari Ba Vì",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/cong-bo-phuong-an-tai-dinh-cu-du-an-safari-ba-vi-5159392.html"
     }
    ]
   }
