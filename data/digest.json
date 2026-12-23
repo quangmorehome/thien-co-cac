@@ -1,5 +1,4 @@
 {
- "method": "rule",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -42,110 +41,34 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-23T09:49:53.845393+00:00",
+ "updated": "2026-12-23T17:11:49.142422+00:00",
  "window_hours": 24,
- "n_items": 62,
- "est_words": 2570,
- "headline": "41 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel; Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump; Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'.",
+ "n_items": 56,
+ "sig": "fbe505e8879a",
+ "model": "gemini-3.5-flash-lite",
+ "headline": null,
  "stories": [
   {
-   "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
-   "summary": "Ông Trump cho rằng ông Netanyahu đang tìm cách phá hoại chính quyền mới tại Israel, trước thông tin cựu thủ tướng kêu gọi biểu tình chống chính phủ.",
-   "section": 1,
-   "sector": "chien-su",
-   "lines": null,
-   "say": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel. Ông Trump cho rằng ông Netanyahu đang tìm cách phá hoại chính quyền mới tại Israel, trước thông tin cựu thủ tướng kêu gọi biểu tình chống chính phủ.",
-   "words": 41,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-   "outlets": [
-    "BBC",
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "2823d873981e-1",
-     "t": "2026-12-22T07:46:08+00:00",
-     "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "2823d873981e",
-     "t": "2026-12-23T03:34:42+00:00",
-     "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-netanyahu-tim-cach-pha-hoai-chinh-phu-moi-cua-israel-5159110.html"
-    },
-    {
-     "id": "e9d2144ce9a1",
-     "t": "2026-12-23T04:07:55+00:00",
-     "title": "Tính toán của ông Netanyahu khi kêu gọi biểu tình lật đổ chính phủ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tinh-toan-cua-ong-netanyahu-khi-keu-goi-bieu-tinh-lat-do-chinh-phu-5158944.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
-   "summary": "Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump. Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
-   "words": 54,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-   "outlets": [
-    "BBC",
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "971764b4e0b4",
-     "t": "2026-12-22T16:34:13+00:00",
-     "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "971764b4e0b4-1",
-     "t": "2026-12-23T02:15:10+00:00",
-     "title": "Tổng thống Mỹ 'mua rẻ' công trình trăm tuổi để mở rộng Nhà Trắng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tong-thong-my-mua-re-cong-trinh-tram-tuoi-de-mo-rong-nha-trang-5159094.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
-   "summary": "Tổng thống Ukraine tuyên bố tên lửa đạn đạo nội địa FP-7 lần đầu tập kích thành công mục tiêu Nga, nhưng không nêu thông tin cụ thể.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Công ty SpaceX lần đầu tiên thu hồi nguyên vẹn cả hai tầng của tên lửa Starship sau chuyến bay.",
-    "Tầng trên Ship 43 đáp gọn vào cánh tay cơ khí tại tháp phóng ở bang Texas.",
-    "Tầng đẩy Super Heavy cũng được bắt giữ thành công giữa không trung sau khi rời bệ phóng.",
-    "Chuyến bay thử nghiệm mang theo các vệ tinh Internet Starlink để kiểm tra hệ thống bảo vệ.",
-    "Nhà sáng lập Elon Musk nhấn mạnh đây là bước đột phá cốt lõi cho mục tiêu tái sử dụng.",
-    "Starship là phương tiện phóng lớn nhất từng được chế tạo nhằm phục vụ các kế hoạch không gian dài hạn."
-   ],
-   "say": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'. Công ty SpaceX lần đầu tiên thu hồi nguyên vẹn cả hai tầng của tên lửa Starship sau chuyến bay. Tầng trên Ship 43 đáp gọn vào cánh tay cơ khí tại tháp phóng ở bang Texas. Tầng đẩy Super Heavy cũng được bắt giữ thành công giữa không trung sau khi rời bệ phóng. Chuyến bay thử nghiệm mang theo các vệ tinh Internet Starlink để kiểm tra hệ thống bảo vệ. Nhà sáng lập Elon Musk nhấn mạnh đây là bước đột phá cốt lõi cho mục tiêu tái sử dụng. Starship là phương tiện phóng lớn nhất từng được chế tạo nhằm phục vụ các kế hoạch không gian dài hạn.",
-   "words": 127,
+   "title": "Nga tập kích tên lửa đạn đạo gây thiệt hại nặng tại Ukraine",
+   "summary": "Nga đã dùng tên lửa đạn đạo tập kích Kiev, khiến cầu trọng yếu Pivnichnyi và các cơ sở năng lượng bị tê liệt, nhiều khu vực mất điện và có người thiệt mạng. Thành phố Zaporizhzhia cũng đối mặt nguy cơ bị cắt đôi sau các cuộc tập kích cầu qua sông Dnieper.",
    "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
+   "impact_reason": "Cập nhật tình hình xung đột và các cuộc tập kích quân sự tại Ukraine.",
+   "sector": "quoc-te",
+   "section": 1,
    "outlets": [
     "VnExpress"
    ],
+   "important": false,
+   "lines": null,
+   "say": "Nga tập kích tên lửa đạn đạo gây thiệt hại nặng tại Ukraine. Nga đã dùng tên lửa đạn đạo tập kích Kiev, khiến cầu trọng yếu Pivnichnyi và các cơ sở năng lượng bị tê liệt, nhiều khu vực mất điện và có người thiệt mạng. Thành phố Zaporizhzhia cũng đối mặt nguy cơ bị cắt đôi sau các cuộc tập kích cầu qua sông Dnieper.",
+   "words": 67,
    "items": [
     {
-     "id": "acab1f4ea3a7",
-     "t": "2026-12-22T21:40:22+00:00",
-     "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html"
+     "id": "94d28802fec5",
+     "t": "2026-12-23T00:45:17+00:00",
+     "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html"
     },
     {
      "id": "e40e87151a1d",
@@ -162,43 +85,47 @@
      "url": "https://vnexpress.net/khoanh-khac-kiev-chim-vao-bong-toi-trong-don-tap-kich-cua-nga-5159185.html"
     },
     {
-     "id": "f7163c783e30",
-     "t": "2026-12-23T05:23:24+00:00",
-     "title": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html"
-    },
-    {
-     "id": "12471f6c1acc",
-     "t": "2026-12-23T07:53:37+00:00",
-     "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
+     "id": "9d3210ab4b7c",
+     "t": "2026-12-23T14:04:51+00:00",
+     "title": "Cầu trọng yếu ở Kiev tê liệt vì tên lửa đạn đạo Nga",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ukraine-khoe-ten-lua-dan-dao-noi-dia-danh-trung-vi-tri-nga-5159251.html"
-    },
-    {
-     "id": "aef7c44ee0d2",
-     "t": "2026-12-23T08:00:00+00:00",
-     "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html"
+     "url": "https://vnexpress.net/cau-trong-yeu-o-kiev-te-liet-vi-ten-lua-dan-dao-nga-5159379.html"
     }
-   ],
-   "important": true
+   ]
   },
   {
-   "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
-   "summary": "Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel Gadi Eisenkot có màn bắt tay kéo dài hơn 30 giây được ví như \"kéo co\" khi lần đầu gặp nhau.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel. Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel Gadi Eisenkot có màn bắt tay kéo dài hơn 30 giây được ví như kéo co khi lần đầu gặp nhau.",
-   "words": 46,
+   "title": "Cuộc gặp giữa Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel",
+   "summary": "Tân Thủ tướng Israel Gadi Eisenkot đã có cuộc gặp với Tổng thống Mỹ Donald Trump với trọng tâm thảo luận là vấn đề Iran. Hai nhà lãnh đạo đã có màn bắt tay chú ý và họp báo chung, trong bối cảnh ông Netanyahu kêu gọi biểu tình phản đối chính quyền mới.",
    "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
+   "impact_reason": "Ghi nhận các diễn biến ngoại giao và chính trị giữa Mỹ và Israel.",
+   "sector": "chien-su",
+   "section": 1,
    "outlets": [
+    "BBC",
     "VnExpress"
    ],
+   "important": false,
+   "lines": [
+    "Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Donald Trump tại Florida vào thứ Ba.",
+    "Cuộc gặp diễn ra trong bối cảnh căng thẳng Trung Đông gia tăng và vấn đề Iran là trọng tâm.",
+    "Eisenkot khẳng định không thay đổi chính sách ngăn chặn Iran sở hữu vũ khí hạt nhân.",
+    "Hai nhà lãnh đạo bàn về kế hoạch hòa bình của Trump dành cho Gaza và việc tái thiết.",
+    "Eisenkot từng nêu rõ việc tái thiết Gaza chưa thể bắt đầu nếu Hamas chưa bị giải giáp.",
+    "Chuyến thăm giúp Eisenkot thiết lập quan hệ với Trump và trấn an công chúng Israel.",
+    "Eisenkot đối mặt với các cuộc biểu tình chống chính phủ và chính phủ thiểu số mong manh.",
+    "Mối quan hệ song phương Mỹ - Israel từng gắn liền chặt chẽ với cựu Thủ tướng Netanyahu.",
+    "Đảng Dân chủ nắm quyền kiểm soát Quốc hội khiến Eisenkot chịu áp lực duy trì sự ủng hộ."
+   ],
+   "say": "Cuộc gặp giữa Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel. Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Donald Trump tại Florida vào thứ Ba. Cuộc gặp diễn ra trong bối cảnh căng thẳng Trung Đông gia tăng và vấn đề Iran là trọng tâm. Eisenkot khẳng định không thay đổi chính sách ngăn chặn Iran sở hữu vũ khí hạt nhân. Hai nhà lãnh đạo bàn về kế hoạch hòa bình của Trump dành cho Gaza và việc tái thiết. Eisenkot từng nêu rõ việc tái thiết Gaza chưa thể bắt đầu nếu Hamas chưa bị giải giáp. Chuyến thăm giúp Eisenkot thiết lập quan hệ với Trump và trấn an công chúng Israel. Eisenkot đối mặt với các cuộc biểu tình chống chính phủ và chính phủ thiểu số mong manh. Mối quan hệ song phương Mỹ, Israel từng gắn liền chặt chẽ với cựu Thủ tướng Netanyahu. Đảng Dân chủ nắm quyền kiểm soát Quốc hội khiến Eisenkot chịu áp lực duy trì sự ủng hộ.",
+   "words": 172,
    "items": [
+    {
+     "id": "0b7ef7424e66",
+     "t": "2026-12-22T22:17:03+00:00",
+     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+    },
     {
      "id": "f345573acd8d",
      "t": "2026-12-23T01:51:40+00:00",
@@ -214,1002 +141,110 @@
      "url": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html"
     },
     {
+     "id": "2823d873981e",
+     "t": "2026-12-23T03:34:42+00:00",
+     "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-trump-netanyahu-tim-cach-pha-hoai-chinh-phu-moi-cua-israel-5159110.html"
+    },
+    {
+     "id": "e9d2144ce9a1",
+     "t": "2026-12-23T04:07:55+00:00",
+     "title": "Tính toán của ông Netanyahu khi kêu gọi biểu tình lật đổ chính phủ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tinh-toan-cua-ong-netanyahu-khi-keu-goi-bieu-tinh-lat-do-chinh-phu-5158944.html"
+    },
+    {
      "id": "e07ed401cf34",
      "t": "2026-12-23T07:31:45+00:00",
      "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/cu-bat-tay-gay-chu-y-giua-tong-thong-trump-va-tan-thu-tuong-israel-5159307.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
-   "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc xây dựng quân đội hiện đại trước hết phải có con người hiện đại.",
-   "section": 1,
-   "sector": "chien-su",
-   "lines": null,
-   "say": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại. Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh việc xây dựng quân đội hiện đại trước hết phải có con người hiện đại.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "4afaad9e56ab",
-     "t": "2026-12-22T13:40:29+00:00",
-     "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-quan-doi-hien-dai-phai-co-con-nguoi-hien-dai-5159048.html"
     },
     {
-     "id": "88b371291455",
-     "t": "2026-12-22T16:03:39+00:00",
-     "title": "Bà Ngô Phương Ly chiêm ngưỡng bộ sưu tập áo dài, dự lễ hội phở ở Thái Lan",
+     "id": "413ae0305341",
+     "t": "2026-12-23T12:23:55+00:00",
+     "title": "Tân Thủ tướng Israel ngồi yên lặng khi họp báo với ông Trump",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ba-ngo-phuong-ly-chiem-nguong-bo-suu-tap-ao-dai-du-le-hoi-pho-o-thai-lan-5159071.html"
-    },
-    {
-     "id": "bcc7151e892c",
-     "t": "2026-12-23T04:31:25+00:00",
-     "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-dat-nuoc-can-hang-trieu-nguoi-lao-dong-biet-khai-thac-cong-nghe-5159171.html"
+     "url": "https://vnexpress.net/tan-thu-tuong-israel-ngoi-yen-lang-khi-hop-bao-voi-ong-trump-5159448.html"
     }
-   ],
-   "important": true
+   ]
   },
   {
-   "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-   "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
-   "section": 1,
+   "title": "SpaceX lập kỳ tích bắt thành công hai tầng tên lửa Starship",
+   "summary": "SpaceX đã lần đầu tiên bắt thành công cả hai tầng tên lửa Starship khi bay trở lại Trái Đất bằng cánh tay robot. Thành tựu này đánh dấu bước tiến lớn trong hành trình chinh phục khả năng tái sử dụng hoàn toàn tên lửa.",
+   "impact": "Tham khảo",
+   "impact_reason": "Cập nhật thành tựu công nghệ hàng không vũ trụ mới của SpaceX.",
    "sector": "chien-su",
+   "section": 1,
+   "outlets": [
+    "VnExpress"
+   ],
+   "important": false,
    "lines": [
-    "Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Donald Trump tại Florida vào thứ Ba.",
-    "Cuộc gặp diễn ra trong bối cảnh căng thẳng Trung Đông gia tăng và vấn đề Iran là trọng tâm.",
-    "Eisenkot khẳng định không thay đổi chính sách ngăn chặn Iran sở hữu vũ khí hạt nhân.",
-    "Hai nhà lãnh đạo bàn về kế hoạch hòa bình của Trump dành cho Gaza và việc tái thiết.",
-    "Eisenkot từng nêu rõ việc tái thiết Gaza chưa thể bắt đầu nếu Hamas chưa bị giải giáp.",
-    "Chuyến thăm giúp Eisenkot thiết lập quan hệ với Trump và trấn an công chúng Israel.",
-    "Eisenkot đối mặt với các cuộc biểu tình chống chính phủ và chính phủ thiểu số mong manh.",
-    "Mối quan hệ song phương Mỹ - Israel từng gắn liền chặt chẽ với cựu Thủ tướng Netanyahu.",
-    "Đảng Dân chủ nắm quyền kiểm soát Quốc hội khiến Eisenkot chịu áp lực duy trì sự ủng hộ."
+    "Công ty SpaceX lần đầu tiên thu hồi nguyên vẹn cả hai tầng của tên lửa Starship sau chuyến bay.",
+    "Tầng trên Ship 43 đáp gọn vào cánh tay cơ khí tại tháp phóng ở bang Texas.",
+    "Tầng đẩy Super Heavy cũng được bắt giữ thành công giữa không trung sau khi rời bệ phóng.",
+    "Chuyến bay thử nghiệm mang theo các vệ tinh Internet Starlink để kiểm tra hệ thống bảo vệ.",
+    "Nhà sáng lập Elon Musk nhấn mạnh đây là bước đột phá cốt lõi cho mục tiêu tái sử dụng.",
+    "Starship là phương tiện phóng lớn nhất từng được chế tạo nhằm phục vụ các kế hoạch không gian dài hạn."
    ],
-   "say": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran. Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Donald Trump tại Florida vào thứ Ba. Cuộc gặp diễn ra trong bối cảnh căng thẳng Trung Đông gia tăng và vấn đề Iran là trọng tâm. Eisenkot khẳng định không thay đổi chính sách ngăn chặn Iran sở hữu vũ khí hạt nhân. Hai nhà lãnh đạo bàn về kế hoạch hòa bình của Trump dành cho Gaza và việc tái thiết. Eisenkot từng nêu rõ việc tái thiết Gaza chưa thể bắt đầu nếu Hamas chưa bị giải giáp. Chuyến thăm giúp Eisenkot thiết lập quan hệ với Trump và trấn an công chúng Israel. Eisenkot đối mặt với các cuộc biểu tình chống chính phủ và chính phủ thiểu số mong manh. Mối quan hệ song phương Mỹ, Israel từng gắn liền chặt chẽ với cựu Thủ tướng Netanyahu. Đảng Dân chủ nắm quyền kiểm soát Quốc hội khiến Eisenkot chịu áp lực duy trì sự ủng hộ.",
-   "words": 176,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
+   "say": "SpaceX lập kỳ tích bắt thành công hai tầng tên lửa Starship. Công ty SpaceX lần đầu tiên thu hồi nguyên vẹn cả hai tầng của tên lửa Starship sau chuyến bay. Tầng trên Ship 43 đáp gọn vào cánh tay cơ khí tại tháp phóng ở bang Texas. Tầng đẩy Super Heavy cũng được bắt giữ thành công giữa không trung sau khi rời bệ phóng. Chuyến bay thử nghiệm mang theo các vệ tinh Internet Starlink để kiểm tra hệ thống bảo vệ. Nhà sáng lập Elon Musk nhấn mạnh đây là bước đột phá cốt lõi cho mục tiêu tái sử dụng. Starship là phương tiện phóng lớn nhất từng được chế tạo nhằm phục vụ các kế hoạch không gian dài hạn.",
+   "words": 126,
    "items": [
     {
-     "id": "0b7ef7424e66",
-     "t": "2026-12-22T22:17:03+00:00",
-     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
-   "summary": "Cục diện giao tranh Nga - Ukraine sau 5 năm vẫn giằng co, ngoại giao bế tắc khiến triển vọng hòa bình năm 2027 mờ mịt.",
-   "section": 1,
-   "sector": "chien-su",
-   "lines": [
-    "Chiến sự Nga và Ukraine tiếp tục giằng co bước sang năm thứ sáu với triển vọng hòa bình mờ mịt.",
-    "Hai đặc phái viên Mỹ đã giám sát đợt trao đổi tù binh lớn giúp tự do cho nhiều người.",
-    "Thủ tướng Đức cho biết các bên sẵn sàng đàm phán tại nước trung lập như Thụy Sĩ hoặc UAE.",
-    "Liên minh châu Âu tiếp tục áp đặt thêm gói trừng phạt kinh tế mới lên phía Nga.",
-    "Điện Kremlin khẳng định không tham gia đàm phán ba bên nào trước khi kết thúc năm nay.",
-    "Nga tập trung lực lượng ở Donbass nhằm kiểm soát hoàn toàn vùng này trước thời điểm giữa năm tới.",
-    "Các chỉ huy Ukraine khẳng định lực lượng phòng thủ sẽ giữ vững chiến tuyến và chặn đứng mọi đợt tiến công.",
-    "Nga gia tăng tập kích hạ tầng năng lượng và hậu cần Ukraine do kho dự trữ đối phương cạn kiệt."
-   ],
-   "say": "Cục diện chiến sự Nga, Ukraine năm 2027. Chiến sự Nga và Ukraine tiếp tục giằng co bước sang năm thứ sáu với triển vọng hòa bình mờ mịt. Hai đặc phái viên Mỹ đã giám sát đợt trao đổi tù binh lớn giúp tự do cho nhiều người. Thủ tướng Đức cho biết các bên sẵn sàng đàm phán tại nước trung lập như Thụy Sĩ hoặc UAE. Liên minh châu Âu tiếp tục áp đặt thêm gói trừng phạt kinh tế mới lên phía Nga. Điện Kremlin khẳng định không tham gia đàm phán ba bên nào trước khi kết thúc năm nay. Nga tập trung lực lượng ở Donbass nhằm kiểm soát hoàn toàn vùng này trước thời điểm giữa năm tới. Các chỉ huy Ukraine khẳng định lực lượng phòng thủ sẽ giữ vững chiến tuyến và chặn đứng mọi đợt tiến công. Nga gia tăng tập kích hạ tầng năng lượng và hậu cần Ukraine do kho dự trữ đối phương cạn kiệt.",
-   "words": 168,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "1a82843984c3",
-     "t": "2026-12-22T22:00:00+00:00",
-     "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
-   "summary": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau về vụ không kích làm 17 người thiệt mạng.",
-   "section": 1,
-   "sector": "chien-su",
-   "lines": [
-    "Một vụ không kích tại thủ đô Sanaa của Yemen khiến nhiều dân thường thiệt mạng và bị thương.",
-    "Bộ y tế do lực lượng Houthi quản lý cáo buộc máy bay Saudi Arabia thực hiện vụ oanh tạc.",
-    "Quân đội chính phủ Yemen được Saudi hậu thuẫn lại khẳng định do tên lửa đạn đạo của Houthi gây ra.",
-    "Khu trại bị tấn công là nơi sinh sống của cộng đồng thiểu số nghèo đói và chịu nhiều thiệt thòi.",
-    "Houthi đáp trả bằng các cuộc tập tấn công nhắm vào hạ tầng và cảng biển tại lãnh thổ Saudi Arabia.",
-    "Các bên liên tục đưa ra con số thương vong cao trong cuộc nội chiến kéo dài tại quốc gia này."
-   ],
-   "say": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết. Một vụ không kích tại thủ đô Sanaa của Yemen khiến nhiều dân thường thiệt mạng và bị thương. Bộ y tế do lực lượng Houthi quản lý cáo buộc máy bay Saudi Arabia thực hiện vụ oanh tạc. Quân đội chính phủ Yemen được Saudi hậu thuẫn lại khẳng định do tên lửa đạn đạo của Houthi gây ra. Khu trại bị tấn công là nơi sinh sống của cộng đồng thiểu số nghèo đói và chịu nhiều thiệt thòi. Houthi đáp trả bằng các cuộc tập tấn công nhắm vào hạ tầng và cảng biển tại lãnh thổ Saudi Arabia. Các bên liên tục đưa ra con số thương vong cao trong cuộc nội chiến kéo dài tại quốc gia này.",
-   "words": 142,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "f66ae70404a6",
-     "t": "2026-12-22T17:11:51+00:00",
-     "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Báo Mỹ: Nga bị nghi đứng sau vụ nổ 'như bom nguyên tử' ở Serbia",
-   "summary": "Giới chức phương Tây nêu khả năng Nga ra lệnh phóng drone, dẫn đến vụ nổ nhà máy quốc phòng ở Serbia khiến 20 người chết, theo New York Times.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Báo Mỹ: Nga bị nghi đứng sau vụ nổ 'như bom nguyên tử' ở Serbia. Giới chức phương Tây nêu khả năng Nga ra lệnh phóng drone, dẫn đến vụ nổ nhà máy quốc phòng ở Serbia khiến 20 người chết, theo New York Times.",
-   "words": 45,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "ac180bbe7f9f",
-     "t": "2026-12-23T08:36:32+00:00",
-     "title": "Báo Mỹ: Nga bị nghi đứng sau vụ nổ 'như bom nguyên tử' ở Serbia",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/bao-my-nga-bi-nghi-dung-sau-vu-no-nhu-bom-nguyen-tu-o-serbia-5159278.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Phó tổng thống Indonesia nêu ý tưởng công chức làm việc 20 tiếng mỗi ngày",
-   "summary": "Tân Phó tổng thống Indonesia cho rằng công chức có thể làm việc đến 20 tiếng mỗi ngày, khẳng định đây là điều lý tưởng để thay đổi đất nước.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Phó tổng thống Indonesia nêu ý tưởng công chức làm việc 20 tiếng mỗi ngày. Tân Phó tổng thống Indonesia cho rằng công chức có thể làm việc đến 20 tiếng mỗi ngày, khẳng định đây là điều lý tưởng để thay đổi đất nước.",
-   "words": 45,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "7d9d40b944c8",
-     "t": "2026-12-23T08:33:55+00:00",
-     "title": "Phó tổng thống Indonesia nêu ý tưởng công chức làm việc 20 tiếng mỗi ngày",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/pho-tong-thong-indonesia-neu-y-tuong-cong-chuc-lam-viec-20-tieng-moi-ngay-5159222.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ",
-   "summary": "Mỹ phát hiện chip Nvidia trong loạt UAV Iran nhắm tới các căn cứ ở Trung Đông, dù Washington cấm bán chip cho Tehran từ lâu, theo New York Times.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": null,
-   "say": "Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ. Mỹ phát hiện chip Nvidia trong loạt UAV Iran nhắm tới các căn cứ ở Trung Đông, dù Washington cấm bán chip cho Tehran từ lâu, theo New York Times.",
-   "words": 42,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "344263197788",
-     "t": "2026-12-23T07:18:28+00:00",
-     "title": "Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-can-cu-my-5159206.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Hành trình đào tẩu sang Nga của phi công Mỹ",
-   "summary": "Bị điều tra tội gian lận, Andrew Mahn đã thuê máy bay cỡ nhỏ, tắt bộ phát đáp để vượt biên sang Canada, trước khi đào tẩu sang Nga.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Hành trình đào tẩu sang Nga của phi công Mỹ. Bị điều tra tội gian lận, Andrew Mahn đã thuê máy bay cỡ nhỏ, tắt bộ phát đáp để vượt biên sang Canada, trước khi đào tẩu sang Nga.",
-   "words": 39,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "7902c42bfd05",
-     "t": "2026-12-22T13:21:08+00:00",
-     "title": "Phi công Mỹ bỏ lại máy bay ở Canada, đào tẩu sang Nga",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/phi-cong-my-bo-lai-may-bay-o-canada-dao-tau-sang-nga-5159037.html"
-    },
-    {
-     "id": "0a5f4775a8f0",
-     "t": "2026-12-23T07:05:34+00:00",
-     "title": "Hành trình đào tẩu sang Nga của phi công Mỹ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/hanh-trinh-dao-tau-sang-nga-cua-phi-cong-my-5159154.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thái Lan tặng Việt Nam 12 sếu đầu đỏ",
-   "summary": "Đàn sếu gồm 6 con trống, 6 con mái được Thái Lan chuyển giao nhân kỷ niệm 50 năm thiết lập quan hệ ngoại giao, đưa về chăm sóc ở Vườn quốc gia Tràm Chim, Đồng Tháp.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Thái Lan tặng Việt Nam 12 sếu đầu đỏ. Đàn sếu gồm 6 con trống, 6 con mái được Thái Lan chuyển giao nhân kỷ niệm 50 năm thiết lập quan hệ ngoại giao, đưa về chăm sóc ở Vườn quốc gia Tràm Chim, Đồng Tháp.",
-   "words": 46,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "38408eb00e74",
-     "t": "2026-12-23T06:34:30+00:00",
-     "title": "Thái Lan tặng Việt Nam 12 sếu đầu đỏ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thai-lan-tang-viet-nam-12-seu-dau-do-5159302.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thủ tướng: Kiên quyết thay cán bộ không hoàn thành nhiệm vụ",
-   "summary": "Thủ tướng Lê Minh Hưng cho biết Chính phủ sẽ kiên quyết, kịp thời thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ, đồng thời có chính sách đột phá bảo vệ người dám nghĩ, dám làm.",
-   "section": 1,
-   "sector": "phap-luat",
-   "lines": null,
-   "say": "Thủ tướng: Kiên quyết thay cán bộ không hoàn thành nhiệm vụ. Thủ tướng Lê Minh Hưng cho biết Chính phủ sẽ kiên quyết, kịp thời thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ, đồng thời có chính sách đột phá bảo vệ người dám nghĩ, dám làm.",
-   "words": 51,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "92ef02fa4bec",
-     "t": "2026-12-23T06:17:57+00:00",
-     "title": "Thủ tướng: Kiên quyết thay cán bộ không hoàn thành nhiệm vụ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thu-tuong-kien-quyet-thay-can-bo-khong-hoan-thanh-nhiem-vu-5159301.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Ông Vance bị chế giễu vì phát biểu 'lùi một bước, tiến ba bước'",
-   "summary": "Phó tổng thống Vance khiến nhiều người khó hiểu khi nói rằng đảng Cộng hòa \"lùi một bước, quay lại rồi tiến ba bước\" sau bầu cử giữa kỳ.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Ông Vance bị chế giễu vì phát biểu 'lùi một bước, tiến ba bước'. Phó tổng thống Vance khiến nhiều người khó hiểu khi nói rằng đảng Cộng hòa lùi một bước, quay lại rồi tiến ba bước sau bầu cử giữa kỳ.",
-   "words": 43,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "7842ba953229",
-     "t": "2026-12-23T02:56:14+00:00",
-     "title": "Ông Vance bị chế giễu vì phát biểu 'lùi một bước, tiến ba bước'",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-vance-bi-che-gieu-vi-phat-bieu-lui-mot-buoc-tien-ba-buoc-5158802.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
-   "summary": "CEO Microsoft Satya Nadella chỉ trích các công ty AI tạo ra mô hình làm tăng nguy cơ tấn công mạng rồi ép doanh nghiệp chi tiền tự vệ.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": [
-    "CEO Microsoft chỉ trích các công ty trí tuệ nhân tạo tạo rủi ro mạng.",
-    "Satya Nadella viết bài chia sẻ quan điểm trên blog cá nhân.",
-    "Ông so sánh việc mua giải pháp phòng thủ với mua bình chữa cháy từ kẻ phóng hỏa.",
-    "Các mô hình AI mạnh khiến doanh nghiệp tốn thêm chi phí bảo vệ.",
-    "Nhiều nhân sự phòng thủ bị cuốn vào việc đối phó tuyến đầu.",
-    "Lãnh đạo Microsoft kêu gọi các đơn vị tăng cường cải tiến phòng thủ.",
-    "Vấn đề an ninh mạng đang trở nên cấp bách trước nhiều vụ tấn công."
-   ],
-   "say": "CEO Microsoft chỉ trích công ty ây ai kiếm lời từ an ninh mạng. CEO Microsoft chỉ trích các công ty trí tuệ nhân tạo tạo rủi ro mạng. Satya Nadella viết bài chia sẻ quan điểm trên blog cá nhân. Ông so sánh việc mua giải pháp phòng thủ với mua bình chữa cháy từ kẻ phóng hỏa. Các mô hình ây ai mạnh khiến doanh nghiệp tốn thêm chi phí bảo vệ. Nhiều nhân sự phòng thủ bị cuốn vào việc đối phó tuyến đầu. Lãnh đạo Microsoft kêu gọi các đơn vị tăng cường cải tiến phòng thủ. Vấn đề an ninh mạng đang trở nên cấp bách trước nhiều vụ tấn công.",
-   "words": 116,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "6acd32540b04",
-     "t": "2026-12-23T01:12:48+00:00",
-     "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+     "id": "acab1f4ea3a7",
+     "t": "2026-12-22T21:40:22+00:00",
+     "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
      "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
-   "summary": "Thành phố Zaporizhzhia của Ukraine đối mặt nguy cơ bị chia cắt thành hai khu vực sau các cuộc tập kích cầu qua sông Dnieper.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi. Thành phố Zaporizhzhia của Ukraine đối mặt nguy cơ bị chia cắt thành hai khu vực sau các cuộc tập kích cầu qua sông Dnieper.",
-   "words": 37,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "94d28802fec5",
-     "t": "2026-12-23T00:45:17+00:00",
-     "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
-   "summary": "Triều Tiên cảnh báo chiến lược an ninh mới và việc tăng cường quân sự của Nhật Bản có thể khiến Tokyo trở thành mục tiêu tấn công.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Triều Tiên đưa ra cảnh báo gay gắt về chiến lược an ninh mới của Nhật Bản.",
-    "Động thái tăng cường quân sự của Tokyo bị chỉ trích là vô cùng liều lĩnh.",
-    "Bộ Ngoại giao Triều Tiên tuyên bố có thể biến Nhật Bản thành mục tiêu.",
-    "Nhật Bản vừa phê duyệt tăng mạnh ngân sách quốc phòng cùng cải tổ an ninh.",
-    "Tokyo lên kế hoạch mua tàu ngầm hạt nhân và triển khai tên lửa tầm xa.",
-    "Lực lượng Phòng vệ Nhật Bản đã triển khai tổ hợp tên lửa tại Hokkaido.",
-    "Quan chức cấp cao Triều Tiên nhận định hành động này chạm lằn ranh đỏ."
-   ],
-   "say": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm. Triều Tiên đưa ra cảnh báo gay gắt về chiến lược an ninh mới của Nhật Bản. Động thái tăng cường quân sự của Tokyo bị chỉ trích là vô cùng liều lĩnh. Bộ Ngoại giao Triều Tiên tuyên bố có thể biến Nhật Bản thành mục tiêu. Nhật Bản vừa phê duyệt tăng mạnh ngân sách quốc phòng cùng cải tổ an ninh. Tokyo lên kế hoạch mua tàu ngầm hạt nhân và triển khai tên lửa tầm xa. Lực lượng Phòng vệ Nhật Bản đã triển khai tổ hợp tên lửa tại Hokkaido. Quan chức cấp cao Triều Tiên nhận định hành động này chạm lằn ranh đỏ.",
-   "words": 120,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "2c3e33bb9a4b",
-     "t": "2026-12-23T00:36:12+00:00",
-     "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
-   "summary": "GS Trần Văn Thọ nhận định Việt Nam có cơ hội trở thành nước phát triển vào năm 2045 nếu khơi dậy nội lực và biến quyết sách thành động lực.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": [
-    "Việt Nam kỷ niệm 40 năm Đổi mới từ xuất phát điểm thiếu lương thực.",
-    "Đại hội Đảng năm 1986 đánh dấu bước ngoặt tư duy phát triển kinh tế.",
-    "Nền kinh tế từng bước thoát khỏi khủng hoảng và lạm phát phi mã.",
-    "Thu nhập và đời sống người dân được cải thiện qua các giai đoạn.",
-    "GS Trần Văn Thọ đánh giá dư địa tăng năng suất nước ta còn rất lớn.",
-    "Chuyển dịch cơ cấu lao động giúp nâng cao hiệu quả nền kinh tế.",
-    "Việt Nam cần kết hợp thu hút vốn ngoại với việc củng cố nội lực."
-   ],
-   "say": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích. Việt Nam kỷ niệm 40 năm Đổi mới từ xuất phát điểm thiếu lương thực. Đại hội Đảng năm 1986 đánh dấu bước ngoặt tư duy phát triển kinh tế. Nền kinh tế từng bước thoát khỏi khủng hoảng và lạm phát phi mã. Thu nhập và đời sống người dân được cải thiện qua các giai đoạn. GS Trần Văn Thọ đánh giá dư địa tăng năng suất nước ta còn rất lớn. Chuyển dịch cơ cấu lao động giúp nâng cao hiệu quả nền kinh tế. Việt Nam cần kết hợp thu hút vốn ngoại với việc củng cố nội lực.",
-   "words": 114,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "4a227a92d581",
-     "t": "2026-12-22T22:00:00+00:00",
-     "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/gs-tran-van-tho-viet-nam-co-the-tao-ky-tich-5157388.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
-   "summary": "Mức lương nhân sự ngành công nghệ thông tin giảm ở cấp quản lý như trưởng phòng nhưng lại tăng đối với những người có nhiều kinh nghiệm.",
-   "section": 1,
-   "sector": "doi-song",
-   "lines": [
-    "Thu nhập ngành công nghệ thông tin có sự biến động lớn ở nhiều cấp bậc.",
-    "Báo cáo triển vọng nhân lực công bố vào cuối tháng mười hai.",
-    "Lương trưởng phòng giảm mạnh gần một phần tư so với trước đó.",
-    "Chuyên viên giàu kinh nghiệm lại nhận được mức thù lao cao hơn.",
-    "Trí tuệ nhân tạo tác động mạnh đến xu hướng tuyển dụng và thu nhập.",
-    "Doanh nghiệp gặp khó khăn khi tìm kiếm nhân sự có kỹ năng chuyên sâu.",
-    "Phần lớn công ty dự định giảm tuyển dụng lao động mới chưa có kinh nghiệm."
-   ],
-   "say": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm. Thu nhập ngành công nghệ thông tin có sự biến động lớn ở nhiều cấp bậc. Báo cáo triển vọng nhân lực công bố vào cuối tháng mười hai. Lương trưởng phòng giảm mạnh gần một phần tư so với trước đó. Chuyên viên giàu kinh nghiệm lại nhận được mức thù lao cao hơn. Trí tuệ nhân tạo tác động mạnh đến xu hướng tuyển dụng và thu nhập. Doanh nghiệp gặp khó khăn khi tìm kiếm nhân sự có kỹ năng chuyên sâu. Phần lớn công ty dự định giảm tuyển dụng lao động mới chưa có kinh nghiệm.",
-   "words": 114,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "db1e39399601",
-     "t": "2026-12-22T17:00:00+00:00",
-     "title": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/luong-it-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html"
+     "url": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html"
     },
     {
-     "id": "d9898281fa54",
-     "t": "2026-12-22T17:00:00+00:00",
-     "title": "Lương IT Việt giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
+     "id": "f7163c783e30",
+     "t": "2026-12-23T05:23:24+00:00",
+     "title": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
      "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/luong-it-viet-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html"
+     "url": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html"
     },
     {
-     "id": "83e9b875466c",
-     "t": "2026-12-22T17:00:00+00:00",
-     "title": "Tuyển dụng ngành xây dựng tăng mạnh, IT giảm sâu nhất",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tuyen-dung-nganh-xay-dung-tang-manh-it-giam-sau-nhat-5159000.html"
+     "id": "aef7c44ee0d2",
+     "t": "2026-12-23T08:00:00+00:00",
+     "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html"
     }
-   ],
-   "important": false
+   ]
   },
   {
-   "title": "Iran đổ lỗi cho Mỹ về vụ tấn công bằng máy bay không người lái chết người ở Iraq",
-   "summary": "Iran cáo buộc Mỹ đứng sau vụ tấn công bằng máy bay không người lái ở miền nam Iraq khiến ba người Iran và một người Iraq thiệt mạng.",
-   "section": 1,
-   "sector": "chien-su",
-   "lines": null,
-   "say": "Iran đổ lỗi cho Mỹ về vụ tấn công bằng máy bay không người lái chết người ở Iraq. Iran cáo buộc Mỹ đứng sau vụ tấn công bằng máy bay không người lái ở miền nam Iraq khiến ba người Iran và một người Iraq thiệt mạng.",
-   "words": 48,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "ac09f95f0680",
-     "t": "2026-12-22T12:47:13+00:00",
-     "title": "Iran đổ lỗi cho Mỹ về vụ tấn công bằng máy bay không người lái chết người ở Iraq",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
-   "summary": "Chánh án TAND Tối cao kháng nghị yêu cầu hủy quyết định đình chỉ vụ kiện đòi bồi thường của ông Trịnh Dân Cường để xét xử lại.",
-   "section": 2,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Vụ người bị oan 40 năm không được bồi thường: Chánh án Tòa án nhân dân Tối cao kháng nghị. Chánh án Tòa án nhân dân Tối cao kháng nghị yêu cầu hủy quyết định đình chỉ vụ kiện đòi bồi thường của ông Trịnh Dân Cường để xét xử lại.",
-   "words": 51,
+   "title": "Thông tin thời sự và chính sách trong nước",
+   "summary": "Ngân hàng Chính sách xã hội đã hỗ trợ và làm thủ tục xóa khoản vay cho vợ chồng tử nạn trên sông Trà Khúc. Trong khi đó, cao tốc Cao Bồ - Mai Sơn sau khi mở rộng được nâng tốc độ chạy tối đa lên 100 km/h.",
    "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "67750d97bce9",
-     "t": "2026-12-22T11:21:45+00:00",
-     "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
-     "source": "VnExpress - Pháp luật",
-     "url": "https://vnexpress.net/vu-nguoi-bi-oan-40-nam-khong-duoc-boi-thuong-chanh-an-tand-toi-cao-khang-nghi-5159025.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Tình yêu quê hương qua cánh chim đồng thoại",
-   "summary": "Nhà văn Bùi Tiểu Quyên và Trần Tùng Chinh nói về cách đưa thiên nhiên, văn hóa và lịch sử vào truyện đồng thoại.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Tình yêu quê hương qua cánh chim đồng thoại. Nhà văn Bùi Tiểu Quyên và Trần Tùng Chinh nói về cách đưa thiên nhiên, văn hóa và lịch sử vào truyện đồng thoại.",
-   "words": 33,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d897e4fe532e",
-     "t": "2026-12-23T08:26:37+00:00",
-     "title": "Tình yêu quê hương qua cánh chim đồng thoại",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/tinh-yeu-que-huong-qua-canh-chim-dong-thoai-5158792.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Đồng hồ 108 USD của Đệ nhất phu nhân Hàn Quốc cháy hàng",
-   "summary": "Chiếc đồng hồ đeo tay do Hàn Quốc sản xuất được bà Kim Hea Kyung đeo trong chuyến thăm Mỹ đã cháy hàng sau khi bị nhầm là đồng hồ cao cấp.",
+   "impact_reason": "Cung cấp thông tin về chính sách hỗ trợ người dân và quy định giao thông mới trên cao tốc.",
+   "sector": "xay-dung",
    "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Đồng hồ 108 đô la Mỹ của Đệ nhất phu nhân Hàn Quốc cháy hàng. Chiếc đồng hồ đeo tay do Hàn Quốc sản xuất được bà Kim Hea Kyung đeo trong chuyến thăm Mỹ đã cháy hàng sau khi bị nhầm là đồng hồ cao cấp.",
-   "words": 47,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
-   "items": [
-    {
-     "id": "008b9190a1df",
-     "t": "2026-12-23T07:20:22+00:00",
-     "title": "Đồng hồ 108 USD của Đệ nhất phu nhân Hàn Quốc cháy hàng",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/dong-ho-108-usd-cua-de-nhat-phu-nhan-han-quoc-chay-hang-5159289.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Loạt chi tiết ẩn trong 'Avengers: Doomsday'",
-   "summary": "\"Avengers: Doomsday\" cài cắm nhiều chi tiết liên quan truyện tranh Marvel, các phần trước và gợi mở cuộc đối đầu trong phim \"Secret Wars\".",
-   "section": 3,
-   "sector": "tin-khac",
+   "important": true,
    "lines": null,
-   "say": "Loạt chi tiết ẩn trong 'Avengers: Doomsday'. Avengers: Doomsday cài cắm nhiều chi tiết liên quan truyện tranh Marvel, các phần trước và gợi mở cuộc đối đầu trong phim Secret Wars.",
-   "words": 32,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "4e33864205d8",
-     "t": "2026-12-23T07:16:08+00:00",
-     "title": "Loạt chi tiết ẩn trong 'Avengers: Doomsday'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/loat-chi-tiet-an-trong-avengers-doomsday-5158958.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "'Báo chí không chỉ đưa tin mà phải dẫn dắt nhận thức'",
-   "summary": "Trưởng ban Tuyên giáo Trung ương Trịnh Văn Quyết đề nghị báo chí giúp người dân không chỉ biết mà còn hiểu, tin, đồng lòng thực hiện và cùng thụ hưởng thành quả phát triển.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "'Báo chí không chỉ đưa tin mà phải dẫn dắt nhận thức'. Trưởng ban Tuyên giáo Trung ương Trịnh Văn Quyết đề nghị báo chí giúp người dân không chỉ biết mà còn hiểu, tin, đồng lòng thực hiện và cùng thụ hưởng thành quả phát triển.",
-   "words": 47,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "62e13a4dd2bb",
-     "t": "2026-12-23T05:51:50+00:00",
-     "title": "'Báo chí không chỉ đưa tin mà phải dẫn dắt nhận thức'",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/bao-chi-khong-chi-dua-tin-ma-phai-dan-dat-nhan-thuc-5159257.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Đề nghị giảm tiếng còi ở các cống ngăn triều 10.000 tỷ đồng",
-   "summary": "Hội đồng kiểm tra nghiệm thu đề nghị nhà đầu tư nghiên cứu giảm tiếng còi cảnh báo hàng giờ khi đóng mở cống ngăn triều ở TP HCM, nhất là vào ban đêm.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Đề nghị giảm tiếng còi ở các cống ngăn triều 10000 tỷ đồng. Hội đồng kiểm tra nghiệm thu đề nghị nhà đầu tư nghiên cứu giảm tiếng còi cảnh báo hàng giờ khi đóng mở cống ngăn triều ở Thành phố Hồ Chí Minh, nhất là vào ban đêm.",
-   "words": 50,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "c7a33575f2e9",
-     "t": "2026-12-23T05:37:13+00:00",
-     "title": "Đề nghị giảm tiếng còi ở các cống ngăn triều 10.000 tỷ đồng",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/de-nghi-giam-tieng-coi-o-cac-cong-ngan-trieu-10-000-ty-dong-5159300.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thành ngữ 'Môn đăng hộ đối' có nguồn gốc từ đâu?",
-   "summary": "\"Môn đăng hộ đối\" bắt nguồn từ quy định trong kiến trúc nhà ở truyền thống Trung Quốc, dần trở thành điều kiện đánh giá sự tương xứng về gia thế, địa vị trong hôn nhân.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Thành ngữ 'Môn đăng hộ đối' có nguồn gốc từ đâu?. Môn đăng hộ đối bắt nguồn từ quy định trong kiến trúc nhà ở truyền thống Trung Quốc, dần trở thành điều kiện đánh giá sự tương xứng về gia thế, địa vị trong hôn nhân.",
-   "words": 47,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "93a2236ff367",
-     "t": "2026-12-23T04:41:46+00:00",
-     "title": "Thành ngữ 'Môn đăng hộ đối' có nguồn gốc từ đâu?",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/thanh-ngu-mon-dang-ho-doi-co-nguon-goc-tu-dau-5158949.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Chuỗi lẩu Trung Quốc thưởng vàng cho gần 10.000 nhân viên",
-   "summary": "Haidilao đã thưởng vàng cho gần 10.000 nhân viên theo thâm niên làm việc, với tổng chi phí lên tới 15 triệu USD.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Chuỗi lẩu Trung Quốc thưởng vàng cho gần 10000 nhân viên. Haidilao đã thưởng vàng cho gần 10000 nhân viên theo thâm niên làm việc, với tổng chi phí lên tới 15 triệu đô la Mỹ.",
-   "words": 36,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "734465715ff0",
-     "t": "2026-12-23T04:29:50+00:00",
-     "title": "Chuỗi lẩu Trung Quốc thưởng vàng cho gần 10.000 nhân viên",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/chuoi-lau-trung-quoc-thuong-vang-cho-gan-10-000-nhan-vien-5159156.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "10 chuyện tình nổi tiếng showbiz Việt năm 2026",
-   "summary": "Hòa Minzy công khai bạn trai quân nhân, Tăng Duy Tân cầu hôn Bích Phương là những chuyện tình được fan ủng hộ năm nay.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "10 chuyện tình nổi tiếng showbiz Việt năm 2026. Hòa Minzy công khai bạn trai quân nhân, Tăng Duy Tân cầu hôn Bích Phương là những chuyện tình được fan ủng hộ năm nay.",
-   "words": 34,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d9dc13c64932",
-     "t": "2026-12-23T04:28:24+00:00",
-     "title": "10 chuyện tình nổi tiếng showbiz Việt năm 2026",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/10-chuyen-tinh-noi-tieng-showbiz-viet-nam-2026-5158842.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thành Lộc đưa 'Dạ cổ hoài lang' lên sân khấu cùng sao Gen Z",
-   "summary": "Nghệ sĩ Ưu tú Thành Lộc sẽ thể hiện \"Dạ cổ hoài lang\" sau hơn 10 năm, kết hợp Phương Mỹ Chi, Hurrykng tại đại nhạc hội \"Say Hi 2027\".",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Thành Lộc đưa 'Dạ cổ hoài lang' lên sân khấu cùng sao Gen Z. Nghệ sĩ Ưu tú Thành Lộc sẽ thể hiện Dạ cổ hoài lang sau hơn 10 năm, kết hợp Phương Mỹ Chi, Hurrykng tại đại nhạc hội Say Hi 2027.",
-   "words": 44,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a498d4e0a6dd",
-     "t": "2026-12-23T04:10:47+00:00",
-     "title": "Thành Lộc đưa 'Dạ cổ hoài lang' lên sân khấu cùng sao Gen Z",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/thanh-loc-dua-da-co-hoai-lang-len-san-khau-cung-sao-gen-z-5159157.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Mỹ nhân 'Tiểu Lý phi đao' giữ eo 56 cm",
-   "summary": "Diễn viên Đài Loan Tiêu Tường duy trì vòng eo 56 cm nhờ tập yoga hơn 20 năm, áp dụng bài tập bụng.",
-   "section": 3,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Mỹ nhân 'Tiểu Lý phi đao' giữ eo 56 cm. Diễn viên Đài Loan Tiêu Tường duy trì vòng eo 56 cm nhờ tập yoga hơn 20 năm, áp dụng bài tập bụng.",
-   "words": 33,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "c64f33d852d7",
-     "t": "2026-12-23T03:19:28+00:00",
-     "title": "Mỹ nhân 'Tiểu Lý phi đao' giữ eo 56 cm",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/my-nhan-tieu-ly-phi-dao-giu-eo-56-cm-5159162.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Mỗi nhà một ngọn nến tri ân tối 27/7",
-   "summary": "Vào 20h ngày 27/7 hàng năm, mỗi gia đình được khuyến khích thắp một ngọn nến trước hiên nhà để tưởng nhớ, bày tỏ lòng biết ơn với các thế hệ đi trước.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Mỗi nhà một ngọn nến tri ân tối 27/7. Vào 20 giờ ngày 27 tháng 7 hàng năm, mỗi gia đình được khuyến khích thắp một ngọn nến trước hiên nhà để tưởng nhớ, bày tỏ lòng biết ơn với các thế hệ đi trước.",
-   "words": 46,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a0f9229ebc6e",
-     "t": "2026-12-23T03:19:01+00:00",
-     "title": "Mỗi nhà một ngọn nến tri ân tối 27/7",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/moi-nha-mot-ngon-nen-tri-an-toi-27-7-5159143.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
-   "summary": "Nhiều người dùng điện thoại Samsung, từ S26 Ultra cao cấp đến Galaxy F phổ thông, phản ánh tình trạng máy bất ngờ phát ra đoạn nhạc ngắn dù đã tắt hết ứng dụng chạy ngầm.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": null,
-   "say": "Một số điện thoại Samsung tự phát nhạc bí ẩn. Nhiều người dùng điện thoại Samsung, từ S26 Ultra cao cấp đến Galaxy F phổ thông, phản ánh tình trạng máy bất ngờ phát ra đoạn nhạc ngắn dù đã tắt hết ứng dụng chạy ngầm.",
-   "words": 46,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "64414df75fbd",
-     "t": "2026-12-23T03:08:51+00:00",
-     "title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/mot-so-dien-thoai-samsung-tu-phat-nhac-bi-an-5159061.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Tài tử Clint Eastwood qua đời",
-   "summary": "Tài tử Mỹ Clint Eastwood - từng thắng bốn giải Oscar, nổi tiếng với phim \"Mystic River\", \"Million Dollar Baby\" - qua đời ở tuổi 96.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Tài tử Clint Eastwood qua đời. Tài tử Mỹ Clint Eastwood, từng thắng bốn giải Oscar, nổi tiếng với phim Mystic River, Million Dollar Baby, qua đời ở tuổi 96.",
-   "words": 30,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "46bec50dfc8c",
-     "t": "2026-12-23T02:43:14+00:00",
-     "title": "Tài tử Clint Eastwood qua đời",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/tai-tu-clint-eastwood-qua-doi-5159170.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "TP HCM điều động, bổ nhiệm loạt lãnh đạo sở ngành",
-   "summary": "Ông Dương Hồng Thắng làm Giám đốc Sở Công Thương, thay ông Bùi Tá Hoàng Vũ chuyển sang làm Giám đốc Sở Văn hóa, Thể thao và Du lịch; ông Lê Huỳnh Minh Tú làm Chánh văn phòng UBND TP HCM.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Thành phố Hồ Chí Minh điều động, bổ nhiệm loạt lãnh đạo sở ngành. Ông Dương Hồng Thắng làm Giám đốc Sở Công Thương, thay ông Bùi Tá Hoàng Vũ chuyển sang làm Giám đốc Sở Văn hóa, Thể thao và Du lịch, ông Lê Huỳnh Minh Tú làm Chánh văn phòng Ủy ban nhân dân Thành phố Hồ Chí Minh.",
+   "say": "Thông tin thời sự và chính sách trong nước. Ngân hàng Chính sách xã hội đã hỗ trợ và làm thủ tục xóa khoản vay cho vợ chồng tử nạn trên sông Trà Khúc. Trong khi đó, cao tốc Cao Bồ, Mai Sơn sau khi mở rộng được nâng tốc độ chạy tối đa lên 100 ki lô mét trên giờ.",
    "words": 61,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
    "items": [
     {
-     "id": "df9a51c23eaa",
-     "t": "2026-12-23T02:10:01+00:00",
-     "title": "TP HCM điều động, bổ nhiệm loạt lãnh đạo sở ngành",
+     "id": "1c8f3a487ef4",
+     "t": "2026-12-23T09:20:29+00:00",
+     "title": "Cao tốc Cao Bồ - Mai Sơn cho chạy tối đa 100 km/h",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tp-hcm-dieu-dong-bo-nhiem-loat-lanh-dao-so-nganh-5159135.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Người Trung Quốc đổ xô đến sông săn tiền xu thời Đường",
-   "summary": "Một dự án nạo vét sông ở tây nam Trung Quốc đã biến thành cuộc săn kho báu sau khi phát hiện ra lượng lớn tiền xu cổ.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Người Trung Quốc đổ xô đến sông săn tiền xu thời Đường. Một dự án nạo vét sông ở tây nam Trung Quốc đã biến thành cuộc săn kho báu sau khi phát hiện ra lượng lớn tiền xu cổ.",
-   "words": 40,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "313fa985b05d",
-     "t": "2026-12-23T02:07:00+00:00",
-     "title": "Người Trung Quốc đổ xô đến sông săn tiền xu thời Đường",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nguoi-trung-quoc-do-xo-den-song-san-tien-xu-thoi-duong-5159105.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
-   "summary": "Nhiều CEO công nghệ thừa nhận chưa hiểu rõ cách hoạt động bên trong của mô hình AI và lo ngại về mức độ an toàn.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Giới chuyên gia lo ngại con người chưa hiểu cách ây ai hoạt động. Nhiều CEO công nghệ thừa nhận chưa hiểu rõ cách hoạt động bên trong của mô hình ây ai và lo ngại về mức độ an toàn.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "c22da84bcff7",
-     "t": "2026-12-23T00:00:00+00:00",
-     "title": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/gioi-chuyen-gia-lo-ngai-con-nguoi-chua-hieu-cach-ai-hoat-dong-5158422.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Buổi ăn tối mở màn 'Đại chiến AI'",
-   "summary": "Cuộc gặp định mệnh giữa tỷ phú Elon Musk và Reid Hoffman trong bữa tối năm 2015 đã mở màn cho \"Đại chiến AI\".",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Buổi ăn tối mở màn 'Đại chiến ây ai'. Cuộc gặp định mệnh giữa tỷ phú Elon Musk và Reid Hoffman trong bữa tối năm 2015 đã mở màn cho Đại chiến ây ai.",
-   "words": 34,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "17278de5bcf6",
-     "t": "2026-12-22T23:16:21+00:00",
-     "title": "Buổi ăn tối mở màn 'Đại chiến AI'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/buoi-an-toi-mo-man-dai-chien-ai-5157211.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
-   "summary": "Chuyên gia cho rằng việc tăng mức sinh đòi hỏi chính sách khuyến sinh đủ mạnh để giảm áp lực tài chính và thời gian cho người trẻ.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con. Chuyên gia cho rằng việc tăng mức sinh đòi hỏi chính sách khuyến sinh đủ mạnh để giảm áp lực tài chính và thời gian cho người trẻ.",
-   "words": 42,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "5971b5ae83f5",
-     "t": "2026-12-22T23:00:00+00:00",
-     "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/gs-nguyen-dinh-cu-muon-tang-muc-sinh-can-giam-ap-luc-nuoi-con-5158175.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "10 tác phẩm nghệ thuật đắt nhất thế giới trong năm",
-   "summary": "Các tác phẩm như \"Những khối màu\" của Mark Rothko và tranh của Amedeo Modigliani có giá hàng chục triệu USD, nằm trong nhóm đắt nhất năm 2026.",
-   "section": 3,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "10 tác phẩm nghệ thuật đắt nhất thế giới trong năm. Các tác phẩm như Những khối màu của Mark Rothko và tranh của Amedeo Modigliani có giá hàng chục triệu đô la Mỹ, nằm trong nhóm đắt nhất năm 2026.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "c219b058d9bb",
-     "t": "2026-12-22T17:00:00+00:00",
-     "title": "10 tác phẩm nghệ thuật đắt nhất thế giới trong năm",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/10-tac-pham-nghe-thuat-dat-nhat-the-gioi-trong-nam-5154706.html"
+     "url": "https://vnexpress.net/cao-toc-cao-bo-mai-son-cho-chay-toi-da-100-km-h-5159378.html"
     },
     {
-     "id": "3e049a026341",
-     "t": "2026-12-22T17:00:00+00:00",
-     "title": "10 tác phẩm nghệ thuật đắt nhất thế giới năm nay",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/10-tac-pham-nghe-thuat-dat-nhat-the-gioi-nam-nay-5154706.html"
+     "id": "eed69e27dec1",
+     "t": "2026-12-23T12:36:15+00:00",
+     "title": "Ngân hàng làm thủ tục xóa nợ cho vợ chồng tử nạn khi lật ghe",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/ngan-hang-lam-thu-tuc-xoa-no-cho-vo-chong-tu-nan-khi-lat-ghe-5159455.html"
     }
-   ],
-   "important": false
+   ]
   }
  ]
 }
