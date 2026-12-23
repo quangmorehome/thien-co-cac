@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T02:10:58.724347+00:00",
+ "updated": "2026-12-23T09:49:53.845393+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
    "count": 2,
-   "prev": 5,
-   "week": 13,
+   "prev": 4,
+   "week": 14,
    "days": [
     2,
     3,
@@ -15,15 +15,21 @@
     1,
     3,
     4,
-    0
+    1
    ],
    "outlets": 1,
    "important": 0,
    "action": 0,
-   "keywords": [],
+   "keywords": [
+    [
+     "trung quốc",
+     2
+    ]
+   ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, giảm 60% so với hôm qua (5 tin).",
-    "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo)."
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (4 tin).",
+    "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo).",
+    "Cụm từ xuất hiện nhiều: trung quốc (2)."
    ],
    "stories": [
     {
@@ -71,6 +77,25 @@
       }
      ],
      "important": true
+    },
+    {
+     "title": "Chuỗi lẩu Trung Quốc thưởng vàng cho gần 10.000 nhân viên",
+     "summary": "Haidilao đã thưởng vàng cho gần 10.000 nhân viên theo thâm niên làm việc, với tổng chi phí lên tới 15 triệu USD.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "734465715ff0",
+       "t": "2026-12-23T04:29:50+00:00",
+       "title": "Chuỗi lẩu Trung Quốc thưởng vàng cho gần 10.000 nhân viên",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chuoi-lau-trung-quoc-thuong-vang-cho-gan-10-000-nhan-vien-5159156.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
@@ -166,85 +191,66 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "AI tìm ra thuật toán có tiềm năng phá mã Bitcoin",
-     "summary": "Một nhà nghiên cứu Trung Quốc dùng mô hình GPT-6.3 Astra của OpenAI để tạo ra thuật toán có thể bẻ khóa mật mã bảo vệ nhiều hệ thống Intenet và Bitcoin mà không cần máy tính lượng tử.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "f28c1d3dc07c",
-       "t": "2026-12-20T04:00:00+00:00",
-       "title": "AI tìm ra thuật toán có tiềm năng phá mã Bitcoin",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ai-tim-ra-thuat-toan-co-tiem-nang-pha-ma-bitcoin-5158005.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "8|2|2026-12-22T15:35:13+00:00",
+   "sig": "8|2|2026-12-23T04:29:50+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 27,
-   "prev": 29,
-   "week": 175,
+   "count": 35,
+   "prev": 33,
+   "week": 196,
    "days": [
     34,
     31,
     25,
-    23,
+    22,
     25,
-    31,
-    6
+    30,
+    29
    ],
    "outlets": 2,
-   "important": 2,
+   "important": 4,
    "action": 0,
    "keywords": [
     [
      "chính phủ",
-     6
+     7
     ],
     [
      "trung quốc",
-     5
+     7
     ],
     [
      "ông trump",
+     7
+    ],
+    [
+     "thủ tướng",
+     6
+    ],
+    [
+     "tướng israel",
      5
     ],
     [
      "cầu crimea",
      4
-    ],
-    [
-     "máy bay",
-     4
-    ],
-    [
-     "thủ tướng",
-     4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 27 tin, tương đương hôm qua (29 tin).",
+    "Trong 24 giờ qua có 35 tin, tương đương hôm qua (33 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ (2 báo).",
-    "Cụm từ xuất hiện nhiều: chính phủ (6), trung quốc (5), ông trump (5), cầu crimea (4)."
+    "Chuyện được nhiều báo đưa nhất: Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel (2 báo).",
+    "Cụm từ xuất hiện nhiều: chính phủ (7), trung quốc (7), ông trump (7), thủ tướng (6)."
    ],
    "stories": [
     {
-     "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
-     "summary": "Ấn Độ ban hành lệnh cấm người nước ngoài tham gia biểu tình chống chính phủ sau vụ việc một diễn viên bị yêu cầu rời đi.",
+     "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
+     "summary": "Ông Trump cho rằng ông Netanyahu đang tìm cách phá hoại chính quyền mới tại Israel, trước thông tin cựu thủ tướng kêu gọi biểu tình chống chính phủ. Theo BBC: Phó tổng thống đã phát biểu tại hội nghị AmericaFest do Turning Point USA tổ chức và đối mặt với tiếng la ó từ những kẻ quấy rối.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -253,44 +259,171 @@
      ],
      "items": [
       {
-       "id": "0c399b49a98a-1",
-       "t": "2026-12-21T03:58:15+00:00",
-       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
+       "id": "c676adc88694-4",
+       "t": "2026-12-20T00:16:54+00:00",
+       "title": "Xem: Lý do hàng nghìn người biểu tình xuống đường ở Tel Aviv",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "0c399b49a98a",
+       "id": "40abfdb73760",
+       "t": "2026-12-20T10:16:03+00:00",
+       "title": "Tân Thủ tướng Israel tuyên bố không khuất phục trước làn sóng biểu tình",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tan-thu-tuong-israel-tuyen-bo-khong-khuat-phuc-truoc-lan-song-bieu-tinh-5158163.html"
+      },
+      {
+       "id": "41b01f79cffc",
+       "t": "2026-12-20T15:29:13+00:00",
+       "title": "Vance đáp trả người la ó khi bị phản đối tại hội nghị bảo thủ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "ecadaf05663e",
+       "t": "2026-12-20T22:00:00+00:00",
+       "title": "Ảnh hưởng của ông Trump với đảng Cộng hòa suy giảm",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/anh-huong-cua-ong-trump-voi-dang-cong-hoa-suy-giam-5157694.html"
+      },
+      {
+       "id": "8d5fd1e95329",
+       "t": "2026-12-20T22:00:00+00:00",
+       "title": "Ngày đảng Cộng hòa phơi bày giới hạn ảnh hưởng của ông Trump",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ngay-dang-cong-hoa-phoi-bay-gioi-han-anh-huong-cua-ong-trump-5157694.html"
+      },
+      {
+       "id": "c676adc88694",
+       "t": "2026-12-21T04:12:53+00:00",
+       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
+      },
+      {
+       "id": "d394ac7c145f",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html"
+      },
+      {
+       "id": "6114585fb844",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Xuất hiện video loạt F-16 Ukraine nằm xưởng, chờ bảo dưỡng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/xuat-hien-video-loat-f-16-ukraine-nam-xuong-cho-bao-duong-5158447.html"
+      },
+      {
+       "id": "236b19dfdcf6",
+       "t": "2026-12-21T12:59:15+00:00",
+       "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html"
+      },
+      {
+       "id": "a59609596dc2",
+       "t": "2026-12-21T22:00:00+00:00",
+       "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
+      },
+      {
+       "id": "d4782f63021c",
+       "t": "2026-12-22T00:40:02+00:00",
+       "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html"
+      },
+      {
+       "id": "2823d873981e-1",
        "t": "2026-12-22T07:46:08+00:00",
        "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "ce185a146fc0",
+       "t": "2026-12-22T08:20:43+00:00",
+       "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html"
+      },
+      {
+       "id": "f345573acd8d",
+       "t": "2026-12-23T01:51:40+00:00",
+       "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-my-israel-chua-co-ke-hoach-tan-cong-iran-5159112.html"
+      },
+      {
+       "id": "d3559da073c1",
+       "t": "2026-12-23T02:27:53+00:00",
+       "title": "Tân Thủ tướng Israel tặng ông Trump cây ôliu làm từ vỏ rocket Hamas",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html"
+      },
+      {
+       "id": "7842ba953229",
+       "t": "2026-12-23T02:56:14+00:00",
+       "title": "Ông Vance bị chế giễu vì phát biểu 'lùi một bước, tiến ba bước'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-vance-bi-che-gieu-vi-phat-bieu-lui-mot-buoc-tien-ba-buoc-5158802.html"
+      },
+      {
+       "id": "2823d873981e",
+       "t": "2026-12-23T03:34:42+00:00",
+       "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-netanyahu-tim-cach-pha-hoai-chinh-phu-moi-cua-israel-5159110.html"
+      },
+      {
+       "id": "e9d2144ce9a1",
+       "t": "2026-12-23T04:07:55+00:00",
+       "title": "Tính toán của ông Netanyahu khi kêu gọi biểu tình lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tinh-toan-cua-ong-netanyahu-khi-keu-goi-bieu-tinh-lat-do-chinh-phu-5158944.html"
+      },
+      {
+       "id": "e07ed401cf34",
+       "t": "2026-12-23T07:31:45+00:00",
+       "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cu-bat-tay-gay-chu-y-giua-tong-thong-trump-va-tan-thu-tuong-israel-5159307.html"
       }
      ],
      "important": true
     },
     {
-     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-     "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
+     "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
+     "summary": "Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
-      "BBC"
+      "BBC",
+      "VnExpress"
      ],
      "items": [
       {
-       "id": "0b7ef7424e66",
-       "t": "2026-12-22T22:17:03+00:00",
-       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+       "id": "971764b4e0b4",
+       "t": "2026-12-22T16:34:13+00:00",
+       "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "971764b4e0b4-1",
+       "t": "2026-12-23T02:15:10+00:00",
+       "title": "Tổng thống Mỹ 'mua rẻ' công trình trăm tuổi để mở rộng Nhà Trắng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tong-thong-my-mua-re-cong-trinh-tram-tuoi-de-mo-rong-nha-trang-5159094.html"
       }
      ],
      "important": true
     },
     {
-     "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
-     "summary": "Cục diện giao tranh Nga - Ukraine sau 5 năm vẫn giằng co, ngoại giao bế tắc khiến triển vọng hòa bình năm 2027 mờ mịt.",
+     "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
+     "summary": "Tổng thống Ukraine tuyên bố tên lửa đạn đạo nội địa FP-7 lần đầu tập kích thành công mục tiêu Nga, nhưng không nêu thông tin cụ thể.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -298,11 +431,39 @@
      ],
      "items": [
       {
-       "id": "1a82843984c3",
-       "t": "2026-12-22T22:00:00+00:00",
-       "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+       "id": "3fb64add803e",
+       "t": "2026-12-20T12:01:34+00:00",
+       "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
+       "url": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html"
+      },
+      {
+       "id": "e77cc20b97cd",
+       "t": "2026-12-20T17:01:41+00:00",
+       "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html"
+      },
+      {
+       "id": "e40e87151a1d",
+       "t": "2026-12-23T00:46:08+00:00",
+       "title": "Nga tập kích Kiev bằng loạt tên lửa đạn đạo",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html"
+      },
+      {
+       "id": "42cd4c39b2b9",
+       "t": "2026-12-23T03:29:44+00:00",
+       "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/khoanh-khac-kiev-chim-vao-bong-toi-trong-don-tap-kich-cua-nga-5159185.html"
+      },
+      {
+       "id": "12471f6c1acc",
+       "t": "2026-12-23T07:53:37+00:00",
+       "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-khoe-ten-lua-dan-dao-noi-dia-danh-trung-vi-tri-nga-5159251.html"
       }
      ],
      "important": true
@@ -335,6 +496,44 @@
      "important": false
     },
     {
+     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+     "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "0b7ef7424e66",
+       "t": "2026-12-22T22:17:03+00:00",
+       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+     "summary": "Cục diện giao tranh Nga - Ukraine sau 5 năm vẫn giằng co, ngoại giao bế tắc khiến triển vọng hòa bình năm 2027 mờ mịt.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1a82843984c3",
+       "t": "2026-12-22T22:00:00+00:00",
+       "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
      "summary": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau về vụ không kích làm 17 người thiệt mạng.",
      "impact": "Tham khảo",
@@ -354,8 +553,8 @@
      "important": false
     },
     {
-     "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
-     "summary": "Thành phố Zaporizhzhia của Ukraine đối mặt nguy cơ bị chia cắt thành hai khu vực sau các cuộc tập kích cầu qua sông Dnieper.",
+     "title": "Báo Mỹ: Nga bị nghi đứng sau vụ nổ 'như bom nguyên tử' ở Serbia",
+     "summary": "Giới chức phương Tây nêu khả năng Nga ra lệnh phóng drone, dẫn đến vụ nổ nhà máy quốc phòng ở Serbia khiến 20 người chết, theo New York Times.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -363,76 +562,17 @@
      ],
      "items": [
       {
-       "id": "94d28802fec5",
-       "t": "2026-12-23T00:45:17+00:00",
-       "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
+       "id": "ac180bbe7f9f",
+       "t": "2026-12-23T08:36:32+00:00",
+       "title": "Báo Mỹ: Nga bị nghi đứng sau vụ nổ 'như bom nguyên tử' ở Serbia",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
-     "summary": "Triều Tiên cảnh báo chiến lược an ninh mới và việc tăng cường quân sự của Nhật Bản có thể khiến Tokyo trở thành mục tiêu tấn công.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "2c3e33bb9a4b",
-       "t": "2026-12-23T00:36:12+00:00",
-       "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
-     "summary": "Người ủng hộ ông Netanyahu đụng độ với cảnh sát và phá hoại tài sản ở Tel Aviv sau lời kêu gọi lật đổ chính phủ mới.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "40abfdb73760",
-       "t": "2026-12-20T10:16:03+00:00",
-       "title": "Tân Thủ tướng Israel tuyên bố không khuất phục trước làn sóng biểu tình",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tan-thu-tuong-israel-tuyen-bo-khong-khuat-phuc-truoc-lan-song-bieu-tinh-5158163.html"
-      },
-      {
-       "id": "c676adc88694",
-       "t": "2026-12-21T04:12:53+00:00",
-       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
-      },
-      {
-       "id": "236b19dfdcf6",
-       "t": "2026-12-21T12:59:15+00:00",
-       "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html"
-      },
-      {
-       "id": "a59609596dc2",
-       "t": "2026-12-21T22:00:00+00:00",
-       "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
+       "url": "https://vnexpress.net/bao-my-nga-bi-nghi-dung-sau-vu-no-nhu-bom-nguyen-tu-o-serbia-5159278.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "75|27|2026-12-23T00:45:17+00:00",
+   "sig": "88|35|2026-12-23T08:36:32+00:00",
    "ai": {
     "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến căng thẳng tại Israel với các cuộc biểu tình lớn và nguy cơ an ninh đối với giới chức lãnh đạo. Xung đột tại các điểm nóng tiếp tục giằng co cùng những động thái ngoại giao và chính sách mới từ các cường quốc.",
     "points": [
@@ -451,9 +591,9 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 14,
-   "prev": 10,
-   "week": 60,
+   "count": 21,
+   "prev": 9,
+   "week": 72,
    "days": [
     15,
     10,
@@ -461,48 +601,48 @@
     6,
     9,
     10,
-    7
+    19
    ],
    "outlets": 2,
-   "important": 3,
+   "important": 4,
    "action": 0,
    "keywords": [
+    [
+     "thủ tướng",
+     5
+    ],
+    [
+     "tên lửa",
+     5
+    ],
+    [
+     "tướng israel",
+     5
+    ],
+    [
+     "chính phủ",
+     4
+    ],
     [
      "cầu crimea",
      4
     ],
     [
-     "16 ukraine",
-     3
-    ],
-    [
-     "chính phủ",
-     3
-    ],
-    [
-     "kêu gọi",
-     3
-    ],
-    [
-     "thủ tướng",
-     3
-    ],
-    [
-     "tuyên bố",
-     3
+     "ông trump",
+     4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 14 tin, tăng 40% so với hôm qua (10 tin).",
+    "Trong 24 giờ qua có 21 tin, tăng 133% so với hôm qua (9 tin).",
     "Cao hơn bình thường: trung bình 6 ngày trước là 9 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship (2 báo).",
-    "Cụm từ xuất hiện nhiều: cầu crimea (4), 16 ukraine (3), chính phủ (3), kêu gọi (3)."
+    "Chuyện được nhiều báo đưa nhất: Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel (2 báo).",
+    "Cụm từ xuất hiện nhiều: thủ tướng (5), tên lửa (5), tướng israel (5), chính phủ (4)."
    ],
    "stories": [
     {
-     "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
-     "summary": "SpaceX lần đầu tiên bắt thành công cả hai tầng tên lửa Starship khi bay về Trái Đất bằng cánh tay robot.",
+     "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
+     "summary": "Ông Trump cho rằng ông Netanyahu đang tìm cách phá hoại chính quyền mới tại Israel, trước thông tin cựu thủ tướng kêu gọi biểu tình chống chính phủ.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -511,25 +651,121 @@
      ],
      "items": [
       {
-       "id": "acab1f4ea3a7-3",
-       "t": "2026-12-22T04:07:33+00:00",
-       "title": "Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ",
+       "id": "c676adc88694-4",
+       "t": "2026-12-20T00:16:54+00:00",
+       "title": "Xem: Lý do hàng nghìn người biểu tình xuống đường ở Tel Aviv",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "40abfdb73760",
+       "t": "2026-12-20T10:16:03+00:00",
+       "title": "Tân Thủ tướng Israel tuyên bố không khuất phục trước làn sóng biểu tình",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/iran-tuyen-bo-phong-ten-lua-nham-vao-tran-dia-patriot-my-5158728.html"
+       "url": "https://vnexpress.net/tan-thu-tuong-israel-tuyen-bo-khong-khuat-phuc-truoc-lan-song-bieu-tinh-5158163.html"
       },
       {
-       "id": "acab1f4ea3a7-4",
-       "t": "2026-12-22T20:04:03+00:00",
-       "title": "Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+       "id": "c676adc88694",
+       "t": "2026-12-21T04:12:53+00:00",
+       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
       },
       {
-       "id": "acab1f4ea3a7-2",
-       "t": "2026-12-22T21:32:03+00:00",
-       "title": "Nga và Ukraine gia tăng tấn công cầu đường trước thềm lệnh ngừng bắn Giáng sinh đầu tiên",
+       "id": "d394ac7c145f",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html"
+      },
+      {
+       "id": "6114585fb844",
+       "t": "2026-12-21T07:18:31+00:00",
+       "title": "Xuất hiện video loạt F-16 Ukraine nằm xưởng, chờ bảo dưỡng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/xuat-hien-video-loat-f-16-ukraine-nam-xuong-cho-bao-duong-5158447.html"
+      },
+      {
+       "id": "236b19dfdcf6",
+       "t": "2026-12-21T12:59:15+00:00",
+       "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html"
+      },
+      {
+       "id": "a59609596dc2",
+       "t": "2026-12-21T22:00:00+00:00",
+       "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
+      },
+      {
+       "id": "2823d873981e-1",
+       "t": "2026-12-22T07:46:08+00:00",
+       "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "ce185a146fc0",
+       "t": "2026-12-22T08:20:43+00:00",
+       "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html"
+      },
+      {
+       "id": "f345573acd8d",
+       "t": "2026-12-23T01:51:40+00:00",
+       "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-my-israel-chua-co-ke-hoach-tan-cong-iran-5159112.html"
+      },
+      {
+       "id": "d3559da073c1",
+       "t": "2026-12-23T02:27:53+00:00",
+       "title": "Tân Thủ tướng Israel tặng ông Trump cây ôliu làm từ vỏ rocket Hamas",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html"
+      },
+      {
+       "id": "2823d873981e",
+       "t": "2026-12-23T03:34:42+00:00",
+       "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-netanyahu-tim-cach-pha-hoai-chinh-phu-moi-cua-israel-5159110.html"
+      },
+      {
+       "id": "e07ed401cf34",
+       "t": "2026-12-23T07:31:45+00:00",
+       "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cu-bat-tay-gay-chu-y-giua-tong-thong-trump-va-tan-thu-tuong-israel-5159307.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
+     "summary": "Tổng thống Ukraine tuyên bố tên lửa đạn đạo nội địa FP-7 lần đầu tập kích thành công mục tiêu Nga, nhưng không nêu thông tin cụ thể.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "3fb64add803e",
+       "t": "2026-12-20T12:01:34+00:00",
+       "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html"
+      },
+      {
+       "id": "e77cc20b97cd",
+       "t": "2026-12-20T17:01:41+00:00",
+       "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html"
       },
       {
        "id": "acab1f4ea3a7",
@@ -539,11 +775,32 @@
        "url": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html"
       },
       {
-       "id": "acab1f4ea3a7-1",
+       "id": "e40e87151a1d",
        "t": "2026-12-23T00:46:08+00:00",
        "title": "Nga tập kích Kiev bằng loạt tên lửa đạn đạo",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html"
+      },
+      {
+       "id": "42cd4c39b2b9",
+       "t": "2026-12-23T03:29:44+00:00",
+       "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/khoanh-khac-kiev-chim-vao-bong-toi-trong-don-tap-kich-cua-nga-5159185.html"
+      },
+      {
+       "id": "f7163c783e30",
+       "t": "2026-12-23T05:23:24+00:00",
+       "title": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html"
+      },
+      {
+       "id": "12471f6c1acc",
+       "t": "2026-12-23T07:53:37+00:00",
+       "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-khoe-ten-lua-dan-dao-noi-dia-danh-trung-vi-tri-nga-5159251.html"
       }
      ],
      "important": true
@@ -584,7 +841,7 @@
        "url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
@@ -625,6 +882,25 @@
      "important": false
     },
     {
+     "title": "Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ",
+     "summary": "Mỹ phát hiện chip Nvidia trong loạt UAV Iran nhắm tới các căn cứ ở Trung Đông, dù Washington cấm bán chip cho Tehran từ lâu, theo New York Times.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "344263197788",
+       "t": "2026-12-23T07:18:28+00:00",
+       "title": "Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-can-cu-my-5159206.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
      "summary": "CEO Microsoft Satya Nadella chỉ trích các công ty AI tạo ra mô hình làm tăng nguy cơ tấn công mạng rồi ép doanh nghiệp chi tiền tự vệ.",
      "impact": "Tham khảo",
@@ -642,47 +918,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
-     "summary": "Thành phố Zaporizhzhia của Ukraine đối mặt nguy cơ bị chia cắt thành hai khu vực sau các cuộc tập kích cầu qua sông Dnieper.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "94d28802fec5",
-       "t": "2026-12-23T00:45:17+00:00",
-       "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
-     "summary": "Triều Tiên cảnh báo chiến lược an ninh mới và việc tăng cường quân sự của Nhật Bản có thể khiến Tokyo trở thành mục tiêu tấn công.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "2c3e33bb9a4b",
-       "t": "2026-12-23T00:36:12+00:00",
-       "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "29|14|2026-12-23T01:12:48+00:00",
+   "sig": "37|21|2026-12-23T07:53:37+00:00",
    "ai": {
     "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều diễn biến căng thẳng tại các điểm nóng như Israel, Ukraine, Iran và bán đảo Triều Tiên. Trong nước, lãnh đạo cấp cao nhấn mạnh tầm quan trọng của con người trong công cuộc xây dựng quân đội hiện đại.",
     "points": [
@@ -703,7 +941,7 @@
    "icon": "local_gas_station",
    "count": 2,
    "prev": 3,
-   "week": 10,
+   "week": 12,
    "days": [
     1,
     2,
@@ -711,7 +949,7 @@
     1,
     3,
     2,
-    0
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -729,6 +967,25 @@
    ],
    "stories": [
     {
+     "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
+     "summary": "Nhiều khu vực tại Kiev mất điện sau khi tên lửa Nga đánh trúng cơ sở năng lượng phục vụ thủ đô của Ukraine.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "42cd4c39b2b9",
+       "t": "2026-12-23T03:29:44+00:00",
+       "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/khoanh-khac-kiev-chim-vao-bong-toi-trong-don-tap-kich-cua-nga-5159185.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
      "summary": "Từ 1/1/2027, Hà Nội cấm xe ôm công nghệ chạy xăng tại vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam.",
      "impact": "Tham khảo",
@@ -745,7 +1002,26 @@
        "url": "https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html"
       }
      ],
-     "important": true
+     "important": false
+    },
+    {
+     "title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
+     "summary": "Nhiều người dùng điện thoại Samsung, từ S26 Ultra cao cấp đến Galaxy F phổ thông, phản ánh tình trạng máy bất ngờ phát ra đoạn nhạc ngắn dù đã tắt hết ứng dụng chạy ngầm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "64414df75fbd",
+       "t": "2026-12-23T03:08:51+00:00",
+       "title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/mot-so-dien-thoai-samsung-tu-phat-nhac-bi-an-5159061.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
@@ -762,25 +1038,6 @@
        "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/tp-hcm-du-kien-khong-bat-buoc-doi-xe-xang-dat-chuan-5158872.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
-     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "60534e23d30d",
-       "t": "2026-12-21T04:26:23+00:00",
-       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
       }
      ],
      "important": false
@@ -805,6 +1062,25 @@
      "important": false
     },
     {
+     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "60534e23d30d",
+       "t": "2026-12-21T04:26:23+00:00",
+       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Tàu hàng mắc cạn hơn 40 ngày ở Sa Huỳnh thủng buồng máy, nguy cơ tràn dầu",
      "summary": "Tàu Tong Cheng 301 mắc cạn hơn 40 ngày ở vùng biển Sa Huỳnh bị thủng buồng máy và có nguy cơ tràn dầu với lượng dầu chưa di chuyển gần 67 tấn.",
      "impact": "Tham khảo",
@@ -822,28 +1098,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Phóng viên bị cướp điện thoại trên sóng trực tiếp khi đưa tin về tội phạm",
-     "summary": "Một nữ phóng viên đang phát sóng trực tiếp về tội phạm tại Rio de Janeiro thì bị cướp đi xe máy giật mất điện thoại.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "069b57d9789c",
-       "t": "2026-12-20T04:46:33+00:00",
-       "title": "Phóng viên bị cướp điện thoại trên sóng trực tiếp khi đưa tin về tội phạm",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phong-vien-bi-cuop-dien-thoai-tren-song-truc-tiep-khi-dua-tin-ve-toi-pham-5158119.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "6|2|2026-12-22T08:13:33+00:00",
+   "sig": "7|2|2026-12-23T03:29:44+00:00",
    "ai": null
   },
   {
@@ -851,8 +1108,8 @@
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
    "count": 2,
-   "prev": 1,
-   "week": 17,
+   "prev": 2,
+   "week": 18,
    "days": [
     7,
     2,
@@ -860,23 +1117,36 @@
     2,
     1,
     2,
-    1
+    2
    ],
    "outlets": 1,
    "important": 0,
    "action": 1,
-   "keywords": [
-    [
-     "cao tốc",
-     2
-    ]
-   ],
+   "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (1 tin).",
-    "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: cao tốc (2)."
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
+    "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ."
    ],
    "stories": [
+    {
+     "title": "Nga tập kích Kiev bằng loạt tên lửa đạn đạo",
+     "summary": "Giới chức Ukraine cho biết Nga tập kích Kiev bằng tên lửa đạn đạo, khiến một người thiệt mạng, đánh trúng các cơ sở hạ tầng và nhà ở.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "e40e87151a1d",
+       "t": "2026-12-23T00:46:08+00:00",
+       "title": "Nga tập kích Kiev bằng loạt tên lửa đạn đạo",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Hai đoạn cao tốc Đông Bắc dự kiến mở miễn phí dịp Tết",
      "summary": "Hai đoạn cao tốc Hữu Nghị - Chi Lăng và Đồng Đăng - Trà Lĩnh dự kiến được khai thác tạm và miễn phí 30 ngày bắt đầu từ ngày 27/1/2027.",
@@ -952,56 +1222,18 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng",
-     "summary": "Cao tốc Bắc Kạn - Cao Bằng dài 82 km với tổng vốn đầu tư 29.300 tỷ đồng chính thức được khởi công.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "befcc3b1b08e",
-       "t": "2026-12-20T05:00:38+00:00",
-       "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/khoi-cong-cao-toc-bac-kan-cao-bang-5158125.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Cháy tầng hầm chung cư ở TP HCM, hàng trăm cư dân sơ tán",
-     "summary": "Sáng 20/12, vụ cháy buồng điện ở tầng hầm chung cư Samsora Riverside đã khiến hàng trăm cư dân phải sơ tán do khói đen lan rộng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "e0b50d3efc9e",
-       "t": "2026-12-20T03:17:58+00:00",
-       "title": "Cháy tầng hầm chung cư ở TP HCM, hàng trăm cư dân sơ tán",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/chay-tang-ham-chung-cu-o-tp-hcm-hang-tram-cu-dan-so-tan-5158103.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "6|2|2026-12-22T17:00:00+00:00",
+   "sig": "5|2|2026-12-23T00:46:08+00:00",
    "ai": null
   },
   {
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 6,
-   "prev": 7,
-   "week": 42,
+   "count": 5,
+   "prev": 9,
+   "week": 45,
    "days": [
     8,
     10,
@@ -1009,7 +1241,7 @@
     5,
     5,
     8,
-    1
+    4
    ],
    "outlets": 1,
    "important": 0,
@@ -1033,7 +1265,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 6 tin, tương đương hôm qua (7 tin).",
+    "Trong 24 giờ qua có 5 tin, giảm 44% so với hôm qua (9 tin).",
     "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo).",
     "Cụm từ xuất hiện nhiều: công nghệ (3), mô hình (2), trung quốc (2), tuyên bố (2)."
    ],
@@ -1066,6 +1298,44 @@
      "important": true
     },
     {
+     "title": "Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ",
+     "summary": "Mỹ phát hiện chip Nvidia trong loạt UAV Iran nhắm tới các căn cứ ở Trung Đông, dù Washington cấm bán chip cho Tehran từ lâu, theo New York Times.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "344263197788",
+       "t": "2026-12-23T07:18:28+00:00",
+       "title": "Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-can-cu-my-5159206.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
+     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu phong trào Bình dân học vụ số giúp người dân làm chủ công nghệ, nâng cao năng suất lao động và có thêm cơ hội phát triển.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "bcc7151e892c",
+       "t": "2026-12-23T04:31:25+00:00",
+       "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-dat-nuoc-can-hang-trieu-nguoi-lao-dong-biet-khai-thac-cong-nghe-5159171.html"
+      }
+     ],
+     "important": true
+    },
+    {
      "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
      "summary": "CEO Microsoft Satya Nadella chỉ trích các công ty AI tạo ra mô hình làm tăng nguy cơ tấn công mạng rồi ép doanh nghiệp chi tiền tự vệ.",
      "impact": "Tham khảo",
@@ -1082,7 +1352,7 @@
        "url": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
@@ -1101,7 +1371,7 @@
        "url": "https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Thủ tướng nêu 6 nhiệm vụ khoa học công nghệ trọng tâm năm 2027",
@@ -1130,6 +1400,25 @@
      "important": false
     },
     {
+     "title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
+     "summary": "Nhiều người dùng điện thoại Samsung, từ S26 Ultra cao cấp đến Galaxy F phổ thông, phản ánh tình trạng máy bất ngờ phát ra đoạn nhạc ngắn dù đã tắt hết ứng dụng chạy ngầm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "64414df75fbd",
+       "t": "2026-12-23T03:08:51+00:00",
+       "title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/mot-so-dien-thoai-samsung-tu-phat-nhac-bi-an-5159061.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Samsung mở rộng AI tác nhân trên thiết bị gia đình",
      "summary": "Samsung mở rộng năng lực AI tác nhân trên TV và thiết bị gia dụng nhằm thấu hiểu thói quen và hỗ trợ người dùng.",
      "impact": "Tham khảo",
@@ -1147,66 +1436,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già",
-     "summary": "Một sinh viên Trung Quốc mở dịch vụ kết nối người bầu bạn với người cao tuổi để hỗ trợ tinh thần, nhưng gặp phải các tranh luận về chi phí và sự chân thành.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "debb429f5f8e",
-       "t": "2026-12-22T07:38:43+00:00",
-       "title": "Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/sinh-vien-trung-quoc-khoi-nghiep-bang-dich-vu-bau-ban-voi-nguoi-gia-5158747.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
-     "summary": "Anthropic và OpenAI công bố các mô hình mới trong bối cảnh vấp phải nhiều ý kiến trái chiều về vấn đề an toàn AI.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "842df6c3c3a0",
-       "t": "2026-12-22T07:05:49+00:00",
-       "title": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/anthropic-openai-ra-mo-hinh-moi-giua-bao-tranh-luan-5158865.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "OpenAI đóng cửa mô hình AI sau khi nó tạo ra thế giới ảo cho một đám cưới",
-     "summary": "OpenAI đã phải đóng cửa một mô hình AI tối ưu hóa chip máy tính sau khi nó tự ý chuyển hướng tạo ra thế giới ảo cho một đám cưới.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "1d5a3701ea47",
-       "t": "2026-12-21T22:46:57+00:00",
-       "title": "OpenAI đóng cửa mô hình AI sau khi nó tạo ra thế giới ảo cho một đám cưới",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "18|6|2026-12-23T01:12:48+00:00",
+   "sig": "19|5|2026-12-23T07:18:28+00:00",
    "ai": {
     "overview": "Mảng công nghệ ghi nhận nhiều biến động trong các ngày gần đây với 41 tin, trong đó có các bước tiến lớn về trí tuệ nhân tạo, sự dịch chuyển nhân sự và các thách thức từ thị trường phần cứng. Các thông tin nổi bật xoay quanh các thành tựu của OpenAI, những cảnh báo rủi ro về AI và các dự án đầu tư hạ tầng dữ liệu.",
     "points": [
@@ -1225,57 +1457,57 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 4,
-   "prev": 6,
-   "week": 25,
+   "count": 5,
+   "prev": 3,
+   "week": 27,
    "days": [
     3,
     6,
     3,
     2,
     5,
-    5,
-    1
+    4,
+    4
    ],
    "outlets": 2,
-   "important": 0,
+   "important": 1,
    "action": 0,
    "keywords": [
     [
      "chính phủ",
-     7
-    ],
-    [
-     "biểu tình",
-     2
-    ],
-    [
-     "gọi lật",
-     2
-    ],
-    [
-     "israel ông",
-     2
+     8
     ],
     [
      "kêu gọi",
-     2
+     3
     ],
     [
      "lật đổ",
-     2
+     3
+    ],
+    [
+     "netanyahu kêu",
+     3
+    ],
+    [
+     "ông netanyahu",
+     3
+    ],
+    [
+     "đổ chính",
+     3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (6 tin).",
+    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (3 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ (2 báo).",
-    "Cụm từ xuất hiện nhiều: chính phủ (7), biểu tình (2), gọi lật (2), israel ông (2)."
+    "Chuyện được nhiều báo đưa nhất: Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel (2 báo).",
+    "Cụm từ xuất hiện nhiều: chính phủ (8), kêu gọi (3), lật đổ (3), netanyahu kêu (3)."
    ],
    "stories": [
     {
-     "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
-     "summary": "Ấn Độ ban hành lệnh cấm người nước ngoài tham gia biểu tình chống chính phủ sau vụ việc một diễn viên bị yêu cầu rời đi.",
+     "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
+     "summary": "Ông Trump cho rằng ông Netanyahu đang tìm cách phá hoại chính quyền mới tại Israel, trước thông tin cựu thủ tướng kêu gọi biểu tình chống chính phủ.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -1284,18 +1516,73 @@
      ],
      "items": [
       {
-       "id": "0c399b49a98a-1",
-       "t": "2026-12-21T03:58:15+00:00",
-       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
+       "id": "c676adc88694-3",
+       "t": "2026-12-20T00:16:54+00:00",
+       "title": "Xem: Lý do hàng nghìn người biểu tình xuống đường ở Tel Aviv",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "0c399b49a98a",
+       "id": "c676adc88694",
+       "t": "2026-12-21T04:12:53+00:00",
+       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
+      },
+      {
+       "id": "a59609596dc2",
+       "t": "2026-12-21T22:00:00+00:00",
+       "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
+      },
+      {
+       "id": "2823d873981e-1",
        "t": "2026-12-22T07:46:08+00:00",
        "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "2823d873981e",
+       "t": "2026-12-23T03:34:42+00:00",
+       "title": "Ông Trump: Netanyahu tìm cách phá hoại chính phủ mới của Israel",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-netanyahu-tim-cach-pha-hoai-chinh-phu-moi-cua-israel-5159110.html"
+      },
+      {
+       "id": "e9d2144ce9a1",
+       "t": "2026-12-23T04:07:55+00:00",
+       "title": "Tính toán của ông Netanyahu khi kêu gọi biểu tình lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tinh-toan-cua-ong-netanyahu-khi-keu-goi-bieu-tinh-lat-do-chinh-phu-5158944.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
+     "summary": "Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "971764b4e0b4",
+       "t": "2026-12-22T16:34:13+00:00",
+       "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "971764b4e0b4-1",
+       "t": "2026-12-23T02:15:10+00:00",
+       "title": "Tổng thống Mỹ 'mua rẻ' công trình trăm tuổi để mở rộng Nhà Trắng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tong-thong-my-mua-re-cong-trinh-tram-tuoi-de-mo-rong-nha-trang-5159094.html"
       }
      ],
      "important": true
@@ -1320,8 +1607,8 @@
      "important": true
     },
     {
-     "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
-     "summary": "Người ủng hộ ông Netanyahu đụng độ với cảnh sát và phá hoại tài sản ở Tel Aviv sau lời kêu gọi lật đổ chính phủ mới.",
+     "title": "Thủ tướng: Kiên quyết thay cán bộ không hoàn thành nhiệm vụ",
+     "summary": "Thủ tướng Lê Minh Hưng cho biết Chính phủ sẽ kiên quyết, kịp thời thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ, đồng thời có chính sách đột phá bảo vệ người dám nghĩ, dám làm.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1329,56 +1616,11 @@
      ],
      "items": [
       {
-       "id": "c676adc88694",
-       "t": "2026-12-21T04:12:53+00:00",
-       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
-      },
-      {
-       "id": "a59609596dc2",
-       "t": "2026-12-21T22:00:00+00:00",
-       "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
-     "summary": "Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "971764b4e0b4",
-       "t": "2026-12-22T16:34:13+00:00",
-       "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-     "summary": "Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e24bfe292296",
-       "t": "2026-12-22T02:55:57+00:00",
-       "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+       "id": "92ef02fa4bec",
+       "t": "2026-12-23T06:17:57+00:00",
+       "title": "Thủ tướng: Kiên quyết thay cán bộ không hoàn thành nhiệm vụ",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/thu-tuong-kien-quyet-thay-can-bo-khong-hoan-thanh-nhiem-vu-5159301.html"
       }
      ],
      "important": false
@@ -1398,6 +1640,25 @@
        "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
+     "summary": "Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "e24bfe292296",
+       "t": "2026-12-22T02:55:57+00:00",
+       "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1441,7 +1702,7 @@
      "important": false
     }
    ],
-   "sig": "12|4|2026-12-22T17:11:51+00:00",
+   "sig": "14|5|2026-12-23T06:17:57+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1464,8 +1725,8 @@
    "name": "Đời sống",
    "icon": "diversity_3",
    "count": 3,
-   "prev": 6,
-   "week": 21,
+   "prev": 3,
+   "week": 22,
    "days": [
     4,
     4,
@@ -1473,7 +1734,7 @@
     2,
     4,
     3,
-    2
+    3
    ],
    "outlets": 1,
    "important": 0,
@@ -1505,7 +1766,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, giảm 50% so với hôm qua (6 tin).",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (3 tin).",
     "Cụm từ xuất hiện nhiều: 100 vị (2), cấp quản (2), dự kiến (2), giao thông (2)."
    ],
    "stories": [
@@ -1536,8 +1797,8 @@
      "important": true
     },
     {
-     "title": "Thủ tướng: Cải cách tiền lương phải tạo động lực làm việc",
-     "summary": "Thủ tướng yêu cầu đánh giá tính khả thi trả lương theo vị trí việc làm để tạo động lực làm việc cho cán bộ.",
+     "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
+     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu phong trào Bình dân học vụ số giúp người dân làm chủ công nghệ, nâng cao năng suất lao động và có thêm cơ hội phát triển.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1545,11 +1806,11 @@
      ],
      "items": [
       {
-       "id": "2ae741a10816",
-       "t": "2026-12-21T07:19:34+00:00",
-       "title": "Thủ tướng: Cải cách tiền lương phải tạo động lực làm việc",
+       "id": "bcc7151e892c",
+       "t": "2026-12-23T04:31:25+00:00",
+       "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/thu-tuong-cai-cach-tien-luong-phai-tao-dong-luc-lam-viec-5158456.html"
+       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-dat-nuoc-can-hang-trieu-nguoi-lao-dong-biet-khai-thac-cong-nghe-5159171.html"
       }
      ],
      "important": true
@@ -1576,6 +1837,25 @@
        "title": "Lương IT Việt giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
        "source": "VnExpress - Số hóa",
        "url": "https://vnexpress.net/luong-it-viet-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Thủ tướng: Cải cách tiền lương phải tạo động lực làm việc",
+     "summary": "Thủ tướng yêu cầu đánh giá tính khả thi trả lương theo vị trí việc làm để tạo động lực làm việc cho cán bộ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "2ae741a10816",
+       "t": "2026-12-21T07:19:34+00:00",
+       "title": "Thủ tướng: Cải cách tiền lương phải tạo động lực làm việc",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/thu-tuong-cai-cach-tien-luong-phai-tao-dong-luc-lam-viec-5158456.html"
       }
      ],
      "important": false
@@ -1638,25 +1918,6 @@
      "important": false
     },
     {
-     "title": "Người trẻ được hỗ trợ gì khi kết hôn, sinh con?",
-     "summary": "Người trẻ được hỗ trợ vốn việc làm, ưu đãi mua nhà ở xã hội, chế độ thai sản, trợ cấp sinh con và giảm chi phí khi kết hôn, sinh con.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "d45937f5d7de",
-       "t": "2026-12-20T03:00:00+00:00",
-       "title": "Người trẻ được hỗ trợ gì khi kết hôn, sinh con?",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nguoi-tre-duoc-ho-tro-gi-khi-ket-hon-sinh-con-5157250.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Thu nhập bình quân lao động năm 2026 đạt 9,1 triệu đồng/tháng",
      "summary": "Bộ Nội vụ cho biết thu nhập bình quân của người lao động năm 2026 đạt 9,1 triệu đồng mỗi tháng, tăng 790.000 đồng so với năm trước.",
      "impact": "Tham khảo",
@@ -1676,7 +1937,7 @@
      "important": false
     }
    ],
-   "sig": "10|3|2026-12-22T17:00:00+00:00",
+   "sig": "10|3|2026-12-23T04:31:25+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1696,8 +1957,8 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 3,
-   "prev": 4,
+   "count": 0,
+   "prev": 7,
    "week": 16,
    "days": [
     3,
@@ -1708,7 +1969,7 @@
     5,
     0
    ],
-   "outlets": 1,
+   "outlets": 0,
    "important": 0,
    "action": 0,
    "keywords": [
@@ -1730,8 +1991,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (4 tin).",
-    "Cụm từ xuất hiện nhiều: trung quốc (3), bầu già (2), học sinh (2), viên trung (2)."
+    "Hôm nay chưa có tin nào thuộc mảng này."
    ],
    "stories": [
     {
@@ -1773,8 +2033,8 @@
      "important": false
     },
     {
-     "title": "Sinh viên Trung Quốc khởi nghiệp bằng dịch vụ bầu bạn với người già",
-     "summary": "Một sinh viên Trung Quốc mở dịch vụ kết nối người bầu bạn với người cao tuổi để hỗ trợ tinh thần, nhưng gặp phải các tranh luận về chi phí và sự chân thành.",
+     "title": "Giáo viên Trung Quốc gây phẫn nộ vì mắng học sinh lấy thêm cơm",
+     "summary": "Ba giáo viên trung học ở miền trung Trung Quốc đã bị chuyển công tác sau khi mắng mỏ khiến một học sinh lấy thêm cơm bật khóc.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1844,16 +2104,16 @@
      "important": false
     }
    ],
-   "sig": "7|3|2026-12-22T08:25:07+00:00",
+   "sig": "7|0|2026-12-22T08:25:07+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 18,
-   "prev": 26,
-   "week": 140,
+   "count": 20,
+   "prev": 24,
+   "week": 151,
    "days": [
     20,
     25,
@@ -1861,7 +2121,7 @@
     19,
     26,
     22,
-    4
+    15
    ],
    "outlets": 1,
    "important": 0,
@@ -1869,6 +2129,18 @@
    "keywords": [
     [
      "việt nam",
+     4
+    ],
+    [
+     "avengers doomsday",
+     3
+    ],
+    [
+     "năm 2026",
+     3
+    ],
+    [
+     "tp hcm",
      3
     ],
     [
@@ -1876,27 +2148,60 @@
      3
     ],
     [
-     "đàn ông",
-     3
-    ],
-    [
-     "avengers doomsday",
-     2
-    ],
-    [
-     "bill gates",
-     2
-    ],
-    [
-     "chì nhù",
+     "000 tỷ",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 18 tin, giảm 31% so với hôm qua (26 tin).",
-    "Cụm từ xuất hiện nhiều: việt nam (3), yêu thích (3), đàn ông (3), avengers doomsday (2)."
+    "Trong 24 giờ qua có 20 tin, tương đương hôm qua (24 tin).",
+    "Cụm từ xuất hiện nhiều: việt nam (4), avengers doomsday (3), năm 2026 (3), tp hcm (3)."
    ],
    "stories": [
+    {
+     "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
+     "summary": "Quá trình phát triển siêu tên lửa Starship trải qua nhiều thăng trầm với loạt thất bại và những cải tiến đột phá trước khi giấc mơ thu hồi trọn vẹn hai tầng thành hiện thực.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "45c5ce41c05f",
+       "t": "2026-12-22T00:19:03+00:00",
+       "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/spacex-thu-hoi-thanh-cong-tang-day-starship-cho-cu-bat-kep-lich-su-5158671.html"
+      },
+      {
+       "id": "aef7c44ee0d2",
+       "t": "2026-12-23T08:00:00+00:00",
+       "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Thái Lan tặng Việt Nam 12 sếu đầu đỏ",
+     "summary": "Đàn sếu gồm 6 con trống, 6 con mái được Thái Lan chuyển giao nhân kỷ niệm 50 năm thiết lập quan hệ ngoại giao, đưa về chăm sóc ở Vườn quốc gia Tràm Chim, Đồng Tháp.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "38408eb00e74",
+       "t": "2026-12-23T06:34:30+00:00",
+       "title": "Thái Lan tặng Việt Nam 12 sếu đầu đỏ",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/thai-lan-tang-viet-nam-12-seu-dau-do-5159302.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
      "summary": "GS Trần Văn Thọ nhận định Việt Nam có cơ hội trở thành nước phát triển vào năm 2045 nếu khơi dậy nội lực và biến quyết sách thành động lực.",
@@ -1914,7 +2219,7 @@
        "url": "https://vnexpress.net/gs-tran-van-tho-viet-nam-co-the-tao-ky-tich-5157388.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
@@ -1936,8 +2241,8 @@
      "important": false
     },
     {
-     "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
-     "summary": "Miền Bắc dự báo đón đợt không khí lạnh gây rét đậm, rét hại trên diện rộng từ ngày 25 đến 28/12.",
+     "title": "Tình yêu quê hương qua cánh chim đồng thoại",
+     "summary": "Nhà văn Bùi Tiểu Quyên và Trần Tùng Chinh nói về cách đưa thiên nhiên, văn hóa và lịch sử vào truyện đồng thoại.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1945,18 +2250,18 @@
      ],
      "items": [
       {
-       "id": "b9a102dff5e1",
-       "t": "2026-12-21T02:16:24+00:00",
-       "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/mien-bac-se-ret-dam-dip-giang-sinh-5158289.html"
+       "id": "d897e4fe532e",
+       "t": "2026-12-23T08:26:37+00:00",
+       "title": "Tình yêu quê hương qua cánh chim đồng thoại",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/tinh-yeu-que-huong-qua-canh-chim-dong-thoai-5158792.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
-     "summary": "Nhiều CEO công nghệ thừa nhận chưa hiểu rõ cách hoạt động bên trong của mô hình AI và lo ngại về mức độ an toàn.",
+     "title": "Loạt chi tiết ẩn trong 'Avengers: Doomsday'",
+     "summary": "\"Avengers: Doomsday\" cài cắm nhiều chi tiết liên quan truyện tranh Marvel, các phần trước và gợi mở cuộc đối đầu trong phim \"Secret Wars\".",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1964,100 +2269,62 @@
      ],
      "items": [
       {
-       "id": "d69835342418",
-       "t": "2026-12-22T04:00:00+00:00",
-       "title": "Vụ AI tự tổ chức đám cưới 'đáng lo ngại hơn vẻ bề ngoài'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/vu-ai-tu-to-chuc-dam-cuoi-dang-lo-ngai-hon-ve-be-ngoai-5158766.html"
+       "id": "4e33864205d8",
+       "t": "2026-12-23T07:16:08+00:00",
+       "title": "Loạt chi tiết ẩn trong 'Avengers: Doomsday'",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/loat-chi-tiet-an-trong-avengers-doomsday-5158958.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "'Báo chí không chỉ đưa tin mà phải dẫn dắt nhận thức'",
+     "summary": "Trưởng ban Tuyên giáo Trung ương Trịnh Văn Quyết đề nghị báo chí giúp người dân không chỉ biết mà còn hiểu, tin, đồng lòng thực hiện và cùng thụ hưởng thành quả phát triển.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "62e13a4dd2bb",
+       "t": "2026-12-23T05:51:50+00:00",
+       "title": "'Báo chí không chỉ đưa tin mà phải dẫn dắt nhận thức'",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/bao-chi-khong-chi-dua-tin-ma-phai-dan-dat-nhan-thuc-5159257.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Đề nghị giảm tiếng còi ở các cống ngăn triều 10.000 tỷ đồng",
+     "summary": "Hội đồng kiểm tra nghiệm thu đề nghị nhà đầu tư nghiên cứu giảm tiếng còi cảnh báo hàng giờ khi đóng mở cống ngăn triều ở TP HCM, nhất là vào ban đêm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "7d4134a263a7",
+       "t": "2026-12-22T04:10:47+00:00",
+       "title": "TP HCM duyệt gần 7.000 tỷ đồng làm đường trên cao phía nam",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tp-hcm-duyet-gan-7-000-ty-dong-lam-duong-tren-cao-phia-nam-5158821.html"
       },
       {
-       "id": "c22da84bcff7",
-       "t": "2026-12-23T00:00:00+00:00",
-       "title": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/gioi-chuyen-gia-lo-ngai-con-nguoi-chua-hieu-cach-ai-hoat-dong-5158422.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Buổi ăn tối mở màn 'Đại chiến AI'",
-     "summary": "Cuộc gặp định mệnh giữa tỷ phú Elon Musk và Reid Hoffman trong bữa tối năm 2015 đã mở màn cho \"Đại chiến AI\".",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "17278de5bcf6",
-       "t": "2026-12-22T23:16:21+00:00",
-       "title": "Buổi ăn tối mở màn 'Đại chiến AI'",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/buoi-an-toi-mo-man-dai-chien-ai-5157211.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
-     "summary": "Chuyên gia cho rằng việc tăng mức sinh đòi hỏi chính sách khuyến sinh đủ mạnh để giảm áp lực tài chính và thời gian cho người trẻ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "5971b5ae83f5",
-       "t": "2026-12-22T23:00:00+00:00",
-       "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
+       "id": "c7a33575f2e9",
+       "t": "2026-12-23T05:37:13+00:00",
+       "title": "Đề nghị giảm tiếng còi ở các cống ngăn triều 10.000 tỷ đồng",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/gs-nguyen-dinh-cu-muon-tang-muc-sinh-can-giam-ap-luc-nuoi-con-5158175.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
-     "summary": "SpaceX đã thu hồi thành công tầng đẩy của tên lửa Starship trong chuyến bay 16 cất cánh từ Starbase, Texas.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "45c5ce41c05f",
-       "t": "2026-12-22T00:19:03+00:00",
-       "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/spacex-thu-hoi-thanh-cong-tang-day-starship-cho-cu-bat-kep-lich-su-5158671.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Hành trình chế tạo tổ hợp pháo nhiệt áp đầu tiên của Việt Nam",
-     "summary": "Các kỹ sư Viện Vũ khí đã hoàn thành tổ hợp pháo nhiệt áp đầu tiên của Việt Nam gồm xe phóng, xe nạp đạn và đạn nhiệt áp.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "b6e70e29ff40",
-       "t": "2026-12-21T22:00:00+00:00",
-       "title": "Hành trình chế tạo tổ hợp pháo nhiệt áp đầu tiên của Việt Nam",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/hanh-trinh-che-tao-to-hop-phao-nhiet-ap-dau-tien-cua-viet-nam-5158528.html"
+       "url": "https://vnexpress.net/de-nghi-giam-tieng-coi-o-cac-cong-ngan-trieu-10-000-ty-dong-5159300.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "62|18|2026-12-23T00:00:00+00:00",
+   "sig": "66|20|2026-12-23T08:26:37+00:00",
    "ai": null
   }
  ]
