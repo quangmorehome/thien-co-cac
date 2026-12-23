@@ -1,46 +1,58 @@
 {
- "updated": "2026-12-22T21:53:09.028149+00:00",
+ "updated": "2026-12-23T02:10:58.724347+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
-   "count": 4,
-   "prev": 4,
-   "week": 14,
+   "count": 2,
+   "prev": 5,
+   "week": 13,
    "days": [
     2,
     3,
     0,
     1,
     3,
-    5,
+    4,
     0
    ],
-   "outlets": 2,
+   "outlets": 1,
    "important": 0,
    "action": 0,
-   "keywords": [
-    [
-     "khẩu chip",
-     2
-    ],
-    [
-     "trung quốc",
-     2
-    ],
-    [
-     "xuất khẩu",
-     2
-    ]
-   ],
+   "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (4 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ (2 báo).",
-    "Cụm từ xuất hiện nhiều: khẩu chip (2), trung quốc (2), xuất khẩu (2)."
+    "Trong 24 giờ qua có 2 tin, giảm 60% so với hôm qua (5 tin).",
+    "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo)."
    ],
    "stories": [
+    {
+     "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+     "summary": "Thượng viện Mỹ thông qua 3 dự luật siết kiểm soát xuất khẩu chip, khiến Trung Quốc tuyên bố phản ứng kiên quyết.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "db1f9af627a8",
+       "t": "2026-12-21T10:12:12+00:00",
+       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
+      },
+      {
+       "id": "db1f9af627a8-1",
+       "t": "2026-12-22T14:38:28+00:00",
+       "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Phú Quốc muốn sớm trở thành khu kinh tế đặc biệt",
      "summary": "Chính quyền Phú Quốc đề nghị Chính phủ sớm công nhận là khu kinh tế đặc biệt để kiện toàn bộ máy trước Tuần lễ Cấp cao APEC 2027.",
@@ -61,31 +73,23 @@
      "important": true
     },
     {
-     "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
-     "summary": "Bộ Thương mại Bắc Kinh cảnh báo sẽ có biện pháp đáp trả nếu Mỹ tiếp tục thúc đẩy các luật mới về hạn chế xuất khẩu chip AI. Theo VnExpress: Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng \"biện pháp kiên quyết\".",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
+     "summary": "Cái chết đột ngột của tỷ phú tiền số Nate Allman đã châm ngòi cho tranh chấp về quyền thừa kế và điều hành cơ nghiệp 1,1 tỷ USD.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "db1f9af627a8",
-       "t": "2026-12-21T10:12:12+00:00",
-       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+       "id": "1c930a73bddf",
+       "t": "2026-12-22T15:35:13+00:00",
+       "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
-      },
-      {
-       "id": "1ee2b4c97a5c",
-       "t": "2026-12-22T14:38:28+00:00",
-       "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+       "url": "https://vnexpress.net/cuoc-chien-thua-ke-sau-cai-chet-cua-ty-phu-tien-so-32-tuoi-5159065.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
@@ -102,25 +106,6 @@
        "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
-     "summary": "Cái chết đột ngột của tỷ phú tiền số Nate Allman đã châm ngòi cho tranh chấp về quyền thừa kế và điều hành cơ nghiệp 1,1 tỷ USD.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1c930a73bddf",
-       "t": "2026-12-22T15:35:13+00:00",
-       "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/cuoc-chien-thua-ke-sau-cai-chet-cua-ty-phu-tien-so-32-tuoi-5159065.html"
       }
      ],
      "important": false
@@ -202,24 +187,24 @@
      "important": false
     }
    ],
-   "sig": "9|4|2026-12-22T15:35:13+00:00",
+   "sig": "8|2|2026-12-22T15:35:13+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 36,
-   "prev": 27,
-   "week": 177,
+   "count": 27,
+   "prev": 29,
+   "week": 175,
    "days": [
     34,
     31,
     25,
     23,
-    26,
-    34,
-    4
+    25,
+    31,
+    6
    ],
    "outlets": 2,
    "important": 2,
@@ -227,18 +212,10 @@
    "keywords": [
     [
      "chính phủ",
-     8
-    ],
-    [
-     "trung quốc",
      6
     ],
     [
-     "thủ tướng",
-     5
-    ],
-    [
-     "tuyên bố",
+     "trung quốc",
      5
     ],
     [
@@ -246,20 +223,28 @@
      5
     ],
     [
-     "biểu tình",
+     "cầu crimea",
+     4
+    ],
+    [
+     "máy bay",
+     4
+    ],
+    [
+     "thủ tướng",
      4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 36 tin, tăng 33% so với hôm qua (27 tin).",
+    "Trong 24 giờ qua có 27 tin, tương đương hôm qua (29 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine (2 báo).",
-    "Cụm từ xuất hiện nhiều: chính phủ (8), trung quốc (6), thủ tướng (5), tuyên bố (5)."
+    "Chuyện được nhiều báo đưa nhất: Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ (2 báo).",
+    "Cụm từ xuất hiện nhiều: chính phủ (6), trung quốc (5), ông trump (5), cầu crimea (4)."
    ],
    "stories": [
     {
-     "title": "Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine",
-     "summary": "Tổng thống Zelensky tuyên bố tên lửa đạn đạo do trong nước phát triển đã bắn trúng mục tiêu Nga lần đầu tiên. Theo VnExpress: Vệ binh Hồi giáo Iran thông báo phóng tên lửa tập kích trận địa Patriot của Mỹ tại Kuwait để đáp trả việc vi phạm không phận.",
+     "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
+     "summary": "Ấn Độ ban hành lệnh cấm người nước ngoài tham gia biểu tình chống chính phủ sau vụ việc một diễn viên bị yêu cầu rời đi.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -268,46 +253,63 @@
      ],
      "items": [
       {
-       "id": "3fb64add803e",
-       "t": "2026-12-20T12:01:34+00:00",
-       "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
+       "id": "0c399b49a98a-1",
+       "t": "2026-12-21T03:58:15+00:00",
+       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html"
+       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
       },
       {
-       "id": "e77cc20b97cd",
-       "t": "2026-12-20T17:01:41+00:00",
-       "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html"
-      },
-      {
-       "id": "9fd0e3bd2c25",
-       "t": "2026-12-22T04:07:33+00:00",
-       "title": "Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/iran-tuyen-bo-phong-ten-lua-nham-vao-tran-dia-patriot-my-5158728.html"
-      },
-      {
-       "id": "9cde53a75af8",
-       "t": "2026-12-22T20:04:03+00:00",
-       "title": "Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine",
+       "id": "0c399b49a98a",
+       "t": "2026-12-22T07:46:08+00:00",
+       "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "80cd6461c4df",
-       "t": "2026-12-22T21:32:03+00:00",
-       "title": "Nga và Ukraine gia tăng tấn công cầu đường trước thềm lệnh ngừng bắn Giáng sinh đầu tiên",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
     },
     {
-     "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
-     "summary": "Lời kêu gọi biểu tình của ông Netanyahu làm gia tăng căng thẳng, bạo lực chính trị và chia rẽ sắc tộc tại Israel. Theo BBC: Ấn Độ ban hành lệnh cấm người nước ngoài tham gia biểu tình chống chính phủ sau vụ việc một diễn viên bị yêu cầu rời đi.",
+     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+     "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "0b7ef7424e66",
+       "t": "2026-12-22T22:17:03+00:00",
+       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+     "summary": "Cục diện giao tranh Nga - Ukraine sau 5 năm vẫn giằng co, ngoại giao bế tắc khiến triển vọng hòa bình năm 2027 mờ mịt.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1a82843984c3",
+       "t": "2026-12-22T22:00:00+00:00",
+       "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+     "summary": "Thượng viện Mỹ thông qua 3 dự luật siết kiểm soát xuất khẩu chip, khiến Trung Quốc tuyên bố phản ứng kiên quyết.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -316,25 +318,94 @@
      ],
      "items": [
       {
-       "id": "c2bfd737df69",
-       "t": "2026-12-19T23:37:33+00:00",
-       "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
+       "id": "db1f9af627a8",
+       "t": "2026-12-21T10:12:12+00:00",
+       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/hang-nghin-nguoi-ung-ho-ong-netanyahu-bieu-tinh-phan-doi-chinh-phu-moi-5158062.html"
+       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
       },
+      {
+       "id": "db1f9af627a8-1",
+       "t": "2026-12-22T14:38:28+00:00",
+       "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
+     "summary": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau về vụ không kích làm 17 người thiệt mạng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "f66ae70404a6",
+       "t": "2026-12-22T17:11:51+00:00",
+       "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
+     "summary": "Thành phố Zaporizhzhia của Ukraine đối mặt nguy cơ bị chia cắt thành hai khu vực sau các cuộc tập kích cầu qua sông Dnieper.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "94d28802fec5",
+       "t": "2026-12-23T00:45:17+00:00",
+       "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
+     "summary": "Triều Tiên cảnh báo chiến lược an ninh mới và việc tăng cường quân sự của Nhật Bản có thể khiến Tokyo trở thành mục tiêu tấn công.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "2c3e33bb9a4b",
+       "t": "2026-12-23T00:36:12+00:00",
+       "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+     "summary": "Người ủng hộ ông Netanyahu đụng độ với cảnh sát và phá hoại tài sản ở Tel Aviv sau lời kêu gọi lật đổ chính phủ mới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
       {
        "id": "40abfdb73760",
        "t": "2026-12-20T10:16:03+00:00",
        "title": "Tân Thủ tướng Israel tuyên bố không khuất phục trước làn sóng biểu tình",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/tan-thu-tuong-israel-tuyen-bo-khong-khuat-phuc-truoc-lan-song-bieu-tinh-5158163.html"
-      },
-      {
-       "id": "081756538a7f",
-       "t": "2026-12-21T03:58:15+00:00",
-       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
       },
       {
        "id": "c676adc88694",
@@ -356,159 +427,23 @@
        "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
-      },
-      {
-       "id": "0c399b49a98a",
-       "t": "2026-12-22T07:46:08+00:00",
-       "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
-     "summary": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau về vụ không kích làm 17 người thiệt mạng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "f66ae70404a6",
-       "t": "2026-12-22T17:11:51+00:00",
-       "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-     "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "0b7ef7424e66",
-       "t": "2026-12-22T14:07:48+00:00",
-       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
-     "summary": "Bộ Thương mại Bắc Kinh cảnh báo sẽ có biện pháp đáp trả nếu Mỹ tiếp tục thúc đẩy các luật mới về hạn chế xuất khẩu chip AI. Theo VnExpress: Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng \"biện pháp kiên quyết\".",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "db1f9af627a8",
-       "t": "2026-12-21T10:12:12+00:00",
-       "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
-      },
-      {
-       "id": "1ee2b4c97a5c",
-       "t": "2026-12-22T14:38:28+00:00",
-       "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
-     "summary": "Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "971764b4e0b4",
-       "t": "2026-12-22T16:34:13+00:00",
-       "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Bà Ngô Phương Ly chiêm ngưỡng bộ sưu tập áo dài, dự lễ hội phở ở Thái Lan",
-     "summary": "Phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm và Phu nhân Thủ tướng Thái Lan đã tham dự các hoạt động ngoại giao văn hóa tại Thái Lan.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "9eeba2e28b33",
-       "t": "2026-12-21T15:54:24+00:00",
-       "title": "Bà Ngô Phương Ly khai mạc triển lãm mỹ thuật Việt Nam tại Singapore",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ba-ngo-phuong-ly-khai-mac-trien-lam-my-thuat-viet-nam-tai-singapore-5158652.html"
-      },
-      {
-       "id": "88b371291455",
-       "t": "2026-12-22T16:03:39+00:00",
-       "title": "Bà Ngô Phương Ly chiêm ngưỡng bộ sưu tập áo dài, dự lễ hội phở ở Thái Lan",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ba-ngo-phuong-ly-chiem-nguong-bo-suu-tap-ao-dai-du-le-hoi-pho-o-thai-lan-5159071.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
-     "summary": "Nhiều ý kiến cho rằng chính quyền mới sẽ tốt cho kinh tế, trong khi số khác đánh giá chính quyền này quá hữu khuynh.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "6b9b56d5bfa3",
-       "t": "2026-12-21T00:27:51+00:00",
-       "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "81|36|2026-12-22T21:32:03+00:00",
+   "sig": "75|27|2026-12-23T00:45:17+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế ghi nhận nhiều điểm nóng về chính trị và xung đột. Các cuộc biểu tình, bạo loạn tại Israel và căng thẳng leo thang giữa các quốc gia thu hút sự chú ý.",
+    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến căng thẳng tại Israel với các cuộc biểu tình lớn và nguy cơ an ninh đối với giới chức lãnh đạo. Xung đột tại các điểm nóng tiếp tục giằng co cùng những động thái ngoại giao và chính sách mới từ các cường quốc.",
     "points": [
-     "Cựu thủ tướng Israel kêu gọi lật đổ chính phủ mới, dẫn đến biểu tình bạo loạn và đụng độ với cảnh sát tại Tel Aviv.",
-     "Iran thông báo phóng tên lửa tập kích trận địa Patriot của Mỹ tại Kuwait nhằm đáp trả việc vi phạm không phận.",
-     "Đặc phái viên Mỹ đưa ra tối hậu thư yêu cầu châu Âu đạt thỏa thuận với Nga nếu không muốn mất sự bảo vệ thời hậu chiến.",
-     "Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi chính quyền nhanh chóng bán ít nhất 100 tiêm kích F-16 cho Ukraine."
+     "Thủ tướng mới của Israel gặp ông Trump và đối mặt làn sóng biểu tình gay gắt từ phe ông Netanyahu, khiến chính trị trong nước chia rẽ nặng nề.",
+     "Thượng viện Mỹ thông qua các dự luật kiểm soát xuất khẩu chip, vấp phải tuyên bố phản ứng kiên quyết từ Trung Quốc.",
+     "Triều Tiên cảnh báo chiến lược an ninh mới của Nhật Bản có thể biến Tokyo thành mục tiêu tấn công, đồng thời tuyên bố tăng cường hạt nhân.",
+     "Mỹ và châu Âu tiếp tục đối mặt với các bất đồng về Ukraine khi đặc phái viên Mỹ đưa ra cảnh báo lớn và nhóm nghị sĩ thúc giục bán tiêm kích F-16."
     ],
     "watch": [],
-    "updated": "2026-12-22T16:39:24.992183+00:00",
-    "sig": "75|34|2026-12-22T15:35:13+00:00",
+    "updated": "2026-12-23T02:10:58.724347+00:00",
+    "sig": "75|27|2026-12-23T00:45:17+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -516,36 +451,32 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 15,
-   "prev": 9,
-   "week": 59,
+   "count": 14,
+   "prev": 10,
+   "week": 60,
    "days": [
     15,
     10,
     3,
     6,
+    9,
     10,
-    12,
-    3
+    7
    ],
    "outlets": 2,
-   "important": 2,
+   "important": 3,
    "action": 0,
    "keywords": [
-    [
-     "chính phủ",
-     4
-    ],
     [
      "cầu crimea",
      4
     ],
     [
-     "tuyên bố",
-     4
+     "16 ukraine",
+     3
     ],
     [
-     "16 ukraine",
+     "chính phủ",
      3
     ],
     [
@@ -555,19 +486,23 @@
     [
      "thủ tướng",
      3
+    ],
+    [
+     "tuyên bố",
+     3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 15 tin, tăng 67% so với hôm qua (9 tin).",
+    "Trong 24 giờ qua có 14 tin, tăng 40% so với hôm qua (10 tin).",
     "Cao hơn bình thường: trung bình 6 ngày trước là 9 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine (2 báo).",
-    "Cụm từ xuất hiện nhiều: chính phủ (4), cầu crimea (4), tuyên bố (4), 16 ukraine (3)."
+    "Chuyện được nhiều báo đưa nhất: SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship (2 báo).",
+    "Cụm từ xuất hiện nhiều: cầu crimea (4), 16 ukraine (3), chính phủ (3), kêu gọi (3)."
    ],
    "stories": [
     {
-     "title": "Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine",
-     "summary": "Tổng thống Zelensky tuyên bố tên lửa đạn đạo do trong nước phát triển đã bắn trúng mục tiêu Nga lần đầu tiên. Theo VnExpress: Vệ binh Hồi giáo Iran thông báo phóng tên lửa tập kích trận địa Patriot của Mỹ tại Kuwait để đáp trả việc vi phạm không phận.",
+     "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
+     "summary": "SpaceX lần đầu tiên bắt thành công cả hai tầng tên lửa Starship khi bay về Trái Đất bằng cánh tay robot.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -576,39 +511,77 @@
      ],
      "items": [
       {
-       "id": "3fb64add803e",
-       "t": "2026-12-20T12:01:34+00:00",
-       "title": "Ukraine phóng 'hơn 200 UAV, tên lửa' nhằm vào cầu Crimea",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html"
-      },
-      {
-       "id": "e77cc20b97cd",
-       "t": "2026-12-20T17:01:41+00:00",
-       "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html"
-      },
-      {
-       "id": "9fd0e3bd2c25",
+       "id": "acab1f4ea3a7-3",
        "t": "2026-12-22T04:07:33+00:00",
        "title": "Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/iran-tuyen-bo-phong-ten-lua-nham-vao-tran-dia-patriot-my-5158728.html"
       },
       {
-       "id": "9cde53a75af8",
+       "id": "acab1f4ea3a7-4",
        "t": "2026-12-22T20:04:03+00:00",
        "title": "Những điều chúng ta biết về tên lửa đạn đạo mới của Ukraine",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "80cd6461c4df",
+       "id": "acab1f4ea3a7-2",
        "t": "2026-12-22T21:32:03+00:00",
        "title": "Nga và Ukraine gia tăng tấn công cầu đường trước thềm lệnh ngừng bắn Giáng sinh đầu tiên",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "acab1f4ea3a7",
+       "t": "2026-12-22T21:40:22+00:00",
+       "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html"
+      },
+      {
+       "id": "acab1f4ea3a7-1",
+       "t": "2026-12-23T00:46:08+00:00",
+       "title": "Nga tập kích Kiev bằng loạt tên lửa đạn đạo",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+     "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "0b7ef7424e66",
+       "t": "2026-12-22T22:17:03+00:00",
+       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+     "summary": "Cục diện giao tranh Nga - Ukraine sau 5 năm vẫn giằng co, ngoại giao bế tắc khiến triển vọng hòa bình năm 2027 mờ mịt.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1a82843984c3",
+       "t": "2026-12-22T22:00:00+00:00",
+       "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
       }
      ],
      "important": true
@@ -630,26 +603,7 @@
        "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
-    },
-    {
-     "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-     "summary": "Thủ tướng mới của Israel đến Florida trong chuyến thăm nhằm định hình mối quan hệ với Donald Trump, tập trung vào vấn đề Iran.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "0b7ef7424e66",
-       "t": "2026-12-22T14:07:48+00:00",
-       "title": "Thủ tướng Israel mới Eisenkot lần đầu gặp ông Trump với trọng tâm là vấn đề Iran",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
+     "important": false
     },
     {
      "title": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
@@ -671,8 +625,8 @@
      "important": false
     },
     {
-     "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
-     "summary": "Lời kêu gọi biểu tình của ông Netanyahu làm gia tăng căng thẳng, bạo lực chính trị và chia rẽ sắc tộc tại Israel.",
+     "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+     "summary": "CEO Microsoft Satya Nadella chỉ trích các công ty AI tạo ra mô hình làm tăng nguy cơ tấn công mạng rồi ép doanh nghiệp chi tiền tự vệ.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -680,39 +634,18 @@
      ],
      "items": [
       {
-       "id": "40abfdb73760",
-       "t": "2026-12-20T10:16:03+00:00",
-       "title": "Tân Thủ tướng Israel tuyên bố không khuất phục trước làn sóng biểu tình",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tan-thu-tuong-israel-tuyen-bo-khong-khuat-phuc-truoc-lan-song-bieu-tinh-5158163.html"
-      },
-      {
-       "id": "c676adc88694",
-       "t": "2026-12-21T04:12:53+00:00",
-       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
-      },
-      {
-       "id": "236b19dfdcf6",
-       "t": "2026-12-21T12:59:15+00:00",
-       "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html"
-      },
-      {
-       "id": "a59609596dc2",
-       "t": "2026-12-21T22:00:00+00:00",
-       "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
+       "id": "6acd32540b04",
+       "t": "2026-12-23T01:12:48+00:00",
+       "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
-     "summary": "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn.",
+     "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
+     "summary": "Thành phố Zaporizhzhia của Ukraine đối mặt nguy cơ bị chia cắt thành hai khu vực sau các cuộc tập kích cầu qua sông Dnieper.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -720,37 +653,18 @@
      ],
      "items": [
       {
-       "id": "081756538a7f",
-       "t": "2026-12-21T03:58:15+00:00",
-       "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+       "id": "94d28802fec5",
+       "t": "2026-12-23T00:45:17+00:00",
+       "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
+       "url": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Iran đổ lỗi cho Mỹ về vụ tấn công bằng máy bay không người lái chết người ở Iraq",
-     "summary": "Iran cáo buộc Mỹ đứng sau vụ tấn công bằng máy bay không người lái ở miền nam Iraq khiến ba người Iran và một người Iraq thiệt mạng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "ac09f95f0680",
-       "t": "2026-12-22T12:47:13+00:00",
-       "title": "Iran đổ lỗi cho Mỹ về vụ tấn công bằng máy bay không người lái chết người ở Iraq",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
-     "summary": "Hơn 60 nghị sĩ Mỹ gửi thư kêu gọi chính quyền ông Trump bán ít nhất 100 tiêm kích F-16 cho Ukraine.",
+     "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
+     "summary": "Triều Tiên cảnh báo chiến lược an ninh mới và việc tăng cường quân sự của Nhật Bản có thể khiến Tokyo trở thành mục tiêu tấn công.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -758,31 +672,17 @@
      ],
      "items": [
       {
-       "id": "d394ac7c145f",
-       "t": "2026-12-21T07:18:31+00:00",
-       "title": "Cận cảnh F-16 Ukraine thủng lỗ lớn vì 'chặn UAV Nga'",
+       "id": "2c3e33bb9a4b",
+       "t": "2026-12-23T00:36:12+00:00",
+       "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html"
-      },
-      {
-       "id": "6114585fb844",
-       "t": "2026-12-21T07:18:31+00:00",
-       "title": "Xuất hiện video loạt F-16 Ukraine nằm xưởng, chờ bảo dưỡng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/xuat-hien-video-loat-f-16-ukraine-nam-xuong-cho-bao-duong-5158447.html"
-      },
-      {
-       "id": "ce185a146fc0",
-       "t": "2026-12-22T08:20:43+00:00",
-       "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html"
+       "url": "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "28|15|2026-12-22T21:32:03+00:00",
+   "sig": "29|14|2026-12-23T01:12:48+00:00",
    "ai": {
     "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều diễn biến căng thẳng tại các điểm nóng như Israel, Ukraine, Iran và bán đảo Triều Tiên. Trong nước, lãnh đạo cấp cao nhấn mạnh tầm quan trọng của con người trong công cuộc xây dựng quân đội hiện đại.",
     "points": [
@@ -997,25 +897,6 @@
      "important": false
     },
     {
-     "title": "Tuyển dụng ngành xây dựng tăng mạnh, IT giảm sâu nhất",
-     "summary": "Nhu cầu tuyển dụng ngành xây dựng và sản xuất tăng mạnh, trong khi lĩnh vực công nghệ thông tin giảm sâu trong giai đoạn tới.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "83e9b875466c",
-       "t": "2026-12-22T17:00:00+00:00",
-       "title": "Tuyển dụng ngành xây dựng tăng mạnh, IT giảm sâu nhất",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/tuyen-dung-nganh-xay-dung-tang-manh-it-giam-sau-nhat-5159000.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
      "summary": "Từ ngày 1/7/2027, người chưa đủ tiền mua nhà có thể thuê nhà dài hạn không vì mục nhuận từ Quỹ nhà ở do địa phương lập.",
      "impact": "Tham khảo",
@@ -1030,6 +911,25 @@
        "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Tuyển dụng ngành xây dựng tăng mạnh, IT giảm sâu nhất",
+     "summary": "Nhu cầu tuyển dụng ngành xây dựng và sản xuất tăng mạnh, trong khi lĩnh vực công nghệ thông tin giảm sâu trong giai đoạn tới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "83e9b875466c",
+       "t": "2026-12-22T17:00:00+00:00",
+       "title": "Tuyển dụng ngành xây dựng tăng mạnh, IT giảm sâu nhất",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tuyen-dung-nganh-xay-dung-tang-manh-it-giam-sau-nhat-5159000.html"
       }
      ],
      "important": false
@@ -1099,9 +999,9 @@
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 7,
-   "prev": 6,
-   "week": 41,
+   "count": 6,
+   "prev": 7,
+   "week": 42,
    "days": [
     8,
     10,
@@ -1109,47 +1009,38 @@
     5,
     5,
     8,
-    0
+    1
    ],
-   "outlets": 2,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
     [
      "công nghệ",
-     4
-    ],
-    [
-     "trung quốc",
      3
-    ],
-    [
-     "khẩu chip",
-     2
     ],
     [
      "mô hình",
      2
     ],
     [
-     "tuyên bố",
+     "trung quốc",
      2
     ],
     [
-     "xuất khẩu",
+     "tuyên bố",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 7 tin, tương đương hôm qua (6 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ (2 báo).",
-    "Cụm từ xuất hiện nhiều: công nghệ (4), trung quốc (3), khẩu chip (2), mô hình (2)."
+    "Trong 24 giờ qua có 6 tin, tương đương hôm qua (7 tin).",
+    "Chuyện được nhiều báo đưa nhất: Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng (2 báo).",
+    "Cụm từ xuất hiện nhiều: công nghệ (3), mô hình (2), trung quốc (2), tuyên bố (2)."
    ],
    "stories": [
     {
-     "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
-     "summary": "Bộ Thương mại Bắc Kinh cảnh báo sẽ có biện pháp đáp trả nếu Mỹ tiếp tục thúc đẩy các luật mới về hạn chế xuất khẩu chip AI. Theo VnExpress: Thượng viện Mỹ thông qua 3 dự luật nhằm siết kiểm soát hoạt động xuất khẩu chip, động thái khiến Trung Quốc tuyên bố sẽ phản ứng bằng \"biện pháp kiên quyết\".",
+     "title": "Mỹ thúc đẩy siết luật xuất khẩu chip, Trung Quốc tuyên bố sẽ phản ứng",
+     "summary": "Thượng viện Mỹ thông qua 3 dự luật siết kiểm soát xuất khẩu chip, khiến Trung Quốc tuyên bố phản ứng kiên quyết.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -1165,11 +1056,30 @@
        "url": "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
       },
       {
-       "id": "1ee2b4c97a5c",
+       "id": "db1f9af627a8-1",
        "t": "2026-12-22T14:38:28+00:00",
        "title": "Trung Quốc và EU chỉ trích động thái hạn chế xuất khẩu chip AI của Mỹ",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+     "summary": "CEO Microsoft Satya Nadella chỉ trích các công ty AI tạo ra mô hình làm tăng nguy cơ tấn công mạng rồi ép doanh nghiệp chi tiền tự vệ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6acd32540b04",
+       "t": "2026-12-23T01:12:48+00:00",
+       "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html"
       }
      ],
      "important": true
@@ -1202,6 +1112,13 @@
       "VnExpress"
      ],
      "items": [
+      {
+       "id": "91c8cf625d03",
+       "t": "2026-12-22T01:43:49+00:00",
+       "title": "Việt Nam có gần 30 triệu thuê bao 5G",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/viet-nam-co-gan-30-trieu-thue-bao-5g-5158692.html"
+      },
       {
        "id": "2ffdd17d609b",
        "t": "2026-12-22T07:20:48+00:00",
@@ -1287,28 +1204,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Internet năm 2026 - 'vàng thau lẫn lộn'",
-     "summary": "Nội dung do trí tuệ nhân tạo tạo ra tràn lan trên mạng vào năm 2026 khiến việc phân biệt thật giả trở nên khó khăn và gây khủng hoảng niềm tin.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "02ed2e93c88c",
-       "t": "2026-12-21T17:00:00+00:00",
-       "title": "Internet năm 2026 - 'vàng thau lẫn lộn'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "18|7|2026-12-22T14:38:28+00:00",
+   "sig": "18|6|2026-12-23T01:12:48+00:00",
    "ai": {
     "overview": "Mảng công nghệ ghi nhận nhiều biến động trong các ngày gần đây với 41 tin, trong đó có các bước tiến lớn về trí tuệ nhân tạo, sự dịch chuyển nhân sự và các thách thức từ thị trường phần cứng. Các thông tin nổi bật xoay quanh các thành tựu của OpenAI, những cảnh báo rủi ro về AI và các dự án đầu tư hạ tầng dữ liệu.",
     "points": [
@@ -1327,7 +1225,7 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 5,
+   "count": 4,
    "prev": 6,
    "week": 25,
    "days": [
@@ -1335,28 +1233,20 @@
     6,
     3,
     2,
-    6,
-    4,
+    5,
+    5,
     1
    ],
    "outlets": 2,
-   "important": 1,
+   "important": 0,
    "action": 0,
    "keywords": [
     [
      "chính phủ",
-     9
+     7
     ],
     [
      "biểu tình",
-     3
-    ],
-    [
-     "ông netanyahu",
-     3
-    ],
-    [
-     "chống chính",
      2
     ],
     [
@@ -1366,18 +1256,26 @@
     [
      "israel ông",
      2
+    ],
+    [
+     "kêu gọi",
+     2
+    ],
+    [
+     "lật đổ",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (6 tin).",
+    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (6 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới (2 báo).",
-    "Cụm từ xuất hiện nhiều: chính phủ (9), biểu tình (3), ông netanyahu (3), chống chính (2)."
+    "Chuyện được nhiều báo đưa nhất: Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ (2 báo).",
+    "Cụm từ xuất hiện nhiều: chính phủ (7), biểu tình (2), gọi lật (2), israel ông (2)."
    ],
    "stories": [
     {
-     "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
-     "summary": "Lời kêu gọi biểu tình của ông Netanyahu làm gia tăng căng thẳng, bạo lực chính trị và chia rẽ sắc tộc tại Israel. Theo BBC: Ấn Độ ban hành lệnh cấm người nước ngoài tham gia biểu tình chống chính phủ sau vụ việc một diễn viên bị yêu cầu rời đi.",
+     "title": "Ấn Độ cấm người nước ngoài tham gia biểu tình chống chính phủ",
+     "summary": "Ấn Độ ban hành lệnh cấm người nước ngoài tham gia biểu tình chống chính phủ sau vụ việc một diễn viên bị yêu cầu rời đi.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -1386,32 +1284,11 @@
      ],
      "items": [
       {
-       "id": "c2bfd737df69",
-       "t": "2026-12-19T23:37:33+00:00",
-       "title": "Hàng nghìn người ủng hộ ông Netanyahu biểu tình phản đối chính phủ mới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/hang-nghin-nguoi-ung-ho-ong-netanyahu-bieu-tinh-phan-doi-chinh-phu-moi-5158062.html"
-      },
-      {
-       "id": "081756538a7f",
+       "id": "0c399b49a98a-1",
        "t": "2026-12-21T03:58:15+00:00",
        "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html"
-      },
-      {
-       "id": "c676adc88694",
-       "t": "2026-12-21T04:12:53+00:00",
-       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
-      },
-      {
-       "id": "a59609596dc2",
-       "t": "2026-12-21T22:00:00+00:00",
-       "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
       },
       {
        "id": "0c399b49a98a",
@@ -1443,6 +1320,32 @@
      "important": true
     },
     {
+     "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+     "summary": "Người ủng hộ ông Netanyahu đụng độ với cảnh sát và phá hoại tài sản ở Tel Aviv sau lời kêu gọi lật đổ chính phủ mới.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "c676adc88694",
+       "t": "2026-12-21T04:12:53+00:00",
+       "title": "Ngày hỗn loạn ở Israel khi ông Netanyahu kêu gọi lật đổ chính phủ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ngay-hon-loan-o-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-5158324.html"
+      },
+      {
+       "id": "a59609596dc2",
+       "t": "2026-12-21T22:00:00+00:00",
+       "title": "Thách thức với Israel khi ông Netanyahu kêu gọi lật đổ chính phủ mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/thach-thuc-voi-israel-khi-ong-netanyahu-keu-goi-lat-do-chinh-phu-moi-5158420.html"
+      }
+     ],
+     "important": true
+    },
+    {
      "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
      "summary": "Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
      "impact": "Tham khảo",
@@ -1457,25 +1360,6 @@
        "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
-     "summary": "Nhiều ý kiến cho rằng chính quyền mới sẽ tốt cho kinh tế, trong khi số khác đánh giá chính quyền này quá hữu khuynh.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "6b9b56d5bfa3",
-       "t": "2026-12-21T00:27:51+00:00",
-       "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -1500,6 +1384,44 @@
      "important": false
     },
     {
+     "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
+     "summary": "Nhiều ý kiến cho rằng chính quyền mới sẽ tốt cho kinh tế, trong khi số khác đánh giá chính quyền này quá hữu khuynh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "6b9b56d5bfa3",
+       "t": "2026-12-21T00:27:51+00:00",
+       "title": "Chúng tôi lạc quan về chính phủ Tây Ban Nha mới",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Thẩm phán vụ nổ cảng Beirut ban hành lệnh bắt giữ mới đối với các cựu quan chức cấp cao",
+     "summary": "Ba mươi người, trong đó có một cựu thủ tướng, đã được triệu tập ra trước thẩm phán liên quan đến vụ nổ cảng Beirut.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "c6f867a01400",
+       "t": "2026-12-21T17:38:19+00:00",
+       "title": "Thẩm phán vụ nổ cảng Beirut ban hành lệnh bắt giữ mới đối với các cựu quan chức cấp cao",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Quốc hội Mỹ lần đầu không thông qua được đạo luật quốc phòng sau 65 năm",
      "summary": "Quốc hội Mỹ lần đầu tiên không thông qua được dự luật ủy quyền quốc phòng thường niên sau 65 năm.",
      "impact": "Tham khảo",
@@ -1517,47 +1439,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Khối Chính phủ dự kiến giảm gần 13.000 biên chế",
-     "summary": "Khối Chính phủ dự kiến giảm 12.862 biên chế đến năm 2031, tập trung chủ yếu ở nhóm viên chức.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "b247fb4956ff",
-       "t": "2026-12-21T02:44:05+00:00",
-       "title": "Khối Chính phủ dự kiến giảm gần 13.000 biên chế",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/khoi-chinh-phu-du-kien-giam-gan-13-000-bien-che-5158263.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
-     "summary": "Đà Nẵng đầu tư Trung tâm dữ liệu và camera AI với mục tiêu đến năm 2030 xử lý điện tử từ 90% vi phạm giao thông trở lên.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "60534e23d30d",
-       "t": "2026-12-21T04:26:23+00:00",
-       "title": "Đà Nẵng sẽ xử phạt điện tử hơn 90% vi phạm giao thông",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/da-nang-se-xu-phat-dien-tu-hon-90-vi-pham-giao-thong-5158338.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "13|5|2026-12-22T17:11:51+00:00",
+   "sig": "12|4|2026-12-22T17:11:51+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1579,9 +1463,9 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 2,
+   "count": 3,
    "prev": 6,
-   "week": 20,
+   "week": 21,
    "days": [
     4,
     4,
@@ -1589,7 +1473,7 @@
     2,
     4,
     3,
-    1
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -1597,6 +1481,10 @@
    "keywords": [
     [
      "100 vị",
+     2
+    ],
+    [
+     "cấp quản",
      2
     ],
     [
@@ -1608,26 +1496,22 @@
      2
     ],
     [
-     "kiến phân",
+     "giảm cấp",
      2
     ],
     [
-     "lao động",
-     2
-    ],
-    [
-     "phân bổ",
+     "kinh nghiệm",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, giảm 67% so với hôm qua (6 tin).",
-    "Cụm từ xuất hiện nhiều: 100 vị (2), dự kiến (2), giao thông (2), kiến phân (2)."
+    "Trong 24 giờ qua có 3 tin, giảm 50% so với hôm qua (6 tin).",
+    "Cụm từ xuất hiện nhiều: 100 vị (2), cấp quản (2), dự kiến (2), giao thông (2)."
    ],
    "stories": [
     {
      "title": "Hơn 1.100 vị trí việc làm công chức viên chức dự kiến phân bổ thế nào?",
-     "summary": "Trong 1.113 vị trí việc làm công chức, viên chức dự kiến áp dụng từ 1/1/2027, có 758 vị trí chuyên môn, nghiệp vụ, gần gấp ba số vị trí lãnh đạo, quản lý.",
+     "summary": "Trong 1.113 vị trí việc làm công chức, viên chức dự kiến áp dụng từ 1/1/2027 có 758 vị trí chuyên môn, nghiệp vụ.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1652,25 +1536,6 @@
      "important": true
     },
     {
-     "title": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
-     "summary": "Mức lương nhân sự ngành công nghệ thông tin giảm ở cấp quản lý như trưởng phòng nhưng lại tăng đối với những người có nhiều kinh nghiệm.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "db1e39399601",
-       "t": "2026-12-22T17:00:00+00:00",
-       "title": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/luong-it-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html"
-      }
-     ],
-     "important": true
-    },
-    {
      "title": "Thủ tướng: Cải cách tiền lương phải tạo động lực làm việc",
      "summary": "Thủ tướng yêu cầu đánh giá tính khả thi trả lương theo vị trí việc làm để tạo động lực làm việc cho cán bộ.",
      "impact": "Tham khảo",
@@ -1688,6 +1553,32 @@
       }
      ],
      "important": true
+    },
+    {
+     "title": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
+     "summary": "Mức lương nhân sự ngành công nghệ thông tin giảm ở cấp quản lý như trưởng phòng nhưng lại tăng đối với những người có nhiều kinh nghiệm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "db1e39399601",
+       "t": "2026-12-22T17:00:00+00:00",
+       "title": "Lương IT giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/luong-it-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html"
+      },
+      {
+       "id": "d9898281fa54",
+       "t": "2026-12-22T17:00:00+00:00",
+       "title": "Lương IT Việt giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/luong-it-viet-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Các cuộc không kích mới vào Cầu Crimea của Putin làm đình chỉ giao thông đường sắt, Ukraine cho biết",
@@ -1785,7 +1676,7 @@
      "important": false
     }
    ],
-   "sig": "10|2|2026-12-22T17:00:00+00:00",
+   "sig": "10|3|2026-12-22T17:00:00+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1805,8 +1696,8 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 5,
-   "prev": 2,
+   "count": 3,
+   "prev": 4,
    "week": 16,
    "days": [
     3,
@@ -1817,7 +1708,7 @@
     5,
     0
    ],
-   "outlets": 2,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
@@ -1839,8 +1730,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, tăng 150% so với hôm qua (2 tin).",
-    "2 báo cùng đưa tin về mảng này.",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (4 tin).",
     "Cụm từ xuất hiện nhiều: trung quốc (3), bầu già (2), học sinh (2), viên trung (2)."
    ],
    "stories": [
@@ -1954,29 +1844,33 @@
      "important": false
     }
    ],
-   "sig": "7|5|2026-12-22T08:25:07+00:00",
+   "sig": "7|3|2026-12-22T08:25:07+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 17,
-   "prev": 27,
-   "week": 136,
+   "count": 18,
+   "prev": 26,
+   "week": 140,
    "days": [
     20,
     25,
     24,
     19,
-    27,
-    21,
-    0
+    26,
+    22,
+    4
    ],
    "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
+    [
+     "việt nam",
+     3
+    ],
     [
      "yêu thích",
      3
@@ -1994,19 +1888,34 @@
      2
     ],
     [
-     "bắc rét",
-     2
-    ],
-    [
      "chì nhù",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 17 tin, giảm 37% so với hôm qua (27 tin).",
-    "Cụm từ xuất hiện nhiều: yêu thích (3), đàn ông (3), avengers doomsday (2), bill gates (2)."
+    "Trong 24 giờ qua có 18 tin, giảm 31% so với hôm qua (26 tin).",
+    "Cụm từ xuất hiện nhiều: việt nam (3), yêu thích (3), đàn ông (3), avengers doomsday (2)."
    ],
    "stories": [
+    {
+     "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
+     "summary": "GS Trần Văn Thọ nhận định Việt Nam có cơ hội trở thành nước phát triển vào năm 2045 nếu khơi dậy nội lực và biến quyết sách thành động lực.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4a227a92d581",
+       "t": "2026-12-22T22:00:00+00:00",
+       "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/gs-tran-van-tho-viet-nam-co-the-tao-ky-tich-5157388.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
      "summary": "Chánh án TAND Tối cao kháng nghị yêu cầu hủy quyết định đình chỉ vụ kiện đòi bồi thường của ông Trịnh Dân Cường để xét xử lại.",
@@ -2022,6 +1931,89 @@
        "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
        "source": "VnExpress - Pháp luật",
        "url": "https://vnexpress.net/vu-nguoi-bi-oan-40-nam-khong-duoc-boi-thuong-chanh-an-tand-toi-cao-khang-nghi-5159025.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
+     "summary": "Miền Bắc dự báo đón đợt không khí lạnh gây rét đậm, rét hại trên diện rộng từ ngày 25 đến 28/12.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "b9a102dff5e1",
+       "t": "2026-12-21T02:16:24+00:00",
+       "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/mien-bac-se-ret-dam-dip-giang-sinh-5158289.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
+     "summary": "Nhiều CEO công nghệ thừa nhận chưa hiểu rõ cách hoạt động bên trong của mô hình AI và lo ngại về mức độ an toàn.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d69835342418",
+       "t": "2026-12-22T04:00:00+00:00",
+       "title": "Vụ AI tự tổ chức đám cưới 'đáng lo ngại hơn vẻ bề ngoài'",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/vu-ai-tu-to-chuc-dam-cuoi-dang-lo-ngai-hon-ve-be-ngoai-5158766.html"
+      },
+      {
+       "id": "c22da84bcff7",
+       "t": "2026-12-23T00:00:00+00:00",
+       "title": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/gioi-chuyen-gia-lo-ngai-con-nguoi-chua-hieu-cach-ai-hoat-dong-5158422.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Buổi ăn tối mở màn 'Đại chiến AI'",
+     "summary": "Cuộc gặp định mệnh giữa tỷ phú Elon Musk và Reid Hoffman trong bữa tối năm 2015 đã mở màn cho \"Đại chiến AI\".",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "17278de5bcf6",
+       "t": "2026-12-22T23:16:21+00:00",
+       "title": "Buổi ăn tối mở màn 'Đại chiến AI'",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/buoi-an-toi-mo-man-dai-chien-ai-5157211.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
+     "summary": "Chuyên gia cho rằng việc tăng mức sinh đòi hỏi chính sách khuyến sinh đủ mạnh để giảm áp lực tài chính và thời gian cho người trẻ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "5971b5ae83f5",
+       "t": "2026-12-22T23:00:00+00:00",
+       "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/gs-nguyen-dinh-cu-muon-tang-muc-sinh-can-giam-ap-luc-nuoi-con-5158175.html"
       }
      ],
      "important": false
@@ -2063,118 +2055,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
-     "summary": "Miền Bắc dự báo đón đợt không khí lạnh gây rét đậm, rét hại trên diện rộng từ ngày 25 đến 28/12.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "d5c825f8ccb1",
-       "t": "2026-12-20T01:34:06+00:00",
-       "title": "Miền Bắc rét nhất 0 độ C",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/mien-bac-ret-nhat-0-do-c-5158074.html"
-      },
-      {
-       "id": "b9a102dff5e1",
-       "t": "2026-12-21T02:16:24+00:00",
-       "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/mien-bac-se-ret-dam-dip-giang-sinh-5158289.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Xe tải cuốn nữ sinh, húc đổ cổng trung tâm hội nghị",
-     "summary": "Xe tải va chạm với xe đạp điện rồi húc đổ cổng trung tâm hội nghị xã Yên Trường, làm một nữ sinh lớp 9 bị đa chấn thương.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1d291fb82c0e",
-       "t": "2026-12-20T03:00:00+00:00",
-       "title": "Trung tâm hội nghị kiến trúc 'bó tre' bên biển Quy Nhơn",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/trung-tam-hoi-nghi-kien-truc-bo-tre-ben-bien-quy-nhon-5156840.html"
-      },
-      {
-       "id": "cae7b6213d3b",
-       "t": "2026-12-21T10:09:27+00:00",
-       "title": "Xe tải cuốn nữ sinh, húc đổ cổng trung tâm hội nghị",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/xe-tai-cuon-nu-sinh-huc-do-cong-trung-tam-hoi-nghi-5158588.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nữ nhân viên trầm cảm nặng vì sếp nam xưng hô thân mật",
-     "summary": "Một nữ nhân viên họ Lâm quyết định khởi kiện nam quản lý vì bị ám ảnh tâm lý và trầm cảm nặng sau khi nhiều lần bị xưng hô thân mật.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "a98320f90e91",
-       "t": "2026-12-20T22:00:00+00:00",
-       "title": "Nữ nhân viên trầm cảm nặng vì sếp nam xưng hô thân mật",
-       "source": "VnExpress - Pháp luật",
-       "url": "https://vnexpress.net/nu-nhan-vien-tram-cam-nang-vi-sep-nam-xung-ho-than-mat-5158222.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nỗi lo AI cướp việc của người trẻ dần thành hiện thực",
-     "summary": "Nhiều bằng chứng cho thấy trí tuệ nhân tạo đang thu hẹp cơ hội việc làm của giới trẻ, làm dấy lên lo ngại về tương lai nghề nghiệp.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1fa9e90736f0",
-       "t": "2026-12-20T22:00:00+00:00",
-       "title": "Nỗi lo AI cướp việc của người trẻ dần thành hiện thực",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/noi-lo-ai-cuop-viec-cua-nguoi-tre-dan-thanh-hien-thuc-5158142.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó",
-     "summary": "Trấn Thành, Hari Won thể hiện sự khăng khít qua cách chọn trang phục ăn ý, thanh lịch xen lẫn phá cách.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6585a1dfdc28",
-       "t": "2026-12-22T13:15:00+00:00",
-       "title": "Trấn Thành, Hari Won đồng điệu phong cách trong 10 năm gắn bó",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/tran-thanh-hari-won-dong-dieu-phong-cach-trong-10-nam-gan-bo-5158937.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "62|17|2026-12-22T13:15:00+00:00",
+   "sig": "62|18|2026-12-23T00:00:00+00:00",
    "ai": null
   }
  ]

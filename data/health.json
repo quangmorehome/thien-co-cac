@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:53:09.028149+00:00",
+ "updated": "2026-12-23T02:10:58.724347+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00"
+   "last_ok": "2026-12-23T02:10:58.724347+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,7 +16,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00"
+   "last_ok": "2026-12-23T02:10:58.724347+00:00"
   },
   {
    "id": "vnexpress-sohoa",
@@ -24,7 +24,7 @@
    "status": "ok",
    "items": 22,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00",
+   "last_ok": "2026-12-23T02:10:58.724347+00:00",
    "filtered": 8
   },
   {
@@ -33,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00"
+   "last_ok": "2026-12-23T02:10:58.724347+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,7 +41,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00"
+   "last_ok": "2026-12-23T02:10:58.724347+00:00"
   },
   {
    "id": "bbc-world",
@@ -49,7 +49,7 @@
    "status": "ok",
    "items": 13,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00",
+   "last_ok": "2026-12-23T02:10:58.724347+00:00",
    "filtered": 17
   },
   {
@@ -58,7 +58,7 @@
    "status": "ok",
    "items": 2,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00",
+   "last_ok": "2026-12-23T02:10:58.724347+00:00",
    "filtered": 28
   },
   {
@@ -67,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00"
+   "last_ok": "2026-12-23T02:10:58.724347+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00"
+   "last_ok": "2026-12-23T02:10:58.724347+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,13 +83,13 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-22T21:53:09.028149+00:00"
+   "last_ok": "2026-12-23T02:10:58.724347+00:00"
   }
  ],
  "counts": {
-  "1": 353,
-  "2": 9,
-  "3": 87
+  "1": 345,
+  "2": 8,
+  "3": 88
  },
  "warnings": [],
  "ai": {
@@ -97,30 +97,30 @@
   "key": true,
   "model": "gemini-3.5-flash-lite",
   "requests": 3,
-  "done": 24,
-  "failed": 0,
+  "done": 23,
+  "failed": 1,
   "note": "",
   "long": {
    "enabled": true,
-   "done": 0,
-   "failed": 0,
-   "pending": 43,
-   "requests": 1,
-   "model": null,
-   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
+   "done": 10,
+   "failed": 2,
+   "pending": 45,
+   "requests": 4,
+   "model": "gemini-3.5-flash-lite",
+   "note": ""
   },
   "digest": {
    "status": "failed",
    "stories": 0,
-   "n_items": 55,
+   "n_items": 48,
    "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
    "requests": 1,
    "model": null
   },
   "bantin": {
    "status": "ok",
-   "stories": 44,
-   "n_items": 64,
+   "stories": 43,
+   "n_items": 58,
    "note": ""
   },
   "sectors": {
@@ -129,10 +129,10 @@
    "note": ""
   },
   "sectors_ai": {
-   "status": "failed",
-   "done": 0,
-   "failed": 2,
-   "note": "",
+   "status": "ok",
+   "done": 1,
+   "failed": 0,
+   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
    "requests": 2,
    "model": "gemini-3.5-flash-lite"
   }
