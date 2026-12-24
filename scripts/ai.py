@@ -54,7 +54,7 @@ def load_cfg(root):
     return cfg
 
 
-def call(model, key, payload, timeout=60, system=None):
+def call(model, key, payload, timeout=150, system=None):
     body = {"systemInstruction": {"parts": [{"text": system or SYSTEM}]},
             "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}

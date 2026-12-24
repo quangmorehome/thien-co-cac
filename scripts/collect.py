@@ -171,7 +171,7 @@ def main():
             if keep:
                 i["topics"] = tp
                 merged[i["id"]] = i
-    AIK = ("title_vi", "summary", "summary_by", "impact", "impact_reason", "ai_model", "ai_done", "ai_fail", "long", "long_by", "long_fail", "image")
+    AIK = ("title_vi", "summary", "summary_by", "impact", "impact_reason", "ai_model", "ai_done", "ai_fail", "long", "long_by", "long_fail", "long_v", "image")
     for i in new_items:  # giữ tin cũ của nguồn đang lỗi (TĐ-06) và giữ kết quả AI đã có
         old = merged.get(i["id"])
         if old and (old.get("ai_done") or old.get("ai_fail") or old.get("long") or old.get("long_fail") or old.get("image")):

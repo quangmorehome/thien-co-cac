@@ -130,7 +130,7 @@ def story_of(g, now):
 
 def build(items, root, now):
     """Ghi data/digest.json bằng quy tắc. Trả về báo cáo ngắn cho health.json."""
-    c = {"window_hours": 24, "local_min_items": 2, "pool_minutes": 30, "local_max_stories": 60, "per_section_min": 8}
+    c = {"window_hours": 24, "local_min_items": 2, "pool_minutes": 90, "local_max_stories": 120, "per_section_min": 12}
     try:
         with open(os.path.join(root, "ai.json"), encoding="utf-8") as f:
             c.update(json.load(f).get("digest", {}))

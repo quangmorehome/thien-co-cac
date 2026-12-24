@@ -19,7 +19,7 @@ QUY TẮC TUYỆT ĐỐI:
 3. "lines": từ 7 đến 10 dòng, mỗi dòng một ý, tối đa 28 từ, theo thứ tự: chuyện gì xảy ra, ở đâu và khi nào, ai liên quan, số liệu chính, nguyên nhân, hệ quả hoặc phản ứng, điều sắp tới. Nếu bài quá ngắn không đủ ý thì viết ít dòng hơn (tối thiểu 3 dòng), không bịa thêm.
 4. Bỏ qua phần không phải nội dung bài (đường dẫn đọc thêm, quảng cáo, chú thích ảnh, bình luận).
 5. Chỉ trả về MỘT mảng JSON, không thêm chữ nào khác: [{"id": "...", "lines": ["...", "..."]}], mỗi bài một phần tử, đúng id đã cho."""
-DEFAULTS = {"enabled": True, "per_batch": 3, "max_requests_per_run": 4, "max_pages_per_run": 12, "min_lines": 3, "max_lines": 10,
+DEFAULTS = {"enabled": True, "per_batch": 2, "max_requests_per_run": 4, "max_pages_per_run": 12, "min_lines": 3, "max_lines": 10,
             "max_chars": 4500, "verbatim_words": 10, "top_per_type": 40, "max_age_hours": 48}
 
 
@@ -82,15 +82,16 @@ def check(it, r, text, cfg):
     """Hậu kiểm: đúng id, 3-10 dòng, số liệu có trong bài, tên riêng có trong bài (tin Việt), không có link, không chép nguyên văn quá 10 từ liên tiếp."""
     if not isinstance(r, dict) or r.get("id") != it["id"] or not isinstance(r.get("lines"), list): return None
     src = it["title"] + " " + text; sg = ngrams(wlist(src), int(cfg["verbatim_words"])); out = []
-    for ln in r["lines"][: int(cfg["max_lines"])]:
-        if not isinstance(ln, str): return None
+    for ln in r["lines"]:  # dòng nào không đạt thì bỏ riêng dòng đó, không bỏ cả bài
+        if not isinstance(ln, str): continue
         ln = ln.strip().lstrip("-•* ").strip()
-        if len(ln) < 15 or len(ln) > 260 or re.search(r"https?://|www\.", ln): return None
-        if not ai.nums_ok(ln, src): return None
-        if it.get("lang", "vi") == "vi" and not ai.names_ok(ln, src): return None
+        if len(ln) < 15 or len(ln) > 320 or re.search(r"https?://|www\.", ln): continue
+        if not ai.nums_ok(ln, src): continue
+        if it.get("lang", "vi") == "vi" and not ai.names_ok(ln, src): continue
         lw = wlist(ln)
-        if len(lw) >= int(cfg["verbatim_words"]) and ngrams(lw, int(cfg["verbatim_words"])) & sg: return None
+        if len(lw) >= int(cfg["verbatim_words"]) and ngrams(lw, int(cfg["verbatim_words"])) & sg: continue
         if ln not in out: out.append(ln)
+        if len(out) >= int(cfg["max_lines"]): break
     return out if len(out) >= int(cfg["min_lines"]) else None
 
 
@@ -106,6 +107,9 @@ def run(items, root, now, fetch=None, sleep=time.sleep):
     if not rep["enabled"]: rep["note"] = "Đã tắt trong ai.json"; return rep
     if not key: rep["note"] = "Chưa có khóa GEMINI_API_KEY, chưa tóm tắt dài được"; return rep
     prio, best = {2: 0, 1: 1, 3: 2}, {}
+    for it in items:  # các bài bị tính lỗi bởi bản cũ (quá khắt khe) được thử lại
+        if it.get("long_fail") and it.get("long_v") != 2: it.pop("long_fail")
+    why = {"page": 0, "check": 0, "format": 0}
     for it in sorted(items, key=lambda i: -i.get("score", 0)):  # chỉ tóm tắt dài cho các tin xếp cao nhất mỗi mục
         best[it["type"]] = best.get(it["type"], 0) + 1; it["_rank"] = best[it["type"]]
     cand = [i for i in items if not i.get("long") and i.get("long_fail", 0) < 2 and i["_rank"] <= int(cfg["top_per_type"])
@@ -119,7 +123,7 @@ def run(items, root, now, fetch=None, sleep=time.sleep):
         except Exception:
             text, og = None, None
         if og and not it.get("image") and og.startswith(("http://", "https://")): it["image"] = og
-        if not text or len(text) < 200: it["long_fail"] = it.get("long_fail", 0) + 1; rep["failed"] += 1
+        if not text or len(text) < 200: it["long_fail"] = it.get("long_fail", 0) + 1; it["long_v"] = 2; rep["failed"] += 1; why["page"] += 1
         else: docs.append((it, text))
         sleep(1.0)
     sub = {"requests": 0, "model": None, "note": ""}; per = max(1, int(cfg["per_batch"]))
@@ -130,14 +134,19 @@ def run(items, root, now, fetch=None, sleep=time.sleep):
         if text is None: break
         try: res = {r.get("id"): r for r in ai.parse(text) if isinstance(r, dict)}
         except Exception: res = {}
+        if not res:  # AI trả sai định dạng: lỗi của lượt gọi, không tính lỗi cho bài, lượt sau thử lại
+            why["format"] += len(batch); rep["failed"] += len(batch); continue
         for it, t in batch:
             out = check(it, res.get(it["id"]), t, cfg)
-            if out is None: it["long_fail"] = it.get("long_fail", 0) + 1; rep["failed"] += 1
+            if out is None: it["long_fail"] = it.get("long_fail", 0) + 1; it["long_v"] = 2; rep["failed"] += 1; why["check"] += 1
             else: it["long"], it["long_by"] = out, "AI"; rep["done"] += 1
         sleep(float(acfg["pause_seconds"]))
     ai._save_state(root, st)
     rep.update({"requests": sub["requests"], "model": sub["model"], "note": sub.get("note", "")})
     for it in items: it.pop("_rank", None)
+    if rep["failed"]:
+        msg = "Chưa tóm tắt được %d bài: %d bài không tải được nội dung (báo chặn hoặc bài quá ngắn), %d bài bản AI không đạt kiểm tra, %d bài AI trả sai định dạng." % (rep["failed"], why["page"], why["check"], why["format"])
+        rep["note"] = (rep["note"] + " " + msg).strip()
     return rep
 
 

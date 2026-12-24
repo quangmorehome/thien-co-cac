@@ -140,6 +140,8 @@ html{background:#0E1512}
 .view.on.v-m{display:block}
 @media(min-width:900px){.view.on.v-m{display:none}.view.on.v-d{display:block}}
 nav.fixed.bottom-0{padding-bottom:env(safe-area-inset-bottom,0px)}
+#tcc-mini{position:fixed;left:0;right:0;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:40}
+@media(min-width:900px){#tcc-mini{bottom:0;left:210px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -1619,6 +1621,8 @@ function switchDeskCat(idx) {
     const hd = h('div', 'flex flex-wrap items-center gap-gutter-sm');
     hd.append(h('span', 'material-symbols-outlined text-ocean-orange', sec.icon || 'article'), h('h3', 'font-headline text-headline-md text-silver-ink', sec.name));
     [['Hôm nay ' + st.n + ' tin', ''], [tr.t + ' so với hôm qua', tr.cls], [st.outs + ' báo', ''], [st.imp + ' tin quan trọng', '']].forEach(([t, c]) => hd.append(h('span', 'font-label text-label-md ' + (c || 'text-silver-muted'), t)));
+    const lb = h('button', 'ml-auto inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-primary text-on-primary font-label text-label-lg', 'Nghe mảng này'); lb.type = 'button'; lb.dataset.role = 'listen-sector';
+    lb.onclick = () => window.dispatchEvent(new CustomEvent('tcc:listen', { detail: { sector: id } })); hd.append(lb);
     box.append(hd, bigChart(st.days));
     const ev = h('div', 'flex flex-col gap-gutter-xs'); ev.append(h('span', 'font-label text-label-md text-silver-muted', 'ĐÁNH GIÁ NHANH (máy tính từ số liệu)'));
     const lines = sec.assessment && sec.assessment.length ? sec.assessment : ['Trong 24 giờ qua có ' + st.n + ' tin, hôm qua có ' + st.prev + ' tin.'];
@@ -1836,12 +1840,12 @@ function switchDeskCat(idx) {
     const card = () => el('div', 'bg-surface-container-low border border-outline-variant rounded-md flex flex-col gap-gutter-md ' + pad);
     sec.replaceChildren(); sec.dataset.tcc = 'today';
     const head = el('div', 'flex flex-col gap-gutter-xs');
-    head.append(el('h2', 'font-headline ' + (desk ? 'text-headline-lg' : 'text-headline-md') + ' text-on-surface text-balance', 'Hôm nay Thiên Cơ Các thấy gì?'),
-      el('p', 'font-body text-body-md text-on-surface-variant', 'Tin đã được gom sẵn ngay bên dưới, bấm Nghe nếu muốn máy đọc. Phần của bạn nằm tiếp theo: 3 tín hiệu, 1 tin, 1 quyết định.'));
+    head.append(el('h2', 'font-headline ' + (desk ? 'text-headline-lg' : 'text-headline-md') + ' text-on-surface text-balance', 'Nghe tin hôm nay'),
+      el('p', 'font-body text-body-md text-on-surface-variant', 'Máy đọc bản tin cho bạn. Có thắc mắc thì bấm "Dừng và xem chi tiết" để đọc tóm tắt của AI, hoặc "Mở bài gốc" để vào thẳng báo.'));
     const gs = el('p', 'font-body text-body-md text-primary'); gs.dataset.role = 'goiy'; gs.textContent = 'Gợi ý hôm nay: ' + promptToday();
     const sk = el('p', 'font-mono text-mono-sm text-on-surface-variant tabular-nums'); sk.dataset.role = 'streak';
     const ics = el('button', 'self-start font-label text-label-md text-on-surface-variant hover:text-primary underline', 'Nhắc tôi lúc 7:00 mỗi sáng (thêm vào Lịch)'); ics.type = 'button'; ics.onclick = downloadIcs;
-    head.append(gs, sk, ics, el('p', 'font-label text-label-md text-on-surface-variant', 'Trên iPhone: mở file vừa tải rồi bấm Thêm vào Lịch.'));
+    const mineHead = [gs, sk, ics, el('p', 'font-label text-label-md text-on-surface-variant', 'Trên iPhone: mở file vừa tải rồi bấm Thêm vào Lịch.')];
     // THU: 3 tín hiệu
     const thu = card(); thu.append(el('span', 'font-label text-label-md text-on-surface-variant', 'MẬT BÁO · ba tín hiệu của ngày'));
     [0, 1, 2].forEach(i => {
@@ -1861,7 +1865,10 @@ function switchDeskCat(idx) {
       lab('Hôm nay mình để ý thấy… (một dòng nhật ký, không bắt buộc)', 'font-label text-label-md text-on-surface-variant'), field('note', 'input', ''));
     const row = el('div', 'flex items-center justify-between gap-gutter-md'), st = el('span', 'font-mono text-mono-sm text-on-surface-variant tabular-nums'), w = el('span', 'font-label text-label-md text-error');
     st.dataset.role = 'status'; w.dataset.warn = ''; row.append(st, w);
-    sec.append(head, buildDigest(desk), thu, buildDang(desk), ngam, quyet, row);
+    const mine = el('details', 'bg-surface-container-low border border-outline-variant rounded-md ' + pad); mine.dataset.role = 'mine';
+    mine.append(el('summary', 'cursor-pointer font-label text-label-lg text-primary', 'Ghi chép của tôi: 3 tín hiệu, tin của ngày, quyết định, nhật ký'));
+    const mb = el('div', 'flex flex-col gap-gutter-md pt-gutter-md'); mb.append(...mineHead, thu, buildDang(desk), ngam, quyet, row); mine.append(mb);
+    sec.append(head, buildDigest(desk), mine);
     // Nhật ký: thay khung Mật báo
     const hd = $$('article header', v).find(h => /Mật báo/.test(h.textContent)), art = hd && hd.closest('article');
     if (!art) return;
@@ -2200,9 +2207,8 @@ function switchDeskCat(idx) {
     });
   }
 
-  /* ---------- Bản tin tổng hợp: diễn biến trong ngày (đọc từ data/digest.json, không cần bấm gì) + bộ đọc thành tiếng ---------- */
+  /* ---------- Nghe tin là chính: trình phát lớn, danh sách bản tin, dừng để xem chi tiết hoặc mở bài gốc ---------- */
   const IMPACT_CLS = { 'Cần hành động': 'bg-primary text-on-primary', 'Nên biết': 'bg-secondary-container text-on-secondary-container', 'Tham khảo': 'bg-surface-container-highest text-on-surface-variant border border-outline-variant' };
-  let showAll = false;
   function buildDigest(desk) {
     const c = el('div', 'bg-surface-container-low border border-outline-variant rounded-md flex flex-col gap-gutter-md ' + (desk ? 'p-gutter-lg' : 'p-gutter-md')); c.dataset.role = 'digest';
     return c;
@@ -2217,13 +2223,13 @@ function switchDeskCat(idx) {
     if (isHttp(x.url)) { a.href = x.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     w.append(a, el('span', 'font-label text-label-md text-on-surface-variant', ' · ' + x.source)); return w;
   }
-  /* ---------- Nghe bản tin: giọng AI tạo sẵn (file mp3) hoặc giọng trong máy; chọn độ dài, mục, giọng, tốc độ ---------- */
-  const FIXED_TXT = { intro: 'Đây là bản tin tổng hợp của Thiên Cơ Các.', sec1: 'Mục Thiên Hạ: tin nóng trong nước và thế giới.', sec2: 'Mục Pháp Lệnh: luật và quy định mới.', sec3: 'Mục Phong Văn: tin nhẹ và chuyện được nhiều người quan tâm.', imp: 'Tin quan trọng.', outro: 'Hết bản tin. Chi tiết từng tin và đường dẫn bài gốc có trên trang.' };
-  const LENS = { 3: 450, 7: 1050, 15: 2250 };   // số chữ của từng độ dài (150 chữ mỗi phút ở tốc độ 1x)
-  const secNames = d => Object.fromEntries(((d && d.sectors) || []).map(x => [x.id, x.name]));
-  const P = Object.assign({ len: 15, sec: 'all', voice: 'auto', rate: 1 }, get('tcc.nghe', {}));
+  const FIXED_TXT = { intro: 'Đây là bản tin tổng hợp của Thiên Cơ Các.', imp: 'Tin quan trọng.', outro: 'Hết bản tin. Chi tiết từng tin và đường dẫn bài gốc có trên trang.' };
+  const LENS = { 7: 1050, 15: 2250, 30: 4500, 60: 9000, 0: Infinity };   // số chữ của từng độ dài (150 chữ mỗi phút ở tốc độ 1x); 0 là cả ngày
+  const LEN_LABEL = { 7: '7 phút', 15: '15 phút', 30: '30 phút', 60: '1 giờ', 0: 'Cả ngày' };
+  const P = Object.assign({ len: 30, sec: 'all', voice: 'auto', rate: 1 }, get('tcc.nghe', {}));
+  if (!(P.len in LENS)) P.len = 30;
   const TTS = { q: [], stories: [], pos: 0, playing: false, gen: 0, lock: null, voice: null, key: '' };
-  const AU = typeof Audio !== 'undefined' ? new Audio() : null;
+  const AU = typeof Audio !== 'undefined' ? new Audio() : null, PRE = typeof Audio !== 'undefined' ? new Audio() : null;
   const hasTTS = () => 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
   function pickVoice() { if (hasTTS()) TTS.voice = speechSynthesis.getVoices().find(v => /^vi([-_]|$)/i.test(v.lang)) || null; }
   if (hasTTS()) { pickVoice(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { pickVoice(); renderPlayers(); }); }
@@ -2231,18 +2237,21 @@ function switchDeskCat(idx) {
   const sayOf = st => st.say || (st.title.replace(/[.]+$/, '') + '. ' + st.summary);
   const secOf = st => st.sector || 'tin-khac';
   const wordsOf = st => st.words || sayOf(st).split(/\s+/).length;
+  const secNames = d => Object.fromEntries(((d && d.sectors) || []).map(x => [x.id, x.name]));
+  const active = () => TTS.playing || TTS.pos > 0;
   function resolveVoice(d) {   // 'nu' | 'nam' (giọng AI tạo sẵn) | 'may' (giọng trong máy)
     const vs = (d && d.audio && d.audio.voices) || {};
     if (P.voice === 'may') return 'may';
     if (P.voice !== 'auto' && vs[P.voice]) return P.voice;
     return vs.nu ? 'nu' : vs.nam ? 'nam' : 'may';
   }
-  function choose(d) {   // chọn các tin theo mục và độ dài
+  function choose(d) {   // chọn các tin theo mảng và độ dài
     if (P.sec !== 'all' && !((d && d.sectors) || []).some(x => x.id === P.sec)) P.sec = 'all';
     const pool = ((d && d.stories) || []).filter(st => P.sec === 'all' || secOf(st) === P.sec), out = []; let w = 0;
     for (const st of pool) { if (out.length && w >= LENS[P.len]) break; out.push(st); w += wordsOf(st); }
     return { stories: out, words: w + 40 };
   }
+  const viewStories = d => active() ? TTS.stories : choose(d).stories;
   function buildQueue(d) {
     const kind = resolveVoice(d), A = d.audio, plan = choose(d), q = [];
     const fixedFile = k => kind !== 'may' && A && A.fixed && (A.fixed_ok || []).includes(kind) ? A.base + kind + '/' + A.fixed[k] + '.mp3' : null;
@@ -2255,13 +2264,15 @@ function switchDeskCat(idx) {
     q.push({ text: FIXED_TXT.outro, file: fixedFile('outro'), story: plan.stories.length });
     TTS.q = q; TTS.stories = plan.stories; TTS.pos = 0; TTS.key = d.updated + '|' + P.len + '|' + P.sec + '|' + kind;
   }
+  const keyNow = d => d.updated + '|' + P.len + '|' + P.sec + '|' + resolveVoice(d);
+  function curIdx() { const sg = TTS.q[Math.min(TTS.pos, TTS.q.length - 1)]; return active() && sg && sg.story >= 0 && sg.story < TTS.stories.length ? sg.story : -1; }
   function stopAudio(keep) {
     TTS.playing = false; TTS.gen++;
     if (AU) { try { AU.pause(); } catch (e) { } }
     if (hasTTS()) speechSynthesis.cancel();
     if (TTS.lock) { try { TTS.lock.release(); } catch (e) { } TTS.lock = null; }
-    if (!keep) TTS.pos = 0;
-    renderPlayers();
+    if (!keep) { TTS.pos = 0; TTS.q = []; }
+    renderPlayers(); renderMini();
   }
   function playSeg(pos) {
     TTS.gen++; const my = TTS.gen;
@@ -2281,9 +2292,11 @@ function switchDeskCat(idx) {
       AU.onended = next; AU.onerror = viaSpeech; AU.src = seg.file; AU.playbackRate = P.rate; AU.preservesPitch = true; AU.webkitPreservesPitch = true;
       const pr = AU.play(); if (pr && pr.catch) pr.catch(viaSpeech);
     } else viaSpeech();
+    const nx = TTS.q[pos + 1]; if (PRE && nx && nx.file) { PRE.preload = 'auto'; PRE.src = nx.file; }   // nạp sẵn đoạn kế để chuyển đoạn không bị ngắt quãng
     if (!TTS.lock && navigator.wakeLock) navigator.wakeLock.request('screen').then(l => { TTS.lock = l; }).catch(() => { });
     if ('mediaSession' in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: 'Bản tin Thiên Cơ Các', artist: 'Thiên Cơ Các' }); navigator.mediaSession.setActionHandler('play', play); navigator.mediaSession.setActionHandler('pause', () => stopAudio(true)); navigator.mediaSession.setActionHandler('nexttrack', () => jump(1)); navigator.mediaSession.setActionHandler('previoustrack', () => jump(-1)); } catch (e) { } }
     if (was) renderStat(); else renderPlayers();
+    renderMini();
   }
   const storyStart = i => { const k = TTS.q.findIndex(x => x.story === i); return k < 0 ? TTS.q.length - 1 : k; };
   function jump(dir) {
@@ -2294,72 +2307,158 @@ function switchDeskCat(idx) {
   }
   function play() {
     const d = T.S.digest; if (!d || !d.stories || !d.stories.length) return;
-    const kind = resolveVoice(d);
-    if (!TTS.q.length || TTS.key !== d.updated + '|' + P.len + '|' + P.sec + '|' + kind) buildQueue(d);
+    if (!TTS.q.length || TTS.key !== keyNow(d)) buildQueue(d);
     playSeg(TTS.pos);
   }
-  function statText() {
-    const d = T.S.digest, cur = TTS.q[TTS.pos], plan = choose(d), n = TTS.stories.length;
-    if (TTS.playing && cur) return cur.story < 0 ? 'Đang đọc phần mở đầu' : cur.story >= n ? 'Sắp hết bản tin' : 'Đang đọc tin ' + (cur.story + 1) + '/' + n + ': ' + TTS.stories[cur.story].title;
-    return 'Sẽ đọc ' + plan.stories.length + ' tin, khoảng ' + Math.max(1, Math.round(plan.words / (150 * P.rate))) + ' phút ở tốc độ này. Bạn cần chạm một lần để bắt đầu (trình duyệt không cho tự phát tiếng).';
+  function playStory(i) {
+    const d = T.S.digest; if (!d || !d.stories || !d.stories.length) return;
+    if (!TTS.q.length || TTS.key !== keyNow(d)) buildQueue(d);
+    playSeg(storyStart(i));
   }
-  function renderStat() { $$('[data-role="pstat"]').forEach(e => { e.textContent = statText(); }); }
+  const remainMin = d => { const st = viewStories(d), i = Math.max(0, curIdx()); return Math.max(1, Math.round(st.slice(i).reduce((n, x) => n + wordsOf(x), 0) / (150 * P.rate))); };
+
+  /* --- Bảng chi tiết: dừng nghe để đọc tóm tắt AI hoặc mở thẳng bài báo --- */
+  let SHEET = null, sheetIdx = -1;
+  function ensureOverlay() {
+    if (SHEET) return;
+    SHEET = el('div', 'items-end md:items-center justify-center bg-black/60'); SHEET.id = 'tcc-sheet'; SHEET.setAttribute('role', 'dialog'); SHEET.setAttribute('aria-modal', 'true'); SHEET.setAttribute('aria-label', 'Chi tiết tin');
+    SHEET.style.cssText = 'display:none;position:fixed;inset:0;z-index:60';
+    SHEET.addEventListener('click', e => { if (e.target === SHEET) closeSheet(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && sheetIdx >= -1 && SHEET.style.display !== 'none') closeSheet(); });
+    document.body.append(SHEET);
+  }
+  function openSheet(st, i) {
+    ensureOverlay(); if (TTS.playing) stopAudio(true);
+    sheetIdx = i; const d = T.S.digest, names = secNames(d);
+    const box = el('div', 'bg-surface-container-low text-on-surface border border-outline-variant rounded-t-lg md:rounded-lg w-full md:max-w-2xl overflow-y-auto p-gutter-lg flex flex-col gap-gutter-md');
+    box.style.maxHeight = '88vh';
+    const tags = el('div', 'flex flex-wrap items-center gap-gutter-xs');
+    if (st.important) tags.append(el('span', BADGE + 'bg-primary text-on-primary', 'Quan trọng'));
+    tags.append(el('span', BADGE + (IMPACT_CLS[st.impact] || IMPACT_CLS['Tham khảo']), st.impact), el('span', 'font-label text-label-md text-on-surface-variant', names[secOf(st)] || ''));
+    box.append(tags, el('h2', 'font-headline text-headline-md text-on-surface text-balance', st.title));
+    const hasLines = st.lines && st.lines.length;
+    box.append(el('span', 'font-label text-label-md text-on-surface-variant', hasLines ? 'TÓM TẮT DO AI VIẾT (đây cũng là phần được đọc thành tiếng)' : 'TÓM TẮT NGẮN CỦA BÁO (chưa có tóm tắt dài của AI cho tin này)'));
+    const body = el('div', 'flex flex-col gap-gutter-xs');
+    if (hasLines) st.lines.forEach(t => body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', '• ' + t))); else body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', st.summary));
+    box.append(body, el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + st.impact_reason + (st.outlets && st.outlets.length ? ' · Báo đưa: ' + st.outlets.join(', ') : '') + '. AI có thể sai, hãy mở bài gốc khi cần chắc chắn.'));
+    const links = (st.items || []).filter(x => isHttp(x.url)), first = links[0];
+    if (first) { const a = el('a', BTN, 'Đọc bài gốc ↗'); a.href = first.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.dataset.role = 'sheet-original'; box.append(a); }
+    if (links.length > 1 || (first && links.length)) { const lst = el('div', 'flex flex-col gap-gutter-xs'); lst.append(el('span', 'font-label text-label-md text-on-surface-variant', 'CÁC BÀI GỐC'));
+      (st.items || []).forEach(x => lst.append(tline(x.t, itemLink(x)))); box.append(lst); }
+    const act = el('div', 'flex flex-wrap gap-gutter-sm');
+    const go = el('button', 'inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded border border-outline-variant text-on-surface font-label text-label-lg hover:text-primary', 'Nghe tiếp từ tin này'); go.type = 'button'; go.dataset.role = 'sheet-resume'; go.onclick = () => { closeSheet(); if (i >= 0) playStory(i); else play(); };
+    const cl = el('button', 'inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded text-on-surface-variant font-label text-label-lg hover:text-primary', 'Đóng'); cl.type = 'button'; cl.dataset.role = 'sheet-close'; cl.onclick = closeSheet;
+    act.append(go, cl); box.append(act); SHEET.replaceChildren(box); SHEET.style.display = 'flex'; (first ? SHEET.querySelector('[data-role=sheet-original]') : cl).focus();
+    renderMini();
+  }
+  function closeSheet() { if (SHEET) SHEET.style.display = 'none'; sheetIdx = -2; renderMini(); }
+
+  /* --- Thanh phát nhỏ ở đáy: vẫn điều khiển được khi đang xem mục khác hoặc cuộn xuống --- */
+  let MINI = null; const HEROVIS = new Map(); let HIO = null;
+  function renderMini() {
+    if (!MINI) { MINI = el('div', 'bg-surface-container-highest text-on-surface border-t border-outline-variant items-center gap-gutter-sm px-gutter-md py-gutter-xs'); MINI.id = 'tcc-mini'; MINI.style.display = 'none'; document.body.append(MINI); }
+    const d = T.S.digest, vis = [...HEROVIS.values()].some(Boolean), open = SHEET && SHEET.style.display !== 'none';
+    if (!d || !active() || vis || open) { MINI.style.display = 'none'; return; }
+    const idx = curIdx(), cur = idx >= 0 ? TTS.stories[idx] : null;
+    MINI.replaceChildren();
+    const main = el('button', BTN, TTS.playing ? 'Tạm dừng' : 'Nghe tiếp'); main.type = 'button'; main.onclick = () => { if (TTS.playing) stopAudio(true); else play(); };
+    const nx = el('button', chipCls(false), 'Tin kế'); nx.type = 'button'; nx.onclick = () => jump(1);
+    const xem = el('button', chipCls(false), 'Dừng và xem'); xem.type = 'button'; xem.onclick = () => { const st = cur || TTS.stories[0]; if (st) openSheet(st, cur ? idx : 0); };
+    MINI.append(main, el('span', 'flex-1 min-w-0 truncate font-body text-body-md', cur ? cur.title : 'Bản tin hôm nay'), nx, xem);
+    MINI.style.display = 'flex';
+  }
+  function watchHero() {
+    if (!('IntersectionObserver' in window)) return;
+    if (HIO) HIO.disconnect(); HEROVIS.clear();
+    HIO = new IntersectionObserver(es => { es.forEach(e => HEROVIS.set(e.target, e.isIntersecting)); renderMini(); }, { threshold: 0.1 });
+    $$('[data-role="hero"]').forEach(h => HIO.observe(h));
+  }
+
+  function renderStat() {
+    const d = T.S.digest; if (!d) return;
+    const st = viewStories(d), n = st.length, idx = curIdx(), cur = idx >= 0 ? st[idx] : null, names = secNames(d);
+    $$('[data-role="np-label"]').forEach(e => { e.textContent = TTS.playing ? 'ĐANG NGHE' : active() ? 'ĐÃ DỪNG' : 'SẴN SÀNG NGHE'; });
+    $$('[data-role="np-title"]').forEach(e => { e.textContent = cur ? cur.title : TTS.playing ? 'Phần mở đầu' : 'Bản tin hôm nay'; });
+    $$('[data-role="np-meta"]').forEach(e => { e.textContent = cur ? (names[secOf(cur)] || '') + ' · ' + cur.impact + ' · tin ' + (idx + 1) + '/' + n : n + ' tin · khoảng ' + remainMin(d) + ' phút'; });
+    $$('[data-role="np-left"]').forEach(e => { e.textContent = active() ? 'Còn khoảng ' + remainMin(d) + ' phút' : ''; });
+    $$('[data-role="np-bar"]').forEach(e => { e.style.width = (n && idx >= 0 ? Math.min(100, Math.round((idx + (TTS.playing ? 0.5 : 0)) * 100 / n)) : 0) + '%'; });
+    $$('[data-role="qrow"]').forEach(r => { const on = +r.dataset.i === idx; r.classList.toggle('bg-surface-container-high', on); r.classList.toggle('border-l-4', on); r.classList.toggle('border-primary', on); if (on) r.setAttribute('aria-current', 'true'); else r.removeAttribute('aria-current'); });
+    $$('[data-role="np-orig"]').forEach(a => { const it = cur && (cur.items || []).find(x => isHttp(x.url)); if (it) { a.href = it.url; a.style.display = ''; } else a.style.display = 'none'; });
+  }
   function renderPlayers() {
     const d = T.S.digest; if (!d) return;
     $$('[data-role="player"]').forEach(p => {
       p.replaceChildren();
       const kind = resolveVoice(d), vs = (d.audio && d.audio.voices) || {}, mk = (t, f, on, dis) => { const b = el('button', chipCls(!!on) + (dis ? ' opacity-40' : ''), t); b.type = 'button'; b.disabled = !!dis; b.setAttribute('aria-pressed', String(!!on)); b.onclick = f; return b; };
       const row = (label, kids) => { const r = el('div', 'flex flex-wrap items-center gap-gutter-xs'); r.append(el('span', 'font-label text-label-md text-on-surface-variant', label)); kids.forEach(k => r.append(k)); return r; };
+      const np = el('div', 'flex flex-col gap-gutter-xs');
+      const lb = el('span', 'font-label text-label-md text-primary'); lb.dataset.role = 'np-label'; const tt = el('h3', 'font-headline text-headline-lg text-on-surface text-balance'); tt.dataset.role = 'np-title';
+      const mt = el('span', 'font-label text-label-md text-on-surface-variant'); mt.dataset.role = 'np-meta';
+      const track = el('div', 'h-2 rounded-full bg-surface-container-highest overflow-hidden'), fill = el('div', 'h-2 bg-primary'); fill.dataset.role = 'np-bar'; fill.style.width = '0%'; track.append(fill);
+      const lf = el('span', 'font-mono text-mono-sm text-on-surface-variant'); lf.dataset.role = 'np-left';
+      np.append(lb, tt, mt, track, lf); p.append(np);
+      const reset = () => { stopAudio(false); savePrefs(); renderPlayers(); renderQueue(); };
       const bar = el('div', 'flex flex-wrap items-center gap-gutter-sm');
-      const main = el('button', BTN, TTS.playing ? 'Tạm dừng' : TTS.pos > 0 ? 'Tiếp tục nghe' : 'Nghe bản tin'); main.type = 'button'; main.onclick = () => { if (TTS.playing) stopAudio(true); else play(); };
-      bar.append(main, mk('Tin trước', () => jump(-1)), mk('Tin kế', () => jump(1)));
-      if (TTS.playing || TTS.pos > 0) bar.append(mk('Dừng hẳn', () => stopAudio(false)));
+      const main = el('button', BTN + ' px-gutter-lg py-gutter-md text-label-lg', TTS.playing ? 'Tạm dừng' : active() ? 'Tiếp tục nghe' : 'Nghe bản tin'); main.type = 'button'; main.dataset.role = 'np-main'; main.onclick = () => { if (TTS.playing) stopAudio(true); else play(); };
+      bar.append(mk('Tin trước', () => jump(-1)), main, mk('Tin kế', () => jump(1)));
+      if (active()) bar.append(mk('Dừng hẳn', () => stopAudio(false)));
       p.append(bar);
-      const reset = () => { stopAudio(false); TTS.q = []; savePrefs(); renderPlayers(); };
-      p.append(row('Độ dài:', [3, 7, 15].map(m => mk(m + ' phút', () => { P.len = m; reset(); }, P.len === m))));
-      p.append(row('Mảng:', [['all', 'Tất cả']].concat((d.sectors || []).map(x => [x.id, x.name])).map(([k, l]) => { const n = (d.stories || []).filter(st => k === 'all' || secOf(st) === k).length; return k !== 'all' && !n ? null : mk(l + (k === 'all' ? '' : ' (' + n + ')'), () => { P.sec = k; reset(); }, P.sec === k); }).filter(Boolean)));
+      const ask = el('div', 'flex flex-wrap items-center gap-gutter-sm');
+      const see = el('button', 'inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded border border-primary text-primary font-label text-label-lg hover:bg-primary hover:text-on-primary', 'Dừng và xem chi tiết'); see.type = 'button'; see.dataset.role = 'np-see';
+      see.onclick = () => { const st = viewStories(d), i = curIdx(), s = i >= 0 ? st[i] : st[0]; if (s) openSheet(s, i >= 0 ? i : 0); };
+      const orig = el('a', 'inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded border border-outline-variant text-on-surface font-label text-label-lg hover:text-primary', 'Mở bài gốc ↗'); orig.dataset.role = 'np-orig'; orig.target = '_blank'; orig.rel = 'noopener noreferrer'; orig.style.display = 'none'; orig.addEventListener('click', () => { if (TTS.playing) stopAudio(true); });
+      ask.append(see, orig, el('span', 'font-label text-label-md text-on-surface-variant', 'Có thắc mắc? Bấm một trong hai nút, máy sẽ tự dừng.')); p.append(ask);
+      p.append(row('Độ dài:', [7, 15, 30, 60, 0].map(m => mk(LEN_LABEL[m], () => { P.len = m; reset(); }, P.len === m))));
+      p.append(row('Tốc độ:', [1, 1.25, 1.5, 2].map(r => mk((r === 1 ? '1' : String(r).replace('.', ',')) + 'x', () => { P.rate = r; savePrefs(); if (TTS.playing) { const sg = TTS.q[TTS.pos]; if (sg && sg.file && AU && !AU.error) AU.playbackRate = r; else playSeg(TTS.pos); } renderPlayers(); }, P.rate === r))));
+      const more = el('details', ''), sm = el('summary', 'cursor-pointer font-label text-label-md text-on-surface-variant', 'Chọn mảng và giọng đọc'); more.dataset.role = 'np-more'; more.append(sm);
+      const mb = el('div', 'flex flex-col gap-gutter-xs pt-gutter-xs');
+      mb.append(row('Mảng:', [['all', 'Tất cả']].concat((d.sectors || []).map(x => [x.id, x.name])).map(([k, l]) => { const n = (d.stories || []).filter(st => k === 'all' || secOf(st) === k).length; return k !== 'all' && !n ? null : mk(l + (k === 'all' ? '' : ' (' + n + ')'), () => { P.sec = k; reset(); }, P.sec === k); }).filter(Boolean)));
       const vch = [];
       if (vs.nu) vch.push(mk('Nữ (AI)', () => { P.voice = 'nu'; reset(); }, kind === 'nu'));
       if (vs.nam) vch.push(mk('Nam (AI)', () => { P.voice = 'nam'; reset(); }, kind === 'nam'));
       vch.push(mk('Giọng trong máy', () => { P.voice = 'may'; reset(); }, kind === 'may'));
-      p.append(row('Giọng:', vch));
-      p.append(row('Tốc độ:', [1, 1.25, 1.5, 2].map(r => mk((r === 1 ? '1' : String(r).replace('.', ',')) + 'x', () => { P.rate = r; savePrefs(); if (TTS.playing) { const sg = TTS.q[TTS.pos]; if (sg && sg.file && AU && !AU.error) AU.playbackRate = r; else playSeg(TTS.pos); } renderPlayers(); }, P.rate === r))));
+      mb.append(row('Giọng:', vch)); more.append(mb); p.append(more);
       if (!vs.nu && !vs.nam) p.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Giọng AI chưa sẵn sàng, đang dùng giọng trong máy. Giọng AI cần bước bật thêm (xem Cấm Địa).'));
       if (kind === 'may' && (!hasTTS() || !TTS.voice)) p.append(el('p', 'font-label text-label-md text-error', !hasTTS() ? 'Trình duyệt này không hỗ trợ đọc thành tiếng.' : 'Thiết bị này chưa có giọng đọc tiếng Việt. iPhone: Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, thêm Tiếng Việt. Máy tính: dùng Microsoft Edge, hoặc thêm giọng tiếng Việt trong Cài đặt Windows, mục Giọng nói. Sau đó tải lại trang.'));
       const nL = (d.stories || []).filter(st => st.lines && st.lines.length).length, nS = (d.stories || []).length;
       if (nS && nL < nS / 2) p.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Nhiều tin chỉ đọc được 2-3 dòng vì chưa có tóm tắt dài (' + nL + '/' + nS + ' tin đã có). Tóm tắt dài cần khóa AI (xem Cấm Địa) và được làm dần mỗi giờ.'));
-      const ps = el('p', 'font-label text-label-md text-on-surface-variant', statText()); ps.dataset.role = 'pstat'; p.append(ps);
     });
+    renderStat();
+  }
+  let qShown = 40;
+  function renderQueue() {
+    const d = T.S.digest; if (!d) return;
+    const st = viewStories(d), names = secNames(d);
+    $$('[data-role="queue"]').forEach(q => {
+      q.replaceChildren();
+      q.append(el('span', 'font-label text-label-md text-on-surface-variant', 'DANH SÁCH BẢN TIN · bấm một tin để nghe từ đó, bấm Xem để dừng và đọc chi tiết'));
+      st.slice(0, qShown).forEach((s, i) => {
+        const r = el('div', 'flex items-start gap-gutter-sm border-b border-outline-variant py-gutter-xs pl-gutter-xs'); r.dataset.role = 'qrow'; r.dataset.i = i;
+        const mid = el('button', 'flex-1 min-w-0 text-left'); mid.type = 'button'; mid.dataset.role = 'qplay'; mid.onclick = () => playStory(i);
+        mid.append(el('span', 'block font-body text-body-md text-on-surface', s.title), el('span', 'block font-label text-label-sm text-on-surface-variant', (names[secOf(s)] || '') + ' · khoảng ' + Math.max(1, Math.round(wordsOf(s) / 150)) + ' phút' + (s.important ? ' · quan trọng' : '') + (s.lines && s.lines.length ? ' · có tóm tắt AI' : '')));
+        const xem = el('button', GH, 'Xem'); xem.type = 'button'; xem.dataset.role = 'qsee'; xem.onclick = () => openSheet(s, i);
+        r.append(el('span', 'flex-none w-7 text-right font-mono text-mono-sm text-on-surface-variant', String(i + 1)), mid, xem); q.append(r);
+      });
+      if (st.length > qShown) { const m = el('button', 'self-start font-label text-label-lg text-primary underline', 'Hiện thêm ' + Math.min(40, st.length - qShown) + ' tin (còn ' + (st.length - qShown) + ')'); m.type = 'button'; m.onclick = () => { qShown += 40; renderQueue(); }; q.append(m); }
+    });
+    renderStat();
   }
   function renderDigest() {
     const d = T.S.digest, news = T.S.news || { items: [] }, ai = d && d.method !== 'rule';
     $$('[data-role="digest"]').forEach(c => {
-      c.replaceChildren();
+      c.replaceChildren(); c.dataset.role = 'digest';
       const head = el('div', 'flex items-center justify-between gap-gutter-sm');
       head.append(el('span', 'font-label text-label-md text-on-surface-variant', d ? (ai ? 'BẢN TIN AI' : 'BẢN TIN TỔNG HỢP') + ' · ' + (d.window_hours || 24) + ' giờ qua' : 'TIN MỚI NHẤT'),
         el('span', 'font-mono text-mono-sm text-on-surface-variant tabular-nums', d ? 'cập nhật ' + hmv(d.updated) + ' · ' + dmy(d.updated) : ''));
       c.append(head);
       if (d && Date.now() - new Date(d.updated) > 3 * 36e5) c.append(el('p', 'font-label text-label-md text-error', 'Bản tin đã cũ (lần cuối lúc ' + hmv(d.updated) + ' · ' + dmy(d.updated) + '). Bộ thu thập có thể đang gặp lỗi, xem Cấm Địa.'));
       if (d && d.stories && d.stories.length) {
-        if (d.headline) c.append(el('p', 'font-headline text-headline-md text-on-surface text-balance', d.headline));
-        const pl = el('div', 'flex flex-col gap-gutter-sm'); pl.dataset.role = 'player'; c.append(pl);
-        const shown = showAll ? d.stories : d.stories.slice(0, 10);
-        shown.forEach((s, i) => {
-          const det = el('details', 'border-t border-outline-variant pt-gutter-sm'); if (i === 0) det.open = true;
-          const sm = el('summary', 'cursor-pointer flex flex-wrap items-start gap-gutter-sm');
-          if (s.important) sm.append(el('span', BADGE + 'flex-none bg-primary text-on-primary', 'Quan trọng'));
-          sm.append(el('span', 'flex-none font-label text-label-sm text-on-surface-variant', secNames(d)[s.sector] || ''));
-          sm.append(el('span', BADGE + 'flex-none ' + (IMPACT_CLS[s.impact] || IMPACT_CLS['Tham khảo']), s.impact), el('span', 'font-body text-body-md text-on-surface font-semibold', s.title));
-          const body = el('div', 'flex flex-col gap-gutter-sm pt-gutter-sm');
-          if (s.lines && s.lines.length) { const bl = el('div', 'flex flex-col gap-gutter-xs'); s.lines.forEach(t => bl.append(el('p', 'font-body text-body-md text-on-surface text-pretty', '• ' + t))); body.append(bl); }
-          else body.append(el('p', 'font-body text-body-md text-on-surface text-pretty', s.summary));
-          body.append(el('p', 'font-label text-label-md text-on-surface-variant', 'Vì sao: ' + s.impact_reason + (s.outlets && s.outlets.length > 1 ? ' · Báo đưa: ' + s.outlets.join(', ') : '')));
-          (s.items || []).forEach(x => body.append(tline(x.t, itemLink(x))));
-          det.append(sm, body); c.append(det);
-        });
-        if (d.stories.length > 10) { const m = el('button', 'self-start font-label text-label-lg text-primary underline', showAll ? 'Thu gọn' : 'Hiện thêm ' + (d.stories.length - 10) + ' diễn biến'); m.type = 'button'; m.onclick = () => { showAll = !showAll; renderDigest(); }; c.append(m); }
-        c.append(el('p', 'font-label text-label-md text-on-surface-variant', (ai ? 'AI tổng hợp từ ' : 'Máy tự gom và chọn từ ') + d.n_items + ' tin theo tiêu chí của bạn' + (ai ? ' và có thể sai.' : ' (chưa dùng AI), chữ lấy nguyên từ các báo.') + ' Mức ảnh hưởng' + (ai ? ' do AI chấm.' : ' do máy chấm theo quy tắc: ngày hiệu lực, mức phạt, chủ đề, số báo cùng đưa.') + ' Mở bài gốc khi cần chắc chắn.'));
-        renderPlayers();
+        const hero = el('div', 'flex flex-col gap-gutter-md'); hero.dataset.role = 'hero';
+        const pl = el('div', 'flex flex-col gap-gutter-sm'); pl.dataset.role = 'player'; hero.append(pl);
+        if (d.headline) hero.append(el('p', 'font-body text-body-md text-on-surface-variant text-pretty', d.headline));
+        c.append(hero);
+        const qu = el('div', 'flex flex-col'); qu.dataset.role = 'queue'; c.append(qu);
+        c.append(el('p', 'font-label text-label-md text-on-surface-variant', (ai ? 'AI tổng hợp từ ' : 'Máy tự gom và chọn từ ') + d.n_items + ' tin theo tiêu chí của bạn' + (ai ? ' và có thể sai.' : ' (chưa dùng AI).') + ' Mức ảnh hưởng' + (ai ? ' do AI chấm.' : ' do máy chấm theo quy tắc: ngày hiệu lực, mức phạt, chủ đề, số báo cùng đưa.') + ' Mở bài gốc khi cần chắc chắn.'));
         return;
       }
       const list = (news.items || []).filter(i => (i.type === 1 || i.type === 2) && (!i.lang || i.lang === 'vi' || i.title_vi)).sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 8);
@@ -2367,7 +2466,12 @@ function switchDeskCat(idx) {
       if (!list.length) c.append(el('p', 'font-body text-body-md text-on-surface-variant', T.S.loaded ? 'Chưa có tin nào.' : 'Đang tải dữ liệu...'));
       list.forEach(i => c.append(tline(i.published, itemLink({ title: i.title_vi || i.title, url: i.url, source: i.source }))));
     });
+    renderPlayers(); renderQueue(); watchHero();
   }
+  window.addEventListener('tcc:listen', e => {   // nút "Nghe mảng này" ở trang Chuyên mục
+    const d = T.S.digest; if (!d || !d.stories || !d.stories.length) { location.hash = '#sanh'; return; }
+    P.sec = (e.detail && e.detail.sector) || 'all'; savePrefs(); stopAudio(false); play(); location.hash = '#sanh';
+  });
 
   function renderAll() { renderToday(); renderTimeline(); renderSources(); renderDigest(); renderDang(); renderRooms(); warn(); }
   relabel();

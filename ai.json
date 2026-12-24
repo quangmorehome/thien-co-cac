@@ -8,7 +8,7 @@
   ],
   "batch": 8,
   "max_requests_per_run": 3,
-  "daily_cap": 240,
+  "daily_cap": 450,
   "pause_seconds": 6,
   "digest": {
     "enabled": true,
@@ -17,7 +17,9 @@
     "max_items": 70,
     "max_stories": 8,
     "refresh_hours": 3,
-    "local_max_stories": 40
+    "local_max_stories": 120,
+    "pool_minutes": 90,
+    "per_section_min": 12
   },
   "audio": {
     "enabled": true,
@@ -25,14 +27,14 @@
       "nu",
       "nam"
     ],
-    "max_new_per_run": 80,
+    "max_new_per_run": 120,
     "rate": "+0%"
   },
   "long": {
     "enabled": true,
-    "per_batch": 3,
-    "max_requests_per_run": 4,
-    "max_pages_per_run": 12,
+    "per_batch": 2,
+    "max_requests_per_run": 8,
+    "max_pages_per_run": 16,
     "min_lines": 3,
     "max_lines": 10,
     "max_chars": 4500,
