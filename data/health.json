@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:10:38.180560+00:00",
+ "updated": "2026-12-24T11:22:27.365573+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 29,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00",
+   "last_ok": "2026-12-24T11:22:27.365573+00:00",
    "filtered": 1
   },
   {
@@ -17,7 +17,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00"
+   "last_ok": "2026-12-24T11:22:27.365573+00:00"
   },
   {
    "id": "vnexpress-sohoa",
@@ -25,7 +25,7 @@
    "status": "ok",
    "items": 20,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00",
+   "last_ok": "2026-12-24T11:22:27.365573+00:00",
    "filtered": 10
   },
   {
@@ -34,7 +34,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00"
+   "last_ok": "2026-12-24T11:22:27.365573+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -42,25 +42,25 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00"
+   "last_ok": "2026-12-24T11:22:27.365573+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 9,
+   "items": 8,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00",
-   "filtered": 19
+   "last_ok": "2026-12-24T11:22:27.365573+00:00",
+   "filtered": 21
   },
   {
    "id": "vnexpress-phapluat",
    "name": "VnExpress - Pháp luật",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00",
-   "filtered": 29
+   "last_ok": "2026-12-24T11:22:27.365573+00:00",
+   "filtered": 30
   },
   {
    "id": "tuoitre-phapluat",
@@ -68,7 +68,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00"
+   "last_ok": "2026-12-24T11:22:27.365573+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -76,7 +76,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00"
+   "last_ok": "2026-12-24T11:22:27.365573+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -84,36 +84,36 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-24T03:10:38.180560+00:00"
+   "last_ok": "2026-12-24T11:22:27.365573+00:00"
   }
  ],
  "counts": {
   "1": 360,
-  "2": 6,
-  "3": 88
+  "2": 5,
+  "3": 87
  },
  "warnings": [],
  "ai": {
   "enabled": true,
   "key": true,
-  "model": "gemini-3.5-flash-lite",
-  "requests": 3,
-  "done": 24,
+  "model": null,
+  "requests": 1,
+  "done": 0,
   "failed": 0,
-  "note": "",
+  "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
   "long": {
    "enabled": true,
-   "done": 11,
-   "failed": 1,
-   "pending": 44,
+   "done": 6,
+   "failed": 0,
+   "pending": 39,
    "requests": 4,
    "model": "gemini-3.5-flash-lite",
-   "note": ""
+   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
   },
   "digest": {
    "status": "ok",
-   "stories": 4,
-   "n_items": 60,
+   "stories": 3,
+   "n_items": 58,
    "note": "",
    "requests": 1,
    "model": "gemini-3.5-flash-lite"
