@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T23:26:02.242359+00:00",
+ "updated": "2026-12-25T05:48:03.661503+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
    "count": 2,
-   "prev": 2,
+   "prev": 1,
    "week": 12,
    "days": [
     0,
@@ -31,7 +31,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (1 tin).",
     "2 báo cùng đưa tin về mảng này.",
     "Cụm từ xuất hiện nhiều: ngân hàng (3), nhân viên (2)."
    ],
@@ -53,7 +53,7 @@
        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Nhân viên Ngân hàng Hàn Quốc cạo đầu để phản đối chuyển trụ sở",
@@ -132,25 +132,6 @@
      "important": false
     },
     {
-     "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
-     "summary": "Hạ nghị sĩ Lauren Boebert từ chức trước thời điểm mãn nhiệm để chuyển sang lĩnh vực tư nhân với lý do tiết kiệm tiền thuế dân.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "d4782f63021c",
-       "t": "2026-12-22T00:40:02+00:00",
-       "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
      "summary": "Cái chết đột ngột của tỷ phú tiền số Nate Allman đã châm ngòi cho tranh chấp về quyền thừa kế và điều hành cơ nghiệp 1,1 tỷ USD.",
      "impact": "Tham khảo",
@@ -170,16 +151,16 @@
      "important": false
     }
    ],
-   "sig": "7|2|2026-12-24T19:16:27+00:00",
+   "sig": "6|2|2026-12-24T19:16:27+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 31,
-   "prev": 41,
-   "week": 181,
+   "count": 36,
+   "prev": 37,
+   "week": 195,
    "days": [
     25,
     22,
@@ -187,23 +168,23 @@
     31,
     43,
     25,
-    10
+    24
    ],
    "outlets": 2,
-   "important": 2,
+   "important": 3,
    "action": 0,
    "keywords": [
     [
      "giáng sinh",
-     8
+     9
     ],
     [
      "trung quốc",
-     8
+     9
     ],
     [
      "ông trump",
-     7
+     8
     ],
     [
      "thủ tướng",
@@ -214,44 +195,17 @@
      6
     ],
     [
-     "lệnh ngừng",
+     "kêu gọi",
      5
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 31 tin, tương đương hôm qua (41 tin).",
+    "Trong 24 giờ qua có 36 tin, tương đương hôm qua (37 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ (2 báo).",
-    "Cụm từ xuất hiện nhiều: giáng sinh (8), trung quốc (8), ông trump (7), thủ tướng (6)."
+    "Chuyện được nhiều báo đưa nhất: Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel (2 báo).",
+    "Cụm từ xuất hiện nhiều: giáng sinh (9), trung quốc (9), ông trump (8), thủ tướng (6)."
    ],
    "stories": [
-    {
-     "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
-     "summary": "Truyền thống theo dõi ông già Noel của quân đội Mỹ bắt đầu từ 71 năm trước sau khi một đứa trẻ gọi nhầm vào đường dây nóng quân sự. Theo VnExpress: Thủ hiến Greenland từng chuẩn bị cho kịch bản bị quân đội Mỹ đột kích bắt giữ trong bối cảnh căng thẳng kiểm soát lãnh thổ.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "3524cf389141",
-       "t": "2026-12-22T03:48:11+00:00",
-       "title": "Thủ hiến Greenland từng lo bị quân đội Mỹ bắt",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thu-hien-greenland-tung-lo-bi-quan-doi-my-bat-5158708.html"
-      },
-      {
-       "id": "a0741be7b35f",
-       "t": "2026-12-24T22:55:49+00:00",
-       "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
     {
      "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
      "summary": "Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel Gadi Eisenkot có màn bắt tay kéo dài hơn 30 giây khi lần đầu gặp nhau.",
@@ -268,6 +222,13 @@
        "title": "Nhóm nghị sĩ Mỹ kêu gọi bán 100 tiêm kích F-16 cho Ukraine",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/nhom-nghi-si-my-keu-goi-ban-100-tiem-kich-f-16-cho-ukraine-5158913.html"
+      },
+      {
+       "id": "6c235916e3aa",
+       "t": "2026-12-22T09:25:58+00:00",
+       "title": "Đặc phái viên Mỹ ra tối hậu thư với châu Âu về Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/dac-phai-vien-my-ra-toi-hau-thu-voi-chau-au-ve-nga-5158941.html"
       },
       {
        "id": "e07ed401cf34-1",
@@ -326,6 +287,13 @@
        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
       },
       {
+       "id": "044ec702c66e",
+       "t": "2026-12-24T01:53:27+00:00",
+       "title": "Vợ chồng ông Trump đăng ảnh mừng Giáng sinh tại Nhà Trắng",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/vo-chong-ong-trump-dang-anh-mung-giang-sinh-tai-nha-trang-5159538.html"
+      },
+      {
        "id": "7643f688d47c",
        "t": "2026-12-24T03:56:21+00:00",
        "title": "Mỹ có thể điều tiêm kích F-22 hộ tống Ông già Noel",
@@ -345,6 +313,27 @@
        "title": "Thách thức với ông Trump năm 2027",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/thach-thuc-voi-ong-trump-nam-2027-5159106.html"
+      },
+      {
+       "id": "cc2e5b8d9c7c",
+       "t": "2026-12-24T23:35:51+00:00",
+       "title": "Bỉ chuyển thêm 10 tiêm kích F-16 loại biên cho Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/bi-chuyen-them-10-tiem-kich-f-16-loai-bien-cho-ukraine-5159949.html"
+      },
+      {
+       "id": "2b8ed9e2296c",
+       "t": "2026-12-25T02:26:38+00:00",
+       "title": "Ông Trump dọa 'kết liễu' Iran trong thông điệp Giáng sinh",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-doa-ket-lieu-iran-trong-thong-diep-giang-sinh-5160004.html"
+      },
+      {
+       "id": "7e704ecfeef1",
+       "t": "2026-12-25T03:28:21+00:00",
+       "title": "Thổ Nhĩ Kỳ sắp 'chuyển tổ hợp S-400 cho Indonesia'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tho-nhi-ky-sap-chuyen-to-hop-s-400-cho-indonesia-5159981.html"
       }
      ],
      "important": true
@@ -386,6 +375,46 @@
        "title": "Zelensky và Putin cho biết lệnh ngừng bắn phần lớn được duy trì khi Ukraine và các đồng minh kêu gọi gia hạn",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "66ac60b62caa-5",
+       "t": "2026-12-24T19:53:56+00:00",
+       "title": "\"Sự im lặng làm chúng tôi sợ hãi\": Lệnh ngừng bắn mang lại sự tĩnh lặng bất an cho lễ Giáng sinh của người Ukraine",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "e83c15990146",
+       "t": "2026-12-25T03:16:22+00:00",
+       "title": "Giáo hoàng cầu nguyện cho 'sự bình yên của Giáng sinh' khi lệnh ngừng bắn giữa Ukraine và Nga được duy trì",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "66ac60b62caa-4",
+       "t": "2026-12-25T04:26:12+00:00",
+       "title": "Lệnh ngừng bắn Giáng sinh thắp tia hy vọng ở Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/lenh-ngung-ban-giang-sinh-thap-tia-hy-vong-o-ukraine-5159989.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
+     "summary": "Truyền thống theo dõi ông già Noel của quân đội Mỹ bắt đầu từ 71 năm trước sau khi một đứa trẻ gọi nhầm vào đường dây nóng quân sự.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "a0741be7b35f",
+       "t": "2026-12-24T22:55:49+00:00",
+       "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -418,32 +447,6 @@
      "important": false
     },
     {
-     "title": "Những gia đình Mỹ chật vật sắm đồ chơi Giáng sinh cho con",
-     "summary": "Chính sách thuế và xung đột với Iran làm giá đồ chơi tại Mỹ tăng cao, khiến nhiều gia đình gặp khó khăn khi mua quà Giáng sinh cho con.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "771461582337",
-       "t": "2026-12-22T02:24:44+00:00",
-       "title": "Chính quyền Trump muốn chi tiền hỗ trợ người nghỉ việc chăm con",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/chinh-quyen-trump-muon-chi-tien-ho-tro-nguoi-nghi-viec-cham-con-5158686.html"
-      },
-      {
-       "id": "92a638eef982",
-       "t": "2026-12-24T19:00:00+00:00",
-       "title": "Những gia đình Mỹ chật vật sắm đồ chơi Giáng sinh cho con",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nhung-gia-dinh-my-chat-vat-sam-do-choi-giang-sinh-cho-con-5159660.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Đảng Dân chủ thề chặn thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump",
      "summary": "Các nghị sĩ Đảng Dân chủ phản đối thương vụ bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ thư viện Trump, dù cơ quan chính phủ khẳng định tuân thủ pháp luật.",
      "impact": "Nên biết",
@@ -471,8 +474,8 @@
      "important": false
     },
     {
-     "title": "Cô gái Ukraine thoát chết trong gang tấc trước mảnh vỡ UAV Nga",
-     "summary": "Một người phụ nữ Ukraine suýt thiệt mạng khi mảnh vỡ bốc cháy từ UAV Nga rơi xuống cách cô chưa đầy 2 m.",
+     "title": "Tiến sĩ Đại học Princeton tìm được việc sau 2.300 lần ứng tuyển",
+     "summary": "Tiến sĩ Jack Weis đã tìm được việc làm sau khi gửi hơn 2.300 bộ hồ sơ trong hai năm.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -480,54 +483,69 @@
      ],
      "items": [
       {
-       "id": "5b73a7de6f70",
-       "t": "2026-12-24T23:01:50+00:00",
-       "title": "Cô gái Ukraine thoát chết trong gang tấc trước mảnh vỡ UAV Nga",
+       "id": "29bac7d23e19",
+       "t": "2026-12-25T03:57:47+00:00",
+       "title": "Tiến sĩ Đại học Princeton tìm được việc sau 2.300 lần ứng tuyển",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/co-gai-ukraine-thoat-chet-trong-gang-tac-truoc-manh-vo-uav-nga-5159845.html"
+       "url": "https://vnexpress.net/tien-si-dai-hoc-princeton-tim-duoc-viec-sau-2-300-lan-ung-tuyen-5159979.html"
       }
      ],
      "important": false
     },
     {
-     "title": "\"Sự im lặng làm chúng tôi sợ hãi\": Lệnh ngừng bắn mang lại sự tĩnh lặng bất an cho lễ Giáng sinh của người Ukraine",
-     "summary": "Một gia đình chia sẻ với BBC rằng lệnh ngừng bắn dịp Giáng sinh mang lại rất ít sự xoa dịu cho thành phố Sumy mệt mỏi vì chiến tranh.",
+     "title": "Nga - Ukraine trao đổi hơn 270 thi thể binh sĩ",
+     "summary": "Nga và Ukraine thực hiện đợt trao đổi thi thể binh sĩ tại cửa khẩu biên giới ở Belarus.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC"
+      "VnExpress"
      ],
      "items": [
       {
-       "id": "47ac43ffc1d9",
-       "t": "2026-12-24T19:53:56+00:00",
-       "title": "\"Sự im lặng làm chúng tôi sợ hãi\": Lệnh ngừng bắn mang lại sự tĩnh lặng bất an cho lễ Giáng sinh của người Ukraine",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
-      },
+       "id": "a131c8f5bdb8",
+       "t": "2026-12-25T01:35:48+00:00",
+       "title": "Nga - Ukraine trao đổi hơn 270 thi thể binh sĩ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-ukraine-trao-doi-hon-270-thi-the-binh-si-5159953.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ",
+     "summary": "Iran công bố video cơ sở chế tạo drone ngầm ứng dụng công nghệ tàng hình với tốc độ tối đa 300 km/h.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
       {
-       "id": "ce86bfbe4218",
-       "t": "2026-12-24T20:56:02+00:00",
-       "title": "\"Chúng tôi luôn trong trạng thái báo động chiến đấu\": Giáng sinh bất an gần tiền tuyến Ukraine khi lệnh ngừng bắn bắt đầu",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+       "id": "b2ed7117c339",
+       "t": "2026-12-25T00:59:15+00:00",
+       "title": "Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/iran-khoe-nha-may-che-tao-drone-ngam-giua-cang-thang-voi-my-5159952.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "99|31|2026-12-24T23:01:50+00:00",
+   "sig": "102|36|2026-12-25T04:35:14+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến đáng chú ý từ xung đột, ngoại giao đến các vấn đề chính trị nội bộ tại nhiều quốc gia. Điểm nhấn là lệnh ngừng bắn phần lớn được duy trì tại Ukraine bên cạnh những căng thẳng quân sự và ngoại giao tiếp diễn.",
+    "overview": "Tình hình quốc tế nổi bật với các diễn biến xung đột tại Nga - Ukraine trong dịp lệnh ngừng bắn, căng thẳng leo thang giữa Mỹ và Iran cùng các động thái ngoại giao và chính trị tại nhiều khu vực.",
     "points": [
-     "Lãnh đạo Ukraine và Nga đều nhận định lệnh ngừng bắn phần lớn được duy trì ổn định, dẫu người dân gần tiền tuyến vẫn cảm thấy bất an.",
-     "Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel Gadi Eisenkot có cuộc gặp và bắt tay gây chú ý, trong đó Thủ tướng Israel tặng cây ôliu làm từ vỏ rocket Hamas.",
-     "Dự án tên lửa đạn đạo của Ukraine gặp tình trạng chậm trễ do các nhà máy liên tục hứng chịu đòn tấn công từ phía Nga.",
-     "Bà Catherine Pollard chính thức nhậm chức Tổng thư ký lâm thời, đánh dấu lần đầu Liên Hợp Quốc có một nữ lãnh đạo."
+     "Lệnh ngừng bắn phần lớn được duy trì giữa Nga và Ukraine trong dịp Giáng sinh dù hai bên vẫn duy trì trạng thái báo động chiến đấu.",
+     "Tổng thống Mỹ đưa ra cảnh báo Iran sẽ gặp nguy hiểm nếu không thay đổi cách hành xử trong thông điệp Giáng sinh.",
+     "Bỉ đã chuyển giao 10 tiêm kích F-16 loại biên cho Ukraine nhằm hỗ trợ lực lượng phòng không nước này.",
+     "Thổ Nhĩ Kỳ có thể chuẩn bị chuyển giao hệ thống phòng không S-400 cho Indonesia nhằm mở đường mua tiêm kích F-35.",
+     "Phần Lan cho biết một vật thể bay không người lái đã bị bắn hạ sau khi vượt biên giới phía đông với Nga."
     ],
-    "watch": [],
-    "updated": "2026-12-24T23:26:02.242359+00:00",
-    "sig": "99|31|2026-12-24T23:01:50+00:00",
+    "watch": [
+     "Các bên xem xét việc gia hạn lệnh ngừng bắn giữa Nga và Ukraine."
+    ],
+    "updated": "2026-12-25T05:48:03.661503+00:00",
+    "sig": "102|36|2026-12-25T04:35:14+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -536,8 +554,8 @@
    "name": "Chiến sự - an ninh",
    "icon": "shield",
    "count": 16,
-   "prev": 21,
-   "week": 70,
+   "prev": 17,
+   "week": 74,
    "days": [
     3,
     6,
@@ -545,15 +563,23 @@
     10,
     23,
     11,
-    8
+    12
    ],
    "outlets": 2,
-   "important": 2,
+   "important": 3,
    "action": 0,
    "keywords": [
     [
      "tên lửa",
      11
+    ],
+    [
+     "ông trump",
+     6
+    ],
+    [
+     "giáng sinh",
+     5
     ],
     [
      "lệnh ngừng",
@@ -566,51 +592,16 @@
     [
      "thủ tướng",
      5
-    ],
-    [
-     "tướng israel",
-     5
-    ],
-    [
-     "ông trump",
-     5
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 16 tin, tương đương hôm qua (21 tin).",
+    "Trong 24 giờ qua có 16 tin, tương đương hôm qua (17 tin).",
     "Cao hơn bình thường: trung bình 6 ngày trước là 10 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ (2 báo).",
-    "Cụm từ xuất hiện nhiều: tên lửa (11), lệnh ngừng (5), ngừng bắn (5), thủ tướng (5)."
+    "Chuyện được nhiều báo đưa nhất: Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (11), ông trump (6), giáng sinh (5), lệnh ngừng (5)."
    ],
    "stories": [
-    {
-     "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
-     "summary": "Truyền thống theo dõi ông già Noel của quân đội Mỹ bắt đầu từ 71 năm trước sau khi một đứa trẻ gọi nhầm vào đường dây nóng quân sự. Theo VnExpress: Thủ hiến Greenland từng chuẩn bị cho kịch bản bị quân đội Mỹ đột kích bắt giữ trong bối cảnh căng thẳng kiểm soát lãnh thổ.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "3524cf389141",
-       "t": "2026-12-22T03:48:11+00:00",
-       "title": "Thủ hiến Greenland từng lo bị quân đội Mỹ bắt",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thu-hien-greenland-tung-lo-bi-quan-doi-my-bat-5158708.html"
-      },
-      {
-       "id": "a0741be7b35f",
-       "t": "2026-12-24T22:55:49+00:00",
-       "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
     {
      "title": "Cú bắt tay gây chú ý giữa Tổng thống Trump và tân Thủ tướng Israel",
      "summary": "Tổng thống Mỹ Donald Trump và tân Thủ tướng Israel Gadi Eisenkot có màn bắt tay kéo dài hơn 30 giây khi lần đầu gặp nhau.",
@@ -676,6 +667,13 @@
        "title": "'Màn ra mắt' của tân Thủ tướng Israel với ông Trump",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/man-ra-mat-cua-tan-thu-tuong-israel-voi-ong-trump-5159568.html"
+      },
+      {
+       "id": "cc2e5b8d9c7c",
+       "t": "2026-12-24T23:35:51+00:00",
+       "title": "Bỉ chuyển thêm 10 tiêm kích F-16 loại biên cho Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/bi-chuyen-them-10-tiem-kich-f-16-loai-bien-cho-ukraine-5159949.html"
       }
      ],
      "important": true
@@ -717,9 +715,106 @@
        "title": "Zelensky và Putin cho biết lệnh ngừng bắn phần lớn được duy trì khi Ukraine và các đồng minh kêu gọi gia hạn",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "66ac60b62caa-5",
+       "t": "2026-12-24T19:53:56+00:00",
+       "title": "\"Sự im lặng làm chúng tôi sợ hãi\": Lệnh ngừng bắn mang lại sự tĩnh lặng bất an cho lễ Giáng sinh của người Ukraine",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "e83c15990146",
+       "t": "2026-12-25T03:16:22+00:00",
+       "title": "Giáo hoàng cầu nguyện cho 'sự bình yên của Giáng sinh' khi lệnh ngừng bắn giữa Ukraine và Nga được duy trì",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "66ac60b62caa-4",
+       "t": "2026-12-25T04:26:12+00:00",
+       "title": "Lệnh ngừng bắn Giáng sinh thắp tia hy vọng ở Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/lenh-ngung-ban-giang-sinh-thap-tia-hy-vong-o-ukraine-5159989.html"
       }
      ],
      "important": true
+    },
+    {
+     "title": "Ông Trump dọa 'kết liễu' Iran trong thông điệp Giáng sinh",
+     "summary": "Tổng thống Mỹ đưa ra cảnh báo trong thông điệp Giáng sinh rằng Iran sẽ gặp nguy hiểm nếu không thay đổi cách hành xử.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "2b8ed9e2296c",
+       "t": "2026-12-25T02:26:38+00:00",
+       "title": "Ông Trump dọa 'kết liễu' Iran trong thông điệp Giáng sinh",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-doa-ket-lieu-iran-trong-thong-diep-giang-sinh-5160004.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
+     "summary": "Truyền thống theo dõi ông già Noel của quân đội Mỹ bắt đầu từ 71 năm trước sau khi một đứa trẻ gọi nhầm vào đường dây nóng quân sự.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "a0741be7b35f",
+       "t": "2026-12-24T22:55:49+00:00",
+       "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Nga - Ukraine trao đổi hơn 270 thi thể binh sĩ",
+     "summary": "Nga và Ukraine thực hiện đợt trao đổi thi thể binh sĩ tại cửa khẩu biên giới ở Belarus.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "a131c8f5bdb8",
+       "t": "2026-12-25T01:35:48+00:00",
+       "title": "Nga - Ukraine trao đổi hơn 270 thi thể binh sĩ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-ukraine-trao-doi-hon-270-thi-the-binh-si-5159953.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ",
+     "summary": "Iran công bố video cơ sở chế tạo drone ngầm ứng dụng công nghệ tàng hình với tốc độ tối đa 300 km/h.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "b2ed7117c339",
+       "t": "2026-12-25T00:59:15+00:00",
+       "title": "Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/iran-khoe-nha-may-che-tao-drone-ngam-giua-cang-thang-voi-my-5159952.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Những gia đình Mỹ chật vật sắm đồ chơi Giáng sinh cho con",
@@ -741,8 +836,8 @@
      "important": false
     },
     {
-     "title": "Cô gái Ukraine thoát chết trong gang tấc trước mảnh vỡ UAV Nga",
-     "summary": "Một người phụ nữ Ukraine suýt thiệt mạng khi mảnh vỡ bốc cháy từ UAV Nga rơi xuống cách cô chưa đầy 2 m.",
+     "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
+     "summary": "Tổng thống Ukraine tuyên bố tên lửa đạn đạo nội địa FP-7 lần đầu tập kích thành công mục tiêu Nga.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -750,81 +845,80 @@
      ],
      "items": [
       {
-       "id": "5b73a7de6f70",
-       "t": "2026-12-24T23:01:50+00:00",
-       "title": "Cô gái Ukraine thoát chết trong gang tấc trước mảnh vỡ UAV Nga",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/co-gai-ukraine-thoat-chet-trong-gang-tac-truoc-manh-vo-uav-nga-5159845.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "\"Sự im lặng làm chúng tôi sợ hãi\": Lệnh ngừng bắn mang lại sự tĩnh lặng bất an cho lễ Giáng sinh của người Ukraine",
-     "summary": "Một gia đình chia sẻ với BBC rằng lệnh ngừng bắn dịp Giáng sinh mang lại rất ít sự xoa dịu cho thành phố Sumy mệt mỏi vì chiến tranh.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "47ac43ffc1d9",
-       "t": "2026-12-24T19:53:56+00:00",
-       "title": "\"Sự im lặng làm chúng tôi sợ hãi\": Lệnh ngừng bắn mang lại sự tĩnh lặng bất an cho lễ Giáng sinh của người Ukraine",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+       "id": "acab1f4ea3a7",
+       "t": "2026-12-22T21:40:22+00:00",
+       "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html"
       },
       {
-       "id": "ce86bfbe4218",
-       "t": "2026-12-24T20:56:02+00:00",
-       "title": "\"Chúng tôi luôn trong trạng thái báo động chiến đấu\": Giáng sinh bất an gần tiền tuyến Ukraine khi lệnh ngừng bắn bắt đầu",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Tại sao bàn tán về hành động quân sự của Mỹ chống lại Cuba lại gia tăng",
-     "summary": "Phóng viên BBC giải thích ba lý do khiến những đồn đoán về khả năng hành động quân sự của Mỹ nhắm vào Cuba đang gia tăng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
+       "id": "e40e87151a1d",
+       "t": "2026-12-23T00:46:08+00:00",
+       "title": "Nga tập kích Kiev bằng loạt tên lửa đạn đạo",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html"
+      },
       {
-       "id": "1d21dfdbfde2",
-       "t": "2026-12-24T19:30:36+00:00",
-       "title": "Tại sao bàn tán về hành động quân sự của Mỹ chống lại Cuba lại gia tăng",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Các ngân hàng Canada tìm cách xoa dịu lo ngại thiếu hụt tiền mặt sau cảnh báo tấn công mạng",
-     "summary": "Một số người dân Canada gặp khó khăn khi rút tiền mặt sau khi Ottawa khuyến nghị giữ lại tiền dự phòng do lo ngại sự cố mạng hoặc gián đoạn ngân hàng trực tuyến.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
+       "id": "42cd4c39b2b9",
+       "t": "2026-12-23T03:29:44+00:00",
+       "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/khoanh-khac-kiev-chim-vao-bong-toi-trong-don-tap-kich-cua-nga-5159185.html"
+      },
       {
-       "id": "0906188ab5b1",
-       "t": "2026-12-24T19:16:27+00:00",
-       "title": "Các ngân hàng Canada tìm cách xoa dịu lo ngại thiếu hụt tiền mặt sau cảnh báo tấn công mạng",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+       "id": "f7163c783e30",
+       "t": "2026-12-23T05:23:24+00:00",
+       "title": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html"
+      },
+      {
+       "id": "12471f6c1acc",
+       "t": "2026-12-23T07:53:37+00:00",
+       "title": "Ukraine khoe tên lửa đạn đạo nội địa 'đánh trúng vị trí Nga'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-khoe-ten-lua-dan-dao-noi-dia-danh-trung-vi-tri-nga-5159251.html"
+      },
+      {
+       "id": "9d3210ab4b7c",
+       "t": "2026-12-23T14:04:51+00:00",
+       "title": "Cầu trọng yếu ở Kiev tê liệt vì tên lửa đạn đạo Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cau-trong-yeu-o-kiev-te-liet-vi-ten-lua-dan-dao-nga-5159379.html"
+      },
+      {
+       "id": "99c93292103a",
+       "t": "2026-12-23T17:00:00+00:00",
+       "title": "Bước tiến của tên lửa tái sử dụng trong năm 2026",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/buoc-tien-cua-ten-lua-tai-su-dung-trong-nam-2026-5157751.html"
+      },
+      {
+       "id": "f7ca1788a33b",
+       "t": "2026-12-24T02:48:17+00:00",
+       "title": "'Đũa' gắp tên lửa làm nên kỳ tích của SpaceX",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/dua-gap-ten-lua-lam-nen-ky-tich-cua-spacex-5159513.html"
+      },
+      {
+       "id": "6a5e7a7302fa",
+       "t": "2026-12-24T03:22:45+00:00",
+       "title": "Xuất hiện ảnh tên lửa Nga lao xuống cầu đông xe ở Kiev",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/xuat-hien-anh-ten-lua-nga-lao-xuong-cau-dong-xe-o-kiev-5159542.html"
+      },
+      {
+       "id": "4a42e46eabbb",
+       "t": "2026-12-24T12:30:00+00:00",
+       "title": "'Đêm tất bật' của SpaceX giữa hai cú bắt tên lửa lịch sử",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/dem-tat-bat-cua-spacex-giua-hai-cu-bat-ten-lua-lich-su-5159828.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "48|16|2026-12-24T23:01:50+00:00",
+   "sig": "49|16|2026-12-25T03:16:22+00:00",
    "ai": {
     "overview": "Tình hình chiến sự và an ninh ghi nhận nhiều diễn biến chú ý từ chiến trường Ukraine đến các mối quan hệ ngoại giao quốc tế. Lệnh ngừng bắn dịp Giáng sinh tại Ukraine phần lớn được duy trì dù người dân vẫn ở trong trạng thái bất an.",
     "points": [
@@ -846,8 +940,8 @@
    "name": "Xăng dầu - năng lượng",
    "icon": "local_gas_station",
    "count": 3,
-   "prev": 4,
-   "week": 14,
+   "prev": 3,
+   "week": 15,
    "days": [
     1,
     1,
@@ -855,21 +949,33 @@
     2,
     3,
     4,
-    0
+    1
    ],
    "outlets": 1,
    "important": 0,
    "action": 1,
    "keywords": [
     [
+     "ga tàu",
+     2
+    ],
+    [
+     "new york",
+     2
+    ],
+    [
+     "tàu điện",
+     2
+    ],
+    [
      "điện ảnh",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (4 tin).",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (3 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: điện ảnh (2)."
+    "Cụm từ xuất hiện nhiều: ga tàu (2), new york (2), tàu điện (2), điện ảnh (2)."
    ],
    "stories": [
     {
@@ -887,6 +993,13 @@
        "title": "Cô gái bị tấn công, ném bột lạ ở ga tàu điện ngầm New York",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/co-gai-bi-tan-cong-nem-bot-la-o-ga-tau-dien-ngam-new-york-5159625.html"
+      },
+      {
+       "id": "a254684385e8",
+       "t": "2026-12-25T02:37:44+00:00",
+       "title": "Thêm nạn nhân bị đấm tử vong ở ga tàu điện New York",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/them-nan-nhan-bi-dam-tu-vong-o-ga-tau-dien-new-york-5159998.html"
       }
      ],
      "important": false
@@ -906,25 +1019,6 @@
        "title": "'Người dân cần được cung cấp đầy đủ thông tin khi phát triển điện hạt nhân'",
        "source": "VnExpress - Số hóa",
        "url": "https://vnexpress.net/nguoi-dan-can-duoc-cung-cap-day-du-thong-tin-khi-phat-trien-dien-hat-nhan-5159352.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
-     "summary": "Nhiều khu vực tại Kiev mất điện sau khi tên lửa Nga đánh trúng cơ sở năng lượng phục vụ thủ đô của Ukraine.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "42cd4c39b2b9",
-       "t": "2026-12-23T03:29:44+00:00",
-       "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/khoanh-khac-kiev-chim-vao-bong-toi-trong-don-tap-kich-cua-nga-5159185.html"
       }
      ],
      "important": false
@@ -968,6 +1062,25 @@
      "important": false
     },
     {
+     "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
+     "summary": "Nhiều khu vực tại Kiev mất điện sau khi tên lửa Nga đánh trúng cơ sở năng lượng phục vụ thủ đô của Ukraine.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "42cd4c39b2b9",
+       "t": "2026-12-23T03:29:44+00:00",
+       "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/khoanh-khac-kiev-chim-vao-bong-toi-trong-don-tap-kich-cua-nga-5159185.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Bốn tác phẩm điện ảnh Việt 'hồi hương' từ Thụy Điển",
      "summary": "Tác phẩm \"Chung một dòng sông\" do Viện Phim Thụy Điển lưu giữ là bản gốc thứ hai, có giá trị đối chiếu và phục chế trong nước.",
      "impact": "Tham khảo",
@@ -1006,8 +1119,8 @@
      "important": false
     },
     {
-     "title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
-     "summary": "Nhiều người dùng điện thoại Samsung, từ S26 Ultra cao cấp đến Galaxy F phổ thông, phản ánh tình trạng máy bất ngờ phát ra đoạn nhạc ngắn dù đã tắt hết ứng dụng chạy ngầm.",
+     "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
+     "summary": "TP HCM đề xuất hỗ trợ đổi xe máy xăng sang điện và không bắt buộc chuyển đổi đối với xe xăng đạt chuẩn khí thải.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1015,17 +1128,17 @@
      ],
      "items": [
       {
-       "id": "64414df75fbd",
-       "t": "2026-12-23T03:08:51+00:00",
-       "title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/mot-so-dien-thoai-samsung-tu-phat-nhac-bi-an-5159061.html"
+       "id": "5634b280cc7f",
+       "t": "2026-12-22T07:05:17+00:00",
+       "title": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tp-hcm-du-kien-khong-bat-buoc-doi-xe-xang-dat-chuan-5158872.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "9|3|2026-12-24T12:18:15+00:00",
+   "sig": "10|3|2026-12-25T02:37:44+00:00",
    "ai": null
   },
   {
@@ -1034,7 +1147,7 @@
    "icon": "apartment",
    "count": 2,
    "prev": 4,
-   "week": 14,
+   "week": 15,
    "days": [
     2,
     2,
@@ -1042,7 +1155,7 @@
     2,
     4,
     2,
-    1
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -1058,6 +1171,25 @@
     "Cụm từ xuất hiện nhiều: sân bay (3)."
    ],
    "stories": [
+    {
+     "title": "Tra cứu: Bạn ở đâu trong quy hoạch giao thông TP HCM?",
+     "summary": "TP HCM định hướng phát triển giao thông đa trung tâm đến năm 2050 với 7 vành đai và các tuyến cao tốc.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "927eb8b43b6a",
+       "t": "2026-12-25T03:04:18+00:00",
+       "title": "Tra cứu: Bạn ở đâu trong quy hoạch giao thông TP HCM?",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tra-cuu-ban-o-dau-trong-quy-hoach-giao-thong-tp-hcm-5154078.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Sân bay Long Thành diễn tập phục vụ chuyến bay quốc tế",
      "summary": "Sân bay Long Thành huy động máy bay thật và nhân viên đóng vai hành khách để diễn tập vận hành trước khi khai thác thương mại.",
@@ -1199,7 +1331,7 @@
      "important": false
     }
    ],
-   "sig": "8|2|2026-12-24T22:46:11+00:00",
+   "sig": "9|2|2026-12-25T03:04:18+00:00",
    "ai": null
   },
   {
@@ -1207,8 +1339,8 @@
    "name": "Công nghệ",
    "icon": "memory",
    "count": 5,
-   "prev": 6,
-   "week": 34,
+   "prev": 7,
+   "week": 38,
    "days": [
     5,
     5,
@@ -1216,7 +1348,7 @@
     8,
     5,
     6,
-    0
+    4
    ],
    "outlets": 1,
    "important": 0,
@@ -1229,13 +1361,97 @@
     [
      "mô hình",
      2
+    ],
+    [
+     "nhà máy",
+     2
+    ],
+    [
+     "trung quốc",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (6 tin).",
-    "Cụm từ xuất hiện nhiều: công nghệ (3), mô hình (2)."
+    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (7 tin).",
+    "Cụm từ xuất hiện nhiều: công nghệ (3), mô hình (2), nhà máy (2), trung quốc (2)."
    ],
    "stories": [
+    {
+     "title": "Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ",
+     "summary": "Iran công bố video cơ sở chế tạo drone ngầm ứng dụng công nghệ tàng hình với tốc độ tối đa 300 km/h.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "b2ed7117c339",
+       "t": "2026-12-25T00:59:15+00:00",
+       "title": "Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/iran-khoe-nha-may-che-tao-drone-ngam-giua-cang-thang-voi-my-5159952.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Robot lắp ráp robot trong nhà máy Trung Quốc",
+     "summary": "Công ty X-Humanoid sử dụng dây chuyền robot bánh xe để trực tiếp lắp ráp robot hình người tại nhà máy ở Bắc Kinh.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "df31090b9f73",
+       "t": "2026-12-25T04:18:21+00:00",
+       "title": "Robot lắp ráp robot trong nhà máy Trung Quốc",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/robot-lap-rap-robot-trong-nha-may-trung-quoc-5159869.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Sợi dây lợi ích buộc chặt Elon Musk và Jensen Huang",
+     "summary": "Mối quan hệ làm ăn hàng trăm tỷ USD tạo ra sự phụ thuộc lẫn nhau giữa SpaceX và Nvidia cùng hai tỷ phú công nghệ.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "a02fcc823d0a",
+       "t": "2026-12-25T02:02:28+00:00",
+       "title": "Sợi dây lợi ích buộc chặt Elon Musk và Jensen Huang",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/soi-day-loi-ich-buoc-chat-elon-musk-va-jensen-huang-5159771.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "AI Laptop do kỹ sư Việt phát triển",
+     "summary": "VNPT ra mắt AI Laptop do các kỹ sư trong nước phát triển, có khả năng xử lý dữ liệu bằng AI trực tiếp trên máy mà không cần Internet.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "09c04ea24ef4",
+       "t": "2026-12-25T00:00:00+00:00",
+       "title": "AI Laptop do kỹ sư Việt phát triển",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/ai-laptop-do-ky-su-viet-phat-trien-5159899.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "SpaceX thừa nhận áp hạn chế với Starlink ở Ukraine",
      "summary": "Công ty SpaceX của Elon Musk thừa nhận đã hạn chế quyền truy cập của Ukraine vào mạng Internet vệ tinh Starlink hồi giữa tháng 10.",
@@ -1294,44 +1510,6 @@
      "important": false
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
-     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu phong trào Bình dân học vụ số giúp người dân làm chủ công nghệ, nâng cao năng suất lao động và có thêm cơ hội phát triển.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "bcc7151e892c",
-       "t": "2026-12-23T04:31:25+00:00",
-       "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-dat-nuoc-can-hang-trieu-nguoi-lao-dong-biet-khai-thac-cong-nghe-5159171.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
-     "summary": "CEO Microsoft Satya Nadella chỉ trích các công ty AI tạo ra mô hình làm tăng nguy cơ tấn công mạng rồi ép doanh nghiệp chi tiền tự vệ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6acd32540b04",
-       "t": "2026-12-23T01:12:48+00:00",
-       "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
      "summary": "Từ 1/1/2027, Hà Nội cấm xe ôm công nghệ chạy xăng tại vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam.",
      "impact": "Tham khảo",
@@ -1349,47 +1527,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Robot Curiosity của NASA lập kỷ lục hoạt động lâu nhất trên Sao Hỏa",
-     "summary": "Robot Curiosity của NASA đạt mốc 5.112 ngày hoạt động trên Sao Hỏa, thiết lập kỷ lục cỗ máy hoạt động lâu nhất trên hành tinh khác.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "818fdf37dc4d",
-       "t": "2026-12-24T08:00:00+00:00",
-       "title": "Robot Curiosity của NASA lập kỷ lục hoạt động lâu nhất trên Sao Hỏa",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/robot-curiosity-cua-nasa-lap-ky-luc-hoat-dong-lau-nhat-tren-sao-hoa-5159719.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Mô hình OpenAI mới đang khuấy động ngành game thế nào",
-     "summary": "Mô hình GPT-6.3 Astra mới của OpenAI giúp một cá nhân tạo ra trò chơi 3D trong vài giờ thay vì cần cả đội ngũ phát triển.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "3a0a38eae575",
-       "t": "2026-12-24T03:30:00+00:00",
-       "title": "Mô hình OpenAI mới đang khuấy động ngành game thế nào",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "17|5|2026-12-24T08:00:00+00:00",
+   "sig": "20|5|2026-12-25T04:18:21+00:00",
    "ai": {
     "overview": "Mảng công nghệ ghi nhận nhiều biến động trong các ngày gần đây với 41 tin, trong đó có các bước tiến lớn về trí tuệ nhân tạo, sự dịch chuyển nhân sự và các thách thức từ thị trường phần cứng. Các thông tin nổi bật xoay quanh các thành tựu của OpenAI, những cảnh báo rủi ro về AI và các dự án đầu tư hạ tầng dữ liệu.",
     "points": [
@@ -1409,7 +1549,7 @@
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
    "count": 0,
-   "prev": 3,
+   "prev": 1,
    "week": 18,
    "days": [
     3,
@@ -1484,7 +1624,7 @@
        "url": "https://vnexpress.net/tinh-toan-cua-ong-netanyahu-khi-keu-goi-bieu-tinh-lat-do-chinh-phu-5158944.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Lực lượng Houthi và chính phủ Yemen đổ lỗi cho nhau sau vụ không kích làm 17 người chết",
@@ -1523,28 +1663,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-     "summary": "Các nền tảng dự đoán đang đối mặt với sự giám sát chặt chẽ sau khi người dùng thu lợi từ các khoản cược gây tranh cãi.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "e24bfe292296",
-       "t": "2026-12-22T02:55:57+00:00",
-       "title": "Mỹ thông qua dự luật cấm cá cược thị trường dự đoán về cái chết và chiến tranh",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "6|0|2026-12-23T06:17:57+00:00",
+   "sig": "5|0|2026-12-23T06:17:57+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1566,17 +1687,17 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 3,
-   "prev": 4,
-   "week": 20,
+   "count": 5,
+   "prev": 3,
+   "week": 22,
    "days": [
     2,
     2,
     4,
     3,
     4,
-    4,
-    1
+    5,
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -1584,6 +1705,10 @@
    "keywords": [
     [
      "cấp quản",
+     2
+    ],
+    [
+     "giao thông",
      2
     ],
     [
@@ -1601,26 +1726,29 @@
     [
      "lý tăng",
      2
-    ],
-    [
-     "lương it",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (4 tin).",
-    "Cụm từ xuất hiện nhiều: cấp quản (2), giảm cấp (2), kinh nghiệm (2), lao động (2)."
+    "Trong 24 giờ qua có 5 tin, tương đương hôm qua (3 tin).",
+    "Cụm từ xuất hiện nhiều: cấp quản (2), giao thông (2), giảm cấp (2), kinh nghiệm (2)."
    ],
    "stories": [
     {
-     "title": "Có thể trả lương theo vị trí việc làm từ năm 2030",
-     "summary": "Khu vực công có khả năng chuyển sang trả lương theo vị trí việc làm từ năm 2030 khi hệ thống vị trí việc làm được chuẩn hóa.",
+     "title": "Cần lộ trình trả lương theo vị trí việc làm",
+     "summary": "Phó thủ tướng Phạm Thị Thanh Trà yêu cầu chuẩn hóa hệ thống vị trí việc làm trước khi chuyển đổi cơ chế trả lương.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
       "VnExpress"
      ],
      "items": [
+      {
+       "id": "8621883d9260",
+       "t": "2026-12-24T12:54:37+00:00",
+       "title": "Cần lộ trình trả lương theo vị trí việc làm",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/can-lo-trinh-tra-luong-theo-vi-tri-viec-lam-5159892.html"
+      },
       {
        "id": "d0a24d3ae9d8",
        "t": "2026-12-24T12:54:37+00:00",
@@ -1648,7 +1776,7 @@
        "url": "https://vnexpress.net/noi-lo-trai-nguoc-cua-nguoi-moi-ra-truong-va-lao-dong-tren-35-tuoi-5159884.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Chuyên gia: Tăng năng suất cần gắn liền với lương, thưởng",
@@ -1672,6 +1800,32 @@
        "title": "Chuyên gia: Tăng năng suất cần gắn liền với lương, thưởng",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/chuyen-gia-tang-nang-suat-can-gan-lien-voi-luong-thuong-5159783.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Tra cứu: Bạn ở đâu trong quy hoạch giao thông TP HCM?",
+     "summary": "TP HCM định hướng phát triển giao thông đa trung tâm đến năm 2050 với 7 vành đai và các tuyến cao tốc.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1d09f883cd91",
+       "t": "2026-12-23T22:00:00+00:00",
+       "title": "'Giải nén' cho giao thông TP HCM",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/giai-nen-cho-giao-thong-tp-hcm-5158372.html"
+      },
+      {
+       "id": "927eb8b43b6a",
+       "t": "2026-12-25T03:04:18+00:00",
+       "title": "Tra cứu: Bạn ở đâu trong quy hoạch giao thông TP HCM?",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tra-cuu-ban-o-dau-trong-quy-hoach-giao-thong-tp-hcm-5154078.html"
       }
      ],
      "important": false
@@ -1739,47 +1893,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "'Giải nén' cho giao thông TP HCM",
-     "summary": "Quy hoạch tổng thể TP HCM tầm nhìn 100 năm thiết kế mạng lưới giao thông tỏa hướng nhằm giảm lượng xe đi vào vùng lõi trung tâm.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1d09f883cd91",
-       "t": "2026-12-23T22:00:00+00:00",
-       "title": "'Giải nén' cho giao thông TP HCM",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/giai-nen-cho-giao-thong-tp-hcm-5158372.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Mất việc lúc sắp nghỉ hưu",
-     "summary": "Nhiều lao động Mỹ ở độ tuổi cận kề nghỉ hưu đối mặt với việc bị sa thải, khó khăn tìm việc mới và nguy cơ cạn kiệt tiền dưỡng già.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "52ebc90b8ec3",
-       "t": "2026-12-22T04:51:00+00:00",
-       "title": "Mất việc lúc sắp nghỉ hưu",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/mat-viec-luc-sap-nghi-huu-5158392.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "10|3|2026-12-24T21:00:00+00:00",
+   "sig": "11|5|2026-12-25T03:04:18+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1799,9 +1915,9 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 1,
-   "prev": 1,
-   "week": 11,
+   "count": 2,
+   "prev": 2,
+   "week": 13,
    "days": [
     2,
     0,
@@ -1809,7 +1925,7 @@
     5,
     1,
     1,
-    0
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -1826,13 +1942,55 @@
     [
      "trường học",
      2
+    ],
+    [
+     "đại học",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (1 tin).",
-    "Cụm từ xuất hiện nhiều: bầu già (2), trung quốc (2), trường học (2)."
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
+    "Cụm từ xuất hiện nhiều: bầu già (2), trung quốc (2), trường học (2), đại học (2)."
    ],
    "stories": [
+    {
+     "title": "Tiến sĩ Đại học Princeton tìm được việc sau 2.300 lần ứng tuyển",
+     "summary": "Tiến sĩ Jack Weis đã tìm được việc làm sau khi gửi hơn 2.300 bộ hồ sơ trong hai năm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "29bac7d23e19",
+       "t": "2026-12-25T03:57:47+00:00",
+       "title": "Tiến sĩ Đại học Princeton tìm được việc sau 2.300 lần ứng tuyển",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tien-si-dai-hoc-princeton-tim-duoc-viec-sau-2-300-lan-ung-tuyen-5159979.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Hà Nội phá dỡ một phần Đại học Bách khoa để mở rộng quốc lộ 1",
+     "summary": "Nhiều công trình dọc quốc lộ 1 qua Hà Nội, trong đó có một phần Đại học Bách khoa, bị phá dỡ để mở rộng đường.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "5fb511d8cb88",
+       "t": "2026-12-25T00:33:01+00:00",
+       "title": "Hà Nội phá dỡ một phần Đại học Bách khoa để mở rộng quốc lộ 1",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ha-noi-pha-do-mot-phan-dai-hoc-bach-khoa-de-mo-rong-quoc-lo-1-5159928.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Cuộc tấn công chết người vào Kiev làm hư hại nhà cửa và trường học trước lệnh ngừng bắn",
      "summary": "Một cuộc tấn công bằng tên lửa của Nga tại Kiev đã gây hư hại cho các tòa nhà dân cư và một trường mẫu giáo gần đó.",
@@ -1915,37 +2073,18 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Người nhà bệnh nhân ngủ ngoài trời trong đêm rét buốt",
-     "summary": "Nhiều người nhà bệnh nhân tại Bệnh viện Bạch Mai phải ngủ ngoài trời trong đêm rét 11 độ C để chăm sóc người thân.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "3006625f8801",
-       "t": "2026-12-22T02:08:54+00:00",
-       "title": "Người nhà bệnh nhân ngủ ngoài trời trong đêm rét buốt",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nguoi-nha-benh-nhan-ngu-ngoai-troi-trong-dem-ret-buot-5158673.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "6|1|2026-12-24T04:54:29+00:00",
+   "sig": "7|2|2026-12-25T03:57:47+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 29,
-   "prev": 19,
-   "week": 142,
+   "count": 27,
+   "prev": 22,
+   "week": 150,
    "days": [
     24,
     19,
@@ -1953,7 +2092,7 @@
     22,
     21,
     25,
-    5
+    13
    ],
    "outlets": 1,
    "important": 0,
@@ -1961,32 +2100,32 @@
    "keywords": [
     [
      "tp hcm",
-     9
+     8
     ],
     [
      "giáng sinh",
      5
     ],
     [
-     "000 tỷ",
-     3
-    ],
-    [
      "hà nội",
      3
     ],
     [
-     "lịch sử",
+     "năm 2026",
      3
     ],
     [
      "phong cách",
      3
+    ],
+    [
+     "qua đời",
+     3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 29 tin, tăng 53% so với hôm qua (19 tin).",
-    "Cụm từ xuất hiện nhiều: tp hcm (9), giáng sinh (5), 000 tỷ (3), hà nội (3)."
+    "Trong 24 giờ qua có 27 tin, tương đương hôm qua (22 tin).",
+    "Cụm từ xuất hiện nhiều: tp hcm (8), giáng sinh (5), hà nội (3), năm 2026 (3)."
    ],
    "stories": [
     {
@@ -2054,8 +2193,8 @@
      "important": false
     },
     {
-     "title": "Hệ thống chính trị phấn đấu giảm 4% biên chế năm 2027",
-     "summary": "Hệ thống chính trị phấn đấu giảm 4% biên chế trong năm 2027 và hướng tới mục tiêu giảm 10% đến năm 2031 theo yêu cầu của Thường trực Ban Bí thư.",
+     "title": "Thu Hằng 'Heo Má Hồng' sợ bị khán giả lãng quên",
+     "summary": "Quán quân Sao Mai Thu Hằng khóc khi nhắc về ba năm vắng bóng vì biến cố gia đình, trong đêm nhạc giới thiệu album \"Son sắt\".",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2063,18 +2202,18 @@
      ],
      "items": [
       {
-       "id": "f982b23dcda9",
-       "t": "2026-12-24T05:05:42+00:00",
-       "title": "Hệ thống chính trị phấn đấu giảm 4% biên chế năm 2027",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/he-thong-chinh-tri-phan-dau-giam-4-bien-che-nam-2027-5159674.html"
+       "id": "daae4644e7be",
+       "t": "2026-12-25T04:41:04+00:00",
+       "title": "Thu Hằng 'Heo Má Hồng' sợ bị khán giả lãng quên",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/thu-hang-heo-ma-hong-so-bi-khan-gia-lang-quen-5160014.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Tây Ninh xin lập khu thử nghiệm UAV quốc gia",
-     "summary": "Tây Ninh có văn bản đề xuất Chính phủ chọn địa phương này làm nơi lập khu thử nghiệm bay quốc gia về UAV.",
+     "title": "Chu Lai: 'Tôi từng nghĩ không thể viết hay hơn Nắng đồng bằng'",
+     "summary": "Nhà văn Chu Lai từng cho rằng không viết được tác phẩm vượt qua \"Nắng đồng bằng\" vì đã dồn hết cảm xúc, vốn sống.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2082,18 +2221,18 @@
      ],
      "items": [
       {
-       "id": "b8ead6912f0f",
-       "t": "2026-12-24T00:00:00+00:00",
-       "title": "Tây Ninh xin lập khu thử nghiệm UAV quốc gia",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/tay-ninh-xin-lap-khu-thu-nghiem-uav-quoc-gia-5159324.html"
+       "id": "2dd53ff7ba41",
+       "t": "2026-12-25T04:22:14+00:00",
+       "title": "Chu Lai: 'Tôi từng nghĩ không thể viết hay hơn Nắng đồng bằng'",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/chu-lai-toi-tung-nghi-khong-the-viet-hay-hon-nang-dong-bang-5159890.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Những khả năng 'như trong phim' của AI",
-     "summary": "Trí tuệ nhân tạo (AI) đang dần đạt được những khả năng như đọc khẩu hình trong video không tiếng hay nhìn xuyên vật cản.",
+     "title": "Êkíp 'Dune 3' dựng sâu cát 91 m giữa sa mạc",
+     "summary": "Nhóm thi công \"Dune: Part Three\" làm việc ban đêm ở Abu Dhabi, nơi có lúc khoảng 52 độ C, để tạo hình sinh vật khổng lồ.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2101,18 +2240,18 @@
      ],
      "items": [
       {
-       "id": "5765ae294ab6",
-       "t": "2026-12-24T22:00:00+00:00",
-       "title": "Những khả năng 'như trong phim' của AI",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/nhung-kha-nang-nhu-trong-phim-cua-ai-5158938.html"
+       "id": "1708a369ed52",
+       "t": "2026-12-25T03:52:12+00:00",
+       "title": "Êkíp 'Dune 3' dựng sâu cát 91 m giữa sa mạc",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/ekip-dune-3-dung-sau-cat-91-m-giua-sa-mac-5159805.html"
       }
      ],
      "important": false
     },
     {
-     "title": "5.000 người dự thánh lễ Giáng sinh tại nhà thờ 150 năm tuổi",
-     "summary": "Khoảng 5.000 giáo dân đã tham dự thánh lễ Giáng sinh tại nhà thờ Tân Định 150 năm tuổi vào tối 24/12.",
+     "title": "10 gương mặt Gen Z nổi bật nhạc Việt 2026",
+     "summary": "Dangrangto dẫn đầu lượt nghe trên Spotify Việt Nam, Quang Hùng MasterD thắng \"Tinh hà say hi\", Phương Mỹ Chi nỗ lực làm mới dân ca.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2120,43 +2259,43 @@
      ],
      "items": [
       {
-       "id": "a3886f18c2ff",
-       "t": "2026-12-24T20:25:00+00:00",
-       "title": "5.000 người dự thánh lễ Giáng sinh tại nhà thờ 150 năm tuổi",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/5-000-nguoi-du-thanh-le-giang-sinh-tai-nha-tho-150-nam-tuoi-5159944.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
-     "summary": "SpaceX trải qua hành trình gần một thập kỷ với nhiều thất bại và cải tiến để thu hồi trọn vẹn hai tầng siêu tên lửa Starship.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "45c5ce41c05f",
-       "t": "2026-12-22T00:19:03+00:00",
-       "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/spacex-thu-hoi-thanh-cong-tang-day-starship-cho-cu-bat-kep-lich-su-5158671.html"
+       "id": "a498d4e0a6dd",
+       "t": "2026-12-23T04:10:47+00:00",
+       "title": "Thành Lộc đưa 'Dạ cổ hoài lang' lên sân khấu cùng sao Gen Z",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/thanh-loc-dua-da-co-hoai-lang-len-san-khau-cung-sao-gen-z-5159157.html"
       },
       {
-       "id": "aef7c44ee0d2",
-       "t": "2026-12-23T08:00:00+00:00",
-       "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html"
+       "id": "5d65fb3d7a0a",
+       "t": "2026-12-25T03:19:00+00:00",
+       "title": "10 gương mặt Gen Z nổi bật nhạc Việt 2026",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/10-guong-mat-gen-z-noi-bat-nhac-viet-2026-5159937.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Giả Tịnh Văn đóng phú bà yêu chàng trai đôi mươi",
+     "summary": "\"Triệu Mẫn\" Giả Tịnh Văn ra mắt phim \"Hoa thược dược tím\", đóng mẹ đơn thân giàu có yêu chàng trai đôi mươi.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "b96e1f5be161",
+       "t": "2026-12-25T02:16:58+00:00",
+       "title": "Giả Tịnh Văn đóng phú bà yêu chàng trai đôi mươi",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/gia-tinh-van-dong-phu-ba-yeu-chang-trai-doi-muoi-5159986.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "66|29|2026-12-24T22:00:00+00:00",
+   "sig": "67|27|2026-12-25T04:41:04+00:00",
    "ai": null
   }
  ]
