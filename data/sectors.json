@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T18:00:05.374801+00:00",
+ "updated": "2026-12-26T21:41:39.980851+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
    "count": 1,
-   "prev": 4,
+   "prev": 3,
    "week": 15,
    "days": [
     3,
@@ -35,7 +35,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, giảm 75% so với hôm qua (4 tin).",
+    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (3 tin).",
     "Cụm từ xuất hiện nhiều: cảnh báo (2), kinh tế (2), ngân hàng (2)."
    ],
    "stories": [
@@ -75,7 +75,7 @@
        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
@@ -161,20 +161,20 @@
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 22,
-   "prev": 40,
-   "week": 184,
+   "count": 23,
+   "prev": 37,
+   "week": 183,
    "days": [
     25,
     31,
-    41,
+    38,
     24,
     39,
-    23,
-    1
+    24,
+    2
    ],
    "outlets": 2,
-   "important": 2,
+   "important": 0,
    "action": 0,
    "keywords": [
     [
@@ -187,11 +187,11 @@
     ],
     [
      "lệnh ngừng",
-     8
+     7
     ],
     [
      "ngừng bắn",
-     8
+     7
     ],
     [
      "tên lửa",
@@ -203,15 +203,15 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 22 tin, giảm 45% so với hôm qua (40 tin).",
+    "Trong 24 giờ qua có 23 tin, giảm 38% so với hôm qua (37 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Tại sao căng thẳng giữa Mỹ và Cuba đang ở mức cao? (2 báo).",
-    "Cụm từ xuất hiện nhiều: giáng sinh (13), trung quốc (9), lệnh ngừng (8), ngừng bắn (8)."
+    "Chuyện được nhiều báo đưa nhất: Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự (2 báo).",
+    "Cụm từ xuất hiện nhiều: giáng sinh (13), trung quốc (9), lệnh ngừng (7), ngừng bắn (7)."
    ],
    "stories": [
     {
-     "title": "Tại sao căng thẳng giữa Mỹ và Cuba đang ở mức cao?",
-     "summary": "Căng thẳng giữa Mỹ và Cuba đạt mức cao mới do các lệnh trừng phạt kinh tế và các mối đe dọa hành động quân sự. Theo VnExpress: Đại sứ Cuba tại LHQ Guzman cho hay đất nước ông sẵn sàng đối phó mọi hành động quân sự tiềm tàng dù vẫn ưu tiên đối thoại.",
+     "title": "Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự",
+     "summary": "Đại sứ Cuba tại LHQ Guzman cho hay đất nước ông sẵn sàng đối phó mọi hành động quân sự tiềm tàng dù vẫn ưu tiên đối thoại.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -227,30 +227,11 @@
        "url": "https://vnexpress.net/dai-su-cuba-chung-toi-san-sang-doi-pho-moi-hanh-dong-quan-su-5160185.html"
       },
       {
-       "id": "151b67d0e904",
+       "id": "4b5c0a2a5266-1",
        "t": "2026-12-26T17:10:46+00:00",
        "title": "Tại sao căng thẳng giữa Mỹ và Cuba đang ở mức cao?",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Ông Netanyahu kêu gọi người ủng hộ tiếp tục biểu tình",
-     "summary": "Cựu thủ tướng Israel Benjamin Netanyahu kêu gọi người ủng hộ tổ chức biểu tình mới, gây lo ngại bùng phát bạo lực.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "01390c26768b",
-       "t": "2026-12-26T12:12:50+00:00",
-       "title": "Ông Netanyahu kêu gọi người ủng hộ tiếp tục biểu tình",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-netanyahu-keu-goi-nguoi-ung-ho-tiep-tuc-bieu-tinh-5160562.html"
       }
      ],
      "important": true
@@ -270,6 +251,25 @@
        "title": "Thủ tướng: Khẩn trương tháo gỡ vướng mắc về thuế để kiều bào hồi hương đón Tết",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/thu-tuong-khan-truong-thao-go-vuong-mac-ve-thue-de-kieu-bao-hoi-huong-don-tet-5160589.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Ông Netanyahu kêu gọi người ủng hộ tiếp tục biểu tình",
+     "summary": "Cựu thủ tướng Israel Benjamin Netanyahu kêu gọi người ủng hộ tổ chức biểu tình mới, gây lo ngại bùng phát bạo lực.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "01390c26768b",
+       "t": "2026-12-26T12:12:50+00:00",
+       "title": "Ông Netanyahu kêu gọi người ủng hộ tiếp tục biểu tình",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-netanyahu-keu-goi-nguoi-ung-ho-tiep-tuc-bieu-tinh-5160562.html"
       }
      ],
      "important": true
@@ -401,8 +401,8 @@
      "important": false
     },
     {
-     "title": "Phần Lan cáo buộc Nga vi phạm không phận mới, vài ngày sau khi bắn hạ nghi vấn tên lửa",
-     "summary": "Bộ trưởng Quốc phòng Phần Lan cho biết nước này đang mở cuộc điều tra về vụ nghi vấn vi phạm lãnh thổ.",
+     "title": "Thổ Nhĩ Kỳ đặt thủ lĩnh Hamas dưới sự bảo vệ vì lo ngại ám sát từ Israel, quan chức Palestine nói với BBC",
+     "summary": "Quan chức Palestine cho biết Thổ Nhĩ Kỳ đã bảo vệ thủ lĩnh Hamas sau khi phát hiện âm mưu ám sát từ Israel.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -410,31 +410,30 @@
      ],
      "items": [
       {
-       "id": "d8aad28a0ac3",
-       "t": "2026-12-26T16:48:08+00:00",
-       "title": "Phần Lan cáo buộc Nga vi phạm không phận mới, vài ngày sau khi bắn hạ nghi vấn tên lửa",
+       "id": "48bf71ab2064",
+       "t": "2026-12-26T19:03:59+00:00",
+       "title": "Thổ Nhĩ Kỳ đặt thủ lĩnh Hamas dưới sự bảo vệ vì lo ngại ám sát từ Israel, quan chức Palestine nói với BBC",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "87|22|2026-12-26T17:10:46+00:00",
+   "sig": "88|23|2026-12-26T19:03:59+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế ghi nhận nhiều căng thẳng an ninh khi Nga tiến hành tập kích Kyiv sau khi lệnh ngừng bắn hết hạn và Phần Lan bắn hạ vật thể bay gần biên giới. Trong khi đó, các vấn đề về thương mại và công nghệ giữa các cường quốc tiếp tục thu hút sự chú ý lớn từ dư luận.",
+    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến căng thẳng an ninh tại khu vực Trung Đông và Đông Âu. Các điểm nóng tiếp tục leo thang với các cuộc không kích, biểu tình và tranh chấp chủ quyền không phận.",
     "points": [
-     "Nga phóng tên lửa tấn công Kyiv và nhiều tiếng nổ lớn vang lên sau khi lệnh ngừng bắn Giáng sinh hết hạn.",
-     "Phần Lan bắn hạ một vật thể bay không người lái được cho là tên lửa Nga và nghi vấn máy bay quân sự xâm phạm không phận.",
-     "Tổng thống Nga ký lệnh gọi thêm 286.000 lính nghĩa vụ trong năm, tăng gần 10% so với năm trước đó.",
-     "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ trong bối cảnh các biện pháp thương mại gây tranh cãi."
+     "Thủ đô Kiev của Ukraine rung chuyển bởi các đợt tập kích tên lửa của Nga sau khi lệnh ngừng bắn kết thúc, khiến thị trưởng phải kêu gọi người dân tìm nơi trú ẩn.",
+     "Phần Lan tiến hành điều tra sau khi cáo buộc Nga vi phạm không phận và bắn hạ một vật thể bay nghi là tên lửa gần khu vực biên giới.",
+     "Boko Haram sát hại 56 binh sĩ Chad gần biên giới Niger trong bối cảnh tình trạng bạo lực khu vực tiếp tục gia tăng.",
+     "Thổ Nhĩ Kỳ đặt thủ lĩnh Hamas dưới sự bảo vệ đặc biệt do lo ngại âm mưu ám sát từ phía Israel theo thông tin từ quan chức Palestine."
     ],
     "watch": [
-     "Theo dõi việc thực hiện lệnh gọi lính nghĩa vụ của Nga và các diễn biến tiếp theo tại khu vực biên giới Phần Lan.",
-     "Chờ đợi các bước xử lý hoặc điều tra từ giới chức Mỹ liên quan đến hệ thống Starlink của SpaceX."
+     "Phần Lan tiếp tục cuộc điều tra về vụ nghi vấn vi phạm lãnh thổ và làm rõ nguồn gốc vật thể bay bị bắn hạ gần biên giới."
     ],
-    "updated": "2026-12-26T05:41:05.747126+00:00",
-    "sig": "99|30|2026-12-26T04:59:12+00:00",
+    "updated": "2026-12-26T21:41:39.980851+00:00",
+    "sig": "88|23|2026-12-26T19:03:59+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -442,17 +441,17 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 11,
-   "prev": 15,
-   "week": 76,
+   "count": 12,
+   "prev": 11,
+   "week": 73,
    "days": [
     9,
     10,
-    20,
+    16,
     10,
     16,
     11,
-    0
+    1
    ],
    "outlets": 2,
    "important": 0,
@@ -464,32 +463,59 @@
     ],
     [
      "giáng sinh",
-     8
+     7
     ],
     [
      "lệnh ngừng",
-     8
+     7
     ],
     [
      "ngừng bắn",
-     8
+     7
     ],
     [
      "tấn công",
      4
     ],
     [
-     "bắn giáng",
+     "phần lan",
      3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 11 tin, tương đương hôm qua (15 tin).",
+    "Trong 24 giờ qua có 12 tin, tương đương hôm qua (11 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Zelensky và Putin cho biết lệnh ngừng bắn phần lớn được duy trì khi Ukraine và các đồng minh kêu gọi gia hạn (2 báo).",
-    "Cụm từ xuất hiện nhiều: tên lửa (10), giáng sinh (8), lệnh ngừng (8), ngừng bắn (8)."
+    "Chuyện được nhiều báo đưa nhất: Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (10), giáng sinh (7), lệnh ngừng (7), ngừng bắn (7)."
    ],
    "stories": [
+    {
+     "title": "Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự",
+     "summary": "Đại sứ Cuba tại LHQ Guzman cho hay đất nước ông sẵn sàng đối phó mọi hành động quân sự tiềm tàng dù vẫn ưu tiên đối thoại.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4b5c0a2a5266",
+       "t": "2026-12-25T08:59:43+00:00",
+       "title": "Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/dai-su-cuba-chung-toi-san-sang-doi-pho-moi-hanh-dong-quan-su-5160185.html"
+      },
+      {
+       "id": "4b5c0a2a5266-1",
+       "t": "2026-12-26T17:10:46+00:00",
+       "title": "Tại sao căng thẳng giữa Mỹ và Cuba đang ở mức cao?",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Iran tuyên bố hỗ trợ tàu Trung Quốc vượt Hormuz an toàn",
      "summary": "Iran tuyên bố đã thực hiện các biện pháp để bảo đảm tàu thuyền Trung Quốc đi qua eo biển Hormuz an toàn.",
@@ -595,7 +621,26 @@
        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
+     "important": false
+    },
+    {
+     "title": "Thổ Nhĩ Kỳ đặt thủ lĩnh Hamas dưới sự bảo vệ vì lo ngại ám sát từ Israel, quan chức Palestine nói với BBC",
+     "summary": "Quan chức Palestine cho biết Thổ Nhĩ Kỳ đã bảo vệ thủ lĩnh Hamas sau khi phát hiện âm mưu ám sát từ Israel.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "48bf71ab2064",
+       "t": "2026-12-26T19:03:59+00:00",
+       "title": "Thổ Nhĩ Kỳ đặt thủ lĩnh Hamas dưới sự bảo vệ vì lo ngại ám sát từ Israel, quan chức Palestine nói với BBC",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Phần Lan cáo buộc Nga vi phạm không phận mới, vài ngày sau khi bắn hạ nghi vấn tên lửa",
@@ -612,44 +657,6 @@
        "title": "Phần Lan cáo buộc Nga vi phạm không phận mới, vài ngày sau khi bắn hạ nghi vấn tên lửa",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Boko Haram sát hại 56 binh sĩ Chad gần biên giới Niger, quân đội cho biết",
-     "summary": "Quân đội cho biết vụ tấn công của Boko Haram tại khu vực hồ Chad đã làm 56 binh sĩ thiệt mạng trong bối cảnh bạo lực gia tăng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "4d4bb7c82c98",
-       "t": "2026-12-26T15:19:58+00:00",
-       "title": "Boko Haram sát hại 56 binh sĩ Chad gần biên giới Niger, quân đội cho biết",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nga phóng tên lửa tấn công Kyiv sau khi lệnh ngừng bắn Giáng sinh hết hạn",
-     "summary": "Thị trưởng Kyiv Vitaly Klitschko báo cáo có các vụ nổ trong thành phố và kêu gọi người dân tìm nơi trú ẩn.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "c89fbb4aa13f",
-       "t": "2026-12-26T13:05:14+00:00",
-       "title": "Nga phóng tên lửa tấn công Kyiv sau khi lệnh ngừng bắn Giáng sinh hết hạn",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
@@ -688,8 +695,8 @@
      "important": false
     },
     {
-     "title": "Các ngân hàng Canada tìm cách xoa dịu lo ngại thiếu hụt tiền mặt sau cảnh báo tấn công mạng",
-     "summary": "Một số người dân Canada gặp khó khăn khi rút tiền mặt sau khi Ottawa khuyến nghị giữ lại tiền dự phòng do lo ngại sự cố mạng hoặc gián đoạn ngân hàng trực tuyến.",
+     "title": "Boko Haram sát hại 56 binh sĩ Chad gần biên giới Niger, quân đội cho biết",
+     "summary": "Quân đội cho biết vụ tấn công của Boko Haram tại khu vực hồ Chad đã làm 56 binh sĩ thiệt mạng trong bối cảnh bạo lực gia tăng.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -697,17 +704,17 @@
      ],
      "items": [
       {
-       "id": "0906188ab5b1",
-       "t": "2026-12-24T19:16:27+00:00",
-       "title": "Các ngân hàng Canada tìm cách xoa dịu lo ngại thiếu hụt tiền mặt sau cảnh báo tấn công mạng",
+       "id": "4d4bb7c82c98",
+       "t": "2026-12-26T15:19:58+00:00",
+       "title": "Boko Haram sát hại 56 binh sĩ Chad gần biên giới Niger, quân đội cho biết",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "36|11|2026-12-26T16:48:08+00:00",
+   "sig": "36|12|2026-12-26T19:03:59+00:00",
    "ai": {
     "overview": "Tình hình chiến sự và an ninh ghi nhận nhiều diễn biến căng thẳng tại khu vực xung đột Nga - Ukraine và Trung Đông. Nga đã tiến hành các đợt tập kích tên lửa vào Kyiv ngay sau khi lệnh ngừng bắn Giáng sinh kết thúc, trong khi Phần Lan báo cáo các sự cố liên quan đến vật thể bay và máy bay quân sự Nga gần biên giới.",
     "points": [
@@ -870,25 +877,25 @@
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 3,
+   "count": 4,
    "prev": 4,
    "week": 16,
    "days": [
     1,
     2,
-    4,
+    3,
     2,
     4,
     3,
-    0
+    1
    ],
-   "outlets": 1,
+   "outlets": 2,
    "important": 0,
    "action": 0,
    "keywords": [
     [
      "sân bay",
-     3
+     4
     ],
     [
      "bay long",
@@ -908,10 +915,30 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (4 tin).",
-    "Cụm từ xuất hiện nhiều: sân bay (3), bay long (2), cao tốc (2), long thành (2)."
+    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (4 tin).",
+    "2 báo cùng đưa tin về mảng này.",
+    "Cụm từ xuất hiện nhiều: sân bay (4), bay long (2), cao tốc (2), long thành (2)."
    ],
    "stories": [
+    {
+     "title": "Biểu tình của Hezbollah tiếp tục chặn sân bay ở Beirut sau kỳ nghỉ Giáng sinh",
+     "summary": "Các cuộc biểu tình của Hezbollah làm tắc nghẽn đường đến sân bay ở Beirut, gây khó khăn cho người du lịch.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "836ed3c6ec27",
+       "t": "2026-12-26T18:27:47+00:00",
+       "title": "Biểu tình của Hezbollah tiếp tục chặn sân bay ở Beirut sau kỳ nghỉ Giáng sinh",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Việt Nam hướng tới xây dựng cổng thông tin tiếp nhận sáng kiến của kiều bào",
      "summary": "Bộ Ngoại giao hướng tới xây dựng cổng thông tin tiếp nhận sáng kiến của kiều bào và hình thành bản đồ trí tuệ Việt toàn cầu.",
@@ -1060,7 +1087,7 @@
      "important": false
     }
    ],
-   "sig": "9|3|2026-12-26T03:15:12+00:00",
+   "sig": "10|4|2026-12-26T18:27:47+00:00",
    "ai": null
   },
   {
@@ -1280,27 +1307,47 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 0,
+   "count": 1,
    "prev": 0,
-   "week": 13,
+   "week": 14,
    "days": [
     5,
     5,
     3,
     0,
     0,
-    0,
+    1,
     0
    ],
-   "outlets": 0,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Hôm nay chưa có tin nào thuộc mảng này."
+    "Trong 24 giờ qua có 1 tin, mảng này vừa có tin trở lại sau một ngày trống."
    ],
-   "stories": [],
-   "sig": "0|0|",
+   "stories": [
+    {
+     "title": "Bộ trưởng quốc phòng Nhật Bản thừa nhận sai sót trong vụ quân nhân tử vong",
+     "summary": "Bộ trưởng quốc phòng Nhật Bản thừa nhận thiếu sót liên quan đến cái chết của một binh sĩ trẻ trong buổi huấn luyện.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "22a9bda61c38",
+       "t": "2026-12-26T05:10:00+00:00",
+       "title": "Bộ trưởng quốc phòng Nhật Bản thừa nhận sai sót trong vụ quân nhân tử vong",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    }
+   ],
+   "sig": "1|1|2026-12-26T05:10:00+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1322,7 +1369,7 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 2,
+   "count": 1,
    "prev": 3,
    "week": 21,
    "days": [
@@ -1335,7 +1382,7 @@
     0
    ],
    "outlets": 1,
-   "important": 1,
+   "important": 0,
    "action": 0,
    "keywords": [
     [
@@ -1364,7 +1411,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (3 tin).",
+    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (3 tin).",
     "Cụm từ xuất hiện nhiều: tp hcm (3), giao thông (2), lương vị (2), thông tp (2)."
    ],
    "stories": [
@@ -1421,25 +1468,6 @@
      "important": false
     },
     {
-     "title": "Siêu thị Mỹ lao đao khi người nghèo bị cắt giảm tem phiếu thực phẩm",
-     "summary": "Siêu thị Mario’s Westside Market gặp khó khăn khi chương trình trợ cấp tem phiếu thực phẩm cho người nghèo bị cắt giảm.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "0032202d4de6",
-       "t": "2026-12-25T21:00:00+00:00",
-       "title": "Siêu thị Mỹ lao đao khi người nghèo bị cắt giảm tem phiếu thực phẩm",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/sieu-thi-my-lao-dao-khi-nguoi-ngheo-bi-cat-giam-tem-phieu-thuc-pham-5160098.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Chuyên gia: Tăng năng suất cần gắn liền với lương, thưởng",
      "summary": "Chuyên gia cho rằng tăng năng suất lao động cần phải đi đôi với việc chia sẻ lợi ích qua lương, thưởng và cơ hội nghề nghiệp.",
      "impact": "Tham khảo",
@@ -1454,6 +1482,25 @@
        "title": "Chuyên gia: Tăng năng suất cần gắn liền với lương, thưởng",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/chuyen-gia-tang-nang-suat-can-gan-lien-voi-luong-thuong-5159783.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Siêu thị Mỹ lao đao khi người nghèo bị cắt giảm tem phiếu thực phẩm",
+     "summary": "Siêu thị Mario’s Westside Market gặp khó khăn khi chương trình trợ cấp tem phiếu thực phẩm cho người nghèo bị cắt giảm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "0032202d4de6",
+       "t": "2026-12-25T21:00:00+00:00",
+       "title": "Siêu thị Mỹ lao đao khi người nghèo bị cắt giảm tem phiếu thực phẩm",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/sieu-thi-my-lao-dao-khi-nguoi-ngheo-bi-cat-giam-tem-phieu-thuc-pham-5160098.html"
       }
      ],
      "important": false
@@ -1504,7 +1551,7 @@
      "important": false
     }
    ],
-   "sig": "9|2|2026-12-26T13:28:35+00:00",
+   "sig": "9|1|2026-12-26T13:28:35+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1601,7 +1648,7 @@
     },
     {
      "title": "Bruce Willis sống chung bệnh sa sút trí tuệ",
-     "summary": "Tài tử loạt \"Die Hard\" Bruce Willis mất dần khả năng giao tiếp nên vợ con phải tìm cách giữ cho ông sự kết nối, tinh thần lạc quan.",
+     "summary": "Tài tử Bruce Willis đang phải sống chung với bệnh sa sút trí tuệ và mất dần khả năng giao tiếp.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1721,9 +1768,9 @@
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 26,
-   "prev": 30,
-   "week": 154,
+   "count": 27,
+   "prev": 29,
+   "week": 155,
    "days": [
     26,
     22,
@@ -1731,10 +1778,10 @@
     25,
     28,
     28,
-    3
+    4
    ],
-   "outlets": 2,
-   "important": 1,
+   "outlets": 1,
+   "important": 0,
    "action": 2,
    "keywords": [
     [
@@ -1763,40 +1810,11 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 26 tin, tương đương hôm qua (30 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: 'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước' (2 báo).",
+    "Trong 24 giờ qua có 27 tin, tương đương hôm qua (29 tin).",
     "2 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
     "Cụm từ xuất hiện nhiều: tp hcm (9), giáng sinh (6), nút giao (4), năm 2026 (4)."
    ],
    "stories": [
-    {
-     "title": "'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước'",
-     "summary": "Đại tướng Phan Văn Giang nhấn mạnh cần xem khu vực biên giới đất liền là không gian phát triển và kết nối chiến lược của đất nước.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "b74edb7be04c-1",
-       "t": "2026-12-26T05:10:00+00:00",
-       "title": "Bộ trưởng Quốc phòng Nhật Bản thừa nhận thiếu sót liên quan đến cái chết của binh sĩ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "b74edb7be04c",
-       "t": "2026-12-26T14:17:33+00:00",
-       "title": "'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước'",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/khu-vuc-bien-gioi-la-khong-gian-phat-trien-va-ket-noi-chien-luoc-cua-dat-nuoc-5160577.html"
-      }
-     ],
-     "important": true
-    },
     {
      "title": "Thủ tướng yêu cầu giảm chi phí logistics, tăng tốc giải ngân đầu tư công",
      "summary": "Thủ tướng yêu cầu giảm chi phí logistics và tăng tốc giải ngân đầu tư công nhằm tăng sức cạnh tranh kinh tế.",
@@ -1836,6 +1854,25 @@
      "important": true
     },
     {
+     "title": "'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước'",
+     "summary": "Đại tướng Phan Văn Giang nhấn mạnh cần xem khu vực biên giới đất liền là không gian phát triển và kết nối chiến lược của đất nước.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "b74edb7be04c",
+       "t": "2026-12-26T14:17:33+00:00",
+       "title": "'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước'",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/khu-vuc-bien-gioi-la-khong-gian-phat-trien-va-ket-noi-chien-luoc-cua-dat-nuoc-5160577.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Rào chắn đoạn quốc lộ 1A một năm để xây nút giao Olympic",
      "summary": "Hơn 1 km quốc lộ 1A sẽ bị rào chắn từ ngày 26/12 để thi công nút giao Olympic, yêu cầu phương tiện đi đường tránh.",
      "impact": "Tham khảo",
@@ -1857,6 +1894,25 @@
        "title": "Rào chắn đoạn quốc lộ 1 một năm để xây nút giao Olympic",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/rao-chan-doan-quoc-lo-1-mot-nam-de-xay-nut-giao-olympic-5160359.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Tuốt lá đào Nhật Tân phục vụ Tết Nguyên đán",
+     "summary": "Nông dân làng đào Nhật Tân tất bật tuốt lá trước Tết Nguyên đán 40 ngày để đào nở hoa đồng loạt đúng dịp Tết.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "52231973609a",
+       "t": "2026-12-26T21:00:00+00:00",
+       "title": "Tuốt lá đào Nhật Tân phục vụ Tết Nguyên đán",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tuot-la-dao-nhat-tan-phuc-vu-tet-nguyen-dan-5160573.html"
       }
      ],
      "important": false
@@ -1917,28 +1973,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Khoác áo mới cho điểm trường vùng cao Lai Châu",
-     "summary": "Gần 90 học sinh người Mông tại điểm trường Tô Y Phìn đã nhận được các phòng học mới và nhà vệ sinh được cải tạo.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "acaa7de0330a",
-       "t": "2026-12-26T16:53:28+00:00",
-       "title": "Khoác áo mới cho điểm trường vùng cao Lai Châu",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/khoac-ao-moi-cho-diem-truong-vung-cao-lai-chau-5160598.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "83|26|2026-12-26T17:00:00+00:00",
+   "sig": "84|27|2026-12-26T21:00:00+00:00",
    "ai": null
   }
  ]

@@ -41,18 +41,57 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-26T18:00:05.374801+00:00",
+ "updated": "2026-12-26T21:41:39.980851+00:00",
  "window_hours": 24,
- "n_items": 43,
- "sig": "21d9d20fd2c3",
+ "n_items": 45,
+ "sig": "f43fe1c99b88",
  "model": "gemini-3.5-flash-lite",
- "headline": null,
+ "headline": "Thủ tướng yêu cầu tháo gỡ vướng mắc thuế cho kiều bào và chi trả gộp lương hưu trước Tết. Trong khi đó, xung đột tại Ukraine và Trung Đông tiếp tục leo thang.",
  "stories": [
   {
-   "title": "Nga tập kích Kyiv và các diễn biến quân sự quốc tế",
-   "summary": "Sau khi lệnh ngừng bắn Giáng sinh hết hạn, thủ đô Kyiv của Ukraine đã rung chuyển bởi các đợt tấn công tên lửa gây nổ lớn. Trong khi đó, Phần Lan đang mở cuộc điều tra về vụ nghi vấn máy bay quân sự Nga vi phạm lãnh thổ và không phận nước này.",
+   "title": "Chỉ đạo về chính sách xã hội và kinh tế dịp Tết",
+   "summary": "Thủ tướng yêu cầu khẩn trương tháo gỡ vướng mắc về thuế để kiều bào yên tâm về nước đón Tết và chỉ đạo Bảo hiểm xã hội Việt Nam chi trả gộp lương hưu, trợ cấp tháng 1 và tháng 2 vào kỳ chi trả tháng 1/2027.",
+   "impact": "Cần hành động",
+   "impact_reason": "Liên quan trực tiếp đến lịch chi trả lương hưu và thủ tục thuế của người dân và kiều bào.",
+   "sector": "doi-song",
+   "section": 1,
+   "outlets": [
+    "VnExpress"
+   ],
+   "important": true,
+   "lines": [
+    "Chính phủ chỉ đạo chi trả gộp tiền lương hưu trước kỳ nghỉ lễ.",
+    "Thủ tướng ban hành chỉ thị về việc tổ chức Tết Nguyên đán.",
+    "Hoạt động này nhằm bảo đảm an sinh xã hội cho người dân.",
+    "Nhiều cơ quan nhà nước được giao nhiệm vụ chuẩn bị dịp lễ.",
+    "Bộ Tài chính cùng các đơn vị sắp xếp nguồn ngân sách hỗ trợ.",
+    "Thị trường hàng hóa và nhiên liệu phải đảm bảo nguồn cung.",
+    "Hàng triệu người thuộc diện thụ hưởng sẽ nhận tiền vào tháng tới."
+   ],
+   "say": "Chỉ đạo về chính sách xã hội và kinh tế dịp Tết. Chính phủ chỉ đạo chi trả gộp tiền lương hưu trước kỳ nghỉ lễ. Thủ tướng ban hành chỉ thị về việc tổ chức Tết Nguyên đán. Hoạt động này nhằm bảo đảm an sinh xã hội cho người dân. Nhiều cơ quan nhà nước được giao nhiệm vụ chuẩn bị dịp lễ. Bộ Tài chính cùng các đơn vị sắp xếp nguồn ngân sách hỗ trợ. Thị trường hàng hóa và nhiên liệu phải đảm bảo nguồn cung. Hàng triệu người thuộc diện thụ hưởng sẽ nhận tiền vào tháng tới.",
+   "words": 104,
+   "items": [
+    {
+     "id": "f8d388b8c16f",
+     "t": "2026-12-26T13:28:35+00:00",
+     "title": "Trả gộp hai tháng lương hưu trước Tết Đinh Mùi",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tra-gop-hai-thang-luong-huu-truoc-tet-dinh-mui-5160570.html"
+    },
+    {
+     "id": "0f2d7f5eac60",
+     "t": "2026-12-26T16:13:10+00:00",
+     "title": "Thủ tướng: Khẩn trương tháo gỡ vướng mắc về thuế để kiều bào hồi hương đón Tết",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/thu-tuong-khan-truong-thao-go-vuong-mac-ve-thue-de-kieu-bao-hoi-huong-don-tet-5160589.html"
+    }
+   ]
+  },
+  {
+   "title": "Xung đột và căng thẳng quốc tế tại Nga và Ukraine",
+   "summary": "Sau khi lệnh ngừng bắn Giáng sinh hết hạn, Nga đã phóng tên lửa tấn công Kyiv gây ra nhiều tiếng nổ lớn và làm sáng rực bầu trời thủ đô Ukraine. Đồng thời, Phần Lan đang mở cuộc điều tra cáo buộc Nga vi phạm không phận mới.",
    "impact": "Tham khảo",
-   "impact_reason": "Cập nhật các vụ tấn công quân sự và tranh chấp không phận tại quốc tế.",
+   "impact_reason": "Cập nhật tình hình chiến sự và các vụ vi phạm không phận quốc tế.",
    "sector": "chien-su",
    "section": 1,
    "outlets": [
@@ -61,14 +100,16 @@
    ],
    "important": false,
    "lines": [
-    "Thủ đô Kyiv bị tên lửa đạn đạo tấn công ngay sau khi lệnh ngừng bắn kết thúc.",
-    "Cơ sở hạ tầng trọng yếu trúng đòn khiến nhiều khu vực mất nguồn nước sinh hoạt.",
-    "Giới chức địa phương ghi nhận ít nhất mười một người bị thương trong đợt kích động.",
-    "Hai bên tham chiến từng cáo buộc lẫn nhau vi phạm thỏa thuận tạm hoãn giao tranh.",
-    "Phần Lan đồng thời thông báo về nghi vấn máy bay nước ngoài vi phạm không phận.",
-    "Chuyên gia kỹ thuật đang khẩn trương khắc phục sự cố cấp nước cho người dân."
+    "Phần Lan cáo buộc máy bay quân sự Nga vi phạm không phận.",
+    "Sự việc xảy ra trên vịnh Phần Lan gần thành phố Porvoo.",
+    "Giới chức quốc phòng và Tổng thống Phần Lan trực tiếp xử lý.",
+    "Một tên lửa hành trình từng bị bắn hạ trước đó vài ngày.",
+    "Nguyên nhân do máy bay và vật thể bay xâm phạm biên giới.",
+    "Nhiều đồng minh phương Tây lên án mạnh mẽ hành động này.",
+    "Nga chưa đưa ra bình luận chính thức về các sự cố trên.",
+    "Phần Lan và NATO sẽ tiếp tục củng cố hệ thống phòng thủ."
    ],
-   "say": "Nga tập kích Kyiv và các diễn biến quân sự quốc tế. Thủ đô Kyiv bị tên lửa đạn đạo tấn công ngay sau khi lệnh ngừng bắn kết thúc. Cơ sở hạ tầng trọng yếu trúng đòn khiến nhiều khu vực mất nguồn nước sinh hoạt. Giới chức địa phương ghi nhận ít nhất mười một người bị thương trong đợt kích động. Hai bên tham chiến từng cáo buộc lẫn nhau vi phạm thỏa thuận tạm hoãn giao tranh. Phần Lan đồng thời thông báo về nghi vấn máy bay nước ngoài vi phạm không phận. Chuyên gia kỹ thuật đang khẩn trương khắc phục sự cố cấp nước cho người dân.",
+   "say": "Xung đột và căng thẳng quốc tế tại Nga và Ukraine. Phần Lan cáo buộc máy bay quân sự Nga vi phạm không phận. Sự việc xảy ra trên vịnh Phần Lan gần thành phố Porvoo. Giới chức quốc phòng và Tổng thống Phần Lan trực tiếp xử lý. Một tên lửa hành trình từng bị bắn hạ trước đó vài ngày. Nguyên nhân do máy bay và vật thể bay xâm phạm biên giới. Nhiều đồng minh phương Tây lên án mạnh mẽ hành động này. Nga chưa đưa ra bình luận chính thức về các sự cố trên. Phần Lan và Na tô sẽ tiếp tục củng cố hệ thống phòng thủ.",
    "words": 114,
    "items": [
     {
@@ -109,106 +150,57 @@
    ]
   },
   {
-   "title": "Chỉ đạo mới về chi trả lương hưu và tháo gỡ vướng mắc thuế",
-   "summary": "Thủ tướng yêu cầu Bảo hiểm xã hội Việt Nam chi trả gộp lương hưu và trợ cấp tháng 1 và tháng 2 vào kỳ chi trả tháng 1/2027 trước Tết Đinh Mùi. Đồng thời, Thủ tướng cũng yêu cầu khẩn trương tháo gỡ các vướng mắc về thuế để kiều bào yên tâm về nước đón Tết.",
+   "title": "Tai nạn và sự cố giao thông, hạ tầng trong nước",
+   "summary": "Tại Vũng Tàu, một thang máy khách sạn rơi từ tầng 9 làm 7 người bị thương. Trong khi đó, một cần cẩu cao hơn 15 m tại TP HCM đổ ra đường đè người đi xe máy bị thương nặng, và một ô tô 5 chỗ đi vào đường cấm bị tàu hỏa tông.",
    "impact": "Nên biết",
-   "impact_reason": "Liên quan trực tiếp đến lịch chi trả lương hưu và chính sách thuế đón Tết của kiều bào.",
-   "sector": "doi-song",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": true,
-   "lines": [
-    "Chính phủ chỉ đạo chi trả gộp tiền lương hưu trước kỳ nghỉ lễ.",
-    "Thủ tướng ban hành chỉ thị về việc tổ chức Tết Nguyên đán.",
-    "Hoạt động này nhằm bảo đảm an sinh xã hội cho người dân.",
-    "Nhiều cơ quan nhà nước được giao nhiệm vụ chuẩn bị dịp lễ.",
-    "Bộ Tài chính cùng các đơn vị sắp xếp nguồn ngân sách hỗ trợ.",
-    "Thị trường hàng hóa và nhiên liệu phải đảm bảo nguồn cung.",
-    "Hàng triệu người thuộc diện thụ hưởng sẽ nhận tiền vào tháng tới."
-   ],
-   "say": "Chỉ đạo mới về chi trả lương hưu và tháo gỡ vướng mắc thuế. Chính phủ chỉ đạo chi trả gộp tiền lương hưu trước kỳ nghỉ lễ. Thủ tướng ban hành chỉ thị về việc tổ chức Tết Nguyên đán. Hoạt động này nhằm bảo đảm an sinh xã hội cho người dân. Nhiều cơ quan nhà nước được giao nhiệm vụ chuẩn bị dịp lễ. Bộ Tài chính cùng các đơn vị sắp xếp nguồn ngân sách hỗ trợ. Thị trường hàng hóa và nhiên liệu phải đảm bảo nguồn cung. Hàng triệu người thuộc diện thụ hưởng sẽ nhận tiền vào tháng tới.",
-   "words": 106,
-   "items": [
-    {
-     "id": "f8d388b8c16f",
-     "t": "2026-12-26T13:28:35+00:00",
-     "title": "Trả gộp hai tháng lương hưu trước Tết Đinh Mùi",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tra-gop-hai-thang-luong-huu-truoc-tet-dinh-mui-5160570.html"
-    },
-    {
-     "id": "0f2d7f5eac60",
-     "t": "2026-12-26T16:13:10+00:00",
-     "title": "Thủ tướng: Khẩn trương tháo gỡ vướng mắc về thuế để kiều bào hồi hương đón Tết",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/thu-tuong-khan-truong-thao-go-vuong-mac-ve-thue-de-kieu-bao-hoi-huong-don-tet-5160589.html"
-    }
-   ]
-  },
-  {
-   "title": "Phát triển hạ tầng giao thông và đầu tư công",
-   "summary": "Thủ tướng yêu cầu giảm chi phí logistics và tăng tốc giải ngân đầu tư công để tăng sức cạnh tranh kinh tế. Trong năm 2026, nước ta sẽ đưa vào khai thác thêm gần 400 km cao tốc, khởi công 7 tuyến đường sắt đô thị và chuẩn bị thông xe toàn tuyến cao tốc Biên Hòa - Vũng Tàu trước 31/12.",
-   "impact": "Tham khảo",
-   "impact_reason": "Thông tin về tiến độ các dự án hạ tầng giao thông trọng điểm và định hướng kinh tế.",
-   "sector": "xay-dung",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": false,
-   "lines": [
-    "Thủ tướng yêu cầu giảm chi phí logistics trong năm 2027.",
-    "Phát biểu này được đưa ra tại hội nghị tổng kết ngành xây dựng.",
-    "Chi phí logistics nội địa hiện đang ở mức cao hơn quốc tế.",
-    "Thủ tướng yêu cầu cắt giảm thủ tục hải quan và thuế phức tạp.",
-    "Mục tiêu đặt ra là hoàn thành giải ngân 100% vốn đầu tư công.",
-    "Nhiều dự án giao thông trọng điểm quốc gia cần tập trung nguồn lực.",
-    "Các tập đoàn tư nhân đề xuất giải pháp huy động vốn và tháo gỡ vướng mắc.",
-    "Doanh nghiệp kiến nghị áp dụng quy trình thẩm định rút gọn cho dự án."
-   ],
-   "say": "Phát triển hạ tầng giao thông và đầu tư công. Thủ tướng yêu cầu giảm chi phí logistics trong năm 2027. Phát biểu này được đưa ra tại hội nghị tổng kết ngành xây dựng. Chi phí logistics nội địa hiện đang ở mức cao hơn quốc tế. Thủ tướng yêu cầu cắt giảm thủ tục hải quan và thuế phức tạp. Mục tiêu đặt ra là hoàn thành giải ngân 100 phần trăm vốn đầu tư công. Nhiều dự án giao thông trọng điểm quốc gia cần tập trung nguồn lực. Các tập đoàn tư nhân đề xuất giải pháp huy động vốn và tháo gỡ vướng mắc. Doanh nghiệp kiến nghị áp dụng quy trình thẩm định rút gọn cho dự án.",
-   "words": 124,
-   "items": [
-    {
-     "id": "b181a06f3683",
-     "t": "2026-12-26T03:13:27+00:00",
-     "title": "Cao tốc Biên Hòa - Vũng Tàu thông xe toàn tuyến trước 31/12",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/cao-toc-bien-hoa-vung-tau-thong-xe-toan-tuyen-truoc-31-12-5160406.html"
-    },
-    {
-     "id": "ddbb22c7ce0c",
-     "t": "2026-12-26T03:15:12+00:00",
-     "title": "Năm 2026 thêm gần 400 km cao tốc, khởi công 7 tuyến metro",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/nam-2026-them-gan-400-km-cao-toc-khoi-cong-7-tuyen-metro-5160422.html"
-    },
-    {
-     "id": "da0055a0828b",
-     "t": "2026-12-26T09:07:33+00:00",
-     "title": "Thủ tướng yêu cầu giảm chi phí logistics, tăng tốc giải ngân đầu tư công",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thu-tuong-yeu-cau-giam-chi-phi-logistics-tang-toc-giai-ngan-dau-tu-cong-5160499.html"
-    }
-   ]
-  },
-  {
-   "title": "Sự cố tai nạn và thiên tai tại các địa phương",
-   "summary": "Tại Vũng Tàu, một thang máy khách sạn rơi từ tầng 9 xuống tầng trệt làm 7 người bị thương. Tại TP HCM, một cần cẩu đổ ra đường đè người đi xe máy bị thương nặng và triều cường dâng cao làm vỡ bờ bao Thanh Đa ngập nhà dân; trong khi đó tại Ecuador, lở đất do mưa lớn đã làm ít nhất 17 người thiệt mạng.",
-   "impact": "Nên biết",
-   "impact_reason": "Cảnh báo về các sự cố tai nạn lao động, giao thông và thiên tai nguy hiểm.",
+   "impact_reason": "Cảnh báo về các sự cố tai nạn lao động và giao thông nguy hiểm.",
    "sector": "tin-khac",
    "section": 1,
    "outlets": [
-    "BBC",
     "VnExpress"
    ],
    "important": true,
    "lines": null,
-   "say": "Sự cố tai nạn và thiên tai tại các địa phương. Tại Vũng Tàu, một thang máy khách sạn rơi từ tầng 9 xuống tầng trệt làm 7 người bị thương. Tại Thành phố Hồ Chí Minh, một cần cẩu đổ ra đường đè người đi xe máy bị thương nặng và triều cường dâng cao làm vỡ bờ bao Thanh Đa ngập nhà dân, trong khi đó tại Ecuador, lở đất do mưa lớn đã làm ít nhất 17 người thiệt mạng.",
-   "words": 83,
+   "say": "Tai nạn và sự cố giao thông, hạ tầng trong nước. Tại Vũng Tàu, một thang máy khách sạn rơi từ tầng 9 làm 7 người bị thương. Trong khi đó, một cần cẩu cao hơn 15 m tại Thành phố Hồ Chí Minh đổ ra đường đè người đi xe máy bị thương nặng, và một ô tô 5 chỗ đi vào đường cấm bị tàu hỏa tông.",
+   "words": 69,
+   "items": [
+    {
+     "id": "b2056b1d9ed5",
+     "t": "2026-12-26T04:21:49+00:00",
+     "title": "Cần cẩu đổ ra đường, đè người đi xe máy ở TP HCM",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/can-cau-sap-de-bep-xe-may-nguoi-dan-ong-bi-thuong-nang-5160472.html"
+    },
+    {
+     "id": "01d8b66010f7",
+     "t": "2026-12-26T07:41:59+00:00",
+     "title": "Ôtô 5 chỗ bị tàu hỏa tông khi đi vào đường cấm",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/oto-5-cho-bi-tau-hoa-tong-khi-di-vao-duong-cam-5160518.html"
+    },
+    {
+     "id": "8f916055c557",
+     "t": "2026-12-26T13:50:47+00:00",
+     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html"
+    }
+   ]
+  },
+  {
+   "title": "Tình hình thời tiết và thiên tai tại các địa phương",
+   "summary": "Đợt không khí lạnh mạnh khiến nhiệt độ giảm sâu, làm băng phủ kín từ độ cao 2.400 m lên đỉnh Fansipan. Tại TP HCM, triều cường dâng cao làm vỡ bờ bao Thanh Đa khiến nước tràn vào khu dân cư và ngập sâu nhiều nhà dân.",
+   "impact": "Nên biết",
+   "impact_reason": "Ảnh hưởng trực tiếp đến đời sống sinh hoạt và di chuyển của người dân do thời tiết cực đoan.",
+   "sector": "tin-khac",
+   "section": 1,
+   "outlets": [
+    "VnExpress"
+   ],
+   "important": true,
+   "lines": null,
+   "say": "Tình hình thời tiết và thiên tai tại các địa phương. Đợt không khí lạnh mạnh khiến nhiệt độ giảm sâu, làm băng phủ kín từ độ cao 2400 m lên đỉnh Fansipan. Tại Thành phố Hồ Chí Minh, triều cường dâng cao làm vỡ bờ bao Thanh Đa khiến nước tràn vào khu dân cư và ngập sâu nhiều nhà dân.",
+   "words": 62,
    "items": [
     {
      "id": "372f859eb3b8",
@@ -218,25 +210,11 @@
      "url": "https://vnexpress.net/vo-bo-bao-thanh-da-nuoc-tran-vao-khu-dan-cu-tp-hcm-5160398.html"
     },
     {
-     "id": "08b269ed200c",
-     "t": "2026-12-26T03:50:18+00:00",
-     "title": "Lực lượng cứu hộ tìm kiếm người sống sót sau vụ lở đất chết người ở Ecuador",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "b2056b1d9ed5",
-     "t": "2026-12-26T04:21:49+00:00",
-     "title": "Cần cẩu đổ ra đường, đè người đi xe máy ở TP HCM",
+     "id": "94ae302f0c25",
+     "t": "2026-12-26T11:24:49+00:00",
+     "title": "Băng phủ kín đỉnh Fansipan",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/can-cau-sap-de-bep-xe-may-nguoi-dan-ong-bi-thuong-nang-5160472.html"
-    },
-    {
-     "id": "8f916055c557",
-     "t": "2026-12-26T13:50:47+00:00",
-     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html"
+     "url": "https://vnexpress.net/bang-phu-kin-dinh-fansipan-5160551.html"
     }
    ]
   }
