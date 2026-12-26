@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:41:05.747126+00:00",
+ "updated": "2026-12-26T12:51:17.389635+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00"
+   "last_ok": "2026-12-26T12:51:17.389635+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,16 +16,16 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00"
+   "last_ok": "2026-12-26T12:51:17.389635+00:00"
   },
   {
    "id": "vnexpress-sohoa",
    "name": "VnExpress - Số hóa",
    "status": "ok",
-   "items": 19,
+   "items": 18,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00",
-   "filtered": 11
+   "last_ok": "2026-12-26T12:51:17.389635+00:00",
+   "filtered": 12
   },
   {
    "id": "tuoitre-thoisu",
@@ -33,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00"
+   "last_ok": "2026-12-26T12:51:17.389635+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,16 +41,16 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00"
+   "last_ok": "2026-12-26T12:51:17.389635+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 9,
+   "items": 10,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00",
-   "filtered": 14
+   "last_ok": "2026-12-26T12:51:17.389635+00:00",
+   "filtered": 16
   },
   {
    "id": "vnexpress-phapluat",
@@ -58,7 +58,7 @@
    "status": "ok",
    "items": 2,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00",
+   "last_ok": "2026-12-26T12:51:17.389635+00:00",
    "filtered": 28
   },
   {
@@ -67,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00"
+   "last_ok": "2026-12-26T12:51:17.389635+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00"
+   "last_ok": "2026-12-26T12:51:17.389635+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,39 +83,45 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-26T05:41:05.747126+00:00"
+   "last_ok": "2026-12-26T12:51:17.389635+00:00"
   }
  ],
  "counts": {
-  "1": 357,
+  "1": 365,
   "2": 4,
-  "3": 90
+  "3": 91
  },
  "warnings": [],
  "ai": {
   "enabled": true,
   "key": true,
-  "model": null,
-  "requests": 1,
-  "done": 0,
+  "model": "gemini-3.5-flash-lite",
+  "requests": 3,
+  "done": 24,
   "failed": 0,
-  "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+  "note": "",
   "long": {
    "enabled": true,
-   "done": 15,
-   "failed": 1,
-   "pending": 24,
-   "requests": 8,
+   "done": 2,
+   "failed": 0,
+   "pending": 22,
+   "requests": 2,
    "model": "gemini-3.5-flash-lite",
-   "note": "Chưa tóm tắt được 1 bài: 1 bài không tải được nội dung (báo chặn hoặc bài quá ngắn), 0 bài bản AI không đạt kiểm tra, 0 bài AI trả sai định dạng."
+   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
   },
   "digest": {
-   "status": "ok",
-   "stories": 4,
-   "n_items": 59,
-   "note": "",
+   "status": "failed",
+   "stories": 0,
+   "n_items": 48,
+   "note": "AI trả về bản tin không đạt kiểm tra, giữ bản tin cũ",
    "requests": 1,
    "model": "gemini-3.5-flash-lite"
+  },
+  "bantin": {
+   "status": "ok",
+   "stories": 56,
+   "n_items": 62,
+   "note": ""
   },
   "sectors": {
    "status": "ok",
@@ -123,12 +129,12 @@
    "note": ""
   },
   "sectors_ai": {
-   "status": "ok",
-   "done": 2,
+   "status": "skipped",
+   "done": 0,
    "failed": 0,
-   "note": "",
-   "requests": 2,
-   "model": "gemini-3.5-flash-lite"
+   "note": "Lỗi tạm thời khi gọi AI: 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+   "requests": 1,
+   "model": null
   }
  }
 }
