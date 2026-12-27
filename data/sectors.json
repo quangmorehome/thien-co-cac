@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27T08:42:09.581285+00:00",
+ "updated": "2026-12-27T16:01:53.135315+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
-   "count": 2,
-   "prev": 3,
-   "week": 16,
+   "count": 3,
+   "prev": 0,
+   "week": 17,
    "days": [
     3,
     4,
@@ -15,7 +15,7 @@
     1,
     4,
     1,
-    1
+    2
    ],
    "outlets": 1,
    "important": 1,
@@ -28,16 +28,12 @@
     [
      "kinh tế",
      2
-    ],
-    [
-     "ngân hàng",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (3 tin).",
+    "Trong 24 giờ qua có 3 tin, mảng này vừa có tin trở lại sau một ngày trống.",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: cảnh báo (2), kinh tế (2), ngân hàng (2)."
+    "Cụm từ xuất hiện nhiều: cảnh báo (2), kinh tế (2)."
    ],
    "stories": [
     {
@@ -79,6 +75,25 @@
      "important": true
     },
     {
+     "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
+     "summary": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu, trong khi Trump thừa nhận đạo luật chip có khả năng gây ra chiến tranh thương mại lớn.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "90aff02431b9",
+       "t": "2026-12-25T14:01:20+00:00",
+       "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Các ngân hàng Canada tìm cách xoa dịu lo ngại thiếu hụt tiền mặt sau cảnh báo tấn công mạng",
      "summary": "Một số người dân Canada gặp khó khăn khi rút tiền mặt sau khi Ottawa khuyến nghị giữ lại tiền dự phòng do lo ngại sự cố mạng hoặc gián đoạn ngân hàng trực tuyến.",
      "impact": "Tham khảo",
@@ -98,20 +113,20 @@
      "important": false
     },
     {
-     "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
-     "summary": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu, trong khi Trump thừa nhận đạo luật chip có khả năng gây ra chiến tranh thương mại lớn.",
+     "title": "Elon Musk tặng thêm cổ phiếu SpaceX cho trẻ em Mỹ",
+     "summary": "Tỷ phú Elon Musk thông báo SpaceX sẽ chuyển thêm hai cổ phiếu cho mỗi trẻ em Mỹ có tài khoản đầu tư Trump Accounts.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC"
+      "VnExpress"
      ],
      "items": [
       {
-       "id": "90aff02431b9",
-       "t": "2026-12-25T14:01:20+00:00",
-       "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+       "id": "8d24fe50a3d6",
+       "t": "2026-12-27T08:41:05+00:00",
+       "title": "Elon Musk tặng thêm cổ phiếu SpaceX cho trẻ em Mỹ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/elon-musk-tang-them-co-phieu-spacex-cho-tre-em-my-5160742.html"
       }
      ],
      "important": false
@@ -153,37 +168,18 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Nhân viên Ngân hàng Hàn Quốc cạo đầu để phản đối chuyển trụ sở",
-     "summary": "Hai thành viên công đoàn Ngân hàng Hàn Quốc đã cạo đầu để phản đối kế hoạch chuyển trụ sở chính ra xa 120 km.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "0a9f8e429063",
-       "t": "2026-12-24T10:39:24+00:00",
-       "title": "Nhân viên Ngân hàng Hàn Quốc cạo đầu để phản đối chuyển trụ sở",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nhan-vien-ngan-hang-han-quoc-cao-dau-de-phan-doi-chuyen-tru-so-5159763.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "7|2|2026-12-27T03:20:04+00:00",
+   "sig": "7|3|2026-12-27T08:41:05+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 20,
-   "prev": 28,
-   "week": 195,
+   "count": 23,
+   "prev": 23,
+   "week": 202,
    "days": [
     25,
     31,
@@ -191,19 +187,19 @@
     24,
     39,
     24,
-    14
+    21
    ],
    "outlets": 2,
-   "important": 1,
+   "important": 2,
    "action": 0,
    "keywords": [
     [
      "giáng sinh",
-     11
+     10
     ],
     [
      "trung quốc",
-     10
+     8
     ],
     [
      "lệnh ngừng",
@@ -223,34 +219,15 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 20 tin, tương đương hôm qua (28 tin).",
+    "Trong 24 giờ qua có 23 tin, tương đương hôm qua (23 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự (2 báo).",
-    "Cụm từ xuất hiện nhiều: giáng sinh (11), trung quốc (10), lệnh ngừng (7), ngừng bắn (7)."
+    "Chuyện được nhiều báo đưa nhất: Tại sao căng thẳng giữa Mỹ và Cuba lại cao trào vào lúc này? (2 báo).",
+    "Cụm từ xuất hiện nhiều: giáng sinh (10), trung quốc (8), lệnh ngừng (7), ngừng bắn (7)."
    ],
    "stories": [
     {
-     "title": "Chỉ huy quân sự cấp cao của Hezbollah là mục tiêu trong cuộc không kích, Israel cho biết",
-     "summary": "Israel thông báo nhắm mục tiêu vào chỉ huy quân sự cấp cao của Hezbollah trong một cuộc không kích.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "9f92ca6717ab",
-       "t": "2026-12-27T06:48:17+00:00",
-       "title": "Chỉ huy quân sự cấp cao của Hezbollah là mục tiêu trong cuộc không kích, Israel cho biết",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự",
-     "summary": "Đại sứ Cuba tại LHQ Guzman cho hay đất nước ông sẵn sàng đối phó mọi hành động quân sự tiềm tàng dù vẫn ưu tiên đối thoại. Theo BBC: Đại sứ Mỹ nhận xét chế độ Cuba đang lung lay trong bối cảnh có suy đoán Mỹ cân nhắc hành động quân sự.",
+     "title": "Tại sao căng thẳng giữa Mỹ và Cuba lại cao trào vào lúc này?",
+     "summary": "Các lệnh trừng phạt kinh tế và lời đe dọa hành động quân sự gia tăng từ phía Trump đã đẩy căng thẳng giữa Mỹ và Cuba lên mức cao mới. Theo VnExpress: Đại sứ Cuba tại LHQ Guzman cho hay đất nước ông sẵn sàng đối phó mọi hành động quân sự tiềm tàng dù vẫn ưu tiên đối thoại.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -266,9 +243,9 @@
        "url": "https://vnexpress.net/dai-su-cuba-chung-toi-san-sang-doi-pho-moi-hanh-dong-quan-su-5160185.html"
       },
       {
-       "id": "4b5c0a2a5266-1",
+       "id": "151b67d0e904",
        "t": "2026-12-26T17:10:46+00:00",
-       "title": "Tại sao căng thẳng giữa Mỹ và Cuba hiện đang ở mức cao?",
+       "title": "Tại sao căng thẳng giữa Mỹ và Cuba lại cao trào vào lúc này?",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
       },
@@ -281,6 +258,105 @@
       }
      ],
      "important": true
+    },
+    {
+     "title": "Ukraine lần đầu tập kích Nga bằng tên lửa đạn đạo nội địa",
+     "summary": "Tổng thống Zelensky cho biết Ukraine lần đầu dùng vũ khí nội địa, bao gồm tên lửa đạn đạo, để tập kích lãnh thổ Nga.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "65a22355fb26",
+       "t": "2026-12-27T14:28:31+00:00",
+       "title": "Ukraine lần đầu tập kích Nga bằng tên lửa đạn đạo nội địa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-lan-dau-tap-kich-nga-bang-ten-lua-dan-dao-noi-dia-5160782.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Chỉ huy quân sự cấp cao của Hezbollah là mục tiêu trong cuộc không kích, Israel cho biết",
+     "summary": "Israel thông báo nhắm mục tiêu vào chỉ huy quân sự cấp cao của Hezbollah trong một cuộc không kích.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "9f92ca6717ab",
+       "t": "2026-12-27T12:53:59+00:00",
+       "title": "Chỉ huy quân sự cấp cao của Hezbollah là mục tiêu trong cuộc không kích, Israel cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Hai phụ nữ thiệt mạng do mảnh vỡ tên lửa Houthi bị đánh chặn ở Riyadh, giới chức cho biết",
+     "summary": "Giới chức cho biết hai phụ nữ đã thiệt mạng ở Riyadh do mảnh vỡ từ tên lửa của lực lượng Houthi bị đánh chặn. Theo VnExpress: Một người phụ nữ Ukraine suýt thiệt mạng khi mảnh vỡ bốc cháy từ UAV Nga rơi xuống cách cô chưa đầy 2 m.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "5b73a7de6f70",
+       "t": "2026-12-24T23:01:50+00:00",
+       "title": "Cô gái Ukraine thoát chết trong gang tấc trước mảnh vỡ UAV Nga",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/co-gai-ukraine-thoat-chet-trong-gang-tac-truoc-manh-vo-uav-nga-5159845.html"
+      },
+      {
+       "id": "109ee98725bf",
+       "t": "2026-12-27T12:01:12+00:00",
+       "title": "Hai phụ nữ thiệt mạng do mảnh vỡ tên lửa Houthi bị đánh chặn ở Riyadh, giới chức cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Ông Netanyahu kêu gọi người ủng hộ tiếp tục biểu tình",
+     "summary": "Cựu thủ tướng Israel Benjamin Netanyahu kêu gọi người ủng hộ tổ chức biểu tình mới, gây lo ngại bùng phát bạo lực. Theo BBC: Cảnh sát đã dùng lựu đạn choáng và vòi rồng trấn áp người biểu tình tại Tel Aviv trong bối cảnh cựu Thủ tướng Benjamin Netanyahu tuyên bố các cuộc biểu tình sẽ tiếp tục.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "01390c26768b",
+       "t": "2026-12-26T12:12:50+00:00",
+       "title": "Ông Netanyahu kêu gọi người ủng hộ tiếp tục biểu tình",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-netanyahu-keu-goi-nguoi-ung-ho-tiep-tuc-bieu-tinh-5160562.html"
+      },
+      {
+       "id": "0bf00180bd64",
+       "t": "2026-12-27T07:19:30+00:00",
+       "title": "Biểu tình biến thành bạo loạn ở Israel, hơn 70 người bị thương",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/bieu-tinh-bien-thanh-bao-loan-o-israel-hon-70-nguoi-bi-thuong-5160674.html"
+      },
+      {
+       "id": "f5212fcafaa6",
+       "t": "2026-12-27T07:58:57+00:00",
+       "title": "Cảnh sát sử dụng lựu đạn choáng và vòi rồng nhắm vào người biểu tình ở Tel Aviv",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     },
     {
      "title": "'UAV Nga' xâm nhập vùng trời, lao xuống lãnh thổ quốc gia NATO",
@@ -311,25 +387,6 @@
        "title": "'UAV Nga' xâm nhập vùng trời, lao xuống lãnh thổ quốc gia NATO",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/uav-nga-xam-nhap-vung-troi-lao-xuong-lanh-tho-quoc-gia-nato-5160630.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Ông Netanyahu kêu gọi người ủng hộ tiếp tục biểu tình",
-     "summary": "Cựu thủ tướng Israel Benjamin Netanyahu kêu gọi người ủng hộ tổ chức biểu tình mới, gây lo ngại bùng phát bạo lực.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "01390c26768b",
-       "t": "2026-12-26T12:12:50+00:00",
-       "title": "Ông Netanyahu kêu gọi người ủng hộ tiếp tục biểu tình",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-netanyahu-keu-goi-nguoi-ung-ho-tiep-tuc-bieu-tinh-5160562.html"
       }
      ],
      "important": false
@@ -397,71 +454,26 @@
      "important": false
     },
     {
-     "title": "Biểu tình biến thành bạo loạn ở Israel, hơn 70 người bị thương",
-     "summary": "Biểu tình ở Tel Aviv biến thành bạo loạn khiến hàng nghìn người đụng độ cảnh sát và hơn 70 người bị thương.",
+     "title": "Đợt nắng nóng liên quan đến hiện tượng El Niño ở Bolivia làm 13 người thiệt mạng, tổng thống cho biết",
+     "summary": "Tổng thống Rodrigo Paz cho biết 13 người đã thiệt mạng trong đợt nắng nóng liên quan đến El Niño tại Bolivia.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
-      "VnExpress"
+      "BBC"
      ],
      "items": [
       {
-       "id": "0bf00180bd64",
-       "t": "2026-12-27T07:19:30+00:00",
-       "title": "Biểu tình biến thành bạo loạn ở Israel, hơn 70 người bị thương",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/bieu-tinh-bien-thanh-bao-loan-o-israel-hon-70-nguoi-bi-thuong-5160674.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Nga đóng cửa toàn bộ sân bay ở Moskva và hàng loạt tỉnh",
-     "summary": "Nga áp lệnh hạn chế cất hạ cánh và đóng cửa toàn bộ sân bay ở Moskva cùng hàng loạt tỉnh để đảm bảo an toàn.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "81ed078d11c4",
-       "t": "2026-12-27T05:29:36+00:00",
-       "title": "Nga đóng cửa toàn bộ sân bay ở Moskva và hàng loạt tỉnh",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-dong-cua-toan-bo-san-bay-o-moskva-va-hang-loat-tinh-5160693.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Xe tăng 'T-80 lai T-90' xuất hiện tại Nga",
-     "summary": "Hình ảnh mới cho thấy xe tăng T-80BVM2 sử dụng thân T-80BVM và tháp pháo T-90M đang chạy thử tại nhà máy ở Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "df31090b9f73",
-       "t": "2026-12-25T04:18:21+00:00",
-       "title": "Robot lắp ráp robot trong nhà máy Trung Quốc",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/robot-lap-rap-robot-trong-nha-may-trung-quoc-5159869.html"
-      },
-      {
-       "id": "27680f87dce2",
-       "t": "2026-12-27T04:00:29+00:00",
-       "title": "Xe tăng 'T-80 lai T-90' xuất hiện tại Nga",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/xe-tang-t-80-lai-t-90-xuat-hien-tai-nga-5160468.html"
+       "id": "592a876d217e",
+       "t": "2026-12-27T13:34:38+00:00",
+       "title": "Đợt nắng nóng liên quan đến hiện tượng El Niño ở Bolivia làm 13 người thiệt mạng, tổng thống cho biết",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "88|20|2026-12-27T08:33:11+00:00",
+   "sig": "85|23|2026-12-27T14:28:31+00:00",
    "ai": {
     "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến căng thẳng quân sự và bất ổn tại các điểm nóng trên thế giới. Các thông tin đáng chú ý xoay quanh xung đột, động thái của các quân đội và các vấn đề an ninh khu vực.",
     "points": [
@@ -482,9 +494,9 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 9,
-   "prev": 12,
-   "week": 78,
+   "count": 10,
+   "prev": 11,
+   "week": 81,
    "days": [
     9,
     10,
@@ -492,16 +504,12 @@
     10,
     16,
     11,
-    6
+    9
    ],
    "outlets": 2,
-   "important": 1,
+   "important": 2,
    "action": 0,
    "keywords": [
-    [
-     "tên lửa",
-     8
-    ],
     [
      "giáng sinh",
      7
@@ -515,6 +523,10 @@
      7
     ],
     [
+     "tên lửa",
+     7
+    ],
+    [
      "quân sự",
      4
     ],
@@ -524,12 +536,31 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 9 tin, tương đương hôm qua (12 tin).",
+    "Trong 24 giờ qua có 10 tin, tương đương hôm qua (11 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự (2 báo).",
-    "Cụm từ xuất hiện nhiều: tên lửa (8), giáng sinh (7), lệnh ngừng (7), ngừng bắn (7)."
+    "Chuyện được nhiều báo đưa nhất: Hai phụ nữ thiệt mạng do mảnh vỡ tên lửa Houthi bị đánh chặn ở Riyadh, giới chức cho biết (2 báo).",
+    "Cụm từ xuất hiện nhiều: giáng sinh (7), lệnh ngừng (7), ngừng bắn (7), tên lửa (7)."
    ],
    "stories": [
+    {
+     "title": "Ukraine lần đầu tập kích Nga bằng tên lửa đạn đạo nội địa",
+     "summary": "Tổng thống Zelensky cho biết Ukraine lần đầu dùng vũ khí nội địa, bao gồm tên lửa đạn đạo, để tập kích lãnh thổ Nga.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "65a22355fb26",
+       "t": "2026-12-27T14:28:31+00:00",
+       "title": "Ukraine lần đầu tập kích Nga bằng tên lửa đạn đạo nội địa",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ukraine-lan-dau-tap-kich-nga-bang-ten-lua-dan-dao-noi-dia-5160782.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Chỉ huy quân sự cấp cao của Hezbollah là mục tiêu trong cuộc không kích, Israel cho biết",
      "summary": "Israel thông báo nhắm mục tiêu vào chỉ huy quân sự cấp cao của Hezbollah trong một cuộc không kích.",
@@ -541,7 +572,7 @@
      "items": [
       {
        "id": "9f92ca6717ab",
-       "t": "2026-12-27T06:48:17+00:00",
+       "t": "2026-12-27T12:53:59+00:00",
        "title": "Chỉ huy quân sự cấp cao của Hezbollah là mục tiêu trong cuộc không kích, Israel cho biết",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
@@ -550,8 +581,8 @@
      "important": true
     },
     {
-     "title": "Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự",
-     "summary": "Đại sứ Cuba tại LHQ Guzman cho hay đất nước ông sẵn sàng đối phó mọi hành động quân sự tiềm tàng dù vẫn ưu tiên đối thoại. Theo BBC: Đại sứ Mỹ nhận xét chế độ Cuba đang lung lay trong bối cảnh có suy đoán Mỹ cân nhắc hành động quân sự.",
+     "title": "Hai phụ nữ thiệt mạng do mảnh vỡ tên lửa Houthi bị đánh chặn ở Riyadh, giới chức cho biết",
+     "summary": "Giới chức cho biết hai phụ nữ đã thiệt mạng ở Riyadh do mảnh vỡ từ tên lửa của lực lượng Houthi bị đánh chặn. Theo VnExpress: Một người phụ nữ Ukraine suýt thiệt mạng khi mảnh vỡ bốc cháy từ UAV Nga rơi xuống cách cô chưa đầy 2 m.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -560,25 +591,18 @@
      ],
      "items": [
       {
-       "id": "4b5c0a2a5266",
-       "t": "2026-12-25T08:59:43+00:00",
-       "title": "Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự",
+       "id": "5b73a7de6f70",
+       "t": "2026-12-24T23:01:50+00:00",
+       "title": "Cô gái Ukraine thoát chết trong gang tấc trước mảnh vỡ UAV Nga",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/dai-su-cuba-chung-toi-san-sang-doi-pho-moi-hanh-dong-quan-su-5160185.html"
+       "url": "https://vnexpress.net/co-gai-ukraine-thoat-chet-trong-gang-tac-truoc-manh-vo-uav-nga-5159845.html"
       },
       {
-       "id": "4b5c0a2a5266-1",
-       "t": "2026-12-26T17:10:46+00:00",
-       "title": "Tại sao căng thẳng giữa Mỹ và Cuba hiện đang ở mức cao?",
+       "id": "109ee98725bf",
+       "t": "2026-12-27T12:01:12+00:00",
+       "title": "Hai phụ nữ thiệt mạng do mảnh vỡ tên lửa Houthi bị đánh chặn ở Riyadh, giới chức cho biết",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "e3bdc3359e01",
-       "t": "2026-12-27T08:33:11+00:00",
-       "title": "Đại sứ Mỹ cho biết chế độ của Cuba đang 'lung lay' khi hoạt động quân sự thu hút sự chú ý",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -614,7 +638,41 @@
        "url": "https://vnexpress.net/uav-nga-xam-nhap-vung-troi-lao-xuong-lanh-tho-quoc-gia-nato-5160630.html"
       }
      ],
-     "important": true
+     "important": false
+    },
+    {
+     "title": "Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự",
+     "summary": "Đại sứ Cuba tại LHQ Guzman cho hay đất nước ông sẵn sàng đối phó mọi hành động quân sự tiềm tàng dù vẫn ưu tiên đối thoại. Theo BBC: Đại sứ Mỹ nhận xét chế độ Cuba đang lung lay trong bối cảnh có suy đoán Mỹ cân nhắc hành động quân sự.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4b5c0a2a5266",
+       "t": "2026-12-25T08:59:43+00:00",
+       "title": "Đại sứ Cuba: Chúng tôi sẵn sàng đối phó mọi hành động quân sự",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/dai-su-cuba-chung-toi-san-sang-doi-pho-moi-hanh-dong-quan-su-5160185.html"
+      },
+      {
+       "id": "4b5c0a2a5266-1",
+       "t": "2026-12-26T17:10:46+00:00",
+       "title": "Tại sao căng thẳng giữa Mỹ và Cuba hiện đang ở mức cao?",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "e3bdc3359e01",
+       "t": "2026-12-27T08:33:11+00:00",
+       "title": "Đại sứ Mỹ cho biết chế độ của Cuba đang 'lung lay' khi hoạt động quân sự thu hút sự chú ý",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Zelensky và Putin cho biết lệnh ngừng bắn phần lớn được duy trì khi Ukraine và các đồng minh kêu gọi gia hạn",
@@ -679,8 +737,8 @@
      "important": false
     },
     {
-     "title": "Biểu tình biến thành bạo loạn ở Israel, hơn 70 người bị thương",
-     "summary": "Biểu tình ở Tel Aviv biến thành bạo loạn khiến hàng nghìn người đụng độ cảnh sát và hơn 70 người bị thương.",
+     "title": "Israel hạ sát tham mưu trưởng Hezbollah",
+     "summary": "Quân đội Israel không kích khu vực gần Beirut và hạ sát tham mưu trưởng kiêm chỉ huy cánh vũ trang của Hezbollah.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -688,11 +746,11 @@
      ],
      "items": [
       {
-       "id": "0bf00180bd64",
-       "t": "2026-12-27T07:19:30+00:00",
-       "title": "Biểu tình biến thành bạo loạn ở Israel, hơn 70 người bị thương",
+       "id": "0b274ae0e49d",
+       "t": "2026-12-27T11:14:04+00:00",
+       "title": "Israel hạ sát tham mưu trưởng Hezbollah",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/bieu-tinh-bien-thanh-bao-loan-o-israel-hon-70-nguoi-bi-thuong-5160674.html"
+       "url": "https://vnexpress.net/israel-ha-sat-tham-muu-truong-hezbollah-5160760.html"
       }
      ],
      "important": false
@@ -722,61 +780,25 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
-     "summary": "Truyền thống theo dõi ông già Noel của quân đội Mỹ bắt đầu từ 71 năm trước sau khi một đứa trẻ gọi nhầm vào đường dây nóng quân sự.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "a0741be7b35f",
-       "t": "2026-12-24T22:55:49+00:00",
-       "title": "Ông già Noel ở đâu? Theo dõi cỗ xe tuần lộc với công cụ theo dõi thường niên của quân đội Mỹ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Iraq cảnh báo dùng 'nắm đấm thép' với dân quân thân Iran",
-     "summary": "Cơ quan Chống khủng bố Iraq cảnh cáo nhóm Kataib Hezbollah sau khi nhóm này yêu cầu người dân tránh xa đại sứ quán Mỹ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "dbc01e04e76e",
-       "t": "2026-12-27T00:10:38+00:00",
-       "title": "Iraq cảnh báo dùng 'nắm đấm thép' với dân quân thân Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/iraq-canh-bao-dung-nam-dam-thep-voi-dan-quan-than-iran-5160625.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "36|9|2026-12-27T08:33:11+00:00",
+   "sig": "36|10|2026-12-27T14:28:31+00:00",
    "ai": {
-    "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều diễn biến căng thẳng tại các điểm nóng như Đông Âu và Trung Đông. Nga thực hiện các vụ tập kích tên lửa sau khi lệnh ngừng bắn kết thúc, trong khi Phần Lan và Ba Lan ghi nhận các sự cố liên quan đến phương tiện bay xâm phạm không phận. Tại Trung Đông, các cuộc không kích và xung đột tiếp tục diễn ra, đi kèm những bất ổn gia tăng ở nhiều khu vực khác.",
+    "overview": "Tình hình chiến sự và an ninh quốc tế ghi nhận nhiều diễn biến căng thẳng với các cuộc không kích, tập kích tên lửa và vi phạm không phận tại nhiều khu vực. Xung đột tại Ukraine tiếp tục leo thang sau khi lệnh ngừng bắn hết hạn, trong khi Trung Đông tiếp tục đối mặt với các bất ổn an ninh và thương vong.",
     "points": [
-     "Nga phóng tên lửa tấn công Kyiv ngay sau khi lệnh ngừng bắn Giáng sinh hết hạn, gây ra nhiều tiếng nổ lớn và buộc người dân phải tìm nơi trú ẩn.",
-     "Phần Lan thông báo mở cuộc điều tra sau khi cáo buộc máy bay quân sự Nga vi phạm không phận, tiếp nối sự cố nghi vấn tên lửa trước đó.",
-     "Israel tiến hành không kích nhằm vào chỉ huy quân sự cấp cao của Hezbollah trong bối cảnh tình hình an ninh Trung Đông tiếp tục căng thẳng.",
-     "Boko Haram sát hại 56 binh sĩ Chad gần biên giới Niger, phản ánh tình trạng bạo lực gia tăng tại khu vực hồ Chad."
+     "Ukraine lần đầu dùng tên lửa đạn đạo và vũ khí nội địa để tập kích lãnh thổ Nga nhằm đáp trả các đợt tấn công.",
+     "Quân đội Israel không kích hạ sát tham mưu trưởng Hezbollah và nhắm mục tiêu vào các chỉ huy quân sự cấp cao trong khu vực.",
+     "Phần Lan tiến hành điều tra sau khi cáo buộc máy bay quân sự và vật thể bay nghi của Nga vi phạm không phận nước này.",
+     "Hai phụ nữ thiệt mạng tại Riyadh do mảnh vỡ tên lửa của lực lượng Houthi bị đánh chặn gây ra.",
+     "Boko Haram tấn công khu vực hồ Chad khiến 56 binh sĩ thiệt mạng trong bối cảnh bạo lực gia tăng."
     ],
     "watch": [
-     "Phần Lan tiếp tục tiến hành điều tra về vụ nghi vấn vi phạm lãnh thổ và không phận liên quan đến Nga.",
-     "Cuba chuẩn bị đối phó với các hành động quân sự tiềm tàng từ Mỹ trong bối cảnh đại sứ quán nước này ghi nhận tình hình đang lung lay."
+     "Phần Lan đang mở cuộc điều tra về vụ nghi vấn vi phạm lãnh thổ và máy bay quân sự Nga xâm phạm không phận.",
+     "Cuba tuyên bố sẵn sàng đối phó mọi hành động quân sự tiềm tàng dù vẫn ưu tiên đối thoại trong bối cảnh chế độ bị đánh giá là đang lung lay.",
+     "Lãnh đạo Ukraine và các đồng minh đưa ra lời kêu gọi gia hạn lệnh ngừng bắn sau khi thời hạn ban đầu kết thúc."
     ],
-    "updated": "2026-12-27T08:42:09.581285+00:00",
-    "sig": "36|9|2026-12-27T08:33:11+00:00",
+    "updated": "2026-12-27T16:01:53.135315+00:00",
+    "sig": "36|10|2026-12-27T14:28:31+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -784,7 +806,7 @@
    "id": "xang-dau",
    "name": "Xăng dầu - năng lượng",
    "icon": "local_gas_station",
-   "count": 1,
+   "count": 0,
    "prev": 1,
    "week": 15,
    "days": [
@@ -796,7 +818,7 @@
     1,
     0
    ],
-   "outlets": 1,
+   "outlets": 0,
    "important": 0,
    "action": 0,
    "keywords": [
@@ -806,8 +828,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (1 tin).",
-    "Cụm từ xuất hiện nhiều: tàu điện (2)."
+    "Hôm nay chưa có tin nào thuộc mảng này."
    ],
    "stories": [
     {
@@ -866,37 +887,18 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Vụ cháy khiến 5 người chết ở Cần Thơ nghi do chập điện",
-     "summary": "Chủ tịch UBND TP Cần Thơ cho biết nguyên nhân ban đầu vụ cháy làm 5 người trong một gia đình tử vong nghi do chập điện.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "84744a7cf2db",
-       "t": "2026-12-24T12:18:15+00:00",
-       "title": "Vụ cháy khiến 5 người chết ở Cần Thơ nghi do chập điện",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/vu-chay-khien-5-nguoi-chet-o-can-tho-nghi-do-chap-dien-5159895.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "4|1|2026-12-26T12:00:00+00:00",
+   "sig": "3|0|2026-12-26T12:00:00+00:00",
    "ai": null
   },
   {
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 1,
-   "prev": 4,
-   "week": 16,
+   "count": 2,
+   "prev": 3,
+   "week": 17,
    "days": [
     1,
     2,
@@ -904,7 +906,7 @@
     2,
     4,
     3,
-    1
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -912,6 +914,10 @@
    "keywords": [
     [
      "sân bay",
+     3
+    ],
+    [
+     "tp hcm",
      3
     ],
     [
@@ -923,17 +929,17 @@
      2
     ],
     [
-     "long thành",
+     "dự án",
      2
     ],
     [
-     "tp hcm",
+     "long thành",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, giảm 75% so với hôm qua (4 tin).",
-    "Cụm từ xuất hiện nhiều: sân bay (3), bay long (2), cao tốc (2), long thành (2)."
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (3 tin).",
+    "Cụm từ xuất hiện nhiều: sân bay (3), tp hcm (3), bay long (2), cao tốc (2)."
    ],
    "stories": [
     {
@@ -953,7 +959,33 @@
        "url": "https://vnexpress.net/nga-dong-cua-toan-bo-san-bay-o-moskva-va-hang-loat-tinh-5160693.html"
       }
      ],
-     "important": true
+     "important": false
+    },
+    {
+     "title": "Khánh thành dự án ngăn triều lớn nhất TP HCM",
+     "summary": "Dự án ngăn triều 10.000 tỷ đồng tại TP HCM đã chính thức khánh thành sau 10 năm triển khai.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "99a07a08554f",
+       "t": "2026-12-25T23:00:00+00:00",
+       "title": "Dự án đường trên cao xuyên hai kênh ở TP HCM sau 5 tháng thi công",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/du-an-duong-tren-cao-xuyen-hai-kenh-o-tp-hcm-sau-5-thang-thi-cong-5159749.html"
+      },
+      {
+       "id": "8ca5084f7b9d",
+       "t": "2026-12-27T11:55:58+00:00",
+       "title": "Khánh thành dự án ngăn triều lớn nhất TP HCM",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/khanh-thanh-du-an-ngan-trieu-lon-nhat-tp-hcm-5160765.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Việt Nam hướng tới xây dựng cổng thông tin tiếp nhận sáng kiến của kiều bào",
@@ -1013,25 +1045,6 @@
      "important": false
     },
     {
-     "title": "Dự án đường trên cao xuyên hai kênh ở TP HCM sau 5 tháng thi công",
-     "summary": "Tuyến cầu - đường Bình Tiên dài 3,66 km tại TP HCM đang trong giai đoạn san lấp mặt bằng và xây trụ cầu sau 5 tháng thi công.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "99a07a08554f",
-       "t": "2026-12-25T23:00:00+00:00",
-       "title": "Dự án đường trên cao xuyên hai kênh ở TP HCM sau 5 tháng thi công",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/du-an-duong-tren-cao-xuyen-hai-kenh-o-tp-hcm-sau-5-thang-thi-cong-5159749.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Sân bay Long Thành diễn tập phục vụ chuyến bay quốc tế",
      "summary": "Sân bay Long Thành huy động máy bay thật và nhân viên đóng vai hành khách để diễn tập vận hành trước khi khai thác thương mại.",
      "impact": "Tham khảo",
@@ -1077,15 +1090,15 @@
      "important": false
     }
    ],
-   "sig": "8|1|2026-12-27T05:29:36+00:00",
+   "sig": "9|2|2026-12-27T11:55:58+00:00",
    "ai": null
   },
   {
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 4,
-   "prev": 7,
+   "count": 3,
+   "prev": 5,
    "week": 40,
    "days": [
     5,
@@ -1114,10 +1127,29 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, giảm 43% so với hôm qua (7 tin).",
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (5 tin).",
     "Cụm từ xuất hiện nhiều: trung quốc (4), nhà máy (2), phát triển (2)."
    ],
    "stories": [
+    {
+     "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
+     "summary": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu, trong khi Trump thừa nhận đạo luật chip có khả năng gây ra chiến tranh thương mại lớn.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "90aff02431b9",
+       "t": "2026-12-25T14:01:20+00:00",
+       "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Honor X9e Pro - điện thoại có dung lượng pin cao nhất",
      "summary": "Honor X9e Pro ra mắt với pin 11.000 mAh cao nhất thị trường smartphone Việt Nam và đạt chuẩn độ bền SGS 5 sao.",
@@ -1152,44 +1184,6 @@
        "title": "Hãng ôtô Trung Quốc phóng vệ tinh phủ sóng kết nối thiết bị",
        "source": "VnExpress - Số hóa",
        "url": "https://vnexpress.net/hang-oto-trung-quoc-phong-ve-tinh-phu-song-ket-noi-thiet-bi-5160703.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
-     "summary": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu, trong khi Trump thừa nhận đạo luật chip có khả năng gây ra chiến tranh thương mại lớn.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "90aff02431b9",
-       "t": "2026-12-25T14:01:20+00:00",
-       "title": "Trung Quốc cảnh báo hỗn loạn kinh tế toàn cầu vì đạo luật chip của Mỹ",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Tác nhân AI tự bịa dữ liệu cho hacker khi được giao trộm tiền",
-     "summary": "Hacker sử dụng AI để tấn công mạng với chi phí thấp nhưng tác nhân AI lại tự bịa dữ liệu trong quá trình này.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "aa64d7f51602",
-       "t": "2026-12-25T10:00:00+00:00",
-       "title": "Tác nhân AI tự bịa dữ liệu cho hacker khi được giao trộm tiền",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/tac-nhan-ai-tu-bia-du-lieu-cho-hacker-khi-duoc-giao-trom-tien-5160072.html"
       }
      ],
      "important": false
@@ -1233,6 +1227,25 @@
      "important": false
     },
     {
+     "title": "Tác nhân AI tự bịa dữ liệu cho hacker khi được giao trộm tiền",
+     "summary": "Hacker sử dụng AI để tấn công mạng với chi phí thấp nhưng tác nhân AI lại tự bịa dữ liệu trong quá trình này.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "aa64d7f51602",
+       "t": "2026-12-25T10:00:00+00:00",
+       "title": "Tác nhân AI tự bịa dữ liệu cho hacker khi được giao trộm tiền",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/tac-nhan-ai-tu-bia-du-lieu-cho-hacker-khi-duoc-giao-trom-tien-5160072.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ",
      "summary": "Iran công bố video cơ sở chế tạo drone ngầm ứng dụng công nghệ tàng hình với tốc độ tối đa 300 km/h.",
      "impact": "Tham khảo",
@@ -1271,7 +1284,7 @@
      "important": false
     }
    ],
-   "sig": "17|4|2026-12-27T07:00:00+00:00",
+   "sig": "17|3|2026-12-27T07:00:00+00:00",
    "ai": {
     "overview": "Mảng công nghệ ghi nhận nhiều biến động trong các ngày gần đây với 41 tin, trong đó có các bước tiến lớn về trí tuệ nhân tạo, sự dịch chuyển nhân sự và các thách thức từ thị trường phần cứng. Các thông tin nổi bật xoay quanh các thành tựu của OpenAI, những cảnh báo rủi ro về AI và các dự án đầu tư hạ tầng dữ liệu.",
     "points": [
@@ -1372,7 +1385,7 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 2,
+   "count": 1,
    "prev": 2,
    "week": 22,
    "days": [
@@ -1389,25 +1402,13 @@
    "action": 0,
    "keywords": [
     [
-     "lương vị",
-     2
-    ],
-    [
      "tp hcm",
-     2
-    ],
-    [
-     "trả lương",
-     2
-    ],
-    [
-     "vị trí",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
-    "Cụm từ xuất hiện nhiều: lương vị (2), tp hcm (2), trả lương (2), vị trí (2)."
+    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (2 tin).",
+    "Cụm từ xuất hiện nhiều: tp hcm (2)."
    ],
    "stories": [
     {
@@ -1451,51 +1452,6 @@
        "title": "Hoàn thành hơn 500 m tường vây ga ngầm đầu tiên metro Bến Thành - Tham Lương",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/hoan-thanh-hon-500-m-tuong-vay-ga-ngam-dau-tien-metro-ben-thanh-tham-luong-5160713.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Cần lộ trình trả lương theo vị trí việc làm",
-     "summary": "Phó thủ tướng Phạm Thị Thanh Trà yêu cầu chuẩn hóa hệ thống vị trí việc làm trước khi chuyển đổi cơ chế trả lương.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "8621883d9260",
-       "t": "2026-12-24T12:54:37+00:00",
-       "title": "Cần lộ trình trả lương theo vị trí việc làm",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/can-lo-trinh-tra-luong-theo-vi-tri-viec-lam-5159892.html"
-      },
-      {
-       "id": "d0a24d3ae9d8",
-       "t": "2026-12-24T12:54:37+00:00",
-       "title": "Có thể trả lương theo vị trí việc làm từ năm 2030",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/co-the-tra-luong-theo-vi-tri-viec-lam-tu-nam-2030-5159892.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Chuyên gia: Tăng năng suất cần gắn liền với lương, thưởng",
-     "summary": "Chuyên gia cho rằng tăng năng suất lao động cần phải đi đôi với việc chia sẻ lợi ích qua lương, thưởng và cơ hội nghề nghiệp.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "b842f93a0510",
-       "t": "2026-12-24T10:21:29+00:00",
-       "title": "Chuyên gia: Tăng năng suất cần gắn liền với lương, thưởng",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/chuyen-gia-tang-nang-suat-can-gan-lien-voi-luong-thuong-5159783.html"
       }
      ],
      "important": false
@@ -1558,7 +1514,7 @@
      "important": false
     }
    ],
-   "sig": "9|2|2026-12-27T06:34:09+00:00",
+   "sig": "6|1|2026-12-27T06:34:09+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1579,7 +1535,7 @@
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
    "count": 0,
-   "prev": 4,
+   "prev": 2,
    "week": 17,
    "days": [
     2,
@@ -1755,9 +1711,9 @@
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 32,
-   "prev": 25,
-   "week": 172,
+   "count": 29,
+   "prev": 26,
+   "week": 178,
    "days": [
     26,
     22,
@@ -1765,7 +1721,7 @@
     25,
     28,
     28,
-    21
+    27
    ],
    "outlets": 1,
    "important": 0,
@@ -1773,11 +1729,11 @@
    "keywords": [
     [
      "tp hcm",
-     11
+     8
     ],
     [
      "giáng sinh",
-     6
+     4
     ],
     [
      "năm 2026",
@@ -1788,18 +1744,18 @@
      3
     ],
     [
-     "nút giao",
+     "quốc lộ",
      3
     ],
     [
-     "phát hiện",
+     "âm nhạc",
      3
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 32 tin, tương đương hôm qua (25 tin).",
+    "Trong 24 giờ qua có 29 tin, tương đương hôm qua (26 tin).",
     "2 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: tp hcm (11), giáng sinh (6), năm 2026 (4), hà nội (3)."
+    "Cụm từ xuất hiện nhiều: tp hcm (8), giáng sinh (4), năm 2026 (4), hà nội (3)."
    ],
    "stories": [
     {
@@ -1845,26 +1801,7 @@
        "url": "https://vnexpress.net/ai-phat-hien-chi-tiet-bi-bo-qua-58-nam-trong-anh-apollo-8-5160608.html"
       }
      ],
-     "important": true
-    },
-    {
-     "title": "Trình Bộ Chính trị phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
-     "summary": "Đề án tổ chức quân đội trình Bộ Chính trị đề xuất sáp nhập Cảnh sát biển Việt Nam vào Bộ đội Biên phòng và tổ chức lại Tổng cục Công nghiệp quốc phòng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "fd4ec499e28a",
-       "t": "2026-12-25T09:47:02+00:00",
-       "title": "Trình Bộ Chính trị phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/trinh-bo-chinh-tri-phuong-an-sap-nhap-canh-sat-bien-vao-bo-doi-bien-phong-5160267.html"
-      }
-     ],
-     "important": true
+     "important": false
     },
     {
      "title": "Các nước chuẩn bị cho kịch bản '72 giờ mất kết nối'",
@@ -1881,25 +1818,6 @@
        "title": "Các nước chuẩn bị cho kịch bản '72 giờ mất kết nối'",
        "source": "VnExpress - Số hóa",
        "url": "https://vnexpress.net/cac-nuoc-chuan-bi-cho-kich-ban-72-gio-mat-ket-noi-5159609.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước'",
-     "summary": "Đại tướng Phan Văn Giang nhấn mạnh cần xem khu vực biên giới đất liền là không gian phát triển và kết nối chiến lược của đất nước.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "b74edb7be04c",
-       "t": "2026-12-26T14:17:33+00:00",
-       "title": "'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước'",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/khu-vuc-bien-gioi-la-khong-gian-phat-trien-va-ket-noi-chien-luoc-cua-dat-nuoc-5160577.html"
       }
      ],
      "important": false
@@ -1931,8 +1849,8 @@
      "important": false
     },
     {
-     "title": "Phim dài tập AI 'Hậu tây du ký' ra mắt bản lồng tiếng Việt",
-     "summary": "Phim dài tập AI đầu tiên của Trung Quốc mang tên 'Hậu tây du ký' đã ra mắt bản lồng tiếng Việt với sự tham gia của dàn diễn viên gạo cội.",
+     "title": "Trình Bộ Chính trị phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
+     "summary": "Đề án tổ chức quân đội trình Bộ Chính trị đề xuất sáp nhập Cảnh sát biển Việt Nam vào Bộ đội Biên phòng và tổ chức lại Tổng cục Công nghiệp quốc phòng.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1940,18 +1858,18 @@
      ],
      "items": [
       {
-       "id": "b54c99864bea",
-       "t": "2026-12-27T08:00:00+00:00",
-       "title": "Phim dài tập AI 'Hậu tây du ký' ra mắt bản lồng tiếng Việt",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/phim-dai-tap-ai-hau-tay-du-ky-ra-mat-ban-long-tieng-viet-5160692.html"
+       "id": "fd4ec499e28a",
+       "t": "2026-12-25T09:47:02+00:00",
+       "title": "Trình Bộ Chính trị phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/trinh-bo-chinh-tri-phuong-an-sap-nhap-canh-sat-bien-vao-bo-doi-bien-phong-5160267.html"
       }
      ],
      "important": false
     },
     {
-     "title": "NSND Thu Hà catwalk với đầm quây ngực",
-     "summary": "Nghệ sĩ Thu Hà, 57 tuổi, làm vedette trong bộ đầm hở vai ở show thời trang kết hợp hội họa.",
+     "title": "Bí quyết phối đồ đông sang trọng của Kim Kardashian",
+     "summary": "Ngôi sao truyền hình Mỹ Kim Kardashian thể hiện vẻ quyền lực và giàu có thông qua các trang phục mùa đông được phối kỹ lưỡng.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1959,17 +1877,83 @@
      ],
      "items": [
       {
-       "id": "77292e9e4de9",
-       "t": "2026-12-27T06:20:48+00:00",
-       "title": "NSND Thu Hà catwalk với đầm quây ngực",
+       "id": "9ce24060ebf0",
+       "t": "2026-12-27T13:00:00+00:00",
+       "title": "Bí quyết phối đồ đông sang trọng của Kim Kardashian",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/nsnd-thu-ha-catwalk-voi-dam-quay-nguc-5160666.html"
+       "url": "https://vnexpress.net/bi-quyet-phoi-do-dong-sang-trong-cua-kim-kardashian-5159811.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Hà Nội tổ chức loạt chương trình đón năm mới 2027",
+     "summary": "Hà Nội tổ chức bắn pháo hoa tại 5 địa điểm, đại nhạc hội và miễn phí tham quan 17 di tích dịp năm mới 2027.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "94ddd93a2f2c",
+       "t": "2026-12-26T02:01:31+00:00",
+       "title": "Jisoo mặc váy nhà thiết kế Việt dự lễ hội âm nhạc",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/jisoo-mac-vay-nha-thiet-ke-viet-du-le-hoi-am-nhac-5160391.html"
+      },
+      {
+       "id": "367d6187d56c",
+       "t": "2026-12-26T02:59:43+00:00",
+       "title": "Hoàng Thùy Linh cùng dàn ca sĩ khuấy động lễ hội Hozo",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/hoang-thuy-linh-cung-dan-ca-si-khuay-dong-le-hoi-hozo-5160407.html"
+      },
+      {
+       "id": "ea1d3ede2fa5",
+       "t": "2026-12-27T03:11:17+00:00",
+       "title": "200 nghệ sĩ khuấy động sân khấu âm nhạc chào năm mới",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/200-nghe-si-khuay-dong-san-khau-am-nhac-chao-nam-moi-5160624.html"
+      },
+      {
+       "id": "7b1a1d6964b3",
+       "t": "2026-12-27T04:44:18+00:00",
+       "title": "Hòa Minzy diễn áo dài cùng dàn mẫu giữa trời đông",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/hoa-minzy-dien-ao-dai-cung-dan-mau-giua-troi-dong-5160669.html"
+      },
+      {
+       "id": "8f7b3d2c361a",
+       "t": "2026-12-27T12:04:07+00:00",
+       "title": "Hà Nội tổ chức loạt chương trình đón năm mới 2027",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Cách J.K. Rowling kiếm hàng tỷ USD nhờ 'Harry Potter'",
+     "summary": "Nhà văn J.K. Rowling tích lũy khối tài sản hơn 1,5 tỷ USD nhờ khai thác thương hiệu 'Harry Potter' qua sách, phim, trò chơi và công viên giải trí.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "5e2ce7e8420e",
+       "t": "2026-12-27T11:00:00+00:00",
+       "title": "Cách J.K. Rowling kiếm hàng tỷ USD nhờ 'Harry Potter'",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/cach-j-k-rowling-kiem-hang-ty-usd-nho-harry-potter-5160746.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "87|32|2026-12-27T08:00:00+00:00",
+   "sig": "83|29|2026-12-27T13:00:00+00:00",
    "ai": null
   }
  ]

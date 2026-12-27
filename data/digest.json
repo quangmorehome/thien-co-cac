@@ -41,88 +41,36 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-27T08:42:09.581285+00:00",
+ "updated": "2026-12-27T16:01:53.135315+00:00",
  "window_hours": 24,
- "n_items": 41,
- "sig": "e3735b34a88c",
+ "n_items": 42,
+ "sig": "407af19158b4",
  "model": "gemini-3.5-flash-lite",
- "headline": "Tình hình quốc tế leo thang căng thẳng với các cuộc biểu tình bạo loạn tại Israel và các vụ vi phạm không phận tại châu Âu. Trong nước, nhiều địa phương ứng phó với đợt không khí lạnh mạnh và chuẩn bị các chính sách chăm lo đời sống người dân dịp Tết.",
+ "headline": null,
  "stories": [
   {
-   "title": "Thời tiết khắc nghiệt và các hiện tượng tự nhiên",
-   "summary": "Đợt không khí lạnh mạnh khiến nhiệt độ tại Hà Nội giảm xuống 9,2 độ C, miền Bắc có nơi dưới 5 độ C và băng phủ kín đỉnh Fansipan. Trong khi đó, tại miền Tây, hàng nghìn km sông rạch bị lục bình bủa vây gây cản trở giao thông và sinh kế.",
-   "impact": "Nên biết",
-   "impact_reason": "Thời tiết giá rét và hiện tượng tự nhiên ảnh hưởng trực tiếp đến sinh hoạt và sản xuất.",
-   "sector": "tin-khac",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": true,
-   "lines": null,
-   "say": "Thời tiết khắc nghiệt và các hiện tượng tự nhiên. Đợt không khí lạnh mạnh khiến nhiệt độ tại Hà Nội giảm xuống 9,2 độ C, miền Bắc có nơi dưới 5 độ C và băng phủ kín đỉnh Fansipan. Trong khi đó, tại miền Tây, hàng nghìn ki lô mét sông rạch bị lục bình bủa vây gây cản trở giao thông và sinh kế.",
-   "words": 66,
-   "items": [
-    {
-     "id": "94ae302f0c25",
-     "t": "2026-12-26T11:24:49+00:00",
-     "title": "Băng phủ kín đỉnh Fansipan",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/bang-phu-kin-dinh-fansipan-5160551.html"
-    },
-    {
-     "id": "f4bdd88ad575",
-     "t": "2026-12-26T23:00:00+00:00",
-     "title": "Lục bình bủa vây sông rạch miền Tây",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/luc-binh-bua-vay-song-rach-mien-tay-5158655.html"
-    },
-    {
-     "id": "097f4b2f2c92",
-     "t": "2026-12-27T02:48:32+00:00",
-     "title": "Hà Nội xuống 9 độ, TP HCM 22,5 độ C",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/ha-noi-xuong-9-do-tp-hcm-22-5-do-c-5160634.html"
-    },
-    {
-     "id": "a7d668a2c574",
-     "t": "2026-12-27T04:55:50+00:00",
-     "title": "'Bức tường mây' xuất hiện trên bầu trời Hà Nội",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/buc-tuong-may-xuat-hien-tren-bau-troi-ha-noi-5160662.html"
-    }
-   ]
-  },
-  {
-   "title": "Chính sách quản lý thuế và chi trả chế độ cho người dân",
-   "summary": "Người lao động được hướng dẫn 5 việc cần làm khi quyết toán thuế thu nhập cá nhân năm 2026 theo quy định mới. Thủ tướng cũng yêu cầu tháo gỡ vướng mắc về thuế để kiều bào về nước đón Tết và chỉ đạo chi trả gộp hai tháng lương hưu trước Tết.",
+   "title": "Quy định thuế thu nhập cá nhân và chỉ đạo tháo gỡ vướng mắc",
+   "summary": "Người lao động cần rà soát người phụ thuộc và lưu giữ hóa đơn khi quyết toán thuế thu nhập cá nhân năm 2026 theo quy định mới. Thủ tướng cũng yêu cầu khẩn trương tháo gỡ vướng mắc về thuế để kiều bào yên tâm về nước đón Tết.",
    "impact": "Cần hành động",
-   "impact_reason": "Liên quan trực tiếp đến nghĩa vụ thuế và thời gian nhận chế độ lương hưu của người dân.",
-   "sector": "doi-song",
+   "impact_reason": "Nêu rõ các việc người lao động cần làm khi quyết toán thuế theo quy định mới.",
+   "sector": "tai-chinh",
    "section": 2,
    "outlets": [
     "VnExpress"
    ],
    "important": true,
    "lines": [
-    "Chính phủ chỉ đạo chi trả gộp tiền lương hưu trước kỳ nghỉ lễ.",
-    "Thủ tướng ban hành chỉ thị về việc tổ chức Tết Nguyên đán.",
-    "Hoạt động này nhằm bảo đảm an sinh xã hội cho người dân.",
-    "Nhiều cơ quan nhà nước được giao nhiệm vụ chuẩn bị dịp lễ.",
-    "Bộ Tài chính cùng các đơn vị sắp xếp nguồn ngân sách hỗ trợ.",
-    "Thị trường hàng hóa và nhiên liệu phải đảm bảo nguồn cung.",
-    "Hàng triệu người thuộc diện thụ hưởng sẽ nhận tiền vào tháng tới."
+    "Người lao động cần chuẩn bị rà soát người phụ thuộc và lưu giữ hóa đơn khi quyết toán thuế thu nhập cá nhân.",
+    "Quy định mới áp dụng cho kỳ tính thuế năm sau tác động đáng kể đến quyền lợi người lao động.",
+    "Một nhân viên văn phòng lo lắng vì thiếu hóa đơn khám chữa bệnh và học phí của con cái.",
+    "Quy định mới cho phép giảm trừ các khoản chi phí y tế và giáo dục nếu có đủ chứng từ hợp lệ.",
+    "Người nộp thuế phải tự quyết toán nếu có thu nhập từ nhiều nơi hoặc đề nghị giảm trừ chi phí đặc biệt.",
+    "Việc xác định giảm trừ gia cảnh cho người phụ thuộc phải hoàn thành trước thời điểm cuối năm.",
+    "Hồ sơ quyết toán có thể kê khai và nộp trực tuyến qua ứng dụng di động hoặc cổng dịch vụ công."
    ],
-   "say": "Chính sách quản lý thuế và chi trả chế độ cho người dân. Chính phủ chỉ đạo chi trả gộp tiền lương hưu trước kỳ nghỉ lễ. Thủ tướng ban hành chỉ thị về việc tổ chức Tết Nguyên đán. Hoạt động này nhằm bảo đảm an sinh xã hội cho người dân. Nhiều cơ quan nhà nước được giao nhiệm vụ chuẩn bị dịp lễ. Bộ Tài chính cùng các đơn vị sắp xếp nguồn ngân sách hỗ trợ. Thị trường hàng hóa và nhiên liệu phải đảm bảo nguồn cung. Hàng triệu người thuộc diện thụ hưởng sẽ nhận tiền vào tháng tới.",
-   "words": 105,
+   "say": "Quy định thuế thu nhập cá nhân và chỉ đạo tháo gỡ vướng mắc. Người lao động cần chuẩn bị rà soát người phụ thuộc và lưu giữ hóa đơn khi quyết toán thuế thu nhập cá nhân. Quy định mới áp dụng cho kỳ tính thuế năm sau tác động đáng kể đến quyền lợi người lao động. Một nhân viên văn phòng lo lắng vì thiếu hóa đơn khám chữa bệnh và học phí của con cái. Quy định mới cho phép giảm trừ các khoản chi phí y tế và giáo dục nếu có đủ chứng từ hợp lệ. Người nộp thuế phải tự quyết toán nếu có thu nhập từ nhiều nơi hoặc đề nghị giảm trừ chi phí đặc biệt. Việc xác định giảm trừ gia cảnh cho người phụ thuộc phải hoàn thành trước thời điểm cuối năm. Hồ sơ quyết toán có thể kê khai và nộp trực tuyến qua ứng dụng di động hoặc cổng dịch vụ công.",
+   "words": 166,
    "items": [
-    {
-     "id": "f8d388b8c16f",
-     "t": "2026-12-26T13:28:35+00:00",
-     "title": "Trả gộp hai tháng lương hưu trước Tết Đinh Mùi",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tra-gop-hai-thang-luong-huu-truoc-tet-dinh-mui-5160570.html"
-    },
     {
      "id": "0f2d7f5eac60",
      "t": "2026-12-26T16:13:10+00:00",
@@ -136,122 +84,6 @@
      "title": "5 việc cần làm khi quyết toán thuế 2026 theo quy định mới",
      "source": "VnExpress - Pháp luật",
      "url": "https://vnexpress.net/5-viec-can-lam-khi-quyet-toan-thue-2026-theo-quy-dinh-moi-5160656.html"
-    }
-   ]
-  },
-  {
-   "title": "Phát triển hạ tầng giao thông và kinh tế trong nước",
-   "summary": "TP HCM duyệt hơn 5.100 tỷ đồng mở rộng quốc lộ 22 lên 60 m nhằm giảm ùn tắc cửa ngõ tây bắc, trong khi ga ngầm Phạm Văn Bạch thuộc metro Bến Thành - Tham Lương hoàn thành hơn 500 m tường vây. Thủ tướng cũng yêu cầu giảm chi phí logistics và tăng tốc giải ngân đầu tư công.",
-   "impact": "Tham khảo",
-   "impact_reason": "Cập nhật các dự án hạ tầng giao thông trọng điểm và chỉ đạo điều hành kinh tế.",
-   "sector": "tin-khac",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": false,
-   "lines": [
-    "Thủ tướng yêu cầu giảm chi phí logistics trong năm 2027.",
-    "Phát biểu này được đưa ra tại hội nghị tổng kết ngành xây dựng.",
-    "Chi phí logistics nội địa hiện đang ở mức cao hơn quốc tế.",
-    "Thủ tướng yêu cầu cắt giảm thủ tục hải quan và thuế phức tạp.",
-    "Mục tiêu đặt ra là hoàn thành giải ngân 100% vốn đầu tư công.",
-    "Nhiều dự án giao thông trọng điểm quốc gia cần tập trung nguồn lực.",
-    "Các tập đoàn tư nhân đề xuất giải pháp huy động vốn và tháo gỡ vướng mắc.",
-    "Doanh nghiệp kiến nghị áp dụng quy trình thẩm định rút gọn cho dự án."
-   ],
-   "say": "Phát triển hạ tầng giao thông và kinh tế trong nước. Thủ tướng yêu cầu giảm chi phí logistics trong năm 2027. Phát biểu này được đưa ra tại hội nghị tổng kết ngành xây dựng. Chi phí logistics nội địa hiện đang ở mức cao hơn quốc tế. Thủ tướng yêu cầu cắt giảm thủ tục hải quan và thuế phức tạp. Mục tiêu đặt ra là hoàn thành giải ngân 100 phần trăm vốn đầu tư công. Nhiều dự án giao thông trọng điểm quốc gia cần tập trung nguồn lực. Các tập đoàn tư nhân đề xuất giải pháp huy động vốn và tháo gỡ vướng mắc. Doanh nghiệp kiến nghị áp dụng quy trình thẩm định rút gọn cho dự án.",
-   "words": 125,
-   "items": [
-    {
-     "id": "da0055a0828b",
-     "t": "2026-12-26T09:07:33+00:00",
-     "title": "Thủ tướng yêu cầu giảm chi phí logistics, tăng tốc giải ngân đầu tư công",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thu-tuong-yeu-cau-giam-chi-phi-logistics-tang-toc-giai-ngan-dau-tu-cong-5160499.html"
-    },
-    {
-     "id": "665a3b2bc48d",
-     "t": "2026-12-27T03:33:44+00:00",
-     "title": "TP HCM duyệt hơn 5.100 tỷ đồng mở rộng quốc lộ nối Tây Ninh lên 60 m",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tp-hcm-duyet-hon-5-100-ty-dong-mo-rong-quoc-lo-noi-tay-ninh-len-60-m-5160657.html"
-    },
-    {
-     "id": "ab8f4671e675",
-     "t": "2026-12-27T06:34:09+00:00",
-     "title": "Hoàn thành hơn 500 m tường vây ga ngầm đầu tiên metro Bến Thành - Tham Lương",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/hoan-thanh-hon-500-m-tuong-vay-ga-ngam-dau-tien-metro-ben-thanh-tham-luong-5160713.html"
-    }
-   ]
-  },
-  {
-   "title": "Sự cố an toàn và tai nạn ghi nhận tại một số địa phương",
-   "summary": "Một thang máy tại khách sạn ở Vũng Tàu rơi từ tầng 9 xuống tầng trệt làm 7 người bị thương. Ngoài ra, một quán beer club rộng 250 m2 ở Hóc Môn đã bốc cháy trong lúc vận hành thử.",
-   "impact": "Nên biết",
-   "impact_reason": "Cảnh báo về các sự cố an toàn thiết bị và cháy nổ trong sinh hoạt.",
-   "sector": "tin-khac",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": true,
-   "lines": null,
-   "say": "Sự cố an toàn và tai nạn ghi nhận tại một số địa phương. Một thang máy tại khách sạn ở Vũng Tàu rơi từ tầng 9 xuống tầng trệt làm 7 người bị thương. Ngoài ra, một quán beer club rộng 250 mét vuông ở Hóc Môn đã bốc cháy trong lúc vận hành thử.",
-   "words": 56,
-   "items": [
-    {
-     "id": "8f916055c557",
-     "t": "2026-12-26T13:50:47+00:00",
-     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html"
-    },
-    {
-     "id": "23c2a3651686",
-     "t": "2026-12-27T02:47:43+00:00",
-     "title": "Cháy quán beer club ở TP HCM",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/chay-quan-beer-club-o-tp-hcm-5160648.html"
-    }
-   ]
-  },
-  {
-   "title": "Công nghệ và không gian mạng toàn cầu",
-   "summary": "Hãng ôtô Trung Quốc Geely đã phóng hoàn thành 72 vệ tinh quỹ đạo thấp để kết nối thiết bị mất sóng. Trí tuệ nhân tạo giúp phát hiện chi tiết trong ảnh vũ trụ Apollo 8, đồng thời tạo ra áp lực lớn cho giới săn lỗi bảo mật.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tức về công nghệ mới và ứng dụng trí tuệ nhân tạo trên thế giới.",
-   "sector": "tin-khac",
-   "section": 1,
-   "outlets": [
-    "VnExpress"
-   ],
-   "important": false,
-   "lines": null,
-   "say": "Công nghệ và không gian mạng toàn cầu. Hãng ôtô Trung Quốc Geely đã phóng hoàn thành 72 vệ tinh quỹ đạo thấp để kết nối thiết bị mất sóng. Trí tuệ nhân tạo giúp phát hiện chi tiết trong ảnh vũ trụ Apollo 8, đồng thời tạo ra áp lực lớn cho giới săn lỗi bảo mật.",
-   "words": 58,
-   "items": [
-    {
-     "id": "0aa59a033b0e",
-     "t": "2026-12-26T17:00:00+00:00",
-     "title": "AI đảo lộn cuộc chơi của giới săn lỗi bảo mật",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/ai-dao-lon-cuoc-choi-cua-gioi-san-loi-bao-mat-5159029.html"
-    },
-    {
-     "id": "264263ad2e3b",
-     "t": "2026-12-27T04:00:00+00:00",
-     "title": "AI phát hiện chi tiết bị bỏ qua 58 năm trong ảnh Apollo 8",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/ai-phat-hien-chi-tiet-bi-bo-qua-58-nam-trong-anh-apollo-8-5160608.html"
-    },
-    {
-     "id": "0d555ae5d7f0",
-     "t": "2026-12-27T07:00:00+00:00",
-     "title": "Hãng ôtô Trung Quốc phóng vệ tinh phủ sóng kết nối thiết bị",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/hang-oto-trung-quoc-phong-ve-tinh-phu-song-ket-noi-thiet-bi-5160703.html"
     }
    ]
   }
