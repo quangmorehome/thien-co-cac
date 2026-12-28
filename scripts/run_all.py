@@ -14,6 +14,11 @@ def main():
     import collect
     collect.main()
     try:
+        import gold
+        gold.main()
+    except Exception as e:
+        print("Giá vàng bỏ qua:", str(e)[:120])
+    try:
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "edge-tts"], check=False, timeout=240)
         import tts
         tts.build()

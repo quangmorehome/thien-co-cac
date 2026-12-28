@@ -2552,5 +2552,19 @@ function switchDeskCat(idx) {
   board();
 })();
 </script>
+<script>
+/* Một dòng giá vàng SJC ở đầu trang Hôm nay */
+(async function () {
+  let g = null;
+  try { g = await (await fetch('data/gold.json', { cache: 'no-cache' })).json(); } catch (e) { }
+  const m = v => (v / 1e6).toLocaleString('vi-VN', { maximumFractionDigits: 2 });
+  const text = g && g.sell ? 'Vàng miếng SJC ngày ' + g.updated.slice(8, 10) + '/' + g.updated.slice(5, 7) + ': mua ' + m(g.buy) + ' · bán ' + m(g.sell) + ' triệu đồng/lượng' + (g.flag ? ' (lệch mạnh, cần kiểm tra)' : '') : 'Vàng miếng SJC: chưa cập nhật';
+  document.querySelectorAll('.view[data-view="sanh"] main').forEach(main => {
+    const p = document.createElement('p'); p.dataset.role = 'gold-line'; p.textContent = text;
+    p.className = 'col-span-full font-label text-label-lg text-primary border border-outline-variant rounded-md px-gutter-md py-gutter-sm';
+    main.prepend(p);
+  });
+})();
+</script>
 </body>
 </html>
