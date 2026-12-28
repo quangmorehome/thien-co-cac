@@ -2458,7 +2458,7 @@ function switchDeskCat(idx) {
         if (d.headline) hero.append(el('p', 'font-body text-body-md text-on-surface-variant text-pretty', d.headline));
         c.append(hero);
         const qu = el('div', 'flex flex-col'); qu.dataset.role = 'queue'; c.append(qu);
-        c.append(el('p', 'font-label text-label-md text-on-surface-variant', (ai ? 'AI tổng hợp từ ' : 'Máy tự gom và chọn từ ') + d.n_items + ' tin theo tiêu chí của bạn' + (ai ? ' và có thể sai.' : ' (chưa dùng AI).') + ' Mức ảnh hưởng' + (ai ? ' do AI chấm.' : ' do máy chấm theo quy tắc: ngày hiệu lực, mức phạt, chủ đề, số báo cùng đưa.') + ' Mở bài gốc khi cần chắc chắn.'));
+        c.append(el('p', 'font-label text-label-md text-on-surface-variant', (ai ? 'AI tổng hợp từ ' : 'Máy tự gom và chọn từ ') + d.n_items + ' tin theo tiêu chí của bạn' + (ai ? ' và có thể sai.' : ' (tóm tắt từng tin do AI viết khi đã có).') + ' Mức ảnh hưởng' + (ai ? ' do AI chấm.' : ' do máy chấm theo quy tắc: ngày hiệu lực, mức phạt, chủ đề, số báo cùng đưa.') + ' Mở bài gốc khi cần chắc chắn.'));
         return;
       }
       const list = (news.items || []).filter(i => (i.type === 1 || i.type === 2) && (!i.lang || i.lang === 'vi' || i.title_vi)).sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 8);
@@ -2482,6 +2482,75 @@ function switchDeskCat(idx) {
   renderAll();
 })();
 
+</script>
+<script>
+/* Nút Nghe cho đoạn AI viết + Bảng chiến sự quốc tế theo từng cuộc chiến */
+(function () {
+  'use strict';
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const BTN = 'self-start px-gutter-sm py-gutter-xs rounded-full border border-primary text-primary font-label text-label-md';
+  let now = null, gen = 0;
+  const reset = () => { if (now) now.textContent = '▶ Nghe đoạn này'; now = null; };
+  function read(btn, texts) {
+    const same = now === btn; gen++; const my = gen;
+    if (!('speechSynthesis' in window)) { btn.textContent = 'Máy này không đọc được'; return; }
+    const main = [...document.querySelectorAll('[data-role="np-main"]')].find(b => b.textContent === 'Tạm dừng'); if (main) main.click();
+    speechSynthesis.cancel(); reset(); if (same) return;
+    const voice = speechSynthesis.getVoices().find(v => /^vi([-_]|$)/i.test(v.lang));
+    now = btn; btn.textContent = '■ Dừng đọc';
+    const parts = texts.map(t => t.replace(/^•\s*/, '')).filter(Boolean);
+    parts.forEach((t, i) => { const u = new SpeechSynthesisUtterance(t); u.lang = 'vi-VN'; if (voice) u.voice = voice;
+      u.onend = u.onerror = () => { if (my === gen && i === parts.length - 1) reset(); }; speechSynthesis.speak(u); });
+  }
+  const button = texts => { const b = el('button', BTN, '▶ Nghe đoạn này'); b.type = 'button'; b.dataset.role = 'nghe-doan'; b.onclick = e => { e.preventDefault(); read(b, texts()); }; return b; };
+  const bullets = box => [...box.children].filter(c => c.tagName === 'P' && c.textContent.startsWith('• '));
+  function decorate() {
+    document.querySelectorAll('p').forEach(p => {
+      if (!p.textContent.startsWith('• ')) return;
+      let box = p.parentElement;
+      const ai = [...box.children].some(c => c.textContent.startsWith('PHÂN TÍCH CỦA AI'));
+      if ([...box.children].some(c => c.textContent.startsWith('ĐÁNH GIÁ NHANH'))) return;
+      if (box.dataset.nghe && box.querySelector(':scope > [data-role="nghe-doan"]')) return;
+      box.dataset.nghe = '1';
+      box.append(button(() => ai ? [...box.querySelectorAll(':scope > p')].slice(0, -1).map(x => x.textContent) : bullets(box).map(x => x.textContent)));
+    });
+  }
+  let queued = false;
+  new MutationObserver(() => { if (!queued) { queued = true; setTimeout(() => { queued = false; decorate(); }, 100); } }).observe(document.body, { childList: true, subtree: true });
+
+  const has = (t, w, f) => new RegExp('(^|[^\\p{L}\\p{N}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{N}])', 'u' + (f || '')).test(t);
+  async function board() {
+    let cfg, news;
+    try { cfg = await (await fetch('filters.json', { cache: 'no-cache' })).json(); news = await (await fetch('data/news.json', { cache: 'no-cache' })).json(); } catch (e) { return; }
+    const groups = (cfg.wars || []).map(w => ({ name: w.name, places: w.places, list: [] })), other = { name: 'Xung đột khác', list: [] };
+    (news.items || []).forEach(i => {
+      const t = (i.title_vi || i.title) + ' ' + (i.summary || '');
+      if (!(cfg.war_words || []).some(w => has(t, w, 'i'))) return;
+      const hit = groups.filter(g => g.places.some(p => has(t, p)));
+      if (hit.length) hit.forEach(g => g.list.push(i)); else if (/Thế giới|World/.test(i.source)) other.list.push(i);
+    });
+    const all = groups.concat(other).filter(g => g.list.length);
+    document.querySelectorAll('.view[data-view="bang"] main').forEach(main => {
+      const root = el('details', 'bg-surface-container-low text-on-surface border border-outline-variant rounded-md p-gutter-md'); root.dataset.role = 'war-board';
+      root.append(el('summary', 'cursor-pointer font-headline text-headline-md', 'Bảng chiến sự quốc tế (' + all.length + ' điểm nóng)'));
+      if (!all.length) root.append(el('p', 'font-body text-body-md', 'Chưa có tin chiến sự.'));
+      all.forEach(g => {
+        const d = el('details', 'border-t border-outline-variant py-gutter-sm'); d.append(el('summary', 'cursor-pointer font-label text-label-lg text-primary', g.name + ' · ' + g.list.length + ' tin'));
+        g.list.sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 15).forEach(i => {
+          const box = el('div', 'flex flex-col gap-gutter-xs py-gutter-sm border-b border-outline-variant'), title = i.title_vi || i.title;
+          const a = el('a', 'font-body text-body-md font-semibold underline', title); if (/^https?:\/\//.test(i.url)) { a.href = i.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+          box.append(a, el('span', 'font-label text-label-sm text-on-surface-variant', i.source + ' · ' + new Date(i.published).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' })));
+          if (i.long && i.long.length) i.long.forEach(x => box.append(el('p', 'font-body text-body-md', '• ' + x)));
+          else { if (i.summary) box.append(el('p', 'font-body text-body-md', i.summary)); box.append(button(() => [title, i.summary || ''])); }
+          d.append(box);
+        });
+        root.append(d);
+      });
+      main.prepend(root);
+    });
+  }
+  board();
+})();
 </script>
 </body>
 </html>

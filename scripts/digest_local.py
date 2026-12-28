@@ -128,6 +128,30 @@ def story_of(g, now):
             "items": sorted(ent.values(), key=lambda x: x["t"])}
 
 
+def domestic_first(stories, root):
+    """Bản tin tổng hợp chú trọng tin trong nước: bỏ chiến sự quốc tế (có bảng riêng), tin nước ngoài khác chỉ xen 1 sau mỗi 6 tin trong nước."""
+    try:
+        with open(os.path.join(root, "filters.json"), encoding="utf-8") as f:
+            cfg = json.load(f)
+    except Exception:
+        cfg = {}
+    word = lambda t, w, flags=0: re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", t, flags)
+    home, abroad = [], []
+    for st in stories:
+        text = st["title"] + " " + st["summary"]
+        foreign = all(re.search(r"Thế giới|World", i["source"]) for i in st["items"])
+        war = any(word(text, w, re.I) for w in cfg.get("war_words", [])) and any(word(text, p) for c in cfg.get("wars", []) for p in c["places"])
+        if war:
+            continue
+        (abroad if foreign else home).append(st)
+    out = []
+    for k, st in enumerate(home):
+        out.append(st)
+        if k % 6 == 5 and abroad:
+            out.append(abroad.pop(0))
+    return out or abroad
+
+
 def build(items, root, now):
     """Ghi data/digest.json bằng quy tắc. Trả về báo cáo ngắn cho health.json."""
     c = {"window_hours": 24, "local_min_items": 2, "pool_minutes": 90, "local_max_stories": 120, "per_section_min": 12}
@@ -143,6 +167,7 @@ def build(items, root, now):
     if len(pool) < int(c["local_min_items"]):
         rep["note"] = "Chưa đủ tin để tổng hợp"; return rep
     stories = sorted((story_of(g, now) for g in cluster(pool)), key=lambda s: -s["score"])
+    stories = domestic_first(stories, root)
     budget, used, out = int(c["pool_minutes"]) * 150, 80, []   # kho tin đủ cho bản dài nhất; 150 chữ mỗi phút ở tốc độ 1x
     for st in stories:
         if out and (used + st["words"] > budget or len(out) >= int(c["local_max_stories"])):
@@ -154,7 +179,7 @@ def build(items, root, now):
             if have >= int(c["per_section_min"]): break
             if st["section"] == sec and st not in out:
                 out.append(st); used += st["words"]; have += 1
-    out.sort(key=lambda x: -x["score"])
+    out.sort(key=stories.index)   # giữ thứ tự ưu tiên tin trong nước
     for k, st in enumerate(out):
         st["important"] = (k < 8 and st["score"] >= 5) or st["impact"] == "Cần hành động"
         st.pop("score", None)

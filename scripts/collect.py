@@ -58,6 +58,7 @@ def canon(u):
 def pdate(s):
     if not s:
         return None
+    s = re.sub(r"\s*(?:GMT|UTC)\s*([+-])(\d{1,2})(?::?00)?\s*$", lambda m: " %s%02d00" % (m[1], int(m[2])), s.strip())
     try:
         d = parsedate_to_datetime(s.strip())
     except Exception:
@@ -206,9 +207,7 @@ def main():
     if ok:
         # Tóm tắt dài chạy TRƯỚC khi dựng bản tin, để bản tin (và bản đọc) dùng được tóm tắt 7-10 dòng của chính lượt này
         air["long"] = longsum.run(kept, ROOT, NOW)
-        air["digest"] = digest.build(kept, ROOT, NOW)
-        if air["digest"]["status"] not in ("ok", "reused"):
-            air["bantin"] = digest_local.build(kept, ROOT, NOW)  # chưa có AI thì máy tự gom bằng quy tắc
+        air["bantin"] = digest_local.build(kept, ROOT, NOW)  # đủ nhiều tin để nghe lâu; chữ đọc là tóm tắt dài do AI viết
         air["sectors"] = sectors.build(kept, ROOT, NOW)  # thống kê, đánh giá nhanh và các diễn biến chính theo từng mảng
         air["sectors_ai"] = sectors.analyze(kept, ROOT, NOW)  # AI phân tích từng mảng (cần khóa), tối đa 2 mảng mỗi lượt
 

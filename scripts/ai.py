@@ -187,7 +187,15 @@ def request(cfg, key, st, payload, system, rep, sleep):
         except Fatal as e:
             rep["note"] = "Khóa API bị từ chối: %s. Xem mục Kiểm tra khóa AI ở Cấm Địa." % e; rep["_stop"] = True; return None
         except Transient as e:
-            rep["note"] = "Lỗi tạm thời khi gọi AI: %s" % e; rep["_stop"] = True; return None
+            if str(e)[:3] not in ("500", "502", "503", "504"):
+                rep["note"] = "Lỗi tạm thời khi gọi AI: %s" % e; rep["_stop"] = True; return None
+            sleep(15)
+            try:
+                st["used"] += 1; rep["requests"] += 1
+                text = call(model, key, payload, system=system); rep["model"] = model
+                return text
+            except Exception:
+                continue   # mô hình này đang quá tải, thử mô hình kế tiếp
     if not rep.get("note"):
         rep["note"] = "Mọi mô hình trong ai.json đều hết hạn mức hoặc không dùng được"
     return None

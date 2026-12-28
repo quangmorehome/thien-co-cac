@@ -598,5 +598,104 @@
       "icon": "inbox",
       "kw": []
     }
+  ],
+  "war_words": [
+    "chiến sự",
+    "xung đột",
+    "giao tranh",
+    "tấn công",
+    "không kích",
+    "tập kích",
+    "tên lửa",
+    "quân đội",
+    "quân sự",
+    "ngừng bắn",
+    "chiến tranh",
+    "drone",
+    "máy bay không người lái",
+    "pháo kích",
+    "binh sĩ",
+    "hòa đàm",
+    "war",
+    "ceasefire",
+    "missile",
+    "airstrike",
+    "troops",
+    "invasion",
+    "attack",
+    "strike"
+  ],
+  "wars": [
+    {
+      "name": "Nga - Ukraine",
+      "places": [
+        "Ukraine",
+        "Kiev",
+        "Kyiv",
+        "Zelensky",
+        "Putin",
+        "Donetsk",
+        "Crimea"
+      ]
+    },
+    {
+      "name": "Israel - Gaza, Li-băng",
+      "places": [
+        "Israel",
+        "Gaza",
+        "Hamas",
+        "Hezbollah",
+        "Li-băng",
+        "Lebanon",
+        "Palestine"
+      ]
+    },
+    {
+      "name": "Iran và vùng Vịnh",
+      "places": [
+        "Iran",
+        "Tehran",
+        "Hormuz",
+        "Houthi",
+        "Yemen",
+        "Syria"
+      ]
+    },
+    {
+      "name": "Bán đảo Triều Tiên",
+      "places": [
+        "Triều Tiên",
+        "North Korea",
+        "Bình Nhưỡng"
+      ]
+    },
+    {
+      "name": "Đài Loan, Biển Đông",
+      "places": [
+        "Đài Loan",
+        "Taiwan",
+        "Biển Đông",
+        "South China Sea"
+      ]
+    },
+    {
+      "name": "Thái Lan - Campuchia",
+      "places": [
+        "Campuchia",
+        "Cambodia"
+      ]
+    },
+    {
+      "name": "Sudan",
+      "places": [
+        "Sudan"
+      ]
+    },
+    {
+      "name": "Myanmar",
+      "places": [
+        "Myanmar"
+      ]
+    }
   ]
 }
