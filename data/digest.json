@@ -1,4 +1,5 @@
 {
+ "method": "rule",
  "sectors": [
   {
    "id": "tai-chinh",
@@ -41,82 +42,614 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-28T07:58:23.452555+00:00",
+ "updated": "2026-12-28T09:34:28.978391+00:00",
  "window_hours": 24,
- "n_items": 44,
- "sig": "46218cc7640a",
- "model": "gemini-3.5-flash-lite",
- "headline": null,
+ "n_items": 63,
+ "est_words": 2665,
+ "headline": "32 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu; Phim kinh điển 'Oshin' tái xuất khán giả; Lấy ý kiến xét tặng danh hiệu Anh hùng LLVT cho nguyên Thủ tướng Nguyễn Tấn Dũng.",
  "stories": [
   {
-   "title": "Căng thẳng Trung Đông: Israel không kích hạ sát tham mưu trưởng Hezbollah",
-   "summary": "Quân đội Israel tiến hành không kích khu vực gần Beirut, hạ sát tham mưu trưởng kiêm chỉ huy cánh vũ trang của Hezbollah. Sau cuộc tấn công, đám đông đã tụ tập trong lễ tang của chỉ huy này, trong khi Beirut phải đình chỉ tất cả các chuyến bay do biểu tình chặn đường.",
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tức cập nhật về xung đột quân sự tại Trung Đông và ảnh hưởng giao thông khu vực.",
-   "sector": "quoc-te",
+   "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
+   "summary": "Phó thủ tướng Hồ Quốc Dũng yêu cầu tháo gỡ vướng mắc để nhà nước đặt hàng đầu tiên cho sản phẩm công nghệ nội địa tại Diễn đàn kinh tế số Việt Nam 2026.",
    "section": 1,
+   "sector": "tai-chinh",
+   "lines": [
+    "Phó thủ tướng Hồ Quốc Dũng phát biểu tại Diễn đàn kinh tế số 2026 ở Đà Nẵng.",
+    "Sự kiện diễn ra vào sáng 28/12, quy tụ nhiều lãnh đạo và doanh nghiệp.",
+    "Nhiều kết quả chuyển đổi số được ghi nhận nhưng năng lực công nghệ nội địa còn hạn chế.",
+    "Kim ngạch xuất khẩu cao nhưng tỷ lệ đóng góp của doanh nghiệp trong nước rất thấp.",
+    "Nhà nước chưa làm tốt việc đặt hàng sản phẩm công nghệ do vướng mắc cơ chế.",
+    "Nhiều sản phẩm UAV trong nước không bán được vì thiếu cơ quan kiểm chứng.",
+    "Phó thủ tướng yêu cầu tháo gỡ khó khăn về kinh phí và kiểm nghiệm trong năm 2027.",
+    "Cần hoàn thiện nền tảng số dùng chung để tránh gây lãng phí và phiền hà."
+   ],
+   "say": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu. Phó thủ tướng Hồ Quốc Dũng phát biểu tại Diễn đàn kinh tế số 2026 ở Đà Nẵng. Sự kiện diễn ra vào sáng 28/12, quy tụ nhiều lãnh đạo và doanh nghiệp. Nhiều kết quả chuyển đổi số được ghi nhận nhưng năng lực công nghệ nội địa còn hạn chế. Kim ngạch xuất khẩu cao nhưng tỷ lệ đóng góp của doanh nghiệp trong nước rất thấp. Nhà nước chưa làm tốt việc đặt hàng sản phẩm công nghệ do vướng mắc cơ chế. Nhiều sản phẩm UAV trong nước không bán được vì thiếu cơ quan kiểm chứng. Phó thủ tướng yêu cầu tháo gỡ khó khăn về kinh phí và kiểm nghiệm trong năm 2027. Cần hoàn thiện nền tảng số dùng chung để tránh gây lãng phí và phiền hà.",
+   "words": 151,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "feafce7fb93b",
+     "t": "2026-12-28T02:38:34+00:00",
+     "title": "Kinh tế số Việt Nam chuyển dịch từ 'cài đặt' sang 'tạo giá trị thực'",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/kinh-te-so-viet-nam-chuyen-dich-tu-cai-dat-sang-tao-gia-tri-thuc-5160863.html"
+    },
+    {
+     "id": "d937e99a2778",
+     "t": "2026-12-28T05:42:57+00:00",
+     "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/pho-thu-tuong-khong-the-de-cong-nghe-viet-lam-ra-lai-di-nhap-khau-5160995.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Phim kinh điển 'Oshin' tái xuất khán giả",
+   "summary": "\"Oshin\" - phim truyền hình kinh điển Nhật Bản - sẽ ra mắt trọn bộ trên Netflix từ ngày 7/1/2027, sau 43 năm lần đầu phát sóng.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": [
+    "Bộ phim truyền hình nổi tiếng sẽ chiếu mạng.",
+    "Tác phẩm ra mắt khán giả vào đầu năm tới.",
+    "Nền tảng phát sóng là Netflix trên toàn cầu.",
+    "Tác phẩm từng đạt lượng người xem kỷ lục.",
+    "Phim gồm hai trăm chín mươi bảy tập ngắn.",
+    "Nội dung xoay quanh cuộc đời cô gái nghèo khó.",
+    "Nhân vật chính trải qua nhiều giai đoạn cuộc đời.",
+    "Tác phẩm khắc họa xã hội Nhật Bản thế kỷ trước."
+   ],
+   "say": "Phim kinh điển 'Oshin' tái xuất khán giả. Bộ phim truyền hình nổi tiếng sẽ chiếu mạng. Tác phẩm ra mắt khán giả vào đầu năm tới. Nền tảng phát sóng là Netflix trên toàn cầu. Tác phẩm từng đạt lượng người xem kỷ lục. Phim gồm hai trăm chín mươi bảy tập ngắn. Nội dung xoay quanh cuộc đời cô gái nghèo khó. Nhân vật chính trải qua nhiều giai đoạn cuộc đời. Tác phẩm khắc họa xã hội Nhật Bản thế kỷ trước.",
+   "words": 85,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "4a4b8c00b5a1",
+     "t": "2026-12-28T05:05:03+00:00",
+     "title": "Phim kinh điển 'Oshin' tái xuất khán giả",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/phim-kinh-dien-oshin-tai-xuat-khan-gia-5160979.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Lấy ý kiến xét tặng danh hiệu Anh hùng LLVT cho nguyên Thủ tướng Nguyễn Tấn Dũng",
+   "summary": "UBND tỉnh An Giang lấy ý kiến người dân về việc đề nghị phong tặng danh hiệu Anh hùng LLVT nhân dân cho nguyên Thủ tướng Nguyễn Tấn Dũng.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": [
+    "Địa phương tiến hành lấy ý kiến công chúng về việc xét tặng danh hiệu cao quý cho nguyên Thủ tướng.",
+    "Thời gian tiếp nhận ý kiến đóng góp diễn ra từ cuối tháng mười hai cho đến đầu tháng giêng.",
+    "Người dân có thể gửi phản hồi qua cổng thông tin điện tử hoặc văn bản đến cơ quan chức năng.",
+    "Sở Nội vụ đã trình tờ trình tổ chức lấy ý kiến theo đúng quy định của luật thi đua khen thưởng.",
+    "Kết quả tổng hợp sẽ được báo cáo hội đồng để hoàn thiện hồ sơ trình lên cấp có thẩm quyền.",
+    "Danh hiệu Anh hùng Lực lượng vũ trang nhân dân dành cho cá nhân có thành tích đặc biệt xuất sắc.",
+    "Nguyên Thủ tướng từng đảm nhiệm nhiều chức vụ quan trọng trong quân đội và bộ máy nhà nước trước đây."
+   ],
+   "say": "Lấy ý kiến xét tặng danh hiệu Anh hùng LLVT cho nguyên Thủ tướng Nguyễn Tấn Dũng. Địa phương tiến hành lấy ý kiến công chúng về việc xét tặng danh hiệu cao quý cho nguyên Thủ tướng. Thời gian tiếp nhận ý kiến đóng góp diễn ra từ cuối tháng mười hai cho đến đầu tháng giêng. Người dân có thể gửi phản hồi qua cổng thông tin điện tử hoặc văn bản đến cơ quan chức năng. Sở Nội vụ đã trình tờ trình tổ chức lấy ý kiến theo đúng quy định của luật thi đua khen thưởng. Kết quả tổng hợp sẽ được báo cáo hội đồng để hoàn thiện hồ sơ trình lên cấp có thẩm quyền. Danh hiệu Anh hùng Lực lượng vũ trang nhân dân dành cho cá nhân có thành tích đặc biệt xuất sắc. Nguyên Thủ tướng từng đảm nhiệm nhiều chức vụ quan trọng trong quân đội và bộ máy nhà nước trước đây.",
+   "words": 164,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f9790d5ccf24",
+     "t": "2026-12-28T08:32:32+00:00",
+     "title": "Lấy ý kiến xét tặng danh hiệu Anh hùng LLVT cho nguyên Thủ tướng Nguyễn Tấn Dũng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/lay-y-kien-xet-tang-danh-hieu-anh-hung-llvt-cho-nguyen-thu-tuong-nguyen-tan-dung-5161081.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
+   "summary": "Lãnh đạo Hà Nội khẳng định địa phương sẵn sàng đón nhận và thử nghiệm các ý tưởng mới về khoa học công nghệ từ cơ quan nghiên cứu và doanh nghiệp.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "lines": [
+    "Hà Nội đẩy mạnh khoa học công nghệ làm động lực.",
+    "Hội thảo diễn ra tại Thủ đô sáng cuối năm.",
+    "Lãnh đạo thành phố và các chuyên gia cùng tham dự.",
+    "Kinh tế số đóng góp đáng kể vào tăng trưởng chung.",
+    "Thành phố sẵn sàng thử nghiệm các ý tưởng mới lạ.",
+    "Cần cơ chế đặc thù để chấp nhận rủi ro nghiên cứu.",
+    "Hà Nội mong muốn trở thành khách hàng kiểm chứng công nghệ.",
+    "Kết nối doanh nghiệp và viện nghiên cứu là ưu tiên.",
+    "Mục tiêu hướng tới phát triển bền vững và toàn cầu.",
+    "Sắp tới sẽ xây dựng môi trường sáng tạo đột phá."
+   ],
+   "say": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'. Hà Nội đẩy mạnh khoa học công nghệ làm động lực. Hội thảo diễn ra tại Thủ đô sáng cuối năm. Lãnh đạo thành phố và các chuyên gia cùng tham dự. Kinh tế số đóng góp đáng kể vào tăng trưởng chung. Thành phố sẵn sàng thử nghiệm các ý tưởng mới lạ. Cần cơ chế đặc thù để chấp nhận rủi ro nghiên cứu. Hà Nội mong muốn trở thành khách hàng kiểm chứng công nghệ. Kết nối doanh nghiệp và viện nghiên cứu là ưu tiên. Mục tiêu hướng tới phát triển bền vững và toàn cầu. Sắp tới sẽ xây dựng môi trường sáng tạo đột phá.",
+   "words": 120,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1cf22b971c2b",
+     "t": "2026-12-28T06:49:13+00:00",
+     "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/ha-noi-san-sang-thu-nghiem-y-tuong-moi-5160987.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "Bệnh viện Việt Nam đầu tiên nối vòi trứng bằng robot Da Vinci Xi",
+   "summary": "Bệnh nhân đến từ Đài Loan, Trung Quốc đã triệt sản 10 năm, được vi phẫu nối vòi trứng bằng \"siêu robot\" Da Vinci Xi tại Bệnh viện Tâm Anh TP HCM, mở ra cơ hội mang thai tự nhiên.",
+   "section": 1,
+   "sector": "suc-khoe-giao-duc",
+   "lines": [
+    "Bệnh viện Đa khoa Tâm Anh TP HCM thực hiện ca vi phẫu nối vòi trứng bằng robot Da Vinci Xi.",
+    "Bệnh nhân là nữ giới đến từ Đài Loan đã triệt sản mười năm trước.",
+    "Hệ thống robot hỗ trợ phóng đại hình ảnh và lọc rung giúp thao tác chuẩn xác ở vùng chậu hẹp.",
+    "Bệnh nhân tự đi lại sau sáu giờ và xuất viện sau một ngày.",
+    "Phương pháp này giúp giảm thiểu tổn thương, hạn chế mất máu và đẩy nhanh thời gian hồi phục.",
+    "Bệnh viện đã hoàn thành một trăm ca phẫu thuật phụ khoa bằng robot."
+   ],
+   "say": "Bệnh viện Việt Nam đầu tiên nối vòi trứng bằng robot Da Vinci Xi. Bệnh viện Đa khoa Tâm Anh Thành phố Hồ Chí Minh thực hiện ca vi phẫu nối vòi trứng bằng robot Da Vinci Xi. Bệnh nhân là nữ giới đến từ Đài Loan đã triệt sản mười năm trước. Hệ thống robot hỗ trợ phóng đại hình ảnh và lọc rung giúp thao tác chuẩn xác ở vùng chậu hẹp. Bệnh nhân tự đi lại sau sáu giờ và xuất viện sau một ngày. Phương pháp này giúp giảm thiểu tổn thương, hạn chế mất máu và đẩy nhanh thời gian hồi phục. Bệnh viện đã hoàn thành một trăm ca phẫu thuật phụ khoa bằng robot.",
+   "words": 121,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "420b16eac11a",
+     "t": "2026-12-28T01:00:00+00:00",
+     "title": "Bệnh viện Việt Nam đầu tiên nối vòi trứng bằng robot Da Vinci Xi",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/benh-vien-viet-nam-dau-tien-noi-voi-trung-bang-robot-da-vinci-xi-5160351.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Bộ Chính trị: Giảm 10% biên chế chưa phải giới hạn cuối cùng",
+   "summary": "Bộ Chính trị đặt mục tiêu giảm khoảng 10% biên chế toàn hệ thống chính trị đến năm 2031 và yêu cầu những nơi còn dư địa tiếp tục giảm.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": [
+    "Bộ Chính trị đặt mục tiêu giảm khoảng mười phần trăm biên chế đến năm 2031.",
+    "Mức giảm này tính trên tổng số lượng biên chế được giao vào năm 2026.",
+    "Việc tinh giản không được thực hiện cào bằng hay cắt giảm một cách cơ học.",
+    "Ưu tiên bổ sung nhân lực cho cấp xã, giáo dục và y tế khi cần thiết.",
+    "Các cơ quan phải hoàn thiện cơ sở dữ liệu vị trí việc làm trước thời hạn.",
+    "Việc sắp xếp bộ máy nhằm nâng cao hiệu quả quản lý và hoạt động chuyên môn."
+   ],
+   "say": "Bộ Chính trị: Giảm 10 phần trăm biên chế chưa phải giới hạn cuối cùng. Bộ Chính trị đặt mục tiêu giảm khoảng mười phần trăm biên chế đến năm 2031. Mức giảm này tính trên tổng số lượng biên chế được giao vào năm 2026. Việc tinh giản không được thực hiện cào bằng hay cắt giảm một cách cơ học. Ưu tiên bổ sung nhân lực cho cấp xã, giáo dục và y tế khi cần thiết. Các cơ quan phải hoàn thiện cơ sở dữ liệu vị trí việc làm trước thời hạn. Việc sắp xếp bộ máy nhằm nâng cao hiệu quả quản lý và hoạt động chuyên môn.",
+   "words": 113,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "b7157f476725",
+     "t": "2026-12-27T19:00:00+00:00",
+     "title": "Bộ Chính trị: Giảm 10% biên chế chưa phải giới hạn cuối cùng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/bo-chinh-tri-giam-10-bien-che-chua-phai-gioi-han-cuoi-cung-5160809.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ông Trump: Mỹ đã tập kích chính xác vào Cuba",
+   "summary": "Tổng thống Trump thông báo Mỹ đã thực hiện cuộc tập kích chính xác vào cơ sở quân sự và xưởng đóng tàu hải quân ở cảng Havana. Theo BBC: Ông Trump cho biết Mỹ đã tấn công một cơ sở hải quân ở Havana sau nhiều ngày có đồn đoán về hành động quân sự.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Quân đội Mỹ thực hiện cuộc tập kích chính xác nhắm vào Cuba.",
+    "Mục tiêu là cơ sở quân sự và xưởng đóng tàu tại cảng Havana.",
+    "Chiến dịch do tiêm kích F-35 thực hiện vào rạng sáng.",
+    "Hành động nhằm xóa sổ chương trình tên lửa và drone của quốc đảo.",
+    "Nhà chức trách Mỹ khẳng định toàn bộ khí tài tấn công đã bị phá hủy.",
+    "Nhiều nghị sĩ Mỹ chỉ trích hành động này là phi pháp.",
+    "Cộng đồng Caribe đề nghị làm trung gian để hạ nhiệt căng thẳng."
+   ],
+   "say": "Ông Trump: Mỹ đã tập kích chính xác vào Cuba. Quân đội Mỹ thực hiện cuộc tập kích chính xác nhắm vào Cuba. Mục tiêu là cơ sở quân sự và xưởng đóng tàu tại cảng Havana. Chiến dịch do tiêm kích F-35 thực hiện vào rạng sáng. Hành động nhằm xóa sổ chương trình tên lửa và drone của quốc đảo. Nhà chức trách Mỹ khẳng định toàn bộ khí tài tấn công đã bị phá hủy. Nhiều nghị sĩ Mỹ chỉ trích hành động này là phi pháp. Cộng đồng Caribe đề nghị làm trung gian để hạ nhiệt căng thẳng.",
+   "words": 104,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
    "outlets": [
     "BBC",
     "VnExpress"
    ],
-   "important": false,
-   "lines": [
-    "Quân đội Israel tiến hành không kích nhắm vào một chỉ huy quân sự cấp cao của Hezbollah.",
-    "Vụ tấn công diễn ra tại khu vực Núi Lebanon ở phía nam Beirut.",
-    "Lực lượng Israel tin rằng tham mưu trưởng Bilal Abu Issa й đã thiệt mạng trong trận đánh.",
-    "Bilal Abu Issa giữ vai trò nhân vật số hai trong lực lượng Hezbollah.",
-    "Israel cáo buộc vị chỉ huy này chỉ đạo các chiến dịch chiến đấu trong cuộc chiến trước đó.",
-    "Chiến dịch này diễn ra trong bối cảnh giao tranh tái diễn dù từng có lệnh ngừng bắn.",
-    "Bộ Y tế Lebanon ghi nhận hàng nghìn người thiệt mạng trong các cuộc tấn công của Israel.",
-    "Trong một chiến dịch riêng biệt, Israel cũng hạ sát một lãnh đạo Hamas gần Thành phố Gaza."
-   ],
-   "say": "Căng thẳng Trung Đông: Israel không kích hạ sát tham mưu trưởng Hezbollah. Quân đội Israel tiến hành không kích nhắm vào một chỉ huy quân sự cấp cao của Hezbollah. Vụ tấn công diễn ra tại khu vực Núi Lebanon ở phía nam Beirut. Lực lượng Israel tin rằng tham mưu trưởng Bilal Abu Issa й đã thiệt mạng trong trận đánh. Bilal Abu Issa giữ vai trò nhân vật số hai trong lực lượng Hezbollah. Israel cáo buộc vị chỉ huy này chỉ đạo các chiến dịch chiến đấu trong cuộc chiến trước đó. Chiến dịch này diễn ra trong bối cảnh giao tranh tái diễn dù từng có lệnh ngừng bắn. Bộ Y tế Lebanon ghi nhận hàng nghìn người thiệt mạng trong các cuộc tấn công của Israel. Trong một chiến dịch riêng biệt, Israel cũng hạ sát một lãnh đạo Hamas gần Thành phố Gaza.",
-   "words": 150,
    "items": [
     {
-     "id": "836ed3c6ec27",
-     "t": "2026-12-27T09:18:03+00:00",
-     "title": "Beirut đình chỉ tất cả các chuyến bay khi các cuộc biểu tình lại chặn đường sau kỳ nghỉ Giáng sinh",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "0b274ae0e49d",
-     "t": "2026-12-27T11:14:04+00:00",
-     "title": "Israel hạ sát tham mưu trưởng Hezbollah",
+     "id": "98d1da820a80",
+     "t": "2026-12-27T17:00:00+00:00",
+     "title": "Rào cản với quyền lực của phe Dân chủ khi kiểm soát quốc hội",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/israel-ha-sat-tham-muu-truong-hezbollah-5160760.html"
+     "url": "https://vnexpress.net/rao-can-voi-quyen-luc-cua-phe-dan-chu-khi-kiem-soat-quoc-hoi-5158252.html"
     },
     {
-     "id": "9027f02aff57",
-     "t": "2026-12-27T16:40:24+00:00",
-     "title": "'Đây là sự thể hiện sự thách thức': Đám đông tập trung trong lễ tang của chỉ huy Hezbollah",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+     "id": "e6070ec136c2",
+     "t": "2026-12-28T00:33:07+00:00",
+     "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html"
     },
     {
-     "id": "9f92ca6717ab",
-     "t": "2026-12-27T17:51:10+00:00",
-     "title": "Chỉ huy quân sự cấp cao của Hezbollah là mục tiêu trong cuộc không kích, Israel cho biết",
+     "id": "6100a4813c69",
+     "t": "2026-12-28T02:36:16+00:00",
+     "title": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ - Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/cong-dong-caribe-de-xuat-lam-trung-gian-dam-phan-cho-my-cuba-5160860.html"
+    },
+    {
+     "id": "f3abf12ac427",
+     "t": "2026-12-28T07:43:38+00:00",
+     "title": "Ông Trump: Mỹ đã tập kích chính xác vào Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-trump-my-da-tap-kich-chinh-xac-vao-cuba-5161052.html"
+    },
+    {
+     "id": "5fb0a309ed8f",
+     "t": "2026-12-28T08:29:23+00:00",
+     "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
      "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "9cf76344c2cb",
+     "t": "2026-12-28T08:55:54+00:00",
+     "title": "Thứ trưởng Ngoại giao Cuba lên tiếng sau đòn tập kích của Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/thu-truong-ngoai-giao-cuba-len-tieng-sau-don-tap-kich-cua-my-5161122.html"
+    },
+    {
+     "id": "4a29f4e016f5",
+     "t": "2026-12-28T09:26:40+00:00",
+     "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     }
-   ]
+   ],
+   "important": true
   },
   {
-   "title": "Thời tiết khắc nghiệt: Miền Bắc rét đậm, nhiều nơi dưới 5 độ C",
-   "summary": "Miền Bắc trải qua đợt rét sâu nhất từ đầu đông vào sáng 28/12, với nhiệt độ tại Đình Lập (Lạng Sơn) xuống 2,6 độ và nhiều trạm vùng núi phía Bắc dưới 5 độ. Tại Hà Nội, nhiệt độ giảm xuống 7,3 độ C, khiến nhiều người lao động phải bám phố mưu sinh xuyên đêm.",
-   "impact": "Nên biết",
-   "impact_reason": "Cảnh báo thời tiết rét đậm rét hại ảnh hưởng trực tiếp đến sức khỏe và sinh hoạt người dân.",
-   "sector": "tin-khac",
+   "title": "Người chủ động nghỉ việc khó quay lại thị trường",
+   "summary": "Chỉ có 29% người chủ động nghỉ việc tìm được việc mới, và một nửa vẫn đang tiếp tục tìm công việc đúng chuyên môn.",
    "section": 1,
+   "sector": "tin-khac",
+   "lines": [
+    "Thị trường lao động ghi nhận tỷ lệ người chủ động nghỉ việc tìm được việc mới giảm mạnh.",
+    "Báo cáo của TopCV phản ánh nhiều lao động gặp khó khăn khi quay lại chuyên môn cũ.",
+    "Cạnh tranh gia tăng và yêu cầu tuyển dụng cao hơn là nguyên nhân chính.",
+    "Khoảng 79,2% doanh nghiệp vẫn có kế hoạch tuyển dụng mới nhưng chọn lọc rất kỹ.",
+    "Nhà tuyển dụng ưu tiên nhân sự có kỹ năng số, AI và chuyên môn sâu.",
+    "Nhiều lao động kỳ vọng lương tăng cao nhưng tự nhận thấy còn nhiều khoảng trống năng lực.",
+    "Thị trường tiếp tục phân hóa với tình trạng vừa thừa lao động vừa thiếu chuyên gia.",
+    "Lao động cần chủ động bổ sung kỹ năng và điều chỉnh kỳ vọng thu nhập phù hợp."
+   ],
+   "say": "Người chủ động nghỉ việc khó quay lại thị trường. Thị trường lao động ghi nhận tỷ lệ người chủ động nghỉ việc tìm được việc mới giảm mạnh. Báo cáo của TopCV phản ánh nhiều lao động gặp khó khăn khi quay lại chuyên môn cũ. Cạnh tranh gia tăng và yêu cầu tuyển dụng cao hơn là nguyên nhân chính. Khoảng 79,2 phần trăm doanh nghiệp vẫn có kế hoạch tuyển dụng mới nhưng chọn lọc rất kỹ. Nhà tuyển dụng ưu tiên nhân sự có kỹ năng số, ây ai và chuyên môn sâu. Nhiều lao động kỳ vọng lương tăng cao nhưng tự nhận thấy còn nhiều khoảng trống năng lực. Thị trường tiếp tục phân hóa với tình trạng vừa thừa lao động vừa thiếu chuyên gia. Lao động cần chủ động bổ sung kỹ năng và điều chỉnh kỳ vọng thu nhập phù hợp.",
+   "words": 151,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
-   "important": true,
+   "items": [
+    {
+     "id": "f127c04bb011",
+     "t": "2026-12-27T17:00:00+00:00",
+     "title": "Người chủ động nghỉ việc khó quay lại thị trường",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nguoi-chu-dong-nghi-viec-kho-quay-lai-thi-truong-5160740.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cú bắt kép Starship thúc đẩy tham vọng Mặt Trăng của NASA",
+   "summary": "Việc SpaceX thu hồi thành công cả hai tầng tên lửa Starship tạo bước ngoặt tái sử dụng và tiếp sức cho tham vọng Mặt Trăng của NASA.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": [
+    "SpaceX thu hồi thành công cả hai tầng tên lửa Starship.",
+    "Sự kiện này tiếp sức cho tham vọng đưa người lên Mặt Trăng của NASA.",
+    "Hợp đồng lịch sử từ cơ quan vũ trụ từng cứu công ty khỏi phá sản.",
+    "NASA chọn Starship làm hệ thống đổ bộ cho chương trình thám hiểm.",
+    "Quy trình tiếp nhiên liệu trên quỹ đạo gặp nhiều phức tạp.",
+    "SpaceX hiện ưu tiên các mục tiêu thương mại như vệ tinh.",
+    "Công ty phải chứng minh khả năng tái sử dụng trước khi thực hiện nhiệm vụ.",
+    "Nhiệm vụ Artemis dự kiến thử nghiệm ghép nối tàu trên quỹ đạo."
+   ],
+   "say": "Cú bắt kép Starship thúc đẩy tham vọng Mặt Trăng của NASA. SpaceX thu hồi thành công cả hai tầng tên lửa Starship. Sự kiện này tiếp sức cho tham vọng đưa người lên Mặt Trăng của NASA. Hợp đồng lịch sử từ cơ quan vũ trụ từng cứu công ty khỏi phá sản. NASA chọn Starship làm hệ thống đổ bộ cho chương trình thám hiểm. Quy trình tiếp nhiên liệu trên quỹ đạo gặp nhiều phức tạp. SpaceX hiện ưu tiên các mục tiêu thương mại như vệ tinh. Công ty phải chứng minh khả năng tái sử dụng trước khi thực hiện nhiệm vụ. Nhiệm vụ Artemis dự kiến thử nghiệm ghép nối tàu trên quỹ đạo.",
+   "words": 120,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "53e5c71ee514",
+     "t": "2026-12-27T17:00:00+00:00",
+     "title": "Cú bắt kép Starship thúc đẩy tham vọng Mặt Trăng của NASA",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/cu-bat-kep-starship-thuc-day-tham-vong-mat-trang-cua-nasa-5160262.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "GS Terence Tao: 'Phụ thuộc AI có thể gây béo phì nhận thức'",
+   "summary": "Nhà toán học Terence Tao cảnh báo việc phụ thuộc quá nhiều vào AI có thể khiến não bộ không được rèn luyện và dẫn đến \"béo phì nhận thức\".",
+   "section": 1,
+   "sector": "tin-khac",
    "lines": null,
-   "say": "Thời tiết khắc nghiệt: Miền Bắc rét đậm, nhiều nơi dưới 5 độ C. Miền Bắc trải qua đợt rét sâu nhất từ đầu đông vào sáng 28/12, với nhiệt độ tại Đình Lập, Lạng Sơn, xuống 2,6 độ và nhiều trạm vùng núi phía Bắc dưới 5 độ. Tại Hà Nội, nhiệt độ giảm xuống 7,3 độ C, khiến nhiều người lao động phải bám phố mưu sinh xuyên đêm.",
-   "words": 71,
+   "say": "GS Terence Tao: 'Phụ thuộc ây ai có thể gây béo phì nhận thức'. Nhà toán học Terence Tao cảnh báo việc phụ thuộc quá nhiều vào ây ai có thể khiến não bộ không được rèn luyện và dẫn đến béo phì nhận thức.",
+   "words": 45,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "885408f1387a",
+     "t": "2026-12-28T09:00:00+00:00",
+     "title": "GS Terence Tao: 'Phụ thuộc AI có thể gây béo phì nhận thức'",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/gs-terence-tao-phu-thuoc-ai-co-the-gay-beo-phi-nhan-thuc-5160960.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hai khối sắt hoen gỉ lộ ra trên biển Nha Trang, nghi xác tàu đắm",
+   "summary": "Sau sóng lớn, hai khối sắt hoen gỉ nghi là xác tàu đắm đã lộ ra trên biển Nha Trang và gây nguy hiểm cho người đi biển.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Hai khối sắt hoen gỉ lộ ra trên biển Nha Trang, nghi xác tàu đắm. Sau sóng lớn, hai khối sắt hoen gỉ nghi là xác tàu đắm đã lộ ra trên biển Nha Trang và gây nguy hiểm cho người đi biển.",
+   "words": 43,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "b840f82efa03",
+     "t": "2026-12-28T08:20:13+00:00",
+     "title": "Hai khối sắt hoen gỉ lộ ra trên biển Nha Trang, nghi xác tàu đắm",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hai-khoi-sat-hoen-gi-lo-ra-tren-bien-nha-trang-nghi-xac-tau-dam-5161096.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ca sĩ Việt vào top 10 'đẹp trai nhất thế giới'",
+   "summary": "Ca sĩ Gemini Hùng Huỳnh, 27 tuổi, vào top 10 gương mặt đẹp trai nhất thế giới 2026 của TC Candler.",
+   "section": 3,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Ca sĩ Việt vào top 10 'đẹp trai nhất thế giới'. Ca sĩ Gemini Hùng Huỳnh, 27 tuổi, vào top 10 gương mặt đẹp trai nhất thế giới 2026 của TC Candler.",
+   "words": 32,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "4c3fc7cb223e",
+     "t": "2026-12-28T02:28:29+00:00",
+     "title": "Con gái minh tinh Monica Bellucci 'đẹp nhất thế giới' 2026",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/con-gai-minh-tinh-monica-bellucci-dep-nhat-the-gioi-2026-5160842.html"
+    },
+    {
+     "id": "237e58d32927",
+     "t": "2026-12-28T03:59:39+00:00",
+     "title": "Ca sĩ Việt vào top 10 'đẹp trai nhất thế giới'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/ca-si-viet-vao-top-10-dep-trai-nhat-the-gioi-5160847.html"
+    },
+    {
+     "id": "4d690aafb924",
+     "t": "2026-12-28T08:10:50+00:00",
+     "title": "Nhan sắc cô gái 'đẹp nhất thế giới' 2026",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/nhan-sac-co-gai-dep-nhat-the-gioi-2026-5160922.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Nổ lớn tại nhà dân ở Lâm Đồng, một người chết",
+   "summary": "Một vụ nổ lớn tại nhà dân ở xã Tuy Đức làm một người tử vong tại chỗ và hai người bị thương nặng.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Nổ lớn tại nhà dân ở Lâm Đồng, một người chết. Một vụ nổ lớn tại nhà dân ở xã Tuy Đức làm một người tử vong tại chỗ và hai người bị thương nặng.",
+   "words": 35,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ed4b750c4704",
+     "t": "2026-12-28T06:49:20+00:00",
+     "title": "Nổ lớn tại nhà dân ở Lâm Đồng, một người chết",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/no-lon-tai-nha-dan-o-lam-dong-mot-nguoi-chet-5161022.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
+   "summary": "Thủ tướng Israel Eisenkot phải đối mặt với làn sóng biểu tình bạo loạn chỉ sau hai tuần nhậm chức.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": [
+    "Thủ tướng Israel Eisenkot đối mặt làn sóng biểu tình bạo loạn ngay sau khi nhậm chức.",
+    "Cựu thủ tướng Benjamin Netanyahu liên tục phát động biểu tình phản đối chính quyền mới.",
+    "Khoảng 100 người bị bắt trong cuộc tuần hành do phe cánh hữu tổ chức hôm 26/12.",
+    "Xã hội Israel tiếp tục chia rẽ sâu sắc về tôn giáo và chính sách khu vực.",
+    "Chính phủ mới không nắm đa số ghế, phải dựa vào sự ủng hộ từ nghị sĩ Arab.",
+    "Cựu thủ tướng liên tục bác bỏ tính chính danh và kích động bạo lực nhắm vào người Arab.",
+    "Căng thẳng sắc tộc đe dọa trực tiếp đến sự tồn vong của liên minh cầm quyền.",
+    "Giới phân tích cảnh báo nhiệm kỳ của Thủ tướng Eisenkot sẽ chìm trong biến động."
+   ],
+   "say": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel. Thủ tướng Israel Eisenkot đối mặt làn sóng biểu tình bạo loạn ngay sau khi nhậm chức. Cựu thủ tướng Benjamin Netanyahu liên tục phát động biểu tình phản đối chính quyền mới. Khoảng 100 người bị bắt trong cuộc tuần hành do phe cánh hữu tổ chức hôm 26/12. Xã hội Israel tiếp tục chia rẽ sâu sắc về tôn giáo và chính sách khu vực. Chính phủ mới không nắm đa số ghế, phải dựa vào sự ủng hộ từ nghị sĩ Arab. Cựu thủ tướng liên tục bác bỏ tính chính danh và kích động bạo lực nhắm vào người Arab. Căng thẳng sắc tộc đe dọa trực tiếp đến sự tồn vong của liên minh cầm quyền. Giới phân tích cảnh báo nhiệm kỳ của Thủ tướng Eisenkot sẽ chìm trong biến động.",
+   "words": 152,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "da47e89206f2",
+     "t": "2026-12-28T05:01:19+00:00",
+     "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/song-bieu-tinh-bao-loan-thanh-phep-thu-som-voi-tan-thu-tuong-israel-5160838.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Dương Thái Ngọc công khai chồng thiếu gia",
+   "summary": "Diễn viên Trung Quốc Dương Thái Ngọc hé lộ ảnh chồng kém cô 5 tuổi, là người thừa kế tập đoàn ở Phúc Kiến.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Dương Thái Ngọc công khai chồng thiếu gia. Diễn viên Trung Quốc Dương Thái Ngọc hé lộ ảnh chồng kém cô 5 tuổi, là người thừa kế tập đoàn ở Phúc Kiến.",
+   "words": 32,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "0131ccd96c46",
+     "t": "2026-12-28T02:28:10+00:00",
+     "title": "Lưu Thi Thi, Ngô Kỳ Long sánh đôi giữa tin đồn ly hôn",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/luu-thi-thi-ngo-ky-long-sanh-doi-giua-tin-don-ly-hon-5160856.html"
+    },
+    {
+     "id": "baa4d3758d8e",
+     "t": "2026-12-28T06:00:00+00:00",
+     "title": "Dương Thái Ngọc công khai chồng thiếu gia",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/duong-thai-ngoc-cong-khai-chong-thieu-gia-5160973.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Diện mạo 17 km Vành đai 3 TP HCM ngày đầu khai thác",
+   "summary": "Đoạn trên cao dài 17 km của Vành đai 3 TP HCM đã thông xe sáng 28/12, kết nối Tân Vạn với cao tốc TP HCM - Long Thành - Dầu Giây.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Diện mạo 17 ki lô mét Vành đai 3 Thành phố Hồ Chí Minh ngày đầu khai thác. Đoạn trên cao dài 17 ki lô mét của Vành đai 3 Thành phố Hồ Chí Minh đã thông xe sáng 28/12, kết nối Tân Vạn với cao tốc Thành phố Hồ Chí Minh, Long Thành, Dầu Giây.",
+   "words": 57,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f523fbc3cb7e",
+     "t": "2026-12-28T05:33:26+00:00",
+     "title": "Diện mạo 17 km Vành đai 3 TP HCM ngày đầu khai thác",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/dien-mao-17-km-vanh-dai-3-tp-hcm-ngay-dau-khai-thac-5160982.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Sắc màu Hội An xưa qua tranh lụa",
+   "summary": "Triển lãm tranh lụa \"Qua làn sương\" của họa sĩ Nguyễn Trọng Dũng tái hiện ký ức Hội An bằng mảng màu, hình khối và chất liệu truyền thống.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Sắc màu Hội An xưa qua tranh lụa. Triển lãm tranh lụa Qua làn sương của họa sĩ Nguyễn Trọng Dũng tái hiện ký ức Hội An bằng mảng màu, hình khối và chất liệu truyền thống.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "06dc68996e34",
+     "t": "2026-12-28T04:10:04+00:00",
+     "title": "Sắc màu Hội An xưa qua tranh lụa",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/sac-mau-hoi-an-xua-qua-tranh-lua-5160261.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ném bóng pickleball lên tàu để đánh giá camera giám sát",
+   "summary": "Một phụ nữ ném bóng pickleball lên đoàn tàu SE3 đang chạy để thử nghiệm camera giám sát và phát hiện hành vi ném đất đá.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Ném bóng pickleball lên tàu để đánh giá camera giám sát. Một phụ nữ ném bóng pickleball lên đoàn tàu SE3 đang chạy để thử nghiệm camera giám sát và phát hiện hành vi ném đất đá.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f160617aceec",
+     "t": "2026-12-28T03:43:34+00:00",
+     "title": "Ném bóng pickleball lên tàu để đánh giá camera giám sát",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nem-bong-pickleball-len-tau-de-danh-gia-camera-giam-sat-5160881.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Miền Bắc rét sâu, nhiều nơi xuống dưới 5 độ C",
+   "summary": "Nhiệt độ thấp nhất sáng 28/12 tại Đình Lập (Lạng Sơn) xuống 2,6 độ, nhiều trạm vùng núi phía Bắc dưới 5 độ; Hà Nội rét 7,3 độ, giảm gần 2 độ C so với hôm qua.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Miền Bắc rét sâu, nhiều nơi xuống dưới 5 độ C. Nhiệt độ thấp nhất sáng 28/12 tại Đình Lập, Lạng Sơn, xuống 2,6 độ, nhiều trạm vùng núi phía Bắc dưới 5 độ, Hà Nội rét 7,3 độ, giảm gần 2 độ C so với hôm qua.",
+   "words": 51,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
    "items": [
     {
      "id": "3286375bc507",
@@ -132,7 +665,381 @@
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/muu-sinh-tren-pho-trong-dem-ret-9-do-c-5160821.html"
     }
-   ]
+   ],
+   "important": false
+  },
+  {
+   "title": "Công ty Nhật Bản yêu cầu nhân viên 'chỉ làm 3 việc, còn lại giao AI'",
+   "summary": "MetaReal, công ty dịch thuật tại Tokyo, đưa ra \"lệnh cấm làm việc\" với nhân viên và một công ty con, đồng thời chuyển giao nhiều vai trò cho AI.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Công ty Nhật Bản yêu cầu nhân viên 'chỉ làm 3 việc, còn lại giao ây ai'. MetaReal, công ty dịch thuật tại Tokyo, đưa ra lệnh cấm làm việc với nhân viên và một công ty con, đồng thời chuyển giao nhiều vai trò cho ây ai.",
+   "words": 48,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "630fc68e2036",
+     "t": "2026-12-28T01:00:00+00:00",
+     "title": "Công ty Nhật Bản yêu cầu nhân viên 'chỉ làm 3 việc, còn lại giao AI'",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/cong-ty-nhat-ban-yeu-cau-nhan-vien-chi-lam-3-viec-con-lai-giao-ai-5160764.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thủ tướng đề xuất 3 định hướng tại hội nghị cấp cao Mekong - Lan Thương",
+   "summary": "Thủ tướng Lê Minh Hưng đề xuất các định hướng và sáng kiến tại hội nghị cấp cao Mekong - Lan Thương nhằm xây dựng khu vực phát triển bền vững.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Hội nghị Mekong - Lan Thương diễn ra tại Trung Quốc.",
+    "Lãnh đạo các nước thảo luận về hợp tác khu vực.",
+    "Thủ tướng Việt Nam đề xuất ba định hướng chiến lược.",
+    "Tập trung phát triển kinh tế dựa trên công nghệ mới.",
+    "Đề xuất chuỗi cung ứng nông sản chất lượng cao.",
+    "Ưu tiên an ninh nguồn nước và phát triển bền vững.",
+    "Khuyến khích thanh niên kết nối và chia sẻ kinh nghiệm.",
+    "Các bên thông qua tuyên bố chung về hợp tác.",
+    "Việt Nam cam kết thúc đẩy quan hệ thực chất."
+   ],
+   "say": "Thủ tướng đề xuất 3 định hướng tại hội nghị cấp cao Mekong, Lan Thương. Hội nghị Mekong, Lan Thương diễn ra tại Trung Quốc. Lãnh đạo các nước thảo luận về hợp tác khu vực. Thủ tướng Việt Nam đề xuất ba định hướng chiến lược. Tập trung phát triển kinh tế dựa trên công nghệ mới. Đề xuất chuỗi cung ứng nông sản chất lượng cao. Ưu tiên an ninh nguồn nước và phát triển bền vững. Khuyến khích thanh niên kết nối và chia sẻ kinh nghiệm. Các bên thông qua tuyên bố chung về hợp tác. Việt Nam cam kết thúc đẩy quan hệ thực chất.",
+   "words": 110,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "027a0712e15c",
+     "t": "2026-12-28T07:46:53+00:00",
+     "title": "Thủ tướng đề xuất 3 định hướng tại hội nghị cấp cao Mekong - Lan Thương",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/thu-tuong-de-xuat-3-dinh-huong-tai-hoi-nghi-cap-cao-mekong-lan-thuong-5161036.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "iPhone Duo 2 có thể đổi cụm camera giống 18 Pro",
+   "summary": "Apple đang thử nghiệm iPhone Duo 2 với thiết kế cụm camera mới có ống kính tele giống iPhone 18 Pro.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "ai phôn Duo 2 có thể đổi cụm camera giống 18 Pro. Apple đang thử nghiệm ai phôn Duo 2 với thiết kế cụm camera mới có ống kính tele giống ai phôn 18 Pro.",
+   "words": 35,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f94ed23ccbd1",
+     "t": "2026-12-28T00:00:00+00:00",
+     "title": "iPhone Duo 2 có thể đổi cụm camera giống 18 Pro",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/iphone-duo-2-co-the-doi-cum-camera-giong-18-pro-5159923.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Trung tâm dạy 400 robot hình người rửa bát",
+   "summary": "Công ty Figure AI ra mắt The Loop, trung tâm đào tạo robot hình người làm việc nhà và học hỏi lẫn nhau.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "lines": null,
+   "say": "Trung tâm dạy 400 robot hình người rửa bát. Công ty Figure ây ai ra mắt The Loop, trung tâm đào tạo robot hình người làm việc nhà và học hỏi lẫn nhau.",
+   "words": 33,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d33312ec475a",
+     "t": "2026-12-27T22:00:00+00:00",
+     "title": "Trung tâm dạy 400 robot hình người rửa bát",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/trung-tam-day-400-robot-hinh-nguoi-rua-bat-5160566.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cựu phi công Mỹ nhớ nụ cười của 'O du kích nhỏ'",
+   "summary": "Cựu phi công Mỹ William Andrew Robinson nhắc lại ký ức về nụ cười của bà Nguyễn Thị Kim Lai, người áp giải ông sau khi máy bay rơi năm 1965.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Cựu phi công Mỹ nhớ nụ cười của 'O du kích nhỏ'. Cựu phi công Mỹ William Andrew Robinson nhắc lại ký ức về nụ cười của bà Nguyễn Thị Kim Lai, người áp giải ông sau khi máy bay rơi năm 1965.",
+   "words": 43,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "012df45e29fe",
+     "t": "2026-12-27T17:00:00+00:00",
+     "title": "Cựu phi công Mỹ nhớ nụ cười của 'O du kích nhỏ'",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/cuu-phi-cong-my-nho-nu-cuoi-cua-o-du-kich-nho-5160557.html"
+    },
+    {
+     "id": "7c74c47868c2",
+     "t": "2026-12-27T17:00:00+00:00",
+     "title": "Ký ức của cựu phi công Mỹ về 'O du kích nhỏ'",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/ky-uc-cua-cuu-phi-cong-my-ve-o-du-kich-nho-5160557.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "2026: năm thời trang Việt thu hút khách quốc tế",
+   "summary": "Nhờ quần áo hợp mốt và giá hấp dẫn từ hàng trăm thương hiệu nội địa, Việt Nam thu hút nhiều khách quốc tế đến mua sắm.",
+   "section": 3,
+   "sector": "quoc-te",
+   "lines": [
+    "Ngành thời trang nước ta thu hút nhiều khách quốc tế.",
+    "Xu hướng mua sắm này bùng nổ mạnh mẽ trong năm.",
+    "Nhiều cửa hàng tại các thành phố lớn đón lượng lớn du khách.",
+    "Khách nước ngoài tăng mạnh từ 1,5 đến 2 lần.",
+    "Sản phẩm có giá cả hợp lý và thiết kế bắt mắt.",
+    "Mạng xã hội đóng vai trò lan truyền xu hướng mua sắm.",
+    "Nhiều tạp chí quốc tế đánh giá cao điểm đến này."
+   ],
+   "say": "2026: năm thời trang Việt thu hút khách quốc tế. Ngành thời trang nước ta thu hút nhiều khách quốc tế. Xu hướng mua sắm này bùng nổ mạnh mẽ trong năm. Nhiều cửa hàng tại các thành phố lớn đón lượng lớn du khách. Khách nước ngoài tăng mạnh từ 1,5 đến 2 lần. Sản phẩm có giá cả hợp lý và thiết kế bắt mắt. Mạng xã hội đóng vai trò lan truyền xu hướng mua sắm. Nhiều tạp chí quốc tế đánh giá cao điểm đến này.",
+   "words": 91,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "70dcb6755942",
+     "t": "2026-12-27T17:00:00+00:00",
+     "title": "2026: năm thời trang Việt thu hút khách quốc tế",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/2026-nam-thoi-trang-viet-thu-hut-khach-quoc-te-5154858.html"
+    },
+    {
+     "id": "76ab330841ef",
+     "t": "2026-12-27T17:00:00+00:00",
+     "title": "'Vietnam haul' - cơn sốt khách quốc tế săn đồ Việt",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/vietnam-haul-con-sot-khach-quoc-te-san-do-viet-5154858.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Bí quyết phối đồ đông sang trọng của Kim Kardashian",
+   "summary": "Ngôi sao truyền hình Mỹ Kim Kardashian thể hiện vẻ quyền lực và giàu có thông qua các trang phục mùa đông được phối kỹ lưỡng.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": [
+    "Ngôi sao truyền hình Mỹ Kim Kardashian gây chú ý nhờ phong cách thời trang sang trọng.",
+    "Vào tháng 12, cô đến Thụy Sĩ và diện áo khoác cổ điển làm từ lông chồn.",
+    "Vogue đánh giá cao cách cô kiểm soát màu sắc, tỷ lệ cơ thể cùng chất liệu.",
+    "Người đẹp ưu tiên áo khoác làm điểm nhấn, chọn dáng thẳng hoặc lông thú xa hoa.",
+    "Cô phối trang phục với tông màu đơn sắc như đen, nâu và be để tạo sự thanh lịch.",
+    "Kim kết hợp áo rộng thùng thình cùng trang phục ôm sát để giữ nét nữ tính.",
+    "Dù chiều cao khiêm tốn, cô vẫn khéo léo dùng thắt lưng và bốt để kéo dài chân.",
+    "Cô kết hợp phụ kiện tinh tế gồm kính mắt lớn cùng túi xách siêu nhỏ hoặc khổng lồ.",
+    "Hiện tại, cô là tỷ phú sở hữu tài sản lớn và theo đuổi sự nghiệp luật sư."
+   ],
+   "say": "Bí quyết phối đồ đông sang trọng của Kim Kardashian. Ngôi sao truyền hình Mỹ Kim Kardashian gây chú ý nhờ phong cách thời trang sang trọng. Vào tháng 12, cô đến Thụy Sĩ và diện áo khoác cổ điển làm từ lông chồn. Vogue đánh giá cao cách cô kiểm soát màu sắc, tỷ lệ cơ thể cùng chất liệu. Người đẹp ưu tiên áo khoác làm điểm nhấn, chọn dáng thẳng hoặc lông thú xa hoa. Cô phối trang phục với tông màu đơn sắc như đen, nâu và be để tạo sự thanh lịch. Kim kết hợp áo rộng thùng thình cùng trang phục ôm sát để giữ nét nữ tính. Dù chiều cao khiêm tốn, cô vẫn khéo léo dùng thắt lưng và bốt để kéo dài chân. Cô kết hợp phụ kiện tinh tế gồm kính mắt lớn cùng túi xách siêu nhỏ hoặc khổng lồ. Hiện tại, cô là tỷ phú sở hữu tài sản lớn và theo đuổi sự nghiệp luật sư.",
+   "words": 169,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "9ce24060ebf0",
+     "t": "2026-12-27T13:00:00+00:00",
+     "title": "Bí quyết phối đồ đông sang trọng của Kim Kardashian",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/bi-quyet-phoi-do-dong-sang-trong-cua-kim-kardashian-5159811.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hà Nội tổ chức loạt chương trình đón năm mới 2027",
+   "summary": "Hà Nội tổ chức bắn pháo hoa tại 5 địa điểm, đại nhạc hội và miễn phí tham quan 17 di tích dịp năm mới 2027.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Hà Nội tổ chức loạt chương trình đón năm mới 2027. Hà Nội tổ chức bắn pháo hoa tại 5 địa điểm, đại nhạc hội và miễn phí tham quan 17 di tích dịp năm mới 2027.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "8f7b3d2c361a",
+     "t": "2026-12-27T12:04:07+00:00",
+     "title": "Hà Nội tổ chức loạt chương trình đón năm mới 2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Ông Vance 'gửi số WhatsApp, mời Iran đàm phán trực tiếp'",
+   "summary": "Phó tổng thống Mỹ được cho là đã gửi lời mời Iran đàm phán trực tiếp, trong đó kèm theo số WhatsApp của ông, song Tehran chưa phản hồi.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": [
+    "Phó tổng thống Mỹ gửi lời mời đàm phán Iran.",
+    "Thông điệp bao gồm số liên lạc cá nhân trực tiếp.",
+    "Mục tiêu nhằm ngăn chặn leo thang căng thẳng quân sự.",
+    "Washington muốn bỏ qua các quốc gia trung gian hiện nay.",
+    "Nhà Trắng lo ngại xung đột kéo dài gây tốn kém.",
+    "Tehran chưa đưa ra phản hồi chính thức về đề nghị.",
+    "Iran yêu cầu dỡ bỏ trừng phạt và phong tỏa cảng.",
+    "Tổng thống Mỹ chưa có kế hoạch quân sự mới."
+   ],
+   "say": "Ông Vance 'gửi số WhatsApp, mời Iran đàm phán trực tiếp'. Phó tổng thống Mỹ gửi lời mời đàm phán Iran. Thông điệp bao gồm số liên lạc cá nhân trực tiếp. Mục tiêu nhằm ngăn chặn leo thang căng thẳng quân sự. Washington muốn bỏ qua các quốc gia trung gian hiện nay. Nhà Trắng lo ngại xung đột kéo dài gây tốn kém. Tehran chưa đưa ra phản hồi chính thức về đề nghị. Iran yêu cầu dỡ bỏ trừng phạt và phong tỏa cảng. Tổng thống Mỹ chưa có kế hoạch quân sự mới.",
+   "words": 97,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "41aa3943b1ae",
+     "t": "2026-12-28T06:57:21+00:00",
+     "title": "Ông Vance 'gửi số WhatsApp, mời Iran đàm phán trực tiếp'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-vance-gui-so-whatsapp-moi-iran-dam-phan-truc-tiep-5160984.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Khánh thành dự án ngăn triều lớn nhất TP HCM",
+   "summary": "Dự án ngăn triều 10.000 tỷ đồng tại TP HCM đã chính thức khánh thành sau 10 năm triển khai.",
+   "section": 1,
+   "sector": "xay-dung",
+   "lines": null,
+   "say": "Khánh thành dự án ngăn triều lớn nhất Thành phố Hồ Chí Minh. Dự án ngăn triều 10000 tỷ đồng tại Thành phố Hồ Chí Minh đã chính thức khánh thành sau 10 năm triển khai.",
+   "words": 36,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "8ca5084f7b9d",
+     "t": "2026-12-27T11:55:58+00:00",
+     "title": "Khánh thành dự án ngăn triều lớn nhất TP HCM",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/khanh-thanh-du-an-ngan-trieu-lon-nhat-tp-hcm-5160765.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Cách J.K. Rowling kiếm hàng tỷ USD nhờ 'Harry Potter'",
+   "summary": "Nhà văn J.K. Rowling tích lũy khối tài sản hơn 1,5 tỷ USD nhờ khai thác thương hiệu 'Harry Potter' qua sách, phim, trò chơi và công viên giải trí.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": [
+    "Tác giả J.K. Rowling sở hữu khối tài sản lớn nhờ khai thác thương hiệu nổi tiếng.",
+    "Tạp chí Forbes ghi nhận tài sản của nhà văn vượt mức một tỷ rưỡi USD.",
+    "Bà đảm nhận vai trò sản xuất điều hành cho series truyền hình mới sắp ra mắt.",
+    "Warner Bros. đầu tư kinh phí lớn nhằm chuyển thể trọn vẹn bộ truyện gốc.",
+    "Từ năm 1997 đến 2007, bảy tập truyện phù thủy đã tạo nên hiện tượng toàn cầu.",
+    "Thương hiệu tiếp tục mở rộng qua các phần phim điện ảnh, kịch nói và trò chơi.",
+    "Công viên giải trí và các sản phẩm nhượng quyền mang lại nguồn thu nhập khổng lồ.",
+    "Nhà văn tích cực đóng góp hàng trăm triệu cho các quỹ từ thiện và y tế.",
+    "Bà từng đối mặt với nhiều tranh cãi xoay quanh các phát ngôn cá nhân."
+   ],
+   "say": "Cách J.K. Rowling kiếm hàng tỷ đô la Mỹ nhờ 'Harry Potter'. Tác giả J.K. Rowling sở hữu khối tài sản lớn nhờ khai thác thương hiệu nổi tiếng. Tạp chí Forbes ghi nhận tài sản của nhà văn vượt mức một tỷ rưỡi đô la Mỹ. Bà đảm nhận vai trò sản xuất điều hành cho series truyền hình mới sắp ra mắt. Warner Bros. đầu tư kinh phí lớn nhằm chuyển thể trọn vẹn bộ truyện gốc. Từ năm 1997 đến 2007, bảy tập truyện phù thủy đã tạo nên hiện tượng toàn cầu. Thương hiệu tiếp tục mở rộng qua các phần phim điện ảnh, kịch nói và trò chơi. Công viên giải trí và các sản phẩm nhượng quyền mang lại nguồn thu nhập khổng lồ. Nhà văn tích cực đóng góp hàng trăm triệu cho các quỹ từ thiện và y tế. Bà từng đối mặt với nhiều tranh cãi xoay quanh các phát ngôn cá nhân.",
+   "words": 164,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "5e2ce7e8420e",
+     "t": "2026-12-27T11:00:00+00:00",
+     "title": "Cách J.K. Rowling kiếm hàng tỷ USD nhờ 'Harry Potter'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/cach-j-k-rowling-kiem-hang-ty-usd-nho-harry-potter-5160746.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Laptop gaming tích hợp AI, giá gần 60 triệu đồng",
+   "summary": "Laptop gaming Legion 5i Gen 11 tích hợp chip AI có giá gần 60 triệu đồng với nhiều thông số kỹ thuật.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Laptop gaming tích hợp ây ai, giá gần 60 triệu đồng. Laptop gaming Legion 5i Gen 11 tích hợp chip ây ai có giá gần 60 triệu đồng với nhiều thông số kỹ thuật.",
+   "words": 34,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "8ddfd6a2533b",
+     "t": "2026-12-27T10:26:47+00:00",
+     "title": "Laptop gaming tích hợp AI, giá gần 60 triệu đồng",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/laptop-gaming-tich-hop-ai-gia-gan-60-trieu-dong-5158212.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9 do lỗi cảm biến",
+   "summary": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9 xuống tầng trệt do lỗi cảm biến, khiến 7 người nhập viện.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9 do lỗi cảm biến. Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9 xuống tầng trệt do lỗi cảm biến, khiến 7 người nhập viện.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "3cf31bbf25f4",
+     "t": "2026-12-27T09:48:43+00:00",
+     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9 do lỗi cảm biến",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/su-co-thang-may-khach-san-bach-duong-vung-tau-loi-cam-bien-5160751.html"
+    }
+   ],
+   "important": false
   }
  ]
 }
