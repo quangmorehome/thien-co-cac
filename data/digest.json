@@ -42,11 +42,11 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-28T18:54:53.613665+00:00",
+ "updated": "2026-12-29T02:19:58.530676+00:00",
  "window_hours": 24,
- "n_items": 72,
- "est_words": 2282,
- "headline": "33 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu; Tổng Bí thư, Chủ tịch nước: Nghiên cứu cải cách tiền lương theo vị trí, năng lực; Miền Bắc sẽ rét đậm dịp Tết Dương lịch.",
+ "n_items": 81,
+ "est_words": 3019,
+ "headline": "38 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu; Tổng Bí thư, Chủ tịch nước: Nghiên cứu cải cách tiền lương theo vị trí, năng lực; Hacker khuấy đảo thế giới những ngày cuối năm.",
  "stories": [
   {
    "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
@@ -129,6 +129,39 @@
    "important": true
   },
   {
+   "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
+   "summary": "Nhiều vụ tấn công mạng quy mô lớn nhắm vào lĩnh vực thiết yếu đã diễn ra trong hai tuần qua, có sự xuất hiện của trí tuệ nhân tạo.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Nhiều vụ tấn công mạng quy mô lớn xảy ra vào cuối năm 2026.",
+    "Sự cố nhắm vào các lĩnh vực trọng yếu như y tế, tài chính và giao thông.",
+    "Tin tặc ứng dụng trí tuệ nhân tạo để xâm nhập hệ thống dữ liệu.",
+    "Hệ thống y tế Orlando Health ở Florida phải ngắt kết nối công nghệ.",
+    "Khoảng 80 cơ quan chính phủ Mỹ cũng bị hacker xâm nhập hệ thống.",
+    "Nhiều cơ quan tại Nhật Bản và Hàn Quốc bị rò rỉ dữ liệu cá nhân.",
+    "Thủ tướng Nhật Bản yêu cầu các bộ trưởng khẩn trương điều tra nguyên nhân.",
+    "Văn phòng An ninh Quốc gia Hàn Quốc quyết định tăng cường giám sát."
+   ],
+   "say": "Hacker khuấy đảo thế giới những ngày cuối năm. Nhiều vụ tấn công mạng quy mô lớn xảy ra vào cuối năm 2026. Sự cố nhắm vào các lĩnh vực trọng yếu như y tế, tài chính và giao thông. Tin tặc ứng dụng trí tuệ nhân tạo để xâm nhập hệ thống dữ liệu. Hệ thống y tế Orlando Health ở Florida phải ngắt kết nối công nghệ. Khoảng 80 cơ quan chính phủ Mỹ cũng bị hacker xâm nhập hệ thống. Nhiều cơ quan tại Nhật Bản và Hàn Quốc bị rò rỉ dữ liệu cá nhân. Thủ tướng Nhật Bản yêu cầu các bộ trưởng khẩn trương điều tra nguyên nhân. Văn phòng An ninh Quốc gia Hàn Quốc quyết định tăng cường giám sát.",
+   "words": 128,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f85bb04d5371",
+     "t": "2026-12-29T01:00:00+00:00",
+     "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/hacker-khuay-dao-the-gioi-nhung-ngay-cuoi-nam-5160890.html"
+    }
+   ],
+   "important": true
+  },
+  {
    "title": "Miền Bắc sẽ rét đậm dịp Tết Dương lịch",
    "summary": "Miền Bắc có khả năng đón không khí lạnh mạnh từ ngày 1/1/2027 gây rét đậm diện rộng, Hà Nội có thể có mưa trong đêm giao thừa.",
    "section": 1,
@@ -156,13 +189,6 @@
      "title": "Miền Bắc rét sâu, nhiều nơi xuống dưới 5 độ C",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/mien-bac-ret-sau-nhieu-noi-xuong-duoi-5-do-c-5160864.html"
-    },
-    {
-     "id": "6a93e2c1278e",
-     "t": "2026-12-28T03:03:51+00:00",
-     "title": "Mưu sinh trên phố trong đêm rét 9 độ C",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/muu-sinh-tren-pho-trong-dem-ret-9-do-c-5160821.html"
     },
     {
      "id": "8b1bc3eb7bbf",
@@ -240,13 +266,70 @@
    "important": false
   },
   {
-   "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
-   "summary": "Xác định khoa học công nghệ là một trong những động lực tăng trưởng, Phó bí thư Thành ủy Hà Nội khẳng định địa phương sẵn sàng đón nhận, thử nghiệm những ý tưởng do các cơ quan nghiên cứu và doanh nghiệp đề xuất.",
+   "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
+   "summary": "Các thượng nghị sĩ Mỹ nhận định Cuba không phải mối đe dọa cận kề và chỉ trích chính quyền Trump thiếu lý do cho vụ tấn công.",
    "section": 1,
-   "sector": "tai-chinh",
-   "lines": null,
-   "say": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'. Xác định khoa học công nghệ là một trong những động lực tăng trưởng, Phó bí thư Thành ủy Hà Nội khẳng định địa phương sẵn sàng đón nhận, thử nghiệm những ý tưởng do các cơ quan nghiên cứu và doanh nghiệp đề xuất.",
-   "words": 54,
+   "sector": "quoc-te",
+   "lines": [
+    "Nhiều thượng nghị sĩ Mỹ chỉ trích chính quyền tấn công Cuba.",
+    "Sự việc diễn ra vào cuối tháng mười hai.",
+    "Nghị sĩ Mark Warner, Tim Kaine và Chris Coons lên tiếng phản đối.",
+    "Tổng thống Trump ra lệnh tập kích ngày 28/12.",
+    "Nhà chức trách Mỹ chưa đưa ra được căn cứ nguy hiểm.",
+    "Giới lập pháp cho rằng hành động này thiếu kế hoạch cụ thể.",
+    "Ngoại trưởng Marco Rubio được yêu cầu ra điều trần trước ủy ban.",
+    "Nhiều quốc gia và Liên Hợp Quốc phản đối chiến dịch này."
+   ],
+   "say": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề. Nhiều thượng nghị sĩ Mỹ chỉ trích chính quyền tấn công Cuba. Sự việc diễn ra vào cuối tháng mười hai. Nghị sĩ Mark Warner, Tim Kaine và Chris Coons lên tiếng phản đối. Tổng thống Trump ra lệnh tập kích ngày 28 tháng 12. Nhà chức trách Mỹ chưa đưa ra được căn cứ nguy hiểm. Giới lập pháp cho rằng hành động này thiếu kế hoạch cụ thể. Ngoại trưởng Marco Rubio được yêu cầu ra điều trần trước ủy ban. Nhiều quốc gia và Liên Hợp Quốc phản đối chiến dịch này.",
+   "words": 107,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+   "outlets": [
+    "BBC",
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "df659f724ab3-1",
+     "t": "2026-12-28T09:35:35+00:00",
+     "title": "Frank Gardner: Vụ tấn công Cuba 'không phải từ trên trời rơi xuống'",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "4a3a04a73235",
+     "t": "2026-12-28T12:35:13+00:00",
+     "title": "25 thượng nghị sĩ Thái Lan bị đình chỉ chức vụ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/25-thuong-nghi-si-thai-lan-bi-dinh-chi-chuc-vu-5161146.html"
+    },
+    {
+     "id": "df659f724ab3",
+     "t": "2026-12-29T01:41:21+00:00",
+     "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/thuong-nghi-si-my-cuba-khong-phai-moi-de-doa-can-ke-5161274.html"
+    }
+   ],
+   "important": true
+  },
+  {
+   "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
+   "summary": "Phó bí thư Thành ủy Hà Nội khẳng định địa phương sẵn sàng đón nhận và thử nghiệm các ý tưởng mới từ cơ quan nghiên cứu và doanh nghiệp.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": [
+    "Hà Nội khẳng định sẵn sàng đón nhận và thử nghiệm các ý tưởng mới.",
+    "Phát biểu được đưa ra tại hội thảo khoa học công nghệ ngày 28/12.",
+    "Lãnh đạo thành phố đặt mục tiêu duy trì tăng trưởng kinh tế cao đến năm 2030.",
+    "Kinh tế số đóng góp phần lớn vào mức tăng trưởng GRDP của Thủ đô năm nay.",
+    "Thành phố đã công bố hàng chục bài toán lớn và sản phẩm công nghệ ưu tiên.",
+    "Hà Nội có thể đóng vai trò khách hàng đầu tiên để kiểm chứng công nghệ.",
+    "Các chuyên gia đề xuất chấp nhận rủi ro và thu hút các quỹ đầu tư mạo hiểm.",
+    "Hội thảo thu hút nhiều tham luận nhằm nâng cao năng suất và chất lượng sống."
+   ],
+   "say": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'. Hà Nội khẳng định sẵn sàng đón nhận và thử nghiệm các ý tưởng mới. Phát biểu được đưa ra tại hội thảo khoa học công nghệ ngày 28 tháng 12. Lãnh đạo thành phố đặt mục tiêu duy trì tăng trưởng kinh tế cao đến năm 2030. Kinh tế số đóng góp phần lớn vào mức tăng trưởng GRDP của Thủ đô năm nay. Thành phố đã công bố hàng chục bài toán lớn và sản phẩm công nghệ ưu tiên. Hà Nội có thể đóng vai trò khách hàng đầu tiên để kiểm chứng công nghệ. Các chuyên gia đề xuất chấp nhận rủi ro và thu hút các quỹ đầu tư mạo hiểm. Hội thảo thu hút nhiều tham luận nhằm nâng cao năng suất và chất lượng sống.",
+   "words": 141,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -264,21 +347,164 @@
    "important": false
   },
   {
-   "title": "Cuba lên án cuộc tập kích của Mỹ",
-   "summary": "Bộ Ngoại giao Cuba lên án cuộc tấn công vô cớ từ phía Mỹ và tuyên bố Havana sẽ giành chiến thắng. Theo BBC: Phóng viên an ninh BBC Frank Gardner phân tích nguyên nhân Mỹ tấn công Cuba và những diễn biến tiếp theo.",
+   "title": "Điểm nhấn công nghệ trên thiết bị giải trí tại nhà của Samsung",
+   "summary": "Các thiết bị giải trí tại nhà như TV và loa thanh của Samsung được trang bị công nghệ tối ưu hình ảnh và âm thanh, đồng thời nhận nhiều giải thưởng.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "lines": null,
+   "say": "Điểm nhấn công nghệ trên thiết bị giải trí tại nhà của Samsung. Các thiết bị giải trí tại nhà như TV và loa thanh của Samsung được trang bị công nghệ tối ưu hình ảnh và âm thanh, đồng thời nhận nhiều giải thưởng.",
+   "words": 45,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d91fe1f00d65",
+     "t": "2026-12-29T02:00:00+00:00",
+     "title": "Điểm nhấn công nghệ trên thiết bị giải trí tại nhà của Samsung",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/diem-nhan-cong-nghe-tren-thiet-bi-giai-tri-tai-nha-cua-samsung-5161229.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "50 cầu Hy Vọng được xây mới năm 2026",
+   "summary": "Trong năm 2026, 50 cầu Hy Vọng sẽ được xây mới, trong đó có nhiều công trình lần đầu xuất hiện tại Vĩnh Long, Tây Ninh và Lào Cai.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "50 cầu Hy Vọng được xây mới năm 2026. Trong năm 2026, 50 cầu Hy Vọng sẽ được xây mới, trong đó có nhiều công trình lần đầu xuất hiện tại Vĩnh Long, Tây Ninh và Lào Cai.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d7ff754baf68",
+     "t": "2026-12-28T09:23:41+00:00",
+     "title": "Hơn 1.000 bệnh nhân khó khăn được hỗ trợ điều trị",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hon-1-000-benh-nhan-kho-khan-duoc-ho-tro-dieu-tri-5161029.html"
+    },
+    {
+     "id": "560455b48218",
+     "t": "2026-12-28T09:37:00+00:00",
+     "title": "Quỹ Hy vọng nâng cấp điều kiện học cho hơn 100.000 trẻ em vùng khó khăn",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/quy-hy-vong-nang-cap-dieu-kien-hoc-cho-hon-100-000-tre-em-vung-kho-khan-5161026.html"
+    },
+    {
+     "id": "6d33b54a7864",
+     "t": "2026-12-29T00:36:58+00:00",
+     "title": "50 cầu Hy Vọng được xây mới năm 2026",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/50-cau-hy-vong-duoc-xay-moi-nam-2026-5161245.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "'Thiên long bát bộ' bản mới đổi kết cục Đoàn Dự, Vương Ngữ Yên",
+   "summary": "Trong ấn bản tiếng Việt mới, Vương Ngữ Yên không nên duyên với Đoàn Dự mà vẫn một lòng say mê Mộ Dung Phục, theo bản sửa cuối cùng của Kim Dung.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": [
+    "Bộ sách Thiên long bát bộ có cái kết mới.",
+    "Vương Ngữ Yên không nên duyên cùng Đoàn Dự.",
+    "Nàng vẫn hướng về Mộ Dung Phục đã hóa điên.",
+    "Thay đổi từ bản sửa cuối năm 2005 của Kim Dung.",
+    "Phần chuyển ngữ do Nguyễn Duy Chính đảm nhiệm.",
+    "Đông A Books và Fahasa giới thiệu ấn bản mới.",
+    "Võ công Giáng Long Thập Bát Chưởng còn 18 chiêu.",
+    "Sách thiết kế bìa ghép chữ Hán và thư pháp."
+   ],
+   "say": "'Thiên long bát bộ' bản mới đổi kết cục Đoàn Dự, Vương Ngữ Yên. Bộ sách Thiên long bát bộ có cái kết mới. Vương Ngữ Yên không nên duyên cùng Đoàn Dự. Nàng vẫn hướng về Mộ Dung Phục đã hóa điên. Thay đổi từ bản sửa cuối năm 2005 của Kim Dung. Phần chuyển ngữ do Nguyễn Duy Chính đảm nhiệm. Đông A Books và Fahasa giới thiệu ấn bản mới. Võ công Giáng Long Thập Bát Chưởng còn 18 chiêu. Sách thiết kế bìa ghép chữ Hán và thư pháp.",
+   "words": 93,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "76585b1bdab2",
+     "t": "2026-12-28T23:56:00+00:00",
+     "title": "'Thiên long bát bộ' bản mới đổi kết cục Đoàn Dự, Vương Ngữ Yên",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/thien-long-bat-bo-ban-moi-doi-ket-cuc-doan-du-vuong-ngu-yen-5161173.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "'Bị AI thay thế' thành Từ của năm 2026 tại Nhật Bản",
+   "summary": "Nhà xuất bản từ điển Sanseido tại Nhật Bản đã chọn từ 'gyurareru', chỉ người bị AI thay thế trong công việc, làm Từ của năm 2026.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "'Bị ây ai thay thế' thành Từ của năm 2026 tại Nhật Bản. Nhà xuất bản từ điển Sanseido tại Nhật Bản đã chọn từ 'gyurareru', chỉ người bị ây ai thay thế trong công việc, làm Từ của năm 2026.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "40f13904369d",
+     "t": "2026-12-28T23:14:08+00:00",
+     "title": "'Bị AI thay thế' thành Từ của năm 2026 tại Nhật Bản",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/bi-ai-thay-the-thanh-tu-cua-nam-2026-tai-nhat-ban-5161153.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "'Cuộc đua' giành công nhân và thợ kỹ thuật năm 2027",
+   "summary": "Nhu cầu lao động trong hai ngành Xây dựng và Sản xuất dự báo sẽ tăng vào năm 2027, khiến doanh nghiệp khó tuyển và giữ người.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "'Cuộc đua' giành công nhân và thợ kỹ thuật năm 2027. Nhu cầu lao động trong hai ngành Xây dựng và Sản xuất dự báo sẽ tăng vào năm 2027, khiến doanh nghiệp khó tuyển và giữ người.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "9529b0e29cf3",
+     "t": "2026-12-28T23:00:00+00:00",
+     "title": "'Cuộc đua' giành công nhân và thợ kỹ thuật năm 2027",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/cuoc-dua-gianh-cong-nhan-va-tho-ky-thuat-nam-2027-5161090.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Thêm nhiều nước lên án Mỹ tập kích Cuba",
+   "summary": "Nhiều quốc gia trên thế giới đã lên tiếng chỉ trích các cuộc tập kích quân sự của Mỹ nhằm vào Cuba. Theo BBC: Ông Trump xác nhận Mỹ đã không kích một cơ sở hải quân ở Havana sau nhiều đồn đoán về hành động quân sự.",
    "section": 1,
    "sector": "quoc-te",
    "lines": [
-    "Bộ Ngoại giao Cuba chỉ trích Mỹ tấn công cơ sở quân sự và xưởng đóng tàu ở cảng Havana.",
-    "Sự việc diễn ra vào ngày 28/12, theo thông báo từ Tổng thống Mỹ Donald Trump.",
-    "Thứ trưởng Ngoại giao Carlos Fernandez de Cossio và các đại sứ Cuba đã lên tiếng phản đối.",
-    "Bốn nhà kho chứa phương tiện không người lái bị đánh trúng trong chiến dịch.",
-    "Mỹ thực hiện cuộc tập kích bằng tiêm kích tàng hình F-35 từ ngoài không phận Cuba.",
-    "Phía Cuba khẳng định đây là hành động xâm lược phi pháp và vi phạm luật pháp quốc tế.",
-    "Quan chức Mỹ cho biết đây là chiến dịch hạn chế và không có kế hoạch tấn công thêm."
+    "Nhiều quốc gia và tổ chức quốc tế đã lên án mạnh mẽ chiến dịch tập kích quân sự của Mỹ nhắm vào Cuba.",
+    "Tổng thư ký Liên Hợp Quốc cùng lãnh đạo nhiều nước khẳng định hành động này vi phạm luật pháp quốc tế.",
+    "Nga, Trung Quốc, Pháp, Canada và Liên minh châu Âu đều bày tỏ sự quan ngại sâu sắc trước tình hình căng thẳng.",
+    "Nhiều chính phủ yêu cầu Washington phải kiềm chế, tuân thủ luật pháp quốc tế và chấm dứt các hành động đe dọa hòa bình.",
+    "Tổng thống Mỹ Donald Trump thừa nhận đã ra lệnh cho Bộ Tư lệnh phương Nam thực hiện chiến dịch quân sự.",
+    "Phía Cuba bác bỏ hoàn toàn các cáo buộc liên quan đến vũ khí tấn công nhằm vào lãnh thổ Mỹ.",
+    "Chủ tịch Cuba xác nhận đòn tập kích chỉ gây thiệt hại hạn chế và lực lượng vũ trang đã sẵn sàng chiến đấu."
    ],
-   "say": "Cuba lên án cuộc tập kích của Mỹ. Bộ Ngoại giao Cuba chỉ trích Mỹ tấn công cơ sở quân sự và xưởng đóng tàu ở cảng Havana. Sự việc diễn ra vào ngày 28 tháng 12, theo thông báo từ Tổng thống Mỹ Donald Trump. Thứ trưởng Ngoại giao Carlos Fernandez de Cossio và các đại sứ Cuba đã lên tiếng phản đối. Bốn nhà kho chứa phương tiện không người lái bị đánh trúng trong chiến dịch. Mỹ thực hiện cuộc tập kích bằng tiêm kích tàng hình F-35 từ ngoài không phận Cuba. Phía Cuba khẳng định đây là hành động xâm lược phi pháp và vi phạm luật pháp quốc tế. Quan chức Mỹ cho biết đây là chiến dịch hạn chế và không có kế hoạch tấn công thêm.",
-   "words": 135,
+   "say": "Thêm nhiều nước lên án Mỹ tập kích Cuba. Nhiều quốc gia và tổ chức quốc tế đã lên án mạnh mẽ chiến dịch tập kích quân sự của Mỹ nhắm vào Cuba. Tổng thư ký Liên Hợp Quốc cùng lãnh đạo nhiều nước khẳng định hành động này vi phạm luật pháp quốc tế. Nga, Trung Quốc, Pháp, Canada và Liên minh châu Âu đều bày tỏ sự quan ngại sâu sắc trước tình hình căng thẳng. Nhiều chính phủ yêu cầu Washington phải kiềm chế, tuân thủ luật pháp quốc tế và chấm dứt các hành động đe dọa hòa bình. Tổng thống Mỹ Donald Trump thừa nhận đã ra lệnh cho Bộ Tư lệnh phương Nam thực hiện chiến dịch quân sự. Phía Cuba bác bỏ hoàn toàn các cáo buộc liên quan đến vũ khí tấn công nhằm vào lãnh thổ Mỹ. Chủ tịch Cuba xác nhận đòn tập kích chỉ gây thiệt hại hạn chế và lực lượng vũ trang đã sẵn sàng chiến đấu.",
+   "words": 170,
    "impact": "Nên biết",
    "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
    "outlets": [
@@ -287,11 +513,18 @@
    ],
    "items": [
     {
-     "id": "0d4340619184",
-     "t": "2026-12-27T23:50:45+00:00",
-     "title": "Ứng viên của phong trào sinh viên 'đắc cử tổng thống Serbia'",
+     "id": "6100a4813c69",
+     "t": "2026-12-28T02:36:16+00:00",
+     "title": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ - Cuba",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ung-vien-cua-phong-trao-sinh-vien-dac-cu-tong-thong-serbia-5160814.html"
+     "url": "https://vnexpress.net/cong-dong-caribe-de-xuat-lam-trung-gian-dam-phan-cho-my-cuba-5160860.html"
+    },
+    {
+     "id": "99249adbaecc",
+     "t": "2026-12-28T07:43:38+00:00",
+     "title": "Mỹ tập kích vào Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/my-tap-kich-vao-cuba-5161052.html"
     },
     {
      "id": "e5cf54e46dd2",
@@ -308,18 +541,18 @@
      "url": "https://vnexpress.net/thu-truong-ngoai-giao-cuba-len-tieng-sau-don-tap-kich-cua-my-5161122.html"
     },
     {
-     "id": "4c68a6ea79b6",
-     "t": "2026-12-28T09:35:35+00:00",
-     "title": "Frank Gardner: Vụ tấn công Cuba 'không phải từ trên trời rơi xuống'",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "id": "0729f2396456",
      "t": "2026-12-28T09:49:39+00:00",
      "title": "Loạt nước chỉ trích Mỹ tấn công Cuba",
      "source": "VnExpress - Thế giới",
      "url": "https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html"
+    },
+    {
+     "id": "759e0dfbe5b7",
+     "t": "2026-12-28T09:58:31+00:00",
+     "title": "Cảng Havana sau khi bị Mỹ tập kích",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/cang-havana-sau-khi-bi-my-tap-kich-5161116.html"
     },
     {
      "id": "4c58d708c951",
@@ -336,61 +569,51 @@
      "url": "https://vnexpress.net/dai-su-cuba-tai-viet-nam-len-an-cuoc-tap-kich-cua-my-vao-havana-5161203.html"
     },
     {
-     "id": "87fe20564699",
+     "id": "0729f2396456-4",
      "t": "2026-12-28T14:19:07+00:00",
      "title": "Tại sao Mỹ phát động cuộc tấn công vào Cuba?",
      "source": "BBC - World",
      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true
-  },
-  {
-   "title": "Bệnh viện Việt Nam đầu tiên nối vòi trứng bằng robot Da Vinci Xi",
-   "summary": "Bệnh nhân đến từ Đài Loan, Trung Quốc đã triệt sản 10 năm, được vi phẫu nối vòi trứng bằng \"siêu robot\" Da Vinci Xi tại Bệnh viện Tâm Anh TP HCM, mở ra cơ hội mang thai tự nhiên.",
-   "section": 1,
-   "sector": "suc-khoe-giao-duc",
-   "lines": [
-    "Bệnh viện Đa khoa Tâm Anh TP HCM thực hiện ca vi phẫu nối vòi trứng bằng robot Da Vinci Xi.",
-    "Bệnh nhân là nữ giới đến từ Đài Loan đã triệt sản mười năm trước.",
-    "Hệ thống robot hỗ trợ phóng đại hình ảnh và lọc rung giúp thao tác chuẩn xác ở vùng chậu hẹp.",
-    "Bệnh nhân tự đi lại sau sáu giờ và xuất viện sau một ngày.",
-    "Phương pháp này giúp giảm thiểu tổn thương, hạn chế mất máu và đẩy nhanh thời gian hồi phục.",
-    "Bệnh viện đã hoàn thành một trăm ca phẫu thuật phụ khoa bằng robot."
-   ],
-   "say": "Bệnh viện Việt Nam đầu tiên nối vòi trứng bằng robot Da Vinci Xi. Bệnh viện Đa khoa Tâm Anh Thành phố Hồ Chí Minh thực hiện ca vi phẫu nối vòi trứng bằng robot Da Vinci Xi. Bệnh nhân là nữ giới đến từ Đài Loan đã triệt sản mười năm trước. Hệ thống robot hỗ trợ phóng đại hình ảnh và lọc rung giúp thao tác chuẩn xác ở vùng chậu hẹp. Bệnh nhân tự đi lại sau sáu giờ và xuất viện sau một ngày. Phương pháp này giúp giảm thiểu tổn thương, hạn chế mất máu và đẩy nhanh thời gian hồi phục. Bệnh viện đã hoàn thành một trăm ca phẫu thuật phụ khoa bằng robot.",
-   "words": 121,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
+    },
     {
-     "id": "420b16eac11a",
-     "t": "2026-12-28T01:00:00+00:00",
-     "title": "Bệnh viện Việt Nam đầu tiên nối vòi trứng bằng robot Da Vinci Xi",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/benh-vien-viet-nam-dau-tien-noi-voi-trung-bang-robot-da-vinci-xi-5160351.html"
+     "id": "6edab7d65677",
+     "t": "2026-12-28T17:11:00+00:00",
+     "title": "Tướng Mỹ nói cuộc không kích Cuba diễn ra trong 1,5 giờ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tuong-my-noi-cuoc-khong-kich-cuba-dien-ra-trong-1-5-gio-5161240.html"
+    },
+    {
+     "id": "4a29f4e016f5",
+     "t": "2026-12-28T20:28:25+00:00",
+     "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "8ff803caf120",
+     "t": "2026-12-29T00:00:28+00:00",
+     "title": "Thêm nhiều nước lên án Mỹ tập kích Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/them-nhieu-nuoc-len-an-my-tap-kich-cuba-5161251.html"
+    },
+    {
+     "id": "5947d74beba1",
+     "t": "2026-12-29T00:41:56+00:00",
+     "title": "Hàng nghìn người Cuba biểu tình bên ngoài sứ quán Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/hang-nghin-nguoi-cuba-bieu-tinh-ben-ngoai-su-quan-my-5161257.html"
     }
    ],
    "important": false
   },
   {
-   "title": "Bộ Chính trị: Giảm 10% biên chế chưa phải giới hạn cuối cùng",
-   "summary": "Bộ Chính trị đặt mục tiêu giảm khoảng 10% biên chế toàn hệ thống chính trị đến năm 2031 và yêu cầu những nơi còn dư địa tiếp tục giảm.",
+   "title": "18 tuyến metro TP HCM sẽ đi qua những đâu?",
+   "summary": "Quy hoạch tổng thể đặt mục tiêu đến năm 2050 TP HCM có 18 tuyến metro dài khoảng 960 km, mở rộng ra các khu vực lân cận.",
    "section": 1,
    "sector": "tin-khac",
-   "lines": [
-    "Bộ Chính trị đặt mục tiêu giảm khoảng mười phần trăm biên chế đến năm 2031.",
-    "Mức giảm này tính trên tổng số lượng biên chế được giao vào năm 2026.",
-    "Việc tinh giản không được thực hiện cào bằng hay cắt giảm một cách cơ học.",
-    "Ưu tiên bổ sung nhân lực cho cấp xã, giáo dục và y tế khi cần thiết.",
-    "Các cơ quan phải hoàn thiện cơ sở dữ liệu vị trí việc làm trước thời hạn.",
-    "Việc sắp xếp bộ máy nhằm nâng cao hiệu quả quản lý và hoạt động chuyên môn."
-   ],
-   "say": "Bộ Chính trị: Giảm 10 phần trăm biên chế chưa phải giới hạn cuối cùng. Bộ Chính trị đặt mục tiêu giảm khoảng mười phần trăm biên chế đến năm 2031. Mức giảm này tính trên tổng số lượng biên chế được giao vào năm 2026. Việc tinh giản không được thực hiện cào bằng hay cắt giảm một cách cơ học. Ưu tiên bổ sung nhân lực cho cấp xã, giáo dục và y tế khi cần thiết. Các cơ quan phải hoàn thiện cơ sở dữ liệu vị trí việc làm trước thời hạn. Việc sắp xếp bộ máy nhằm nâng cao hiệu quả quản lý và hoạt động chuyên môn.",
-   "words": 113,
+   "lines": null,
+   "say": "18 tuyến metro Thành phố Hồ Chí Minh sẽ đi qua những đâu?. Quy hoạch tổng thể đặt mục tiêu đến năm 2050 Thành phố Hồ Chí Minh có 18 tuyến metro dài khoảng 960 ki lô mét, mở rộng ra các khu vực lân cận.",
+   "words": 46,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -398,11 +621,68 @@
    ],
    "items": [
     {
-     "id": "b7157f476725",
-     "t": "2026-12-27T19:00:00+00:00",
-     "title": "Bộ Chính trị: Giảm 10% biên chế chưa phải giới hạn cuối cùng",
+     "id": "6890a5521c04",
+     "t": "2026-12-28T22:00:00+00:00",
+     "title": "18 tuyến metro TP HCM sẽ đi qua những đâu?",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/bo-chinh-tri-giam-10-bien-che-chua-phai-gioi-han-cuoi-cung-5160809.html"
+     "url": "https://vnexpress.net/18-tuyen-metro-tp-hcm-se-di-qua-nhung-dau-5159655.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "AI 'càn quét' nhạc Việt",
+   "summary": "Nhạc AI ngày càng phổ biến, với nhiều ca khúc đạt hàng chục triệu lượt xem, tạo xu hướng mới và sức ép cạnh tranh ở thị trường nhạc Việt.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": [
+    "Nhiều ca khúc làm từ trí tuệ nhân tạo phổ biến.",
+    "Nhiều bài hát đạt hàng chục triệu lượt xem mạng.",
+    "Các sản phẩm tạo sức ép lên thị trường nhạc Việt.",
+    "Nhiều người dùng công cụ công nghệ tạo giai điệu.",
+    "Nhiều nhạc sĩ xem công nghệ là xu hướng tất yếu.",
+    "Nhiều nghệ sĩ phải đổi mới để tránh bị hòa lẫn.",
+    "Giới chuyên môn cho rằng máy móc chỉ là trợ thủ.",
+    "Sản phẩm công nghệ vẫn cần con người định hướng."
+   ],
+   "say": "ây ai 'càn quét' nhạc Việt. Nhiều ca khúc làm từ trí tuệ nhân tạo phổ biến. Nhiều bài hát đạt hàng chục triệu lượt xem mạng. Các sản phẩm tạo sức ép lên thị trường nhạc Việt. Nhiều người dùng công cụ công nghệ tạo giai điệu. Nhiều nhạc sĩ xem công nghệ là xu hướng tất yếu. Nhiều nghệ sĩ phải đổi mới để tránh bị hòa lẫn. Giới chuyên môn cho rằng máy móc chỉ là trợ thủ. Sản phẩm công nghệ vẫn cần con người định hướng.",
+   "words": 91,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "4cf985fed381",
+     "t": "2026-12-28T22:00:00+00:00",
+     "title": "AI 'càn quét' nhạc Việt",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/ai-can-quet-nhac-viet-5161200.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Người trẻ cần chính sách gì để sớm có nhà?",
+   "summary": "Các chuyên gia cho rằng cần đa dạng hóa các con đường an cư cho người trẻ như thuê dài hạn, tích lũy có hỗ trợ và thuê mua.",
+   "section": 1,
+   "sector": "phap-luat",
+   "lines": null,
+   "say": "Người trẻ cần chính sách gì để sớm có nhà?. Các chuyên gia cho rằng cần đa dạng hóa các con đường an cư cho người trẻ như thuê dài hạn, tích lũy có hỗ trợ và thuê mua.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c1ebd04adb6f",
+     "t": "2026-12-28T20:00:00+00:00",
+     "title": "Người trẻ cần chính sách gì để sớm có nhà?",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nguoi-tre-can-chinh-sach-gi-de-som-co-nha-5159217.html"
     }
    ],
    "important": false
@@ -427,18 +707,33 @@
      "title": "Thiền sư từ Bhutan: Bình an đến từ tâm, không phải nhờ giàu có",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/thien-su-tu-bhutan-binh-an-den-tu-tam-khong-phai-nho-giau-co-5160595.html"
+    },
+    {
+     "id": "b8edac3e51b5",
+     "t": "2026-12-28T17:00:00+00:00",
+     "title": "Thiền sư Bhutan: Bình an đến từ tâm, không phải nhờ giàu có",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/thien-su-bhutan-binh-an-den-tu-tam-khong-phai-nho-giau-co-5160595.html"
     }
    ],
    "important": false
   },
   {
-   "title": "7 người đẹp Việt vào top 'đẹp nhất thế giới' 2026",
-   "summary": "Ca sĩ Gen Z Linh Ka xếp vị trí 16 - thứ hạng cao nhất trong bảy người đẹp Việt vào danh sách \"100 gương mặt nữ đẹp nhất thế giới\" 2026 của TC Candler.",
+   "title": "Con gái minh tinh Monica Bellucci 'đẹp nhất thế giới' 2026",
+   "summary": "Người mẫu Deva Cassel - 22 tuổi, con gái minh tinh Monica Bellucci - đứng đầu top 100 gương mặt nữ đẹp nhất thế giới do TC Candler bình chọn.",
    "section": 3,
    "sector": "quoc-te",
-   "lines": null,
-   "say": "7 người đẹp Việt vào top 'đẹp nhất thế giới' 2026. Ca sĩ Gen Z Linh Ka xếp vị trí 16, thứ hạng cao nhất trong bảy người đẹp Việt vào danh sách 100 gương mặt nữ đẹp nhất thế giới 2026 của TC Candler.",
-   "words": 45,
+   "lines": [
+    "Bảy mỹ nhân Việt Nam vừa xuất hiện trong bảng xếp hạng sắc đẹp toàn cầu.",
+    "TC Candler công bố danh sách 100 gương mặt nữ ưu tú thế giới năm 2026.",
+    "Ca sĩ trẻ Linh Ka đạt vị trí cao nhất ở hạng 16 trong nhóm này.",
+    "Danh sách còn có Jun Vũ, Cara, Khánh Huyền, Phùng Khánh Linh, Hòa Minzy và Chi Pu.",
+    "Các nghệ sĩ này hoạt động ở nhiều lĩnh vực như âm nhạc, diễn xuất và sáng tạo nội dung.",
+    "Nhiều người trong số họ có sự nghiệp nghệ thuật lâu năm và lượng người theo dõi lớn.",
+    "Chuyên trang Mỹ thực hiện bình chọn thường niên này từ nhiều thập kỷ qua."
+   ],
+   "say": "Con gái minh tinh Monica Bellucci 'đẹp nhất thế giới' 2026. Bảy mỹ nhân Việt Nam vừa xuất hiện trong bảng xếp hạng sắc đẹp toàn cầu. TC Candler công bố danh sách 100 gương mặt nữ ưu tú thế giới năm 2026. Ca sĩ trẻ Linh Ka đạt vị trí cao nhất ở hạng 16 trong nhóm này. Danh sách còn có Jun Vũ, Cara, Khánh Huyền, Phùng Khánh Linh, Hòa Minzy và Chi Pu. Các nghệ sĩ này hoạt động ở nhiều lĩnh vực như âm nhạc, diễn xuất và sáng tạo nội dung. Nhiều người trong số họ có sự nghiệp nghệ thuật lâu năm và lượng người theo dõi lớn. Chuyên trang Mỹ thực hiện bình chọn thường niên này từ nhiều thập kỷ qua.",
+   "words": 129,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -488,9 +783,17 @@
    "summary": "Trần Cảnh Phúc, lao công 54 tuổi người Trung Quốc, thực hiện ảnh chủ đề \"anh trai mùa đông\" với tài tử Cao Vỹ Quang.",
    "section": 3,
    "sector": "tin-khac",
-   "lines": null,
-   "say": "Nhân viên quét dọn chụp ảnh 'anh trai mùa đông'. Trần Cảnh Phúc, lao công 54 tuổi người Trung Quốc, thực hiện ảnh chủ đề anh trai mùa đông với tài tử Cao Vỹ Quang.",
-   "words": 35,
+   "lines": [
+    "Một lao công trung niên vừa thực hiện bộ ảnh thời trang độc đáo.",
+    "Sự kiện diễn ra tại Trung Quốc trong bối cảnh mua sắm cuối năm sôi động.",
+    "Nhân vật chính là ông Trần Cảnh Phúc hợp tác cùng tài tử nổi tiếng.",
+    "Bộ ảnh mang chủ đề mùa đông với trang phục sắc đỏ đón xuân.",
+    "Ông trở thành hiện tượng mạng xã hội nhờ diện mạo giống người nổi tiếng.",
+    "Tài khoản trực tuyến của người này nhanh chóng thu hút hàng trăm nghìn người theo dõi.",
+    "Dù nổi tiếng, ông vẫn bày tỏ mong muốn giữ cuộc sống bình lặng ban đầu."
+   ],
+   "say": "Nhân viên quét dọn chụp ảnh 'anh trai mùa đông'. Một lao công trung niên vừa thực hiện bộ ảnh thời trang độc đáo. Sự kiện diễn ra tại Trung Quốc trong bối cảnh mua sắm cuối năm sôi động. Nhân vật chính là ông Trần Cảnh Phúc hợp tác cùng tài tử nổi tiếng. Bộ ảnh mang chủ đề mùa đông với trang phục sắc đỏ đón xuân. Ông trở thành hiện tượng mạng xã hội nhờ diện mạo giống người nổi tiếng. Tài khoản trực tuyến của người này nhanh chóng thu hút hàng trăm nghìn người theo dõi. Dù nổi tiếng, ông vẫn bày tỏ mong muốn giữ cuộc sống bình lặng ban đầu.",
+   "words": 117,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -508,13 +811,46 @@
    "important": false
   },
   {
-   "title": "Lùi mốc hoàn thành cao tốc Cam Lộ - La Sơn đến cuối năm 2027",
-   "summary": "Dự án mở rộng cao tốc Cam Lộ - La Sơn được điều chỉnh lùi tiến độ hoàn thành tuyến chính vào quý II/2027 và cuối năm cho hạng mục còn lại.",
+   "title": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
+   "summary": "Hội đồng Bảo an Liên Hợp Quốc tổ chức họp khẩn vào ngày 29/12 để bàn về cuộc không kích của Mỹ vào Cuba.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Hội đồng Bảo an tổ chức phiên họp khẩn về vụ việc.",
+    "Cuộc họp diễn ra vào ngày 29/12 theo giờ miền Đông.",
+    "Nga và Trung Quốc đứng tên đề nghị tổ chức hội nghị.",
+    "Liberia hiện đang đảm nhận vai trò chủ tịch hội đồng.",
+    "Chương trình thảo luận tập trung vào vấn đề an ninh thế giới.",
+    "Phía Mỹ cáo buộc Cuba phát triển vũ khí đe dọa hàng hải.",
+    "Chính quyền Cuba khẳng định luôn giữ quyền tự vệ chính đáng.",
+    "Liên Hợp Quốc lên án cuộc tấn công vi phạm luật pháp."
+   ],
+   "say": "Hội đồng Bảo an Liên Hợp Quốc hôm nay họp khẩn về Cuba. Hội đồng Bảo an tổ chức phiên họp khẩn về vụ việc. Cuộc họp diễn ra vào ngày 29 tháng 12 theo giờ miền Đông. Nga và Trung Quốc đứng tên đề nghị tổ chức hội nghị. Liberia hiện đang đảm nhận vai trò chủ tịch hội đồng. Chương trình thảo luận tập trung vào vấn đề an ninh thế giới. Phía Mỹ cáo buộc Cuba phát triển vũ khí đe dọa hàng hải. Chính quyền Cuba khẳng định luôn giữ quyền tự vệ chính đáng. Liên Hợp Quốc lên án cuộc tấn công vi phạm luật pháp.",
+   "words": 111,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c8243e5e8945",
+     "t": "2026-12-29T00:25:06+00:00",
+     "title": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/hoi-dong-bao-an-lhq-hom-nay-hop-khan-ve-cuba-5161255.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Đồng loạt thi công trên đại công trường mở rộng quốc lộ 1",
+   "summary": "Dự án mở rộng quốc lộ 1 qua cửa ngõ phía Nam Hà Nội đang huy động lực lượng thi công liên tục ba ca kể cả Tết Nguyên đán.",
    "section": 1,
    "sector": "xay-dung",
    "lines": null,
-   "say": "Lùi mốc hoàn thành cao tốc Cam Lộ, La Sơn đến cuối năm 2027. Dự án mở rộng cao tốc Cam Lộ, La Sơn được điều chỉnh lùi tiến độ hoàn thành tuyến chính vào quý II/2027 và cuối năm cho hạng mục còn lại.",
-   "words": 46,
+   "say": "Đồng loạt thi công trên đại công trường mở rộng quốc lộ 1. Dự án mở rộng quốc lộ 1 qua cửa ngõ phía Nam Hà Nội đang huy động lực lượng thi công liên tục ba ca kể cả Tết Nguyên đán.",
+   "words": 43,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -534,61 +870,6 @@
      "title": "Lùi mốc hoàn thành cao tốc Cam Lộ - La Sơn đến cuối năm 2027",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/lui-moc-hoan-thanh-cao-toc-cam-lo-la-son-den-cuoi-nam-2027-5161204.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ - Cuba",
-   "summary": "Cộng đồng Caribe (CARICOM) đề nghị làm trung gian thúc đẩy đối thoại giữa Cuba và Mỹ, giữa lo ngại Washington có thể hành động quân sự với quốc đảo.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "CARICOM muốn làm trung gian đàm phán.",
-    "Thông tin đưa ra vào cuối tháng mười hai.",
-    "Khối gồm mười lăm thành viên tại vùng Caribe.",
-    "Tổ chức lo ngại nguy cơ đụng độ vũ trang.",
-    "Nhiều máy bay và cuộc diễn tập gây chú ý.",
-    "Một số thành viên có quan điểm bảo lưu.",
-    "Mexico bày tỏ phản đối mọi hình thức can thiệp.",
-    "Lãnh đạo Mỹ và Cuba chưa có phản hồi chính thức."
-   ],
-   "say": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ, Cuba. CARICOM muốn làm trung gian đàm phán. Thông tin đưa ra vào cuối tháng mười hai. Khối gồm mười lăm thành viên tại vùng Caribe. Tổ chức lo ngại nguy cơ đụng độ vũ trang. Nhiều máy bay và cuộc diễn tập gây chú ý. Một số thành viên có quan điểm bảo lưu. Mexico bày tỏ phản đối mọi hình thức can thiệp. Lãnh đạo Mỹ và Cuba chưa có phản hồi chính thức.",
-   "words": 88,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-   "outlets": [
-    "BBC",
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "6100a4813c69",
-     "t": "2026-12-28T02:36:16+00:00",
-     "title": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ - Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/cong-dong-caribe-de-xuat-lam-trung-gian-dam-phan-cho-my-cuba-5160860.html"
-    },
-    {
-     "id": "6100a4813c69-1",
-     "t": "2026-12-28T07:43:38+00:00",
-     "title": "Ông Trump: Mỹ đã tập kích chính xác vào Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-my-da-tap-kich-chinh-xac-vao-cuba-5161052.html"
-    },
-    {
-     "id": "6100a4813c69-2",
-     "t": "2026-12-28T07:43:38+00:00",
-     "title": "Mỹ tập kích vào Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/my-tap-kich-vao-cuba-5161052.html"
-    },
-    {
-     "id": "6100a4813c69-3",
-     "t": "2026-12-28T16:36:02+00:00",
-     "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     }
    ],
    "important": false
@@ -646,9 +927,18 @@
    "summary": "Phương Nhi chọn hòn đảo ở Khánh Hòa để làm hôn lễ, Hữu Vi cưới giữa rừng thông còn Lan Thy và chồng nhạc trưởng có đám cưới cổ tích.",
    "section": 3,
    "sector": "tin-khac",
-   "lines": null,
-   "say": "12 hôn lễ gây chú ý của sao Việt năm 2026. Phương Nhi chọn hòn đảo ở Khánh Hòa để làm hôn lễ, Hữu Vi cưới giữa rừng thông còn Lan Thy và chồng nhạc trưởng có đám cưới cổ tích.",
-   "words": 41,
+   "lines": [
+    "Nhiều nghệ sĩ Việt tổ chức hôn lễ đáng chú ý trong năm.",
+    "Nhiều cặp đôi nổi tiếng công khai ngày vui của mình.",
+    "Sự kiện quy tụ đông đảo người thân và khách mời tham dự.",
+    "Nhiều câu chuyện tình yêu lâu năm kết thúc bằng một đám cưới.",
+    "Không gian tiệc cưới được trang trí độc đáo và riêng tư.",
+    "Cô dâu chú rể dành cho nhau nhiều lời chúc ngọt ngào.",
+    "Nhiều người quyết định dừng sự nghiệp để chăm sóc gia đình.",
+    "Khán giả gửi nhiều lời chúc phúc cho các đôi uyên ương mới."
+   ],
+   "say": "12 hôn lễ gây chú ý của sao Việt năm 2026. Nhiều nghệ sĩ Việt tổ chức hôn lễ đáng chú ý trong năm. Nhiều cặp đôi nổi tiếng công khai ngày vui của mình. Sự kiện quy tụ đông đảo người thân và khách mời tham dự. Nhiều câu chuyện tình yêu lâu năm kết thúc bằng một đám cưới. Không gian tiệc cưới được trang trí độc đáo và riêng tư. Cô dâu chú rể dành cho nhau nhiều lời chúc ngọt ngào. Nhiều người quyết định dừng sự nghiệp để chăm sóc gia đình. Khán giả gửi nhiều lời chúc phúc cho các đôi uyên ương mới.",
+   "words": 110,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -661,6 +951,13 @@
      "title": "12 hôn lễ gây chú ý của sao Việt năm 2026",
      "source": "VnExpress - Giải trí",
      "url": "https://vnexpress.net/12-hon-le-gay-chu-y-cua-sao-viet-nam-2026-5160986.html"
+    },
+    {
+     "id": "28185b3ea7e7",
+     "t": "2026-12-28T12:00:00+00:00",
+     "title": "12 hôn lễ gây chú ý của sao Việt năm nay",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/12-hon-le-gay-chu-y-cua-sao-viet-nam-nay-5160986.html"
     }
    ],
    "important": false
@@ -690,37 +987,6 @@
    "important": false
   },
   {
-   "title": "Hơn 1.000 bệnh nhân khó khăn được hỗ trợ điều trị",
-   "summary": "Quỹ Hy vọng đã phê duyệt tài trợ hơn 29 tỷ đồng để hỗ trợ điều trị cho hơn 1.000 bệnh nhân có hoàn cảnh khó khăn trong năm 2026.",
-   "section": 1,
-   "sector": "suc-khoe-giao-duc",
-   "lines": null,
-   "say": "Hơn 1000 bệnh nhân khó khăn được hỗ trợ điều trị. Quỹ Hy vọng đã phê duyệt tài trợ hơn 29 tỷ đồng để hỗ trợ điều trị cho hơn 1000 bệnh nhân có hoàn cảnh khó khăn trong năm 2026.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d7ff754baf68",
-     "t": "2026-12-28T09:23:41+00:00",
-     "title": "Hơn 1.000 bệnh nhân khó khăn được hỗ trợ điều trị",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/hon-1-000-benh-nhan-kho-khan-duoc-ho-tro-dieu-tri-5161029.html"
-    },
-    {
-     "id": "560455b48218",
-     "t": "2026-12-28T09:37:00+00:00",
-     "title": "Quỹ Hy vọng nâng cấp điều kiện học cho hơn 100.000 trẻ em vùng khó khăn",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/quy-hy-vong-nang-cap-dieu-kien-hoc-cho-hon-100-000-tre-em-vung-kho-khan-5161026.html"
-    }
-   ],
-   "important": false
-  },
-  {
    "title": "Lâm Đồng bắn pháo hoa 18 điểm mừng Tết Đinh Mùi",
    "summary": "Tỉnh Lâm Đồng sẽ tổ chức bắn 1.500 giàn pháo hoa tầm thấp tại 18 điểm trong đêm giao thừa Tết Đinh Mùi 2027.",
    "section": 1,
@@ -745,22 +1011,23 @@
    "important": false
   },
   {
-   "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
-   "summary": "Từ tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia thuộc Nam Mỹ, Trung Đông và châu Phi.",
+   "title": "6 sự kiện định hình thế giới năm 2026",
+   "summary": "Bức tranh thế giới năm 2026 chịu ảnh hưởng bởi áp lực quân sự, địa chính trị tăng và những bước đi mới trong ngoại giao cường quốc.",
    "section": 1,
    "sector": "quoc-te",
    "lines": [
-    "Tổng thống Trump phát động tấn công tại nhiều quốc gia.",
-    "Chiến dịch diễn ra từ Nam Mỹ đến Trung Đông và châu Phi.",
-    "Mỹ tập trung vào các mục tiêu chống khủng bố và hạt nhân.",
-    "Nhiều chiến dịch lớn triển khai tại Iran, Iraq, Yemen, Syria.",
-    "Quân đội Mỹ không kích cơ sở hạt nhân và tiêu diệt nhiều thủ lĩnh.",
-    "Iran và các nhóm vũ trang có phản ứng đáp trả quyết liệt.",
-    "Thị trường năng lượng toàn cầu chao đảo vì xung đột lan rộng.",
-    "Các bên hiện vẫn chưa tìm được giải pháp ngoại giao ổn thỏa."
+    "Một phi thuyền du hành thời gian giả định đưa người đọc nhìn lại sáu cột mốc biến động lớn trên thế giới năm 2026.",
+    "Mở đầu năm mới, đặc nhiệm Mỹ đột kích Caracas vào ngày 3/1 và bắt giữ Tổng thống Venezuela Nicolas Maduro.",
+    "Ông Maduro bị đưa sang New York đối mặt các cáo buộc liên quan đến ma túy và vũ khí.",
+    "Phó tổng thống Delcy Rodríguez nhanh chóng nhậm chức tổng thống lâm thời với sự hậu thuẫn từ quân đội.",
+    "Mỹ sau đó công nhận chính quyền lâm thời, khôi phục quan hệ ngoại giao và đạt thỏa thuận dầu mỏ quy mô lớn.",
+    "Tiếp nối thành công này, liên quân Mỹ - Israel tiến hành không kích Iran vào rạng sáng 28/2.",
+    "Lãnh tụ Tối cao Iran Ali Khamenei thiệt mạng, trong khi con trai ông là Mojtaba Khamenei được bầu kế nhiệm.",
+    "Iran đáp trả quyết liệt bằng tên lửa và phong tỏa eo biển Hormuz, đẩy giá dầu thế giới tăng vọt.",
+    "Xung đột lan rộng gây khủng hoảng năng lượng và lạm phát toàn cầu, khiến nỗ lực hòa giải rơi vào bế tắc."
    ],
-   "say": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai. Tổng thống Trump phát động tấn công tại nhiều quốc gia. Chiến dịch diễn ra từ Nam Mỹ đến Trung Đông và châu Phi. Mỹ tập trung vào các mục tiêu chống khủng bố và hạt nhân. Nhiều chiến dịch lớn triển khai tại Iran, Iraq, Yemen, Syria. Quân đội Mỹ không kích cơ sở hạt nhân và tiêu diệt nhiều thủ lĩnh. Iran và các nhóm vũ trang có phản ứng đáp trả quyết liệt. Thị trường năng lượng toàn cầu chao đảo vì xung đột lan rộng. Các bên hiện vẫn chưa tìm được giải pháp ngoại giao ổn thỏa.",
-   "words": 118,
+   "say": "6 sự kiện định hình thế giới năm 2026. Một phi thuyền du hành thời gian giả định đưa người đọc nhìn lại sáu cột mốc biến động lớn trên thế giới năm 2026. Mở đầu năm mới, đặc nhiệm Mỹ đột kích Caracas vào ngày 3 tháng 1 và bắt giữ Tổng thống Venezuela Nicolas Maduro. Ông Maduro bị đưa sang New York đối mặt các cáo buộc liên quan đến ma túy và vũ khí. Phó tổng thống Delcy Rodríguez nhanh chóng nhậm chức tổng thống lâm thời với sự hậu thuẫn từ quân đội. Mỹ sau đó công nhận chính quyền lâm thời, khôi phục quan hệ ngoại giao và đạt thỏa thuận dầu mỏ quy mô lớn. Tiếp nối thành công này, liên quân Mỹ, Israel tiến hành không kích Iran vào rạng sáng 28/2. Lãnh tụ Tối cao Iran Ali Khamenei thiệt mạng, trong khi con trai ông là Mojtaba Khamenei được bầu kế nhiệm. Iran đáp trả quyết liệt bằng tên lửa và phong tỏa eo biển Hormuz, đẩy giá dầu thế giới tăng vọt. Xung đột lan rộng gây khủng hoảng năng lượng và lạm phát toàn cầu, khiến nỗ lực hòa giải rơi vào bế tắc.",
+   "words": 205,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -768,18 +1035,11 @@
    ],
    "items": [
     {
-     "id": "555c39123b0d",
-     "t": "2026-12-28T04:06:33+00:00",
-     "title": "Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran",
+     "id": "7c5044124504",
+     "t": "2026-12-28T23:00:00+00:00",
+     "title": "6 sự kiện định hình thế giới năm 2026",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html"
-    },
-    {
-     "id": "334b8e6ea573",
-     "t": "2026-12-28T18:00:00+00:00",
-     "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html"
+     "url": "https://vnexpress.net/6-su-kien-dinh-hinh-the-gioi-nam-2026-5159420.html"
     }
    ],
    "important": false
@@ -943,22 +1203,22 @@
    "important": false
   },
   {
-   "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
-   "summary": "Thủ tướng Israel Eisenkot phải đối mặt với làn sóng biểu tình bạo loạn chỉ sau hai tuần nhậm chức.",
+   "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
+   "summary": "Từ tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia thuộc Nam Mỹ, Trung Đông và châu Phi.",
    "section": 1,
-   "sector": "chien-su",
+   "sector": "quoc-te",
    "lines": [
-    "Thủ tướng Israel Eisenkot đối mặt làn sóng biểu tình bạo loạn ngay sau khi nhậm chức.",
-    "Cựu thủ tướng Benjamin Netanyahu liên tục phát động biểu tình phản đối chính quyền mới.",
-    "Khoảng 100 người bị bắt trong cuộc tuần hành do phe cánh hữu tổ chức hôm 26/12.",
-    "Xã hội Israel tiếp tục chia rẽ sâu sắc về tôn giáo và chính sách khu vực.",
-    "Chính phủ mới không nắm đa số ghế, phải dựa vào sự ủng hộ từ nghị sĩ Arab.",
-    "Cựu thủ tướng liên tục bác bỏ tính chính danh và kích động bạo lực nhắm vào người Arab.",
-    "Căng thẳng sắc tộc đe dọa trực tiếp đến sự tồn vong của liên minh cầm quyền.",
-    "Giới phân tích cảnh báo nhiệm kỳ của Thủ tướng Eisenkot sẽ chìm trong biến động."
+    "Tổng thống Trump phát động tấn công tại nhiều quốc gia.",
+    "Chiến dịch diễn ra từ Nam Mỹ đến Trung Đông và châu Phi.",
+    "Mỹ tập trung vào các mục tiêu chống khủng bố và hạt nhân.",
+    "Nhiều chiến dịch lớn triển khai tại Iran, Iraq, Yemen, Syria.",
+    "Quân đội Mỹ không kích cơ sở hạt nhân và tiêu diệt nhiều thủ lĩnh.",
+    "Iran và các nhóm vũ trang có phản ứng đáp trả quyết liệt.",
+    "Thị trường năng lượng toàn cầu chao đảo vì xung đột lan rộng.",
+    "Các bên hiện vẫn chưa tìm được giải pháp ngoại giao ổn thỏa."
    ],
-   "say": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel. Thủ tướng Israel Eisenkot đối mặt làn sóng biểu tình bạo loạn ngay sau khi nhậm chức. Cựu thủ tướng Benjamin Netanyahu liên tục phát động biểu tình phản đối chính quyền mới. Khoảng 100 người bị bắt trong cuộc tuần hành do phe cánh hữu tổ chức hôm 26/12. Xã hội Israel tiếp tục chia rẽ sâu sắc về tôn giáo và chính sách khu vực. Chính phủ mới không nắm đa số ghế, phải dựa vào sự ủng hộ từ nghị sĩ Arab. Cựu thủ tướng liên tục bác bỏ tính chính danh và kích động bạo lực nhắm vào người Arab. Căng thẳng sắc tộc đe dọa trực tiếp đến sự tồn vong của liên minh cầm quyền. Giới phân tích cảnh báo nhiệm kỳ của Thủ tướng Eisenkot sẽ chìm trong biến động.",
-   "words": 152,
+   "say": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai. Tổng thống Trump phát động tấn công tại nhiều quốc gia. Chiến dịch diễn ra từ Nam Mỹ đến Trung Đông và châu Phi. Mỹ tập trung vào các mục tiêu chống khủng bố và hạt nhân. Nhiều chiến dịch lớn triển khai tại Iran, Iraq, Yemen, Syria. Quân đội Mỹ không kích cơ sở hạt nhân và tiêu diệt nhiều thủ lĩnh. Iran và các nhóm vũ trang có phản ứng đáp trả quyết liệt. Thị trường năng lượng toàn cầu chao đảo vì xung đột lan rộng. Các bên hiện vẫn chưa tìm được giải pháp ngoại giao ổn thỏa.",
+   "words": 118,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -966,11 +1226,18 @@
    ],
    "items": [
     {
-     "id": "da47e89206f2",
-     "t": "2026-12-28T05:01:19+00:00",
-     "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
+     "id": "555c39123b0d",
+     "t": "2026-12-28T04:06:33+00:00",
+     "title": "Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/song-bieu-tinh-bao-loan-thanh-phep-thu-som-voi-tan-thu-tuong-israel-5160838.html"
+     "url": "https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html"
+    },
+    {
+     "id": "334b8e6ea573",
+     "t": "2026-12-28T18:00:00+00:00",
+     "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html"
     }
    ],
    "important": false
@@ -1024,37 +1291,13 @@
    "important": false
   },
   {
-   "title": "Công ty Nhật Bản yêu cầu nhân viên 'chỉ làm 3 việc, còn lại giao AI'",
-   "summary": "MetaReal, công ty dịch thuật tại Tokyo, đưa ra \"lệnh cấm làm việc\" với nhân viên và một công ty con, đồng thời chuyển giao nhiều vai trò cho AI.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Công ty Nhật Bản yêu cầu nhân viên 'chỉ làm 3 việc, còn lại giao ây ai'. MetaReal, công ty dịch thuật tại Tokyo, đưa ra lệnh cấm làm việc với nhân viên và một công ty con, đồng thời chuyển giao nhiều vai trò cho ây ai.",
-   "words": 48,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "630fc68e2036",
-     "t": "2026-12-28T01:00:00+00:00",
-     "title": "Công ty Nhật Bản yêu cầu nhân viên 'chỉ làm 3 việc, còn lại giao AI'",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/cong-ty-nhat-ban-yeu-cau-nhan-vien-chi-lam-3-viec-con-lai-giao-ai-5160764.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "iPhone Duo 2 có thể đổi cụm camera giống 18 Pro",
-   "summary": "Apple đang thử nghiệm iPhone Duo 2 với thiết kế cụm camera mới có ống kính tele giống iPhone 18 Pro.",
+   "title": "Mưu sinh trên phố trong đêm rét 9 độ C",
+   "summary": "Trong đợt rét 9 độ C ban đêm tại Hà Nội, nhiều người lao động vẫn bám phố mưu sinh xuyên đêm.",
    "section": 1,
    "sector": "tin-khac",
    "lines": null,
-   "say": "ai phôn Duo 2 có thể đổi cụm camera giống 18 Pro. Apple đang thử nghiệm ai phôn Duo 2 với thiết kế cụm camera mới có ống kính tele giống ai phôn 18 Pro.",
-   "words": 35,
+   "say": "Mưu sinh trên phố trong đêm rét 9 độ C. Trong đợt rét 9 độ C ban đêm tại Hà Nội, nhiều người lao động vẫn bám phố mưu sinh xuyên đêm.",
+   "words": 32,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -1062,35 +1305,11 @@
    ],
    "items": [
     {
-     "id": "f94ed23ccbd1",
-     "t": "2026-12-28T00:00:00+00:00",
-     "title": "iPhone Duo 2 có thể đổi cụm camera giống 18 Pro",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/iphone-duo-2-co-the-doi-cum-camera-giong-18-pro-5159923.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Trung tâm dạy 400 robot hình người rửa bát",
-   "summary": "Công ty Figure AI ra mắt The Loop, trung tâm đào tạo robot hình người làm việc nhà và học hỏi lẫn nhau.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": null,
-   "say": "Trung tâm dạy 400 robot hình người rửa bát. Công ty Figure ây ai ra mắt The Loop, trung tâm đào tạo robot hình người làm việc nhà và học hỏi lẫn nhau.",
-   "words": 33,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "d33312ec475a",
-     "t": "2026-12-27T22:00:00+00:00",
-     "title": "Trung tâm dạy 400 robot hình người rửa bát",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/trung-tam-day-400-robot-hinh-nguoi-rua-bat-5160566.html"
+     "id": "6a93e2c1278e",
+     "t": "2026-12-28T03:03:51+00:00",
+     "title": "Mưu sinh trên phố trong đêm rét 9 độ C",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/muu-sinh-tren-pho-trong-dem-ret-9-do-c-5160821.html"
     }
    ],
    "important": false
