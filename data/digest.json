@@ -42,27 +42,74 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-29T10:45:53.636985+00:00",
+ "updated": "2026-12-29T18:45:02.333284+00:00",
  "window_hours": 24,
- "n_items": 61,
- "est_words": 3082,
- "headline": "37 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương; Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ; Kỳ vọng lương của người lao động vượt sức doanh nghiệp.",
+ "n_items": 58,
+ "est_words": 3374,
+ "headline": "37 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Hacker khuấy đảo thế giới những ngày cuối năm; 6 ôtô tông liên hoàn trên cao tốc TP HCM - Trung Lương, ba người bị thương; Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ.",
  "stories": [
   {
-   "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
-   "summary": "Xe tải và ô tô 5 chỗ liên tục tạt đầu và lấn làn khẩn cấp trên cao tốc TP HCM - Trung Lương.",
+   "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
+   "summary": "Nhiều vụ tấn công mạng quy mô lớn nhắm vào lĩnh vực thiết yếu đã diễn ra trong hai tuần qua, có sự xuất hiện của trí tuệ nhân tạo.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Nhiều vụ tấn công mạng quy mô lớn xảy ra vào cuối năm 2026.",
+    "Sự cố nhắm vào các lĩnh vực trọng yếu như y tế, tài chính và giao thông.",
+    "Tin tặc ứng dụng trí tuệ nhân tạo để xâm nhập hệ thống dữ liệu.",
+    "Hệ thống y tế Orlando Health ở Florida phải ngắt kết nối công nghệ.",
+    "Khoảng 80 cơ quan chính phủ Mỹ cũng bị hacker xâm nhập hệ thống.",
+    "Nhiều cơ quan tại Nhật Bản và Hàn Quốc bị rò rỉ dữ liệu cá nhân.",
+    "Thủ tướng Nhật Bản yêu cầu các bộ trưởng khẩn trương điều tra nguyên nhân.",
+    "Văn phòng An ninh Quốc gia Hàn Quốc quyết định tăng cường giám sát."
+   ],
+   "say": "Hacker khuấy đảo thế giới những ngày cuối năm. Nhiều vụ tấn công mạng quy mô lớn xảy ra vào cuối năm 2026. Sự cố nhắm vào các lĩnh vực trọng yếu như y tế, tài chính và giao thông. Tin tặc ứng dụng trí tuệ nhân tạo để xâm nhập hệ thống dữ liệu. Hệ thống y tế Orlando Health ở Florida phải ngắt kết nối công nghệ. Khoảng 80 cơ quan chính phủ Mỹ cũng bị hacker xâm nhập hệ thống. Nhiều cơ quan tại Nhật Bản và Hàn Quốc bị rò rỉ dữ liệu cá nhân. Thủ tướng Nhật Bản yêu cầu các bộ trưởng khẩn trương điều tra nguyên nhân. Văn phòng An ninh Quốc gia Hàn Quốc quyết định tăng cường giám sát.",
+   "words": 128,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f85bb04d5371",
+     "t": "2026-12-29T01:00:00+00:00",
+     "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/hacker-khuay-dao-the-gioi-nhung-ngay-cuoi-nam-5160890.html"
+    },
+    {
+     "id": "5c2b98bf5c2b",
+     "t": "2026-12-29T12:10:55+00:00",
+     "title": "Bị phạt 12,5 triệu đồng vì tung tin Sa Pa có tuyết",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/bi-phat-12-5-trieu-dong-vi-tung-tin-sa-pa-co-tuyet-5161571.html"
+    },
+    {
+     "id": "015dddd61fa0",
+     "t": "2026-12-29T12:11:33+00:00",
+     "title": "Hàn Quốc nói gần 400.000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/han-quoc-noi-gan-400-000-ho-so-chua-thong-tin-cua-nguoi-nuoc-ngoai-bi-ro-ri-5161564.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "6 ôtô tông liên hoàn trên cao tốc TP HCM - Trung Lương, ba người bị thương",
+   "summary": "Vụ va chạm liên hoàn giữa xe container và 5 xe tải trên cao tốc TP HCM - Trung Lương làm ba người bị thương và gây ùn tắc kéo dài.",
    "section": 1,
    "sector": "xay-dung",
    "lines": [
-    "Hai xe tải và ôtô liên tục tạt đầu nhau trên đường cao tốc.",
-    "Sự việc diễn ra trên tuyến đường đi từ Tây Ninh về thành phố lớn.",
-    "Cảnh sát giao thông đang tiến hành xác minh và củng cố hồ sơ xử lý.",
-    "Hành vi nguy hiểm kéo dài trong khoảng thời gian hơn hai phút.",
-    "Nhiều phương tiện khác lưu thông phía sau buộc phải giảm tốc độ để né tránh.",
-    "Đoạn video ghi lại sự việc từ camera hành trình đã được chuyển đến cơ quan chức năng."
+    "Sáu phương tiện gồm xe container và năm xe tải va chạm liên hoàn.",
+    "Tai nạn xảy ra vào lúc nửa đêm ngày hai mươi chín tháng mười hai.",
+    "Ba người bị thương nặng đã được đưa đến cơ sở y tế cứu chữa.",
+    "Hiện trường vụ việc nằm chắn hoàn toàn các làn đường chính.",
+    "Hậu quả gây ra tình trạng ùn tắc giao thông kéo dài nhiều kilômét.",
+    "Cảnh sát giao thông nhanh chóng có mặt để phân luồng và giải quyết."
    ],
-   "say": "Xe tải chèn ôtô 5 chỗ trên cao tốc Thành phố Hồ Chí Minh, Trung Lương. Hai xe tải và ôtô liên tục tạt đầu nhau trên đường cao tốc. Sự việc diễn ra trên tuyến đường đi từ Tây Ninh về thành phố lớn. Cảnh sát giao thông đang tiến hành xác minh và củng cố hồ sơ xử lý. Hành vi nguy hiểm kéo dài trong khoảng thời gian hơn hai phút. Nhiều phương tiện khác lưu thông phía sau buộc phải giảm tốc độ để né tránh. Đoạn video ghi lại sự việc từ camera hành trình đã được chuyển đến cơ quan chức năng.",
-   "words": 108,
+   "say": "6 ôtô tông liên hoàn trên cao tốc Thành phố Hồ Chí Minh, Trung Lương, ba người bị thương. Sáu phương tiện gồm xe container và năm xe tải va chạm liên hoàn. Tai nạn xảy ra vào lúc nửa đêm ngày hai mươi chín tháng mười hai. Ba người bị thương nặng đã được đưa đến cơ sở y tế cứu chữa. Hiện trường vụ việc nằm chắn hoàn toàn các làn đường chính. Hậu quả gây ra tình trạng ùn tắc giao thông kéo dài nhiều kilômét. Cảnh sát giao thông nhanh chóng có mặt để phân luồng và giải quyết.",
+   "words": 103,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -82,9 +129,16 @@
      "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html"
+    },
+    {
+     "id": "1f94b1b80ff9",
+     "t": "2026-12-29T10:14:09+00:00",
+     "title": "Xe tải chèn ôtô 7 chỗ trên cao tốc TP HCM - Trung Lương",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/xe-tai-chen-oto-7-cho-tren-cao-toc-tp-hcm-trung-luong-5161550.html"
     }
    ],
-   "important": true
+   "important": false
   },
   {
    "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ",
@@ -125,7 +179,7 @@
      "url": "https://vnexpress.net/da-nang-dieu-dong-bo-nhiem-56-can-bo-5161515.html"
     }
    ],
-   "important": true
+   "important": false
   },
   {
    "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
@@ -158,7 +212,7 @@
      "url": "https://vnexpress.net/ky-vong-luong-cua-nguoi-lao-dong-vuot-suc-doanh-nghiep-5161419.html"
     }
    ],
-   "important": true
+   "important": false
   },
   {
    "title": "Trung Quốc thử nghiệm 'đũa gắp' tên lửa 100 tấn",
@@ -191,7 +245,7 @@
      "url": "https://vnexpress.net/trung-quoc-thu-nghiem-dua-gap-ten-lua-100-tan-5161413.html"
     }
    ],
-   "important": true
+   "important": false
   },
   {
    "title": "Hãng chip nhớ CXMT thoát 'danh sách đen' của Lầu Năm Góc",
@@ -227,54 +281,22 @@
    "important": false
   },
   {
-   "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
-   "summary": "Nhiều vụ tấn công mạng quy mô lớn nhắm vào lĩnh vực thiết yếu đã diễn ra trong hai tuần qua, có sự xuất hiện của trí tuệ nhân tạo.",
+   "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
+   "summary": "Các thượng nghị sĩ Mỹ nhận định Cuba không phải mối đe dọa cận kề và chỉ trích chính quyền Trump thiếu lý do cho vụ tấn công. Theo BBC: Phóng viên Tom Bateman giải thích những diễn biến tiếp theo sau khi Mỹ tấn công một căn cứ quân sự của Cuba.",
    "section": 1,
    "sector": "quoc-te",
    "lines": [
-    "Nhiều vụ tấn công mạng quy mô lớn xảy ra vào cuối năm 2026.",
-    "Sự cố nhắm vào các lĩnh vực trọng yếu như y tế, tài chính và giao thông.",
-    "Tin tặc ứng dụng trí tuệ nhân tạo để xâm nhập hệ thống dữ liệu.",
-    "Hệ thống y tế Orlando Health ở Florida phải ngắt kết nối công nghệ.",
-    "Khoảng 80 cơ quan chính phủ Mỹ cũng bị hacker xâm nhập hệ thống.",
-    "Nhiều cơ quan tại Nhật Bản và Hàn Quốc bị rò rỉ dữ liệu cá nhân.",
-    "Thủ tướng Nhật Bản yêu cầu các bộ trưởng khẩn trương điều tra nguyên nhân.",
-    "Văn phòng An ninh Quốc gia Hàn Quốc quyết định tăng cường giám sát."
+    "Nhiều thượng nghị sĩ Mỹ chỉ trích chính quyền tấn công Cuba.",
+    "Sự việc diễn ra vào cuối tháng mười hai.",
+    "Nghị sĩ Mark Warner, Tim Kaine và Chris Coons lên tiếng phản đối.",
+    "Tổng thống Trump ra lệnh tập kích ngày 28/12.",
+    "Nhà chức trách Mỹ chưa đưa ra được căn cứ nguy hiểm.",
+    "Giới lập pháp cho rằng hành động này thiếu kế hoạch cụ thể.",
+    "Ngoại trưởng Marco Rubio được yêu cầu ra điều trần trước ủy ban.",
+    "Nhiều quốc gia và Liên Hợp Quốc phản đối chiến dịch này."
    ],
-   "say": "Hacker khuấy đảo thế giới những ngày cuối năm. Nhiều vụ tấn công mạng quy mô lớn xảy ra vào cuối năm 2026. Sự cố nhắm vào các lĩnh vực trọng yếu như y tế, tài chính và giao thông. Tin tặc ứng dụng trí tuệ nhân tạo để xâm nhập hệ thống dữ liệu. Hệ thống y tế Orlando Health ở Florida phải ngắt kết nối công nghệ. Khoảng 80 cơ quan chính phủ Mỹ cũng bị hacker xâm nhập hệ thống. Nhiều cơ quan tại Nhật Bản và Hàn Quốc bị rò rỉ dữ liệu cá nhân. Thủ tướng Nhật Bản yêu cầu các bộ trưởng khẩn trương điều tra nguyên nhân. Văn phòng An ninh Quốc gia Hàn Quốc quyết định tăng cường giám sát.",
-   "words": 128,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "f85bb04d5371",
-     "t": "2026-12-29T01:00:00+00:00",
-     "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/hacker-khuay-dao-the-gioi-nhung-ngay-cuoi-nam-5160890.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Tướng Mỹ nói cuộc không kích Cuba diễn ra trong 1,5 giờ",
-   "summary": "Tướng Caine cho biết 4 tiêm kích tàng hình F-35A đã tập kích cơ sở vũ khí ở Havana trong vòng 1,5 giờ sau khi nhận lệnh.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Tổng thống Mỹ Donald Trump thông báo về cuộc tập kích cơ sở vũ khí tại Havana.",
-    "Cuộc họp báo diễn ra tại bang Florida vào ngày 28/12 cùng các quan chức cấp cao.",
-    "Tướng Dan Caine cho biết chiến dịch bắt đầu lúc 1h25 sáng và kéo dài 1,5 giờ.",
-    "Bốn tiêm kích tàng hình F-35A đã ném bom trúng mục tiêu và an toàn trở về căn cứ.",
-    "Mỹ cáo buộc Cuba phát triển chương trình vũ khí không người lái nhắm vào tàu thuyền.",
-    "Chủ tịch Cuba Miguel Diaz-Canel xác nhận có một người bị thương và một đám cháy nhỏ.",
-    "Đảng Dân chủ chỉ trích chính quyền Trump chưa đưa ra bằng chứng để biện minh."
-   ],
-   "say": "Tướng Mỹ nói cuộc không kích Cuba diễn ra trong 1,5 giờ. Tổng thống Mỹ Donald Trump thông báo về cuộc tập kích cơ sở vũ khí tại Havana. Cuộc họp báo diễn ra tại bang Florida vào ngày 28 tháng 12 cùng các quan chức cấp cao. Tướng Dan Caine cho biết chiến dịch bắt đầu lúc 1 giờ 25 phút sáng và kéo dài 1,5 giờ. Bốn tiêm kích tàng hình F-35A đã ném bom trúng mục tiêu và an toàn trở về căn cứ. Mỹ cáo buộc Cuba phát triển chương trình vũ khí không người lái nhắm vào tàu thuyền. Chủ tịch Cuba Miguel Diaz-Canel xác nhận có một người bị thương và một đám cháy nhỏ. Đảng Dân chủ chỉ trích chính quyền Trump chưa đưa ra bằng chứng để biện minh.",
-   "words": 141,
+   "say": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề. Nhiều thượng nghị sĩ Mỹ chỉ trích chính quyền tấn công Cuba. Sự việc diễn ra vào cuối tháng mười hai. Nghị sĩ Mark Warner, Tim Kaine và Chris Coons lên tiếng phản đối. Tổng thống Trump ra lệnh tập kích ngày 28 tháng 12. Nhà chức trách Mỹ chưa đưa ra được căn cứ nguy hiểm. Giới lập pháp cho rằng hành động này thiếu kế hoạch cụ thể. Ngoại trưởng Marco Rubio được yêu cầu ra điều trần trước ủy ban. Nhiều quốc gia và Liên Hợp Quốc phản đối chiến dịch này.",
+   "words": 107,
    "impact": "Nên biết",
    "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
    "outlets": [
@@ -283,35 +305,315 @@
    ],
    "items": [
     {
-     "id": "6edab7d65677-2",
-     "t": "2026-12-28T02:36:16+00:00",
-     "title": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ - Cuba",
+     "id": "0b7ff47e429b-3",
+     "t": "2026-12-28T09:49:39+00:00",
+     "title": "Loạt nước chỉ trích Mỹ tấn công Cuba",
      "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/cong-dong-caribe-de-xuat-lam-trung-gian-dam-phan-cho-my-cuba-5160860.html"
+     "url": "https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html"
     },
     {
-     "id": "6edab7d65677-1",
-     "t": "2026-12-28T07:43:38+00:00",
-     "title": "Mỹ tập kích vào Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/my-tap-kich-vao-cuba-5161052.html"
+     "id": "0b7ff47e429b-4",
+     "t": "2026-12-28T14:19:07+00:00",
+     "title": "Tại sao Mỹ phát động cuộc tấn công vào Cuba?",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "id": "6edab7d65677",
-     "t": "2026-12-28T17:11:00+00:00",
-     "title": "Tướng Mỹ nói cuộc không kích Cuba diễn ra trong 1,5 giờ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/tuong-my-noi-cuoc-khong-kich-cuba-dien-ra-trong-1-5-gio-5161240.html"
+     "id": "82f150fbbb5c",
+     "t": "2026-12-29T01:01:47+00:00",
+     "title": "Bom đạn và quan hệ bị cắt đứt: Điều gì tiếp theo sau các cuộc tấn công của Mỹ vào Cuba?",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "id": "6edab7d65677-3",
+     "id": "df659f724ab3-1",
+     "t": "2026-12-29T01:41:10+00:00",
+     "title": "Đảng Dân chủ thúc đẩy biện pháp quyền lực chiến tranh sau các cuộc không kích của ông Trump vào Cuba",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "df659f724ab3",
+     "t": "2026-12-29T01:41:21+00:00",
+     "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/thuong-nghi-si-my-cuba-khong-phai-moi-de-doa-can-ke-5161274.html"
+    },
+    {
+     "id": "4a29f4e016f5",
      "t": "2026-12-29T05:18:53+00:00",
-     "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
+     "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết được những gì cho đến nay?",
      "source": "BBC - World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "0b7ff47e429b",
+     "t": "2026-12-29T12:00:00+00:00",
+     "title": "Lỗ hổng trong lập luận của Mỹ khi tấn công Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/lo-hong-trong-lap-luan-cua-my-khi-tan-cong-cuba-5161271.html"
     }
    ],
    "important": true
+  },
+  {
+   "title": "Amancio Ortega, cậu bé bỏ học thành tỷ phú thời trang giàu nhất thế giới",
+   "summary": "Amancio Ortega từng bỏ học và giao hàng, sau đó xây dựng đế chế Zara để trở thành tỷ phú thời trang hàng đầu thế giới.",
+   "section": 3,
+   "sector": "quoc-te",
+   "lines": [
+    "Amancio Ortega nghỉ học từ sớm để đi làm phụ giúp gia đình nghèo khó.",
+    "Ông từng làm công việc giao hàng và phụ việc tại các tiệm may khác nhau.",
+    "Ortega cùng người thân bắt đầu tự kinh doanh sản xuất trang phục giá rẻ.",
+    "Họ sử dụng nguyên liệu tiết kiệm để cạnh tranh mạnh mẽ trên thị trường.",
+    "Biến cố xảy ra khi đối tác hủy đơn hàng lớn đẩy xưởng vào nguy cơ phá sản.",
+    "Họ quyết định mở cửa hàng bán trực tiếp số hàng tồn để thu hồi vốn.",
+    "Cửa hàng đầu tiên mang tên Zara chính thức khai trương tại thành phố.",
+    "Tập đoàn thời trang này sau đó phát triển mạnh mẽ vươn tầm thế giới."
+   ],
+   "say": "Amancio Ortega, cậu bé bỏ học thành tỷ phú thời trang giàu nhất thế giới. Amancio Ortega nghỉ học từ sớm để đi làm phụ giúp gia đình nghèo khó. Ông từng làm công việc giao hàng và phụ việc tại các tiệm may khác nhau. Ortega cùng người thân bắt đầu tự kinh doanh sản xuất trang phục giá rẻ. Họ sử dụng nguyên liệu tiết kiệm để cạnh tranh mạnh mẽ trên thị trường. Biến cố xảy ra khi đối tác hủy đơn hàng lớn đẩy xưởng vào nguy cơ phá sản. Họ quyết định mở cửa hàng bán trực tiếp số hàng tồn để thu hồi vốn. Cửa hàng đầu tiên mang tên Zara chính thức khai trương tại thành phố. Tập đoàn thời trang này sau đó phát triển mạnh mẽ vươn tầm thế giới.",
+   "words": 139,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "80a1e71e5cc3",
+     "t": "2026-12-29T17:00:00+00:00",
+     "title": "Amancio Ortega, cậu bé bỏ học thành tỷ phú thời trang giàu nhất thế giới",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/amancio-ortega-cau-be-bo-hoc-thanh-ty-phu-thoi-trang-giau-nhat-the-gioi-5161175.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Học sinh Mường Than có máy tính, sân chơi sau lũ quét",
+   "summary": "Hai điểm trường ở xã Mường Than vừa nhận được 30 máy tính và khu vui chơi mới trị giá gần 400 triệu đồng sau lũ quét.",
+   "section": 1,
+   "sector": "xang-dau",
+   "lines": null,
+   "say": "Học sinh Mường Than có máy tính, sân chơi sau lũ quét. Hai điểm trường ở xã Mường Than vừa nhận được 30 máy tính và khu vui chơi mới trị giá gần 400 triệu đồng sau lũ quét.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "4bd53a49adb1",
+     "t": "2026-12-29T16:41:41+00:00",
+     "title": "Học sinh Mường Than có máy tính, sân chơi sau lũ quét",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hoc-sinh-muong-than-co-may-tinh-san-choi-sau-lu-quet-5161558.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Phong cách gợi cảm của bạn gái Mbappé",
+   "summary": "Diễn viên Ester Expósito, bạn gái của cầu thủ Mbappé, thu hút chú ý nhờ phong cách gợi cảm và trang phục tôn đường cong.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": [
+    "Diễn viên Ester Expósito thu hút chú ý nhờ phong cách gợi cảm.",
+    "Tin đồn hẹn hò cầu thủ Mbappé xuất hiện từ mùa xuân.",
+    "Cặp đôi nhiều lần bị bắt gặp đi du lịch cùng nhau.",
+    "Người đẹp sinh tại Tây Ban Nha và hiện 26 tuổi.",
+    "Cô sở hữu tài khoản mạng xã hội với gần 25 triệu người theo dõi.",
+    "Nữ diễn viên chuộng trang phục cắt xẻ táo bạo và ôm sát cơ thể.",
+    "Cô thường phối đồ bình dân cùng các phụ kiện hàng hiệu xa xỉ.",
+    "Giới chuyên môn đánh giá cao sự biến hóa đa dạng của cô tại sự kiện."
+   ],
+   "say": "Phong cách gợi cảm của bạn gái Mbappé. Diễn viên Ester Expósito thu hút chú ý nhờ phong cách gợi cảm. Tin đồn hẹn hò cầu thủ Mbappé xuất hiện từ mùa xuân. Cặp đôi nhiều lần bị bắt gặp đi du lịch cùng nhau. Người đẹp sinh tại Tây Ban Nha và hiện 26 tuổi. Cô sở hữu tài khoản mạng xã hội với gần 25 triệu người theo dõi. Nữ diễn viên chuộng trang phục cắt xẻ táo bạo và ôm sát cơ thể. Cô thường phối đồ bình dân cùng các phụ kiện hàng hiệu xa xỉ. Giới chuyên môn đánh giá cao sự biến hóa đa dạng của cô tại sự kiện.",
+   "words": 116,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "00d558d9472f",
+     "t": "2026-12-29T14:24:41+00:00",
+     "title": "Phong cách gợi cảm của bạn gái Mbappé",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/phong-cach-goi-cam-cua-ban-gai-mbappe-5161370.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại",
+   "summary": "Đoàn tàu hơi nước Revolution Express 66 tuổi dự kiến đón khách trở lại vào đầu năm 2027 sau khi chạy thử qua đèo Hải Vân.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại. Đoàn tàu hơi nước Revolution Express 66 tuổi dự kiến đón khách trở lại vào đầu năm 2027 sau khi chạy thử qua đèo Hải Vân.",
+   "words": 37,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "30aa569a4a48",
+     "t": "2026-12-29T13:00:00+00:00",
+     "title": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tau-hoi-nuoc-66-tuoi-truoc-ngay-don-khach-tro-lai-5161396.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Series 'Harry Potter' gây sốt",
+   "summary": "Tập đầu tiên của series \"Harry Potter\" đạt kỷ lục với 46,8 triệu lượt xem toàn cầu trong ba ngày trên HBO và HBO Max.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": [
+    "Tập mở đầu series truyền hình mới thu hút hàng chục triệu lượt xem.",
+    "Tác phẩm lập kỷ lục người xem trên nền tảng phát trực tuyến.",
+    "Thành tích này vượt xa các bộ phim nổi tiếng trước đó của kênh.",
+    "Giới phê bình đưa ra nhiều ý kiến trái chiều về chất lượng nội dung.",
+    "Dự án vấp phải sự phản đối do liên quan đến tác giả nguyên tác.",
+    "Nội dung xoay quanh hành trình khám phá thế giới phép thuật của nhân vật chính.",
+    "Êkíp dự kiến sản xuất nhiều mùa để chuyển thể trọn vẹn bộ truyện."
+   ],
+   "say": "Series 'Harry Potter' gây sốt. Tập mở đầu series truyền hình mới thu hút hàng chục triệu lượt xem. Tác phẩm lập kỷ lục người xem trên nền tảng phát trực tuyến. Thành tích này vượt xa các bộ phim nổi tiếng trước đó của kênh. Giới phê bình đưa ra nhiều ý kiến trái chiều về chất lượng nội dung. Dự án vấp phải sự phản đối do liên quan đến tác giả nguyên tác. Nội dung xoay quanh hành trình khám phá thế giới phép thuật của nhân vật chính. Êkíp dự kiến sản xuất nhiều mùa để chuyển thể trọn vẹn bộ truyện.",
+   "words": 106,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "16d4db8fad0c",
+     "t": "2026-12-29T12:30:00+00:00",
+     "title": "Series 'Harry Potter' gây sốt",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/series-harry-potter-gay-sot-5161372.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Phát hiện 178 viên đạn trong hố chôn liệt sĩ",
+   "summary": "Lực lượng quy tập phát hiện 6 hài cốt liệt sĩ cùng nhiều di vật và 178 viên đạn khi khai quật hố chôn ở xã Thu Bồn.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Phát hiện 178 viên đạn trong hố chôn liệt sĩ. Lực lượng quy tập phát hiện 6 hài cốt liệt sĩ cùng nhiều di vật và 178 viên đạn khi khai quật hố chôn ở xã Thu Bồn.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "e7ed13773c8d",
+     "t": "2026-12-29T12:26:54+00:00",
+     "title": "Phát hiện 178 viên đạn trong hố chôn liệt sĩ",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/phat-hien-178-vien-dan-trong-ho-chon-liet-si-5161573.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
+   "summary": "Hội đồng Bảo an Liên Hợp Quốc tổ chức họp khẩn vào ngày 29/12 để bàn về cuộc không kích của Mỹ vào Cuba.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Hội đồng Bảo an tổ chức phiên họp khẩn về vụ việc.",
+    "Cuộc họp diễn ra vào ngày 29/12 theo giờ miền Đông.",
+    "Nga và Trung Quốc đứng tên đề nghị tổ chức hội nghị.",
+    "Liberia hiện đang đảm nhận vai trò chủ tịch hội đồng.",
+    "Chương trình thảo luận tập trung vào vấn đề an ninh thế giới.",
+    "Phía Mỹ cáo buộc Cuba phát triển vũ khí đe dọa hàng hải.",
+    "Chính quyền Cuba khẳng định luôn giữ quyền tự vệ chính đáng.",
+    "Liên Hợp Quốc lên án cuộc tấn công vi phạm luật pháp."
+   ],
+   "say": "Hội đồng Bảo an Liên Hợp Quốc hôm nay họp khẩn về Cuba. Hội đồng Bảo an tổ chức phiên họp khẩn về vụ việc. Cuộc họp diễn ra vào ngày 29 tháng 12 theo giờ miền Đông. Nga và Trung Quốc đứng tên đề nghị tổ chức hội nghị. Liberia hiện đang đảm nhận vai trò chủ tịch hội đồng. Chương trình thảo luận tập trung vào vấn đề an ninh thế giới. Phía Mỹ cáo buộc Cuba phát triển vũ khí đe dọa hàng hải. Chính quyền Cuba khẳng định luôn giữ quyền tự vệ chính đáng. Liên Hợp Quốc lên án cuộc tấn công vi phạm luật pháp.",
+   "words": 111,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c8243e5e8945",
+     "t": "2026-12-29T00:25:06+00:00",
+     "title": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/hoi-dong-bao-an-lhq-hom-nay-hop-khan-ve-cuba-5161255.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Hai sinh viên hack thành công ăng-ten Starlink",
+   "summary": "Hai sinh viên Áo đã tìm ra lỗ hổng bảo mật và giành quyền kiểm soát ăng-ten tín hiệu vệ tinh Starlink của SpaceX mà không cần tiếp cận trực tiếp.",
+   "section": 1,
+   "sector": "suc-khoe-giao-duc",
+   "lines": null,
+   "say": "Hai sinh viên hack thành công ăng-ten Starlink. Hai sinh viên Áo đã tìm ra lỗ hổng bảo mật và giành quyền kiểm soát ăng-ten tín hiệu vệ tinh Starlink của SpaceX mà không cần tiếp cận trực tiếp.",
+   "words": 41,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "73cd1085813d",
+     "t": "2026-12-29T12:00:00+00:00",
+     "title": "Hai sinh viên hack thành công ăng-ten Starlink",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/hai-sinh-vien-hack-thanh-cong-ang-ten-starlink-5161534.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Diễn viên Vương Đại Vệ làm shipper",
+   "summary": "Diễn viên Trung Quốc Vương Đại Vệ cho biết hiện là nhân viên giao hàng, ngày làm 10 tiếng.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": [
+    "Diễn viên Vương Đại Vệ chuyển sang làm nhân viên giao hàng.",
+    "Công việc này diễn ra tại Thượng Hải trong nửa năm qua.",
+    "Nam diễn viên sinh năm 1989 từng đóng nhiều vai phụ.",
+    "Thu nhập giao hàng của anh khoảng 7.000 đến 8.000 nhân dân tệ.",
+    "Nguyên nhân do anh ít cơ hội đóng phim và thu nhập bấp bênh.",
+    "Nhiều diễn viên Trung Quốc gặp khó khăn vì số lượng phim bấm máy giảm.",
+    "Phim ngắn hiện cũng bị ảnh hưởng lớn do sự lên ngôi của trí tuệ nhân tạo."
+   ],
+   "say": "Diễn viên Vương Đại Vệ làm shipper. Diễn viên Vương Đại Vệ chuyển sang làm nhân viên giao hàng. Công việc này diễn ra tại Thượng Hải trong nửa năm qua. Nam diễn viên sinh năm 1989 từng đóng nhiều vai phụ. Thu nhập giao hàng của anh khoảng 7000 đến 8000 nhân dân tệ. Nguyên nhân do anh ít cơ hội đóng phim và thu nhập bấp bênh. Nhiều diễn viên Trung Quốc gặp khó khăn vì số lượng phim bấm máy giảm. Phim ngắn hiện cũng bị ảnh hưởng lớn do sự lên ngôi của trí tuệ nhân tạo.",
+   "words": 101,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "56e04461a15a",
+     "t": "2026-12-29T11:00:00+00:00",
+     "title": "Diễn viên Vương Đại Vệ làm shipper",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/dien-vien-vuong-dai-ve-lam-shipper-5161482.html"
+    }
+   ],
+   "important": false
   },
   {
    "title": "Hàng không Việt Nam vượt mốc điều hành một triệu chuyến bay",
@@ -399,9 +701,17 @@
    "summary": "Mùa cuối \"Emily in Paris\" khiến nhiều người thất vọng vì chuyện tình lặp lại, nhân vật \"không chịu lớn\", dù lượt xem dẫn đầu Netflix ở hàng chục quốc gia.",
    "section": 3,
    "sector": "tin-khac",
-   "lines": null,
-   "say": "'Emily in Paris' hụt hơi mùa cuối. Mùa cuối Emily in Paris khiến nhiều người thất vọng vì chuyện tình lặp lại, nhân vật không chịu lớn, dù lượt xem dẫn đầu Netflix ở hàng chục quốc gia.",
-   "words": 38,
+   "lines": [
+    "Mùa cuối series Emily in Paris gây thất vọng cho nhiều người xem.",
+    "Phim phát hành ngày 24 tháng 12 và dẫn đầu Netflix tại nhiều nơi.",
+    "Tác phẩm vấp phải nhiều đánh giá chê bai nội dung từ giới phê bình.",
+    "Nhiều khán giả trên các diễn đàn không hài lòng với tính cách nhân vật.",
+    "Nguyên nhân vì mô-típ tình cảm và công việc lặp lại qua các mùa.",
+    "Phim vẫn thu hút lượng lớn người xem nhờ thời trang và giải trí.",
+    "Nhiều ý kiến cho rằng khán giả xem phim theo hình thức vừa xem vừa ghét."
+   ],
+   "say": "'Emily in Paris' hụt hơi mùa cuối. Mùa cuối series Emily in Paris gây thất vọng cho nhiều người xem. Phim phát hành ngày 24 tháng 12 và dẫn đầu Netflix tại nhiều nơi. Tác phẩm vấp phải nhiều đánh giá chê bai nội dung từ giới phê bình. Nhiều khán giả trên các diễn đàn không hài lòng với tính cách nhân vật. Nguyên nhân vì mô-típ tình cảm và công việc lặp lại qua các mùa. Phim vẫn thu hút lượng lớn người xem nhờ thời trang và giải trí. Nhiều ý kiến cho rằng khán giả xem phim theo hình thức vừa xem vừa ghét.",
+   "words": 109,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -419,13 +729,55 @@
    "important": false
   },
   {
+   "title": "6 sự kiện định hình thế giới năm 2026",
+   "summary": "Bức tranh thế giới năm 2026 chịu ảnh hưởng bởi áp lực quân sự, địa chính trị tăng và những bước đi mới trong ngoại giao cường quốc.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Một phi thuyền du hành thời gian giả định đưa người đọc nhìn lại sáu cột mốc biến động lớn trên thế giới năm 2026.",
+    "Mở đầu năm mới, đặc nhiệm Mỹ đột kích Caracas vào ngày 3/1 và bắt giữ Tổng thống Venezuela Nicolas Maduro.",
+    "Ông Maduro bị đưa sang New York đối mặt các cáo buộc liên quan đến ma túy và vũ khí.",
+    "Phó tổng thống Delcy Rodríguez nhanh chóng nhậm chức tổng thống lâm thời với sự hậu thuẫn từ quân đội.",
+    "Mỹ sau đó công nhận chính quyền lâm thời, khôi phục quan hệ ngoại giao và đạt thỏa thuận dầu mỏ quy mô lớn.",
+    "Tiếp nối thành công này, liên quân Mỹ - Israel tiến hành không kích Iran vào rạng sáng 28/2.",
+    "Lãnh tụ Tối cao Iran Ali Khamenei thiệt mạng, trong khi con trai ông là Mojtaba Khamenei được bầu kế nhiệm.",
+    "Iran đáp trả quyết liệt bằng tên lửa và phong tỏa eo biển Hormuz, đẩy giá dầu thế giới tăng vọt.",
+    "Xung đột lan rộng gây khủng hoảng năng lượng và lạm phát toàn cầu, khiến nỗ lực hòa giải rơi vào bế tắc."
+   ],
+   "say": "6 sự kiện định hình thế giới năm 2026. Một phi thuyền du hành thời gian giả định đưa người đọc nhìn lại sáu cột mốc biến động lớn trên thế giới năm 2026. Mở đầu năm mới, đặc nhiệm Mỹ đột kích Caracas vào ngày 3 tháng 1 và bắt giữ Tổng thống Venezuela Nicolas Maduro. Ông Maduro bị đưa sang New York đối mặt các cáo buộc liên quan đến ma túy và vũ khí. Phó tổng thống Delcy Rodríguez nhanh chóng nhậm chức tổng thống lâm thời với sự hậu thuẫn từ quân đội. Mỹ sau đó công nhận chính quyền lâm thời, khôi phục quan hệ ngoại giao và đạt thỏa thuận dầu mỏ quy mô lớn. Tiếp nối thành công này, liên quân Mỹ, Israel tiến hành không kích Iran vào rạng sáng 28/2. Lãnh tụ Tối cao Iran Ali Khamenei thiệt mạng, trong khi con trai ông là Mojtaba Khamenei được bầu kế nhiệm. Iran đáp trả quyết liệt bằng tên lửa và phong tỏa eo biển Hormuz, đẩy giá dầu thế giới tăng vọt. Xung đột lan rộng gây khủng hoảng năng lượng và lạm phát toàn cầu, khiến nỗ lực hòa giải rơi vào bế tắc.",
+   "words": 205,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "7c5044124504",
+     "t": "2026-12-28T23:00:00+00:00",
+     "title": "6 sự kiện định hình thế giới năm 2026",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/6-su-kien-dinh-hinh-the-gioi-nam-2026-5159420.html"
+    }
+   ],
+   "important": false
+  },
+  {
    "title": "Nhà thơ Nguyễn Đức Mậu được vinh danh Thành tựu trọn đời",
    "summary": "Hội Nhà văn Hà Nội tặng thưởng Thành tựu văn học trọn đời cho cố nhà thơ Nguyễn Đức Mậu, tác giả bài \"Màu hoa đỏ\".",
    "section": 3,
    "sector": "tin-khac",
-   "lines": null,
-   "say": "Nhà thơ Nguyễn Đức Mậu được vinh danh Thành tựu trọn đời. Hội Nhà văn Hà Nội tặng thưởng Thành tựu văn học trọn đời cho cố nhà thơ Nguyễn Đức Mậu, tác giả bài Màu hoa đỏ.",
-   "words": 38,
+   "lines": [
+    "Hội Nhà văn Hà Nội trao giải Thành tựu văn học trọn đời.",
+    "Cố nhà thơ Nguyễn Đức Mậu được vinh danh tại hội nghị tổng kết.",
+    "Con gái ông đại diện gia đình nhận phần thưởng thay cha.",
+    "Sinh thời, ông từng sáng tác bài thơ nổi tiếng Màu hoa đỏ.",
+    "Tác giả Vương Tâm nhận Giải thưởng của Hội trong cùng sự kiện.",
+    "Ông Vương Tâm được xướng tên nhờ tập truyện ký Nhịp phố bốn mùa hoa.",
+    "Hội đồng quyết định chỉ trao giải duy nhất cho mảng văn xuôi năm nay."
+   ],
+   "say": "Nhà thơ Nguyễn Đức Mậu được vinh danh Thành tựu trọn đời. Hội Nhà văn Hà Nội trao giải Thành tựu văn học trọn đời. Cố nhà thơ Nguyễn Đức Mậu được vinh danh tại hội nghị tổng kết. Con gái ông đại diện gia đình nhận phần thưởng thay cha. Sinh thời, ông từng sáng tác bài thơ nổi tiếng Màu hoa đỏ. Tác giả Vương Tâm nhận Giải thưởng của Hội trong cùng sự kiện. Ông Vương Tâm được xướng tên nhờ tập truyện ký Nhịp phố bốn mùa hoa. Hội đồng quyết định chỉ trao giải duy nhất cho mảng văn xuôi năm nay.",
+   "words": 107,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -447,9 +799,17 @@
    "summary": "Nhiều fan bỏ phiếu để tài tử Trung Quốc Vu Mông Lung trở thành \"gương mặt điển trai nhất thế giới\", sau khi anh qua đời.",
    "section": 3,
    "sector": "quoc-te",
-   "lines": null,
-   "say": "Khán giả tiếc nhớ Vu Mông Lung. Nhiều fan bỏ phiếu để tài tử Trung Quốc Vu Mông Lung trở thành gương mặt điển trai nhất thế giới, sau khi anh qua đời.",
-   "words": 33,
+   "lines": [
+    "Cố tài tử Vu Mông Lung đứng đầu bảng xếp hạng nhan sắc.",
+    "Trang TC Candler vừa công bố danh sách nam nghệ sĩ điển trai nhất.",
+    "Người hâm mộ đồng lòng bỏ phiếu để tưởng nhớ nam diễn viên.",
+    "Cố nghệ sĩ từng góp mặt trong nhiều tác phẩm truyền hình nổi tiếng.",
+    "Nhiều đồng nghiệp bày tỏ sự thương xót và tiếc nuối khi anh ra đi.",
+    "Cơ quan chức năng từng xử lý các cá nhân tung tin sai lệch.",
+    "Khán giả tiếp tục ghi nhớ hình ảnh đẹp của anh qua các bộ phim."
+   ],
+   "say": "Khán giả tiếc nhớ Vu Mông Lung. Cố tài tử Vu Mông Lung đứng đầu bảng xếp hạng nhan sắc. Trang TC Candler vừa công bố danh sách nam nghệ sĩ điển trai nhất. Người hâm mộ đồng lòng bỏ phiếu để tưởng nhớ nam diễn viên. Cố nghệ sĩ từng góp mặt trong nhiều tác phẩm truyền hình nổi tiếng. Nhiều đồng nghiệp bày tỏ sự thương xót và tiếc nuối khi anh ra đi. Cơ quan chức năng từng xử lý các cá nhân tung tin sai lệch. Khán giả tiếp tục ghi nhớ hình ảnh đẹp của anh qua các bộ phim.",
+   "words": 105,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -462,73 +822,6 @@
      "title": "Khán giả tiếc nhớ Vu Mông Lung",
      "source": "VnExpress - Giải trí",
      "url": "https://vnexpress.net/khan-gia-tiec-nho-vu-mong-lung-5161383.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thêm nhiều nước lên án Mỹ tập kích Cuba",
-   "summary": "Nhiều quốc gia trên thế giới đã lên tiếng chỉ trích các cuộc tập kích quân sự của Mỹ nhằm vào Cuba.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Nhiều quốc gia và tổ chức quốc tế đã lên án mạnh mẽ chiến dịch tập kích quân sự của Mỹ nhắm vào Cuba.",
-    "Tổng thư ký Liên Hợp Quốc cùng lãnh đạo nhiều nước khẳng định hành động này vi phạm luật pháp quốc tế.",
-    "Nga, Trung Quốc, Pháp, Canada và Liên minh châu Âu đều bày tỏ sự quan ngại sâu sắc trước tình hình căng thẳng.",
-    "Nhiều chính phủ yêu cầu Washington phải kiềm chế, tuân thủ luật pháp quốc tế và chấm dứt các hành động đe dọa hòa bình.",
-    "Tổng thống Mỹ Donald Trump thừa nhận đã ra lệnh cho Bộ Tư lệnh phương Nam thực hiện chiến dịch quân sự.",
-    "Phía Cuba bác bỏ hoàn toàn các cáo buộc liên quan đến vũ khí tấn công nhằm vào lãnh thổ Mỹ.",
-    "Chủ tịch Cuba xác nhận đòn tập kích chỉ gây thiệt hại hạn chế và lực lượng vũ trang đã sẵn sàng chiến đấu."
-   ],
-   "say": "Thêm nhiều nước lên án Mỹ tập kích Cuba. Nhiều quốc gia và tổ chức quốc tế đã lên án mạnh mẽ chiến dịch tập kích quân sự của Mỹ nhắm vào Cuba. Tổng thư ký Liên Hợp Quốc cùng lãnh đạo nhiều nước khẳng định hành động này vi phạm luật pháp quốc tế. Nga, Trung Quốc, Pháp, Canada và Liên minh châu Âu đều bày tỏ sự quan ngại sâu sắc trước tình hình căng thẳng. Nhiều chính phủ yêu cầu Washington phải kiềm chế, tuân thủ luật pháp quốc tế và chấm dứt các hành động đe dọa hòa bình. Tổng thống Mỹ Donald Trump thừa nhận đã ra lệnh cho Bộ Tư lệnh phương Nam thực hiện chiến dịch quân sự. Phía Cuba bác bỏ hoàn toàn các cáo buộc liên quan đến vũ khí tấn công nhằm vào lãnh thổ Mỹ. Chủ tịch Cuba xác nhận đòn tập kích chỉ gây thiệt hại hạn chế và lực lượng vũ trang đã sẵn sàng chiến đấu.",
-   "words": 170,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "4c58d708c951",
-     "t": "2026-12-28T11:49:56+00:00",
-     "title": "Chủ tịch Cuba: 'Cuộc tấn công của Mỹ hoàn toàn vô căn cứ'",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/chu-tich-cuba-cuoc-tan-cong-cua-my-hoan-toan-vo-can-cu-5161190.html"
-    },
-    {
-     "id": "2f9fa20ea3f9",
-     "t": "2026-12-28T14:04:33+00:00",
-     "title": "Đại sứ Cuba tại Việt Nam lên án cuộc tập kích của Mỹ vào Havana",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/dai-su-cuba-tai-viet-nam-len-an-cuoc-tap-kich-cua-my-vao-havana-5161203.html"
-    },
-    {
-     "id": "8ff803caf120",
-     "t": "2026-12-29T00:00:28+00:00",
-     "title": "Thêm nhiều nước lên án Mỹ tập kích Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/them-nhieu-nuoc-len-an-my-tap-kich-cuba-5161251.html"
-    },
-    {
-     "id": "5947d74beba1",
-     "t": "2026-12-29T00:41:56+00:00",
-     "title": "Hàng nghìn người Cuba biểu tình bên ngoài sứ quán Mỹ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/hang-nghin-nguoi-cuba-bieu-tinh-ben-ngoai-su-quan-my-5161257.html"
-    },
-    {
-     "id": "b647f9d6fd42",
-     "t": "2026-12-29T00:41:56+00:00",
-     "title": "Chủ tịch Cuba dẫn đầu hàng nghìn người biểu tình trước sứ quán Mỹ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/chu-tich-cuba-dan-dau-hang-nghin-nguoi-bieu-tinh-truoc-su-quan-my-5161257.html"
-    },
-    {
-     "id": "61861f0c054e",
-     "t": "2026-12-29T03:29:32+00:00",
-     "title": "Biểu tình khắp châu Âu phản đối Mỹ tập kích Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/bieu-tinh-khap-chau-au-phan-doi-my-tap-kich-cuba-5161294.html"
     }
    ],
    "important": false
@@ -610,9 +903,18 @@
    "summary": "Diễn viên Đài Loan Lâm Tâm Như và chồng - Hoắc Kiến Hoa - đều hy vọng con gái không theo nghề của cha mẹ.",
    "section": 3,
    "sector": "tin-khac",
-   "lines": null,
-   "say": "Lâm Tâm Như: 'Tôi không muốn con gái vào làng giải trí'. Diễn viên Đài Loan Lâm Tâm Như và chồng, Hoắc Kiến Hoa, đều hy vọng con gái không theo nghề của cha mẹ.",
-   "words": 35,
+   "lines": [
+    "Vợ chồng Lâm Tâm Như không muốn con gái theo nghệ thuật.",
+    "Con gái cặp sao gần tròn mười tuổi và đang học tiểu học.",
+    "Cả hai luôn giấu kín thông tin và hình ảnh của con trên mạng.",
+    "Nữ diễn viên hiểu rõ những được mất khi sớm vào làng giải trí.",
+    "Cô mong con có cuộc sống bình thường và tự do làm điều thích.",
+    "Về đời sống hôn nhân, cô học cách tự sửa mình thay vì sửa chồng.",
+    "Người đẹp bắt đầu làm mẫu từ lớp mười và nổi tiếng từ rất sớm.",
+    "Hiện tại, cô hoạt động song song vai trò diễn viên lẫn nhà sản xuất."
+   ],
+   "say": "Lâm Tâm Như: 'Tôi không muốn con gái vào làng giải trí'. Vợ chồng Lâm Tâm Như không muốn con gái theo nghệ thuật. Con gái cặp sao gần tròn mười tuổi và đang học tiểu học. Cả hai luôn giấu kín thông tin và hình ảnh của con trên mạng. Nữ diễn viên hiểu rõ những được mất khi sớm vào làng giải trí. Cô mong con có cuộc sống bình thường và tự do làm điều thích. Về đời sống hôn nhân, cô học cách tự sửa mình thay vì sửa chồng. Người đẹp bắt đầu làm mẫu từ lớp mười và nổi tiếng từ rất sớm. Hiện tại, cô hoạt động song song vai trò diễn viên lẫn nhà sản xuất.",
+   "words": 124,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -625,6 +927,40 @@
      "title": "Lâm Tâm Như: 'Tôi không muốn con gái vào làng giải trí'",
      "source": "VnExpress - Giải trí",
      "url": "https://vnexpress.net/lam-tam-nhu-toi-khong-muon-con-gai-vao-lang-giai-tri-5161295.html"
+    }
+   ],
+   "important": false
+  },
+  {
+   "title": "Đại sứ Fuentes: Cuba sẵn sàng đáp trả, cũng sẵn lòng đàm phán với Mỹ",
+   "summary": "Đại sứ Cuba tuyên bố sẵn sàng đáp trả các cuộc tấn công nhưng vẫn mở cửa đàm phán với Mỹ trên cơ sở tôn trọng độc lập và chủ quyền.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Đại sứ Cuba tổ chức gặp gỡ báo chí để thông tin về vụ tập kích.",
+    "Sự kiện diễn ra vào cuối tháng mười hai tại Việt Nam.",
+    "Đại sứ Rogelio Polanco Fuentes đại diện cho phía Cuba phát biểu.",
+    "Vụ việc làm đe dọa khu dân cư có sáu ngàn người sinh sống.",
+    "Phía Cuba khẳng định các cáo buộc từ phía Mỹ là hoàn toàn bịa đặt.",
+    "Chính quyền cắt đứt quan hệ ngoại giao và dừng các chuyến bay.",
+    "Cuba yêu cầu triệu tập khẩn cấp các cơ quan của Liên Hợp Quốc.",
+    "Nước này chuẩn bị sẵn sàng để đáp trả mọi hành vi xâm lược.",
+    "Chính phủ vẫn bỏ ngỏ khả năng đàm phán nếu tôn trọng chủ quyền."
+   ],
+   "say": "Đại sứ Fuentes: Cuba sẵn sàng đáp trả, cũng sẵn lòng đàm phán với Mỹ. Đại sứ Cuba tổ chức gặp gỡ báo chí để thông tin về vụ tập kích. Sự kiện diễn ra vào cuối tháng mười hai tại Việt Nam. Đại sứ Rogelio Polanco Fuentes đại diện cho phía Cuba phát biểu. Vụ việc làm đe dọa khu dân cư có sáu ngàn người sinh sống. Phía Cuba khẳng định các cáo buộc từ phía Mỹ là hoàn toàn bịa đặt. Chính quyền cắt đứt quan hệ ngoại giao và dừng các chuyến bay. Cuba yêu cầu triệu tập khẩn cấp các cơ quan của Liên Hợp Quốc. Nước này chuẩn bị sẵn sàng để đáp trả mọi hành vi xâm lược. Chính phủ vẫn bỏ ngỏ khả năng đàm phán nếu tôn trọng chủ quyền.",
+   "words": 139,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c1a43f2b8598",
+     "t": "2026-12-29T10:25:38+00:00",
+     "title": "Đại sứ Fuentes: Cuba sẵn sàng đáp trả, cũng sẵn lòng đàm phán với Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/dai-su-fuentes-cuba-san-sang-dap-tra-cung-san-long-dam-phan-voi-my-5161473.html"
     }
    ],
    "important": false
@@ -673,39 +1009,6 @@
      "title": "50 cầu Hy Vọng được xây mới năm 2026",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/50-cau-hy-vong-duoc-xay-moi-nam-2026-5161245.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
-   "summary": "Hội đồng Bảo an Liên Hợp Quốc tổ chức họp khẩn vào ngày 29/12 để bàn về cuộc không kích của Mỹ vào Cuba.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Hội đồng Bảo an tổ chức phiên họp khẩn về vụ việc.",
-    "Cuộc họp diễn ra vào ngày 29/12 theo giờ miền Đông.",
-    "Nga và Trung Quốc đứng tên đề nghị tổ chức hội nghị.",
-    "Liberia hiện đang đảm nhận vai trò chủ tịch hội đồng.",
-    "Chương trình thảo luận tập trung vào vấn đề an ninh thế giới.",
-    "Phía Mỹ cáo buộc Cuba phát triển vũ khí đe dọa hàng hải.",
-    "Chính quyền Cuba khẳng định luôn giữ quyền tự vệ chính đáng.",
-    "Liên Hợp Quốc lên án cuộc tấn công vi phạm luật pháp."
-   ],
-   "say": "Hội đồng Bảo an Liên Hợp Quốc hôm nay họp khẩn về Cuba. Hội đồng Bảo an tổ chức phiên họp khẩn về vụ việc. Cuộc họp diễn ra vào ngày 29 tháng 12 theo giờ miền Đông. Nga và Trung Quốc đứng tên đề nghị tổ chức hội nghị. Liberia hiện đang đảm nhận vai trò chủ tịch hội đồng. Chương trình thảo luận tập trung vào vấn đề an ninh thế giới. Phía Mỹ cáo buộc Cuba phát triển vũ khí đe dọa hàng hải. Chính quyền Cuba khẳng định luôn giữ quyền tự vệ chính đáng. Liên Hợp Quốc lên án cuộc tấn công vi phạm luật pháp.",
-   "words": 111,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "c8243e5e8945",
-     "t": "2026-12-29T00:25:06+00:00",
-     "title": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/hoi-dong-bao-an-lhq-hom-nay-hop-khan-ve-cuba-5161255.html"
     }
    ],
    "important": false
@@ -816,6 +1119,37 @@
    "important": false
   },
   {
+   "title": "Nữ nghị viên Nhật chụp ảnh nội y kêu gọi giới trẻ quan tâm chính trị",
+   "summary": "Nghị viên Kana Shindo tại Tokyo đã phát hành bộ ảnh nội y nhằm kêu gọi giới trẻ tăng cường quan tâm đến các vấn đề chính trị và xã hội.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Một nữ nghị viên trẻ tuổi đã ra mắt bộ ảnh mặc trang phục nội y.",
+    "Hoạt động này nhằm mục đích kêu gọi giới trẻ quan tâm hơn đến chính trị.",
+    "Bộ ảnh được đăng tải trên một tờ tạp chí phát hành cách đây ít lâu.",
+    "Nhân vật chính muốn thanh niên chú ý tới phúc lợi động vật và an toàn cho phụ nữ.",
+    "Phương pháp thu hút sự chú ý này vấp phải nhiều ý kiến trái chiều từ cử tri.",
+    "Nữ chính khách từng có quá khứ làm nghề phát trực tuyến trước khi bước chân vào chính trường."
+   ],
+   "say": "Nữ nghị viên Nhật chụp ảnh nội y kêu gọi giới trẻ quan tâm chính trị. Một nữ nghị viên trẻ tuổi đã ra mắt bộ ảnh mặc trang phục nội y. Hoạt động này nhằm mục đích kêu gọi giới trẻ quan tâm hơn đến chính trị. Bộ ảnh được đăng tải trên một tờ tạp chí phát hành cách đây ít lâu. Nhân vật chính muốn thanh niên chú ý tới phúc lợi động vật và an toàn cho phụ nữ. Phương pháp thu hút sự chú ý này vấp phải nhiều ý kiến trái chiều từ cử tri. Nữ chính khách từng có quá khứ làm nghề phát trực tuyến trước khi bước chân vào chính trường.",
+   "words": 120,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "caf799185fd7",
+     "t": "2026-12-29T09:13:31+00:00",
+     "title": "Nữ nghị viên Nhật chụp ảnh nội y kêu gọi giới trẻ quan tâm chính trị",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nu-nghi-vien-nhat-chup-anh-noi-y-keu-goi-gioi-tre-quan-tam-chinh-tri-5161494.html"
+    }
+   ],
+   "important": false
+  },
+  {
    "title": "AI 'càn quét' nhạc Việt",
    "summary": "Nhạc AI ngày càng phổ biến, với nhiều ca khúc đạt hàng chục triệu lượt xem, tạo xu hướng mới và sức ép cạnh tranh ở thị trường nhạc Việt.",
    "section": 3,
@@ -868,304 +1202,6 @@
      "title": "Người trẻ cần chính sách gì để sớm có nhà?",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/nguoi-tre-can-chinh-sach-gi-de-som-co-nha-5159217.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "6 sự kiện định hình thế giới năm 2026",
-   "summary": "Bức tranh thế giới năm 2026 chịu ảnh hưởng bởi áp lực quân sự, địa chính trị tăng và những bước đi mới trong ngoại giao cường quốc.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Một phi thuyền du hành thời gian giả định đưa người đọc nhìn lại sáu cột mốc biến động lớn trên thế giới năm 2026.",
-    "Mở đầu năm mới, đặc nhiệm Mỹ đột kích Caracas vào ngày 3/1 và bắt giữ Tổng thống Venezuela Nicolas Maduro.",
-    "Ông Maduro bị đưa sang New York đối mặt các cáo buộc liên quan đến ma túy và vũ khí.",
-    "Phó tổng thống Delcy Rodríguez nhanh chóng nhậm chức tổng thống lâm thời với sự hậu thuẫn từ quân đội.",
-    "Mỹ sau đó công nhận chính quyền lâm thời, khôi phục quan hệ ngoại giao và đạt thỏa thuận dầu mỏ quy mô lớn.",
-    "Tiếp nối thành công này, liên quân Mỹ - Israel tiến hành không kích Iran vào rạng sáng 28/2.",
-    "Lãnh tụ Tối cao Iran Ali Khamenei thiệt mạng, trong khi con trai ông là Mojtaba Khamenei được bầu kế nhiệm.",
-    "Iran đáp trả quyết liệt bằng tên lửa và phong tỏa eo biển Hormuz, đẩy giá dầu thế giới tăng vọt.",
-    "Xung đột lan rộng gây khủng hoảng năng lượng và lạm phát toàn cầu, khiến nỗ lực hòa giải rơi vào bế tắc."
-   ],
-   "say": "6 sự kiện định hình thế giới năm 2026. Một phi thuyền du hành thời gian giả định đưa người đọc nhìn lại sáu cột mốc biến động lớn trên thế giới năm 2026. Mở đầu năm mới, đặc nhiệm Mỹ đột kích Caracas vào ngày 3 tháng 1 và bắt giữ Tổng thống Venezuela Nicolas Maduro. Ông Maduro bị đưa sang New York đối mặt các cáo buộc liên quan đến ma túy và vũ khí. Phó tổng thống Delcy Rodríguez nhanh chóng nhậm chức tổng thống lâm thời với sự hậu thuẫn từ quân đội. Mỹ sau đó công nhận chính quyền lâm thời, khôi phục quan hệ ngoại giao và đạt thỏa thuận dầu mỏ quy mô lớn. Tiếp nối thành công này, liên quân Mỹ, Israel tiến hành không kích Iran vào rạng sáng 28/2. Lãnh tụ Tối cao Iran Ali Khamenei thiệt mạng, trong khi con trai ông là Mojtaba Khamenei được bầu kế nhiệm. Iran đáp trả quyết liệt bằng tên lửa và phong tỏa eo biển Hormuz, đẩy giá dầu thế giới tăng vọt. Xung đột lan rộng gây khủng hoảng năng lượng và lạm phát toàn cầu, khiến nỗ lực hòa giải rơi vào bế tắc.",
-   "words": 205,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "7c5044124504",
-     "t": "2026-12-28T23:00:00+00:00",
-     "title": "6 sự kiện định hình thế giới năm 2026",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/6-su-kien-dinh-hinh-the-gioi-nam-2026-5159420.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Thiền sư từ Bhutan: Bình an đến từ tâm, không phải nhờ giàu có",
-   "summary": "Nhiếp chính vương Gyalwa Dokhampa nhận định bình an đến từ tâm và việc đo lường giá trị bản thân qua sự so sánh gây ra lo âu.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Thiền sư từ Bhutan: Bình an đến từ tâm, không phải nhờ giàu có. Nhiếp chính vương Gyalwa Dokhampa nhận định bình an đến từ tâm và việc đo lường giá trị bản thân qua sự so sánh gây ra lo âu.",
-   "words": 42,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "6025d0e23a84",
-     "t": "2026-12-28T17:00:00+00:00",
-     "title": "Thiền sư từ Bhutan: Bình an đến từ tâm, không phải nhờ giàu có",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thien-su-tu-bhutan-binh-an-den-tu-tam-khong-phai-nho-giau-co-5160595.html"
-    },
-    {
-     "id": "b8edac3e51b5",
-     "t": "2026-12-28T17:00:00+00:00",
-     "title": "Thiền sư Bhutan: Bình an đến từ tâm, không phải nhờ giàu có",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thien-su-bhutan-binh-an-den-tu-tam-khong-phai-nho-giau-co-5160595.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "7 người đẹp Việt vào top 'đẹp nhất thế giới' 2026",
-   "summary": "Ca sĩ Gen Z Linh Ka xếp vị trí 16 - thứ hạng cao nhất trong bảy người đẹp Việt vào danh sách \"100 gương mặt nữ đẹp nhất thế giới\" 2026 của TC Candler.",
-   "section": 3,
-   "sector": "quoc-te",
-   "lines": [
-    "Bảy mỹ nhân Việt Nam vừa xuất hiện trong bảng xếp hạng sắc đẹp toàn cầu.",
-    "TC Candler công bố danh sách 100 gương mặt nữ ưu tú thế giới năm 2026.",
-    "Ca sĩ trẻ Linh Ka đạt vị trí cao nhất ở hạng 16 trong nhóm này.",
-    "Danh sách còn có Jun Vũ, Cara, Khánh Huyền, Phùng Khánh Linh, Hòa Minzy và Chi Pu.",
-    "Các nghệ sĩ này hoạt động ở nhiều lĩnh vực như âm nhạc, diễn xuất và sáng tạo nội dung.",
-    "Nhiều người trong số họ có sự nghiệp nghệ thuật lâu năm và lượng người theo dõi lớn.",
-    "Chuyên trang Mỹ thực hiện bình chọn thường niên này từ nhiều thập kỷ qua."
-   ],
-   "say": "7 người đẹp Việt vào top 'đẹp nhất thế giới' 2026. Bảy mỹ nhân Việt Nam vừa xuất hiện trong bảng xếp hạng sắc đẹp toàn cầu. TC Candler công bố danh sách 100 gương mặt nữ ưu tú thế giới năm 2026. Ca sĩ trẻ Linh Ka đạt vị trí cao nhất ở hạng 16 trong nhóm này. Danh sách còn có Jun Vũ, Cara, Khánh Huyền, Phùng Khánh Linh, Hòa Minzy và Chi Pu. Các nghệ sĩ này hoạt động ở nhiều lĩnh vực như âm nhạc, diễn xuất và sáng tạo nội dung. Nhiều người trong số họ có sự nghiệp nghệ thuật lâu năm và lượng người theo dõi lớn. Chuyên trang Mỹ thực hiện bình chọn thường niên này từ nhiều thập kỷ qua.",
-   "words": 129,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "53ca3b7f0fe4",
-     "t": "2026-12-28T17:00:00+00:00",
-     "title": "7 người đẹp Việt vào top 'đẹp nhất thế giới' 2026",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/7-nguoi-dep-viet-vao-top-dep-nhat-the-gioi-2026-5161150.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Nhân viên quét dọn chụp ảnh 'anh trai mùa đông'",
-   "summary": "Trần Cảnh Phúc, lao công 54 tuổi người Trung Quốc, thực hiện ảnh chủ đề \"anh trai mùa đông\" với tài tử Cao Vỹ Quang.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Một lao công trung niên vừa thực hiện bộ ảnh thời trang độc đáo.",
-    "Sự kiện diễn ra tại Trung Quốc trong bối cảnh mua sắm cuối năm sôi động.",
-    "Nhân vật chính là ông Trần Cảnh Phúc hợp tác cùng tài tử nổi tiếng.",
-    "Bộ ảnh mang chủ đề mùa đông với trang phục sắc đỏ đón xuân.",
-    "Ông trở thành hiện tượng mạng xã hội nhờ diện mạo giống người nổi tiếng.",
-    "Tài khoản trực tuyến của người này nhanh chóng thu hút hàng trăm nghìn người theo dõi.",
-    "Dù nổi tiếng, ông vẫn bày tỏ mong muốn giữ cuộc sống bình lặng ban đầu."
-   ],
-   "say": "Nhân viên quét dọn chụp ảnh 'anh trai mùa đông'. Một lao công trung niên vừa thực hiện bộ ảnh thời trang độc đáo. Sự kiện diễn ra tại Trung Quốc trong bối cảnh mua sắm cuối năm sôi động. Nhân vật chính là ông Trần Cảnh Phúc hợp tác cùng tài tử nổi tiếng. Bộ ảnh mang chủ đề mùa đông với trang phục sắc đỏ đón xuân. Ông trở thành hiện tượng mạng xã hội nhờ diện mạo giống người nổi tiếng. Tài khoản trực tuyến của người này nhanh chóng thu hút hàng trăm nghìn người theo dõi. Dù nổi tiếng, ông vẫn bày tỏ mong muốn giữ cuộc sống bình lặng ban đầu.",
-   "words": 117,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "8b8df21e9946",
-     "t": "2026-12-28T14:00:00+00:00",
-     "title": "Nhân viên quét dọn chụp ảnh 'anh trai mùa đông'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/nhan-vien-quet-don-chup-anh-anh-trai-mua-dong-5161066.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Lùi mốc hoàn thành cao tốc Cam Lộ - La Sơn đến cuối năm 2027",
-   "summary": "Dự án mở rộng cao tốc Cam Lộ - La Sơn được điều chỉnh lùi tiến độ hoàn thành tuyến chính vào quý II/2027 và cuối năm cho hạng mục còn lại.",
-   "section": 1,
-   "sector": "xay-dung",
-   "lines": null,
-   "say": "Lùi mốc hoàn thành cao tốc Cam Lộ, La Sơn đến cuối năm 2027. Dự án mở rộng cao tốc Cam Lộ, La Sơn được điều chỉnh lùi tiến độ hoàn thành tuyến chính vào quý II/2027 và cuối năm cho hạng mục còn lại.",
-   "words": 46,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "cd4ff84c15b2",
-     "t": "2026-12-28T13:45:00+00:00",
-     "title": "Lùi mốc hoàn thành cao tốc Cam Lộ - La Sơn đến cuối năm 2027",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/lui-moc-hoan-thanh-cao-toc-cam-lo-la-son-den-cuoi-nam-2027-5161204.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Kho phế liệu cháy ngùn ngụt trong khu dân cư ở TP HCM",
-   "summary": "Kho phế liệu trong khu dân cư ở xã Bình Hưng bốc cháy dữ dội vào tối 28/12, khiến nhiều người hoảng loạn.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Kho phế liệu cháy ngùn ngụt trong khu dân cư ở Thành phố Hồ Chí Minh. Kho phế liệu trong khu dân cư ở xã Bình Hưng bốc cháy dữ dội vào tối 28/12, khiến nhiều người hoảng loạn.",
-   "words": 40,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "ba8cd0821428",
-     "t": "2026-12-28T13:25:50+00:00",
-     "title": "Kho phế liệu cháy ngùn ngụt trong khu dân cư ở TP HCM",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/kho-phe-lieu-chay-ngun-ngut-trong-khu-dan-cu-o-tp-hcm-5161215.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Robot 'sâu cát' tự động thám hiểm dưới lòng đất",
-   "summary": "Các nhà nghiên cứu Thụy Sĩ đang phát triển robot sâu cát có khả năng tự di chuyển và thu thập dữ liệu địa chất ngầm.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": null,
-   "say": "Robot 'sâu cát' tự động thám hiểm dưới lòng đất. Các nhà nghiên cứu Thụy Sĩ đang phát triển robot sâu cát có khả năng tự di chuyển và thu thập dữ liệu địa chất ngầm.",
-   "words": 36,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "0a846bfd9640",
-     "t": "2026-12-28T12:00:00+00:00",
-     "title": "Robot 'sâu cát' tự động thám hiểm dưới lòng đất",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/robot-sau-cat-tu-dong-tham-hiem-duoi-long-dat-5160990.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
-   "summary": "Từ tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia thuộc Nam Mỹ, Trung Đông và châu Phi.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Tổng thống Trump phát động tấn công tại nhiều quốc gia.",
-    "Chiến dịch diễn ra từ Nam Mỹ đến Trung Đông và châu Phi.",
-    "Mỹ tập trung vào các mục tiêu chống khủng bố và hạt nhân.",
-    "Nhiều chiến dịch lớn triển khai tại Iran, Iraq, Yemen, Syria.",
-    "Quân đội Mỹ không kích cơ sở hạt nhân và tiêu diệt nhiều thủ lĩnh.",
-    "Iran và các nhóm vũ trang có phản ứng đáp trả quyết liệt.",
-    "Thị trường năng lượng toàn cầu chao đảo vì xung đột lan rộng.",
-    "Các bên hiện vẫn chưa tìm được giải pháp ngoại giao ổn thỏa."
-   ],
-   "say": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai. Tổng thống Trump phát động tấn công tại nhiều quốc gia. Chiến dịch diễn ra từ Nam Mỹ đến Trung Đông và châu Phi. Mỹ tập trung vào các mục tiêu chống khủng bố và hạt nhân. Nhiều chiến dịch lớn triển khai tại Iran, Iraq, Yemen, Syria. Quân đội Mỹ không kích cơ sở hạt nhân và tiêu diệt nhiều thủ lĩnh. Iran và các nhóm vũ trang có phản ứng đáp trả quyết liệt. Thị trường năng lượng toàn cầu chao đảo vì xung đột lan rộng. Các bên hiện vẫn chưa tìm được giải pháp ngoại giao ổn thỏa.",
-   "words": 118,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "334b8e6ea573",
-     "t": "2026-12-28T18:00:00+00:00",
-     "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "12 hôn lễ gây chú ý của sao Việt năm 2026",
-   "summary": "Phương Nhi chọn hòn đảo ở Khánh Hòa để làm hôn lễ, Hữu Vi cưới giữa rừng thông còn Lan Thy và chồng nhạc trưởng có đám cưới cổ tích.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Nhiều nghệ sĩ Việt tổ chức hôn lễ đáng chú ý trong năm.",
-    "Nhiều cặp đôi nổi tiếng công khai ngày vui của mình.",
-    "Sự kiện quy tụ đông đảo người thân và khách mời tham dự.",
-    "Nhiều câu chuyện tình yêu lâu năm kết thúc bằng một đám cưới.",
-    "Không gian tiệc cưới được trang trí độc đáo và riêng tư.",
-    "Cô dâu chú rể dành cho nhau nhiều lời chúc ngọt ngào.",
-    "Nhiều người quyết định dừng sự nghiệp để chăm sóc gia đình.",
-    "Khán giả gửi nhiều lời chúc phúc cho các đôi uyên ương mới."
-   ],
-   "say": "12 hôn lễ gây chú ý của sao Việt năm 2026. Nhiều nghệ sĩ Việt tổ chức hôn lễ đáng chú ý trong năm. Nhiều cặp đôi nổi tiếng công khai ngày vui của mình. Sự kiện quy tụ đông đảo người thân và khách mời tham dự. Nhiều câu chuyện tình yêu lâu năm kết thúc bằng một đám cưới. Không gian tiệc cưới được trang trí độc đáo và riêng tư. Cô dâu chú rể dành cho nhau nhiều lời chúc ngọt ngào. Nhiều người quyết định dừng sự nghiệp để chăm sóc gia đình. Khán giả gửi nhiều lời chúc phúc cho các đôi uyên ương mới.",
-   "words": 110,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "4c4e7d97f87d",
-     "t": "2026-12-28T12:00:00+00:00",
-     "title": "12 hôn lễ gây chú ý của sao Việt năm 2026",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/12-hon-le-gay-chu-y-cua-sao-viet-nam-2026-5160986.html"
-    },
-    {
-     "id": "28185b3ea7e7",
-     "t": "2026-12-28T12:00:00+00:00",
-     "title": "12 hôn lễ gây chú ý của sao Việt năm nay",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/12-hon-le-gay-chu-y-cua-sao-viet-nam-nay-5160986.html"
-    }
-   ],
-   "important": false
-  },
-  {
-   "title": "Sách khám phá sân khấu truyền thống Trung Quốc",
-   "summary": "\"Bảy bài giảng hí khúc Trung Quốc\" khám phá tinh hoa sân khấu nước này, gợi ra vai trò của nghệ thuật truyền thống trong đời sống văn hóa.",
-   "section": 3,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Sách khám phá sân khấu truyền thống Trung Quốc. Bảy bài giảng hí khúc Trung Quốc khám phá tinh hoa sân khấu nước này, gợi ra vai trò của nghệ thuật truyền thống trong đời sống văn hóa.",
-   "words": 38,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "29cd6e5c8fd3",
-     "t": "2026-12-28T11:15:20+00:00",
-     "title": "Sách khám phá sân khấu truyền thống Trung Quốc",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/sach-kham-pha-san-khau-truyen-thong-trung-quoc-5160757.html"
     }
    ],
    "important": false
