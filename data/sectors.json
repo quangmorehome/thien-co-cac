@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-29T02:19:58.530676+00:00",
+ "updated": "2026-12-29T10:45:53.636985+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
-   "count": 4,
-   "prev": 2,
-   "week": 14,
+   "count": 1,
+   "prev": 5,
+   "week": 16,
    "days": [
     2,
     1,
     4,
     1,
     2,
-    4,
-    0
+    5,
+    1
    ],
-   "outlets": 2,
-   "important": 1,
+   "outlets": 1,
+   "important": 0,
    "action": 1,
    "keywords": [
     [
@@ -27,13 +27,39 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (2 tin).",
-    "2 báo cùng đưa tin về mảng này.",
+    "Trong 24 giờ qua có 1 tin, giảm 80% so với hôm qua (5 tin).",
     "Chuyện được nhiều báo đưa nhất: Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI (2 báo).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
     "Cụm từ xuất hiện nhiều: thủ tướng (2)."
    ],
    "stories": [
+    {
+     "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
+     "summary": "Donald Trump cho biết dự luật giới hạn xuất khẩu chip AI sẽ làm hỏng quan hệ với Trung Quốc nhưng ông vẫn để nó tiến triển mà không cần chữ ký.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "5fb0a309ed8f-1",
+       "t": "2026-12-28T00:33:07+00:00",
+       "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html"
+      },
+      {
+       "id": "5fb0a309ed8f",
+       "t": "2026-12-28T08:29:23+00:00",
+       "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "5 việc cần làm khi quyết toán thuế 2026 theo quy định mới",
      "summary": "Người lao động cần rà soát người phụ thuộc và lưu giữ hóa đơn khi quyết toán thuế thu nhập cá nhân năm 2026.",
@@ -49,6 +75,25 @@
        "title": "5 việc cần làm khi quyết toán thuế 2026 theo quy định mới",
        "source": "VnExpress - Pháp luật",
        "url": "https://vnexpress.net/5-viec-can-lam-khi-quyet-toan-thue-2026-theo-quy-dinh-moi-5160656.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
+     "summary": "Hơn 60% doanh nghiệp cho biết kỳ vọng lương của ứng viên vượt khả năng chi trả, trong khi một phần ba người chuyển việc bị giảm lương.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1e1cb3e2a946",
+       "t": "2026-12-29T07:53:58+00:00",
+       "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ky-vong-luong-cua-nguoi-lao-dong-vuot-suc-doanh-nghiep-5161419.html"
       }
      ],
      "important": true
@@ -91,34 +136,26 @@
        "url": "https://vnexpress.net/da-nang-thi-diem-giao-hang-bang-uav-5161147.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
-     "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-     "summary": "Donald Trump cho biết dự luật giới hạn xuất khẩu chip AI sẽ làm hỏng quan hệ với Trung Quốc nhưng ông vẫn để nó tiến triển mà không cần chữ ký.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
+     "summary": "Xác định khoa học công nghệ là một trong những động lực tăng trưởng, Phó bí thư Thành ủy Hà Nội khẳng định địa phương sẵn sàng đón nhận, thử nghiệm những ý tưởng do các cơ quan nghiên cứu và doanh nghiệp đề xuất.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "5fb0a309ed8f-1",
-       "t": "2026-12-28T00:33:07+00:00",
-       "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html"
-      },
-      {
-       "id": "5fb0a309ed8f",
-       "t": "2026-12-28T08:29:23+00:00",
-       "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+       "id": "1cf22b971c2b",
+       "t": "2026-12-28T06:49:13+00:00",
+       "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/ha-noi-san-sang-thu-nghiem-y-tuong-moi-5160987.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Elon Musk tặng thêm cổ phiếu SpaceX cho trẻ em Mỹ",
@@ -140,98 +177,64 @@
      "important": false
     }
    ],
-   "sig": "7|4|2026-12-28T09:59:12+00:00",
+   "sig": "9|1|2026-12-29T07:53:58+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 42,
-   "prev": 25,
-   "week": 195,
+   "count": 31,
+   "prev": 39,
+   "week": 206,
    "days": [
     38,
     24,
     38,
     22,
     19,
-    42,
-    12
+    41,
+    24
    ],
    "outlets": 2,
-   "important": 4,
+   "important": 0,
    "action": 0,
    "keywords": [
     [
      "tập kích",
-     8
-    ],
-    [
-     "trung quốc",
-     5
-    ],
-    [
-     "tấn công",
-     5
+     7
     ],
     [
      "biểu tình",
-     4
+     6
     ],
     [
-     "con gái",
-     3
+     "tên lửa",
+     6
+    ],
+    [
+     "tấn công",
+     6
+    ],
+    [
+     "ông trump",
+     5
     ],
     [
      "công mỹ",
-     3
+     4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 42 tin, tăng 68% so với hôm qua (25 tin).",
+    "Trong 24 giờ qua có 31 tin, tương đương hôm qua (39 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề (2 báo).",
-    "Cụm từ xuất hiện nhiều: tập kích (8), trung quốc (5), tấn công (5), biểu tình (4)."
+    "Chuyện được nhiều báo đưa nhất: Thêm nhiều nước lên án Mỹ tập kích Cuba (2 báo).",
+    "Cụm từ xuất hiện nhiều: tập kích (7), biểu tình (6), tên lửa (6), tấn công (6)."
    ],
    "stories": [
     {
-     "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
-     "summary": "Các thượng nghị sĩ Mỹ nhận định Cuba không phải mối đe dọa cận kề và chỉ trích chính quyền Trump thiếu lý do cho vụ tấn công.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "df659f724ab3-1",
-       "t": "2026-12-28T09:35:35+00:00",
-       "title": "Frank Gardner: Vụ tấn công Cuba 'không phải từ trên trời rơi xuống'",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "4a3a04a73235",
-       "t": "2026-12-28T12:35:13+00:00",
-       "title": "25 thượng nghị sĩ Thái Lan bị đình chỉ chức vụ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/25-thuong-nghi-si-thai-lan-bi-dinh-chi-chuc-vu-5161146.html"
-      },
-      {
-       "id": "df659f724ab3",
-       "t": "2026-12-29T01:41:21+00:00",
-       "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/thuong-nghi-si-my-cuba-khong-phai-moi-de-doa-can-ke-5161274.html"
-      }
-     ],
-     "important": true
-    },
-    {
      "title": "Thêm nhiều nước lên án Mỹ tập kích Cuba",
-     "summary": "Nhiều quốc gia trên thế giới đã lên tiếng chỉ trích các cuộc tập kích quân sự của Mỹ nhằm vào Cuba. Theo BBC: Ông Trump xác nhận Mỹ đã không kích một cơ sở hải quân ở Havana sau nhiều đồn đoán về hành động quân sự.",
+     "summary": "Nhiều quốc gia trên thế giới đã lên tiếng chỉ trích các cuộc tập kích quân sự của Mỹ nhằm vào Cuba. Theo BBC: Phóng viên an ninh Frank Gardner phân tích nguyên nhân Mỹ tấn công Cuba và những diễn biến tiếp theo.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -239,33 +242,12 @@
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "98d1da820a80",
-       "t": "2026-12-27T17:00:00+00:00",
-       "title": "Rào cản với quyền lực của phe Dân chủ khi kiểm soát quốc hội",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/rao-can-voi-quyen-luc-cua-phe-dan-chu-khi-kiem-soat-quoc-hoi-5158252.html"
-      },
       {
        "id": "0d4340619184",
        "t": "2026-12-27T23:50:45+00:00",
        "title": "Ứng viên của phong trào sinh viên 'đắc cử tổng thống Serbia'",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/ung-vien-cua-phong-trao-sinh-vien-dac-cu-tong-thong-serbia-5160814.html"
-      },
-      {
-       "id": "6100a4813c69",
-       "t": "2026-12-28T02:36:16+00:00",
-       "title": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ - Cuba",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/cong-dong-caribe-de-xuat-lam-trung-gian-dam-phan-cho-my-cuba-5160860.html"
-      },
-      {
-       "id": "99249adbaecc",
-       "t": "2026-12-28T07:43:38+00:00",
-       "title": "Mỹ tập kích vào Cuba",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/my-tap-kich-vao-cuba-5161052.html"
       },
       {
        "id": "e5cf54e46dd2",
@@ -303,6 +285,13 @@
        "url": "https://vnexpress.net/chu-tich-cuba-cuoc-tan-cong-cua-my-hoan-toan-vo-can-cu-5161190.html"
       },
       {
+       "id": "4a3a04a73235",
+       "t": "2026-12-28T12:35:13+00:00",
+       "title": "25 thượng nghị sĩ Thái Lan bị đình chỉ chức vụ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/25-thuong-nghi-si-thai-lan-bi-dinh-chi-chuc-vu-5161146.html"
+      },
+      {
        "id": "2f9fa20ea3f9",
        "t": "2026-12-28T14:04:33+00:00",
        "title": "Đại sứ Cuba tại Việt Nam lên án cuộc tập kích của Mỹ vào Havana",
@@ -310,25 +299,11 @@
        "url": "https://vnexpress.net/dai-su-cuba-tai-viet-nam-len-an-cuoc-tap-kich-cua-my-vao-havana-5161203.html"
       },
       {
-       "id": "0729f2396456-4",
+       "id": "87fe20564699",
        "t": "2026-12-28T14:19:07+00:00",
        "title": "Tại sao Mỹ phát động cuộc tấn công vào Cuba?",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "6edab7d65677",
-       "t": "2026-12-28T17:11:00+00:00",
-       "title": "Tướng Mỹ nói cuộc không kích Cuba diễn ra trong 1,5 giờ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tuong-my-noi-cuoc-khong-kich-cuba-dien-ra-trong-1-5-gio-5161240.html"
-      },
-      {
-       "id": "4a29f4e016f5",
-       "t": "2026-12-28T20:28:25+00:00",
-       "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
       },
       {
        "id": "8ff803caf120",
@@ -343,9 +318,139 @@
        "title": "Hàng nghìn người Cuba biểu tình bên ngoài sứ quán Mỹ",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/hang-nghin-nguoi-cuba-bieu-tinh-ben-ngoai-su-quan-my-5161257.html"
+      },
+      {
+       "id": "b647f9d6fd42",
+       "t": "2026-12-29T00:41:56+00:00",
+       "title": "Chủ tịch Cuba dẫn đầu hàng nghìn người biểu tình trước sứ quán Mỹ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chu-tich-cuba-dan-dau-hang-nghin-nguoi-bieu-tinh-truoc-su-quan-my-5161257.html"
+      },
+      {
+       "id": "82f150fbbb5c",
+       "t": "2026-12-29T01:01:47+00:00",
+       "title": "Bom đạn và quan hệ bị cắt đứt: Điều gì tiếp theo sau các cuộc tấn công của Mỹ vào Cuba?",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "c4793b052bb9",
+       "t": "2026-12-29T01:41:10+00:00",
+       "title": "Đảng Dân chủ thúc đẩy biện pháp quyền lực chiến tranh sau các cuộc không kích của ông Trump vào Cuba",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "df659f724ab3",
+       "t": "2026-12-29T01:41:21+00:00",
+       "title": "Thượng nghị sĩ Mỹ: Cuba không phải mối đe dọa cận kề",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/thuong-nghi-si-my-cuba-khong-phai-moi-de-doa-can-ke-5161274.html"
+      },
+      {
+       "id": "61861f0c054e",
+       "t": "2026-12-29T03:29:32+00:00",
+       "title": "Biểu tình khắp châu Âu phản đối Mỹ tập kích Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/bieu-tinh-khap-chau-au-phan-doi-my-tap-kich-cuba-5161294.html"
       }
      ],
      "important": true
+    },
+    {
+     "title": "Ông Putin thừa nhận tên lửa hành trình của Nga đã đi vào không phận Phần Lan",
+     "summary": "Tổng thống Nga tuyên bố lỗi kỹ thuật là nguyên nhân dẫn đến vụ việc sau cuộc điện đàm với Tổng thống Phần Lan Alexander Stubb. Theo VnExpress: Tổng thống Stubb điện đàm với ông Putin, lãnh đạo Nga cho biết tên lửa gặp trục trặc nên đã bay lạc vào không phận Phần Lan.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4114709380bb",
+       "t": "2026-12-28T20:03:17+00:00",
+       "title": "Ông Putin thừa nhận tên lửa hành trình của Nga đã đi vào không phận Phần Lan",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "e9eb8d11d85c",
+       "t": "2026-12-29T02:55:53+00:00",
+       "title": "Phần Lan nói ông Putin 'xin lỗi' vì vụ tên lửa Nga bay vào không phận",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phan-lan-noi-ong-putin-xin-loi-vi-vu-ten-lua-nga-bay-vao-khong-phan-5161276.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Tướng Mỹ nói cuộc không kích Cuba diễn ra trong 1,5 giờ",
+     "summary": "Tướng Caine cho biết 4 tiêm kích tàng hình F-35A đã tập kích cơ sở vũ khí ở Havana trong vòng 1,5 giờ sau khi nhận lệnh.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6edab7d65677-2",
+       "t": "2026-12-28T02:36:16+00:00",
+       "title": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ - Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cong-dong-caribe-de-xuat-lam-trung-gian-dam-phan-cho-my-cuba-5160860.html"
+      },
+      {
+       "id": "6edab7d65677-1",
+       "t": "2026-12-28T07:43:38+00:00",
+       "title": "Mỹ tập kích vào Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/my-tap-kich-vao-cuba-5161052.html"
+      },
+      {
+       "id": "6edab7d65677",
+       "t": "2026-12-28T17:11:00+00:00",
+       "title": "Tướng Mỹ nói cuộc không kích Cuba diễn ra trong 1,5 giờ",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tuong-my-noi-cuoc-khong-kich-cuba-dien-ra-trong-1-5-gio-5161240.html"
+      },
+      {
+       "id": "6edab7d65677-3",
+       "t": "2026-12-29T05:18:53+00:00",
+       "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
+     "summary": "Donald Trump cho biết dự luật giới hạn xuất khẩu chip AI sẽ làm hỏng quan hệ với Trung Quốc nhưng ông vẫn để nó tiến triển mà không cần chữ ký.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "5fb0a309ed8f-1",
+       "t": "2026-12-28T00:33:07+00:00",
+       "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html"
+      },
+      {
+       "id": "5fb0a309ed8f",
+       "t": "2026-12-28T08:29:23+00:00",
+       "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
@@ -364,7 +469,7 @@
        "url": "https://vnexpress.net/hoi-dong-bao-an-lhq-hom-nay-hop-khan-ve-cuba-5161255.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "6 sự kiện định hình thế giới năm 2026",
@@ -381,6 +486,32 @@
        "title": "6 sự kiện định hình thế giới năm 2026",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/6-su-kien-dinh-hinh-the-gioi-nam-2026-5159420.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
+     "summary": "Từ tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia thuộc Nam Mỹ, Trung Đông và châu Phi.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "555c39123b0d",
+       "t": "2026-12-28T04:06:33+00:00",
+       "title": "Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html"
+      },
+      {
+       "id": "334b8e6ea573",
+       "t": "2026-12-28T18:00:00+00:00",
+       "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html"
       }
      ],
      "important": false
@@ -418,94 +549,22 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
-     "summary": "Từ tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia thuộc Nam Mỹ, Trung Đông và châu Phi.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "555c39123b0d",
-       "t": "2026-12-28T04:06:33+00:00",
-       "title": "Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html"
-      },
-      {
-       "id": "334b8e6ea573",
-       "t": "2026-12-28T18:00:00+00:00",
-       "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
-     "summary": "Thủ tướng Israel Eisenkot phải đối mặt với làn sóng biểu tình bạo loạn chỉ sau hai tuần nhậm chức.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "da47e89206f2",
-       "t": "2026-12-28T05:01:19+00:00",
-       "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/song-bieu-tinh-bao-loan-thanh-phep-thu-som-voi-tan-thu-tuong-israel-5160838.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-     "summary": "Donald Trump cho biết dự luật giới hạn xuất khẩu chip AI sẽ làm hỏng quan hệ với Trung Quốc nhưng ông vẫn để nó tiến triển mà không cần chữ ký.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "5fb0a309ed8f-1",
-       "t": "2026-12-28T00:33:07+00:00",
-       "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html"
-      },
-      {
-       "id": "5fb0a309ed8f",
-       "t": "2026-12-28T08:29:23+00:00",
-       "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "87|42|2026-12-29T01:41:21+00:00",
+   "sig": "85|31|2026-12-29T09:13:31+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế những ngày gần đây chấn động mạnh trước việc Mỹ tiến hành không kích cơ sở quân sự và xưởng đóng tàu tại cảng Havana của Cuba. Vụ việc vấp phải làn sóng lên án từ nhiều quốc gia và khiến Cuba quyết định cắt đứt quan hệ ngoại giao với Mỹ.",
+    "overview": "Tình hình quốc tế nổi bật với các căng thẳng quân sự gia tăng, đặc biệt là cuộc không kích của Mỹ nhắm vào Cuba cùng làn sóng phản đối từ nhiều quốc gia. Bên cạnh đó, các xung đột khu vực và vấn đề ngoại giao tại Nga, Ukraine, Trung Đông cũng thu hút sự chú ý.",
     "points": [
-     "Tổng thống Mỹ xác nhận chiến dịch tập kích vào các cơ sở quân sự ở cảng Havana, điều khiến nhiều quốc gia và các thượng nghị sĩ Mỹ chỉ trích là thiếu lý do.",
-     "Cuba chính thức cắt đứt quan hệ ngoại giao với Mỹ và trục xuất các nhà ngoại giao sau khi Chủ tịch nước này cùng hàng nghìn người dân lên án cuộc tấn công.",
-     "Hội đồng Bảo an Liên Hợp Quốc tổ chức cuộc họp khẩn để bàn về cuộc không kích của Mỹ vào Cuba theo lịch trình.",
-     "Ukraine lần đầu tiên sử dụng tên lửa đạn đạo nội địa để tập kích lãnh thổ Nga trong bối cảnh áp lực quân sự địa chính trị gia tăng."
+     "Cuba cắt đứt quan hệ ngoại giao với Mỹ và trục xuất nhà ngoại giao sau khi chịu cuộc không kích từ phía Mỹ, làm dấy lên làn sóng biểu tình lớn.",
+     "Hội đồng Bảo an Liên Hợp Quốc tổ chức họp khẩn để bàn về cuộc không kích của Mỹ vào Cuba, trong bối cảnh nhiều nước lên án hành động này.",
+     "Tổng thống Nga Putin điện đàm với Tổng thống Phần Lan Stubb và thừa nhận lỗi kỹ thuật khiến tên lửa nước này bay lạc vào không phận Phần Lan.",
+     "Ukraine lần đầu tiên sử dụng tên lửa đạn đạo và vũ khí nội địa để tập kích lãnh thổ Nga, đánh dấu bước chuyển mới trong xung đột."
     ],
     "watch": [
-     "Hội đồng Bảo an Liên Hợp Quốc họp khẩn trong ngày để bàn về cuộc không kích của Mỹ vào Cuba."
+     "Hội đồng Bảo an Liên Hợp Quốc họp khẩn vào ngày 29/12 để bàn về cuộc không kích của Mỹ vào Cuba."
     ],
-    "updated": "2026-12-29T02:19:58.530676+00:00",
-    "sig": "87|42|2026-12-29T01:41:21+00:00",
+    "updated": "2026-12-29T10:45:53.636985+00:00",
+    "sig": "85|31|2026-12-29T09:13:31+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -513,57 +572,57 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 10,
-   "prev": 8,
-   "week": 71,
+   "count": 12,
+   "prev": 11,
+   "week": 78,
    "days": [
     16,
     10,
     15,
     10,
     8,
-    9,
-    3
+    10,
+    9
    ],
    "outlets": 2,
    "important": 0,
    "action": 0,
    "keywords": [
     [
-     "tấn công",
-     5
-    ],
-    [
      "tên lửa",
-     4
+     6
     ],
     [
-     "quân sự",
+     "tấn công",
+     6
+    ],
+    [
+     "cuộc kích",
+     3
+    ],
+    [
+     "cuộc tấn",
+     3
+    ],
+    [
+     "ông trump",
      3
     ],
     [
      "bảo vệ",
      2
-    ],
-    [
-     "cuộc kích",
-     2
-    ],
-    [
-     "công cuba",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 10 tin, tương đương hôm qua (8 tin).",
+    "Trong 24 giờ qua có 12 tin, tương đương hôm qua (11 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Loạt nước chỉ trích Mỹ tấn công Cuba (2 báo).",
-    "Cụm từ xuất hiện nhiều: tấn công (5), tên lửa (4), quân sự (3), bảo vệ (2)."
+    "Chuyện được nhiều báo đưa nhất: Ông Putin thừa nhận tên lửa hành trình của Nga đã đi vào không phận Phần Lan (2 báo).",
+    "Cụm từ xuất hiện nhiều: tên lửa (6), tấn công (6), cuộc kích (3), cuộc tấn (3)."
    ],
    "stories": [
     {
-     "title": "Loạt nước chỉ trích Mỹ tấn công Cuba",
-     "summary": "Nga, Belarus và Iran chỉ trích cuộc tấn công của Mỹ vào Cuba là hành vi gây hấn, trong khi Italy gọi đây là giai đoạn khủng hoảng mới.",
+     "title": "Ông Putin thừa nhận tên lửa hành trình của Nga đã đi vào không phận Phần Lan",
+     "summary": "Tổng thống Nga tuyên bố lỗi kỹ thuật là nguyên nhân dẫn đến vụ việc sau cuộc điện đàm với Tổng thống Phần Lan Alexander Stubb. Theo VnExpress: Tổng thống Stubb điện đàm với ông Putin, lãnh đạo Nga cho biết tên lửa gặp trục trặc nên đã bay lạc vào không phận Phần Lan.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -572,32 +631,25 @@
      ],
      "items": [
       {
-       "id": "0729f2396456",
-       "t": "2026-12-28T09:49:39+00:00",
-       "title": "Loạt nước chỉ trích Mỹ tấn công Cuba",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html"
-      },
-      {
-       "id": "4c58d708c951",
-       "t": "2026-12-28T11:49:56+00:00",
-       "title": "Chủ tịch Cuba: 'Cuộc tấn công của Mỹ hoàn toàn vô căn cứ'",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/chu-tich-cuba-cuoc-tan-cong-cua-my-hoan-toan-vo-can-cu-5161190.html"
-      },
-      {
-       "id": "0729f2396456-1",
-       "t": "2026-12-28T14:19:07+00:00",
-       "title": "Tại sao Mỹ phát động cuộc tấn công vào Cuba?",
+       "id": "4114709380bb",
+       "t": "2026-12-28T20:03:17+00:00",
+       "title": "Ông Putin thừa nhận tên lửa hành trình của Nga đã đi vào không phận Phần Lan",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "e9eb8d11d85c",
+       "t": "2026-12-29T02:55:53+00:00",
+       "title": "Phần Lan nói ông Putin 'xin lỗi' vì vụ tên lửa Nga bay vào không phận",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phan-lan-noi-ong-putin-xin-loi-vi-vu-ten-lua-nga-bay-vao-khong-phan-5161276.html"
       }
      ],
      "important": true
     },
     {
-     "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
-     "summary": "Ông Trump xác nhận Mỹ đã không kích một cơ sở hải quân ở Havana sau nhiều đồn đoán về hành động quân sự. Theo VnExpress: Tướng Caine cho biết 4 tiêm kích tàng hình F-35A đã tập kích cơ sở vũ khí ở Havana trong vòng 1,5 giờ sau khi nhận lệnh.",
+     "title": "Tướng Mỹ nói cuộc không kích Cuba diễn ra trong 1,5 giờ",
+     "summary": "Tướng Caine cho biết 4 tiêm kích tàng hình F-35A đã tập kích cơ sở vũ khí ở Havana trong vòng 1,5 giờ sau khi nhận lệnh.",
      "impact": "Nên biết",
      "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
      "outlets": [
@@ -605,6 +657,20 @@
       "VnExpress"
      ],
      "items": [
+      {
+       "id": "6edab7d65677-2",
+       "t": "2026-12-28T02:36:16+00:00",
+       "title": "Cộng đồng Caribe đề xuất làm trung gian đàm phán cho Mỹ - Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cong-dong-caribe-de-xuat-lam-trung-gian-dam-phan-cho-my-cuba-5160860.html"
+      },
+      {
+       "id": "6edab7d65677-1",
+       "t": "2026-12-28T07:43:38+00:00",
+       "title": "Mỹ tập kích vào Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/my-tap-kich-vao-cuba-5161052.html"
+      },
       {
        "id": "6edab7d65677",
        "t": "2026-12-28T17:11:00+00:00",
@@ -613,8 +679,8 @@
        "url": "https://vnexpress.net/tuong-my-noi-cuoc-khong-kich-cuba-dien-ra-trong-1-5-gio-5161240.html"
       },
       {
-       "id": "4a29f4e016f5",
-       "t": "2026-12-28T20:28:25+00:00",
+       "id": "6edab7d65677-3",
+       "t": "2026-12-29T05:18:53+00:00",
        "title": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
@@ -647,6 +713,92 @@
       }
      ],
      "important": true
+    },
+    {
+     "title": "Chủ tịch Cuba: 'Cuộc tấn công của Mỹ hoàn toàn vô căn cứ'",
+     "summary": "Chủ tịch Cuba Miguel Diaz-Canel Bermudez lên án cuộc tập kích của Mỹ, khẳng định hành động này vô căn cứ và vi phạm luật pháp quốc tế. Theo BBC: Phóng viên an ninh Frank Gardner phân tích nguyên nhân Mỹ tấn công Cuba và những diễn biến tiếp theo.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "0729f2396456",
+       "t": "2026-12-28T09:49:39+00:00",
+       "title": "Loạt nước chỉ trích Mỹ tấn công Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html"
+      },
+      {
+       "id": "4c58d708c951",
+       "t": "2026-12-28T11:49:56+00:00",
+       "title": "Chủ tịch Cuba: 'Cuộc tấn công của Mỹ hoàn toàn vô căn cứ'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chu-tich-cuba-cuoc-tan-cong-cua-my-hoan-toan-vo-can-cu-5161190.html"
+      },
+      {
+       "id": "87fe20564699",
+       "t": "2026-12-28T14:19:07+00:00",
+       "title": "Tại sao Mỹ phát động cuộc tấn công vào Cuba?",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "82f150fbbb5c",
+       "t": "2026-12-29T01:01:47+00:00",
+       "title": "Bom đạn và quan hệ bị cắt đứt: Điều gì tiếp theo sau các cuộc tấn công của Mỹ vào Cuba?",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "c4793b052bb9",
+       "t": "2026-12-29T01:41:10+00:00",
+       "title": "Đảng Dân chủ thúc đẩy biện pháp quyền lực chiến tranh sau các cuộc không kích của ông Trump vào Cuba",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Loạt thiết bị giúp Nga đối phó UAV tích hợp Starlink của Ukraine",
+     "summary": "Nga triển khai nhiều thiết bị đối phó dịch vụ Starlink của Ukraine và đang phát huy tác dụng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "0d0da14c46d1",
+       "t": "2026-12-29T08:15:14+00:00",
+       "title": "Loạt thiết bị giúp Nga đối phó UAV tích hợp Starlink của Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/loat-thiet-bi-giup-nga-doi-pho-uav-tich-hop-starlink-cua-ukraine-5161391.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Trung Quốc thử nghiệm 'đũa gắp' tên lửa 100 tấn",
+     "summary": "Công ty Astronstone đang thử nghiệm cánh tay bắt tên lửa giữa không trung để giảm trọng lượng và chi phí thu hồi.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "391852d20169",
+       "t": "2026-12-29T06:00:00+00:00",
+       "title": "Trung Quốc thử nghiệm 'đũa gắp' tên lửa 100 tấn",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/trung-quoc-thu-nghiem-dua-gap-ten-lua-100-tan-5161413.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
@@ -692,96 +844,33 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Ukraine lần đầu tập kích Nga bằng tên lửa đạn đạo nội địa",
-     "summary": "Tổng thống Zelensky cho biết Ukraine lần đầu dùng vũ khí nội địa, bao gồm tên lửa đạn đạo, để tập kích lãnh thổ Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "65a22355fb26",
-       "t": "2026-12-27T14:28:31+00:00",
-       "title": "Ukraine lần đầu tập kích Nga bằng tên lửa đạn đạo nội địa",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ukraine-lan-dau-tap-kich-nga-bang-ten-lua-dan-dao-noi-dia-5160782.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "'UAV Nga' xâm nhập vùng trời, lao xuống lãnh thổ quốc gia NATO",
-     "summary": "Quân đội Ba Lan thông báo một UAV của Nga đã xâm nhập không phận nước này trước khi rơi xuống gần biên giới Ukraine.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "ad79c3ce9e0a",
-       "t": "2026-12-26T04:15:33+00:00",
-       "title": "Phần Lan nghi máy bay quân sự Nga xâm phạm không phận",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phan-lan-nghi-may-bay-quan-su-nga-xam-pham-khong-phan-5160399.html"
-      },
-      {
-       "id": "7575a67db5bf",
-       "t": "2026-12-27T02:24:52+00:00",
-       "title": "'UAV Nga' xâm nhập vùng trời, lao xuống lãnh thổ quốc gia NATO",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/uav-nga-xam-nhap-vung-troi-lao-xuong-lanh-tho-quoc-gia-nato-5160630.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Việt Nam kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào Cuba",
-     "summary": "Việt Nam lên tiếng ủng hộ độc lập và chủ quyền của Cuba, đồng thời kêu gọi chấm dứt ngay hoạt động quân sự.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "f7a4f79ba030",
-       "t": "2026-12-28T13:45:30+00:00",
-       "title": "Việt Nam kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào Cuba",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-hoat-dong-quan-su-nham-vao-cuba-5161211.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "26|10|2026-12-28T20:28:25+00:00",
+   "sig": "28|12|2026-12-29T08:15:14+00:00",
    "ai": {
-    "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều điểm nóng khi Mỹ tiến hành không kích cơ sở quân sự tại Cuba, trong khi xung đột tại Trung Đông và giữa Nga với Ukraine tiếp tục leo thang dữ dội. Các cuộc tấn công mới, động thái đáp trả từ các bên cùng làn sóng biểu tình và chỉ trích quốc tế đang tạo ra những bất ổn sâu sắc.",
+    "overview": "Tình hình an ninh quốc tế đang diễn biến phức tạp với các cuộc không kích và xung đột quân sự gia tăng tại nhiều khu vực. Các cường quốc đang đối mặt với những thách thức về kiểm soát không phận, căng thẳng ngoại giao và áp lực chính trị nội bộ liên quan đến các chiến dịch quân sự.",
     "points": [
-     "Mỹ đã không kích một cơ sở hải quân ở Havana của Cuba bằng tiêm kích tàng hình, vấp phải sự chỉ trích từ nhiều nước và sự lên án mạnh mẽ từ Chủ tịch Cuba lẫn Việt Nam.",
-     "Israel thông báo không kích và hạ sát tham mưu trưởng kiêm chỉ huy quân sự cấp cao của Hezbollah, đồng thời Thủ tướng Israel đối mặt với làn sóng biểu tình bạo loạn.",
-     "Ukraine lần đầu tiên sử dụng tên lửa đạn đạo nội địa để tập kích lãnh thổ Nga, trong khi Nga tiếp tục phóng tên lửa tấn công Kyiv và triển khai trận địa S-400 bảo vệ Moskva.",
-     "Phó tổng thống Mỹ được cho là đã gửi lời mời Iran đàm phán trực tiếp kèm số WhatsApp, song phía Tehran vẫn chưa đưa ra phản hồi chính thức."
+     "Mỹ thực hiện các cuộc không kích vào Cuba, gây ra làn sóng chỉ trích quốc tế và thúc đẩy các biện pháp hạn chế quyền lực chiến tranh từ Đảng Dân chủ.",
+     "Nga thừa nhận tên lửa hành trình bay vào không phận Phần Lan do lỗi kỹ thuật, trong khi Ukraine lần đầu sử dụng tên lửa đạn đạo nội địa để tập kích lãnh thổ Nga.",
+     "Israel tiến hành không kích hạ sát chỉ huy quân sự cấp cao của Hezbollah, làm gia tăng căng thẳng tại khu vực trong bối cảnh tân Thủ tướng đối mặt với biểu tình bạo loạn.",
+     "Nga triển khai các thiết bị đối phó dịch vụ Starlink của Ukraine và tăng cường hệ thống phòng thủ S-400, S-350 để bảo vệ thủ đô."
     ],
     "watch": [
-     "Chờ phản hồi chính thức từ phía Iran đối với lời mời đàm phán trực tiếp kèm số WhatsApp từ Phó tổng thống Mỹ."
+     "Phản hồi của Iran đối với lời mời đàm phán trực tiếp từ phía Mỹ.",
+     "Các biện pháp hạn chế ngân sách quân sự mà Đảng Dân chủ có thể áp dụng sau các cuộc không kích của Mỹ vào Cuba."
     ],
-    "updated": "2026-12-29T02:19:58.530676+00:00",
-    "sig": "26|10|2026-12-28T20:28:25+00:00",
-    "model": "gemini-3.5-flash-lite"
+    "updated": "2026-12-29T10:45:53.636985+00:00",
+    "sig": "28|12|2026-12-29T08:15:14+00:00",
+    "model": "gemini-3.1-flash-lite"
    }
   },
   {
    "id": "xang-dau",
    "name": "Xăng dầu - năng lượng",
    "icon": "local_gas_station",
-   "count": 0,
+   "count": 1,
    "prev": 0,
-   "week": 10,
+   "week": 11,
    "days": [
     3,
     4,
@@ -789,16 +878,35 @@
     1,
     0,
     0,
-    0
+    1
    ],
-   "outlets": 0,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Hôm nay chưa có tin nào thuộc mảng này."
+    "Trong 24 giờ qua có 1 tin, mảng này vừa có tin trở lại sau một ngày trống."
    ],
    "stories": [
+    {
+     "title": "Mỗi cán bộ, công chức có một hồ sơ điện tử",
+     "summary": "Mỗi cán bộ, công chức, viên chức sẽ có một hồ sơ điện tử gắn với số định danh cá nhân.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "640c8e0a4472",
+       "t": "2026-12-29T08:56:07+00:00",
+       "title": "Mỗi cán bộ, công chức có một hồ sơ điện tử",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/moi-can-bo-cong-chuc-co-mot-ho-so-dien-tu-5161459.html"
+      }
+     ],
+     "important": false
+    },
     {
      "title": "Honor X9e Pro - điện thoại có dung lượng pin cao nhất",
      "summary": "Honor X9e Pro ra mắt với pin 11.000 mAh cao nhất thị trường smartphone Việt Nam và đạt chuẩn độ bền SGS 5 sao.",
@@ -819,16 +927,16 @@
      "important": false
     }
    ],
-   "sig": "1|0|2026-12-26T12:00:00+00:00",
+   "sig": "2|1|2026-12-29T08:56:07+00:00",
    "ai": null
   },
   {
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 2,
+   "count": 3,
    "prev": 2,
-   "week": 16,
+   "week": 18,
    "days": [
     3,
     2,
@@ -836,7 +944,7 @@
     3,
     2,
     2,
-    0
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -845,16 +953,32 @@
     [
      "cao tốc",
      3
+    ],
+    [
+     "tp hcm",
+     3
+    ],
+    [
+     "hcm trung",
+     2
+    ],
+    [
+     "trung lương",
+     2
+    ],
+    [
+     "tốc tp",
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
-    "Cụm từ xuất hiện nhiều: cao tốc (3)."
+    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (2 tin).",
+    "Cụm từ xuất hiện nhiều: cao tốc (3), tp hcm (3), hcm trung (2), trung lương (2)."
    ],
    "stories": [
     {
-     "title": "Nga đóng cửa toàn bộ sân bay ở Moskva và hàng loạt tỉnh",
-     "summary": "Nga áp lệnh hạn chế cất hạ cánh và đóng cửa toàn bộ sân bay ở Moskva cùng hàng loạt tỉnh để đảm bảo an toàn.",
+     "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
+     "summary": "Xe tải và ô tô 5 chỗ liên tục tạt đầu và lấn làn khẩn cấp trên cao tốc TP HCM - Trung Lương.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -862,18 +986,25 @@
      ],
      "items": [
       {
-       "id": "81ed078d11c4",
-       "t": "2026-12-27T05:29:36+00:00",
-       "title": "Nga đóng cửa toàn bộ sân bay ở Moskva và hàng loạt tỉnh",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-dong-cua-toan-bo-san-bay-o-moskva-va-hang-loat-tinh-5160693.html"
+       "id": "f4bfc778a775",
+       "t": "2026-12-29T02:24:23+00:00",
+       "title": "6 ôtô tông liên hoàn trên cao tốc TP HCM - Trung Lương, ba người bị thương",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/6-oto-va-cham-lien-hoan-cao-toc-tp-hcm-trung-luong-5161300.html"
+      },
+      {
+       "id": "20bf23cf37b4",
+       "t": "2026-12-29T10:14:09+00:00",
+       "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html"
       }
      ],
-     "important": false
+     "important": true
     },
     {
-     "title": "Đồng loạt thi công trên đại công trường mở rộng quốc lộ 1",
-     "summary": "Dự án mở rộng quốc lộ 1 qua cửa ngõ phía Nam Hà Nội đang huy động lực lượng thi công liên tục ba ca kể cả Tết Nguyên đán.",
+     "title": "Lùi mốc hoàn thành cao tốc Cam Lộ - La Sơn đến cuối năm 2027",
+     "summary": "Dự án mở rộng cao tốc Cam Lộ - La Sơn được điều chỉnh lùi tiến độ hoàn thành tuyến chính vào quý II/2027 và cuối năm cho hạng mục còn lại.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -898,6 +1029,25 @@
      "important": false
     },
     {
+     "title": "Nga đóng cửa toàn bộ sân bay ở Moskva và hàng loạt tỉnh",
+     "summary": "Nga áp lệnh hạn chế cất hạ cánh và đóng cửa toàn bộ sân bay ở Moskva cùng hàng loạt tỉnh để đảm bảo an toàn.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "81ed078d11c4",
+       "t": "2026-12-27T05:29:36+00:00",
+       "title": "Nga đóng cửa toàn bộ sân bay ở Moskva và hàng loạt tỉnh",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-dong-cua-toan-bo-san-bay-o-moskva-va-hang-loat-tinh-5160693.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Khánh thành dự án ngăn triều lớn nhất TP HCM",
      "summary": "Dự án ngăn triều 10.000 tỷ đồng tại TP HCM đã chính thức khánh thành sau 10 năm triển khai.",
      "impact": "Tham khảo",
@@ -915,69 +1065,35 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Năm 2026 thêm gần 400 km cao tốc, khởi công 7 tuyến metro",
-     "summary": "Năm 2026 sẽ đưa vào khai thác thêm gần 400 km cao tốc và khởi công 7 tuyến đường sắt đô thị dài khoảng 271 km.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "ddbb22c7ce0c",
-       "t": "2026-12-26T03:15:12+00:00",
-       "title": "Năm 2026 thêm gần 400 km cao tốc, khởi công 7 tuyến metro",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nam-2026-them-gan-400-km-cao-toc-khoi-cong-7-tuyen-metro-5160422.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Cao tốc Biên Hòa - Vũng Tàu thông xe toàn tuyến trước 31/12",
-     "summary": "Cao tốc Biên Hòa - Vũng Tàu dài gần 54 km dự kiến thông xe trước 31/12 cho ôtô đủ điều kiện chạy tối đa 100 km/h.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "b181a06f3683",
-       "t": "2026-12-26T03:13:27+00:00",
-       "title": "Cao tốc Biên Hòa - Vũng Tàu thông xe toàn tuyến trước 31/12",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/cao-toc-bien-hoa-vung-tau-thong-xe-toan-tuyen-truoc-31-12-5160406.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "6|2|2026-12-28T13:45:00+00:00",
+   "sig": "6|3|2026-12-29T10:14:09+00:00",
    "ai": null
   },
   {
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 6,
-   "prev": 3,
-   "week": 35,
+   "count": 3,
+   "prev": 7,
+   "week": 37,
    "days": [
     5,
     5,
     9,
     5,
     3,
-    7,
-    1
+    8,
+    2
    ],
-   "outlets": 2,
+   "outlets": 1,
    "important": 0,
    "action": 0,
    "keywords": [
+    [
+     "chip nhớ",
+     2
+    ],
     [
      "công nghệ",
      2
@@ -996,31 +1112,11 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 6 tin, tăng 100% so với hôm qua (3 tin).",
-    "2 báo cùng đưa tin về mảng này.",
+    "Trong 24 giờ qua có 3 tin, giảm 57% so với hôm qua (7 tin).",
     "Chuyện được nhiều báo đưa nhất: Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI (2 báo).",
-    "Cụm từ xuất hiện nhiều: công nghệ (2), trung quốc (2), vệ tinh (2), đầu tiên (2)."
+    "Cụm từ xuất hiện nhiều: chip nhớ (2), công nghệ (2), trung quốc (2), vệ tinh (2)."
    ],
    "stories": [
-    {
-     "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
-     "summary": "Phó thủ tướng Hồ Quốc Dũng yêu cầu tháo gỡ vướng mắc để nhà nước đặt hàng đầu tiên cho sản phẩm công nghệ nội địa tại Diễn đàn kinh tế số Việt Nam 2026.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "d937e99a2778",
-       "t": "2026-12-28T05:42:57+00:00",
-       "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/pho-thu-tuong-khong-the-de-cong-nghe-viet-lam-ra-lai-di-nhap-khau-5160995.html"
-      }
-     ],
-     "important": true
-    },
     {
      "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
      "summary": "Donald Trump cho biết dự luật giới hạn xuất khẩu chip AI sẽ làm hỏng quan hệ với Trung Quốc nhưng ông vẫn để nó tiến triển mà không cần chữ ký.",
@@ -1049,6 +1145,44 @@
      "important": true
     },
     {
+     "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
+     "summary": "Phó thủ tướng Hồ Quốc Dũng yêu cầu tháo gỡ vướng mắc để nhà nước đặt hàng đầu tiên cho sản phẩm công nghệ nội địa tại Diễn đàn kinh tế số Việt Nam 2026.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d937e99a2778",
+       "t": "2026-12-28T05:42:57+00:00",
+       "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/pho-thu-tuong-khong-the-de-cong-nghe-viet-lam-ra-lai-di-nhap-khau-5160995.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Hãng chip nhớ CXMT thoát 'danh sách đen' của Lầu Năm Góc",
+     "summary": "Mỹ đã loại nhà sản xuất chip nhớ CXMT ra khỏi danh sách đen của Lầu Năm Góc.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "df29fc4e9dc6",
+       "t": "2026-12-29T04:38:49+00:00",
+       "title": "Hãng chip nhớ CXMT thoát 'danh sách đen' của Lầu Năm Góc",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/hang-chip-nho-cxmt-thoat-danh-sach-den-cua-lau-nam-goc-5161358.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Trận địa S-400 bảo vệ Moskva lộ diện trên ảnh vệ tinh",
      "summary": "Ảnh vệ tinh hé lộ các bệ phóng S-400 và S-350 được Nga triển khai để bảo vệ Moskva trước các đòn tấn công từ Ukraine.",
      "impact": "Tham khảo",
@@ -1068,8 +1202,8 @@
      "important": false
     },
     {
-     "title": "Điểm nhấn công nghệ trên thiết bị giải trí tại nhà của Samsung",
-     "summary": "Các thiết bị giải trí tại nhà như TV và loa thanh của Samsung được trang bị công nghệ tối ưu hình ảnh và âm thanh, đồng thời nhận nhiều giải thưởng.",
+     "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
+     "summary": "Xác định khoa học công nghệ là một trong những động lực tăng trưởng, Phó bí thư Thành ủy Hà Nội khẳng định địa phương sẵn sàng đón nhận, thử nghiệm những ý tưởng do các cơ quan nghiên cứu và doanh nghiệp đề xuất.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1077,11 +1211,11 @@
      ],
      "items": [
       {
-       "id": "d91fe1f00d65",
-       "t": "2026-12-29T02:00:00+00:00",
-       "title": "Điểm nhấn công nghệ trên thiết bị giải trí tại nhà của Samsung",
+       "id": "1cf22b971c2b",
+       "t": "2026-12-28T06:49:13+00:00",
+       "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
        "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/diem-nhan-cong-nghe-tren-thiet-bi-giai-tri-tai-nha-cua-samsung-5161229.html"
+       "url": "https://vnexpress.net/ha-noi-san-sang-thu-nghiem-y-tuong-moi-5160987.html"
       }
      ],
      "important": false
@@ -1106,6 +1240,25 @@
      "important": false
     },
     {
+     "title": "Điểm nhấn công nghệ trên thiết bị giải trí tại nhà của Samsung",
+     "summary": "Các thiết bị giải trí tại nhà như TV và loa thanh của Samsung được trang bị công nghệ tối ưu hình ảnh và âm thanh, đồng thời nhận nhiều giải thưởng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d91fe1f00d65",
+       "t": "2026-12-29T02:00:00+00:00",
+       "title": "Điểm nhấn công nghệ trên thiết bị giải trí tại nhà của Samsung",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/diem-nhan-cong-nghe-tren-thiet-bi-giai-tri-tai-nha-cua-samsung-5161229.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Robot 'sâu cát' tự động thám hiểm dưới lòng đất",
      "summary": "Các nhà nghiên cứu Thụy Sĩ đang phát triển robot sâu cát có khả năng tự di chuyển và thu thập dữ liệu địa chất ngầm.",
      "impact": "Tham khảo",
@@ -1123,47 +1276,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Singapore trở thành quốc gia đầu tiên buộc tội Megaspeed trong bê bối chip Nvidia",
-     "summary": "Công ty Megaspeed tại Singapore đối mặt với cáo buộc liên quan đến buôn lậu chip và vụ bê bối của cựu giám đốc điều hành.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "176ea3f75694",
-       "t": "2026-12-28T03:37:58+00:00",
-       "title": "Singapore trở thành quốc gia đầu tiên buộc tội Megaspeed trong bê bối chip Nvidia",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Honor X9e Pro - điện thoại có dung lượng pin cao nhất",
-     "summary": "Honor X9e Pro ra mắt với pin 11.000 mAh cao nhất thị trường smartphone Việt Nam và đạt chuẩn độ bền SGS 5 sao.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "bf79faa9d0db",
-       "t": "2026-12-26T12:00:00+00:00",
-       "title": "Honor X9e Pro - điện thoại có dung lượng pin cao nhất",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/honor-x9e-pro-dien-thoai-co-dung-luong-pin-cao-nhat-5160250.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "15|6|2026-12-29T02:00:00+00:00",
+   "sig": "14|3|2026-12-29T04:38:49+00:00",
    "ai": {
     "overview": "Mảng công nghệ ghi nhận nhiều biến động trong các ngày gần đây với 41 tin, trong đó có các bước tiến lớn về trí tuệ nhân tạo, sự dịch chuyển nhân sự và các thách thức từ thị trường phần cứng. Các thông tin nổi bật xoay quanh các thành tựu của OpenAI, những cảnh báo rủi ro về AI và các dự án đầu tư hạ tầng dữ liệu.",
     "points": [
@@ -1182,9 +1297,9 @@
    "id": "phap-luat",
    "name": "Pháp luật - chính sách",
    "icon": "gavel",
-   "count": 1,
-   "prev": 3,
-   "week": 8,
+   "count": 2,
+   "prev": 2,
+   "week": 9,
    "days": [
     3,
     0,
@@ -1192,14 +1307,14 @@
     1,
     1,
     2,
-    1
+    2
    ],
    "outlets": 1,
-   "important": 1,
+   "important": 0,
    "action": 1,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (3 tin).",
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (2 tin).",
     "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ."
    ],
    "stories": [
@@ -1261,6 +1376,25 @@
      "important": false
     },
     {
+     "title": "Cơ sở đăng kiểm tự quyết giá đo khí thải xe máy",
+     "summary": "Các cơ sở đăng kiểm được tự quyết định giá dịch vụ kiểm định khí thải xe máy nhưng không vượt mức trần do Bộ trưởng Xây dựng ban hành.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "c3364dae895e",
+       "t": "2026-12-29T03:07:02+00:00",
+       "title": "Cơ sở đăng kiểm tự quyết giá đo khí thải xe máy",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/co-so-dang-kiem-tu-quyet-gia-do-khi-thai-xe-may-5161253.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Người trẻ cần chính sách gì để sớm có nhà?",
      "summary": "Các chuyên gia cho rằng cần đa dạng hóa các con đường an cư cho người trẻ như thuê dài hạn, tích lũy có hỗ trợ và thuê mua.",
      "impact": "Tham khảo",
@@ -1278,28 +1412,9 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Bộ trưởng quốc phòng Nhật Bản thừa nhận sai sót trong vụ quân nhân tử vong",
-     "summary": "Bộ trưởng quốc phòng Nhật Bản thừa nhận thiếu sót liên quan đến cái chết của một binh sĩ trẻ trong buổi huấn luyện.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "22a9bda61c38",
-       "t": "2026-12-26T05:10:00+00:00",
-       "title": "Bộ trưởng quốc phòng Nhật Bản thừa nhận sai sót trong vụ quân nhân tử vong",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "5|1|2026-12-28T20:00:00+00:00",
+   "sig": "5|2|2026-12-29T03:07:02+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1321,9 +1436,9 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 1,
+   "count": 4,
    "prev": 1,
-   "week": 16,
+   "week": 20,
    "days": [
     4,
     5,
@@ -1331,16 +1446,83 @@
     2,
     1,
     1,
-    0
+    4
    ],
    "outlets": 1,
    "important": 0,
    "action": 0,
-   "keywords": [],
+   "keywords": [
+    [
+     "cao tốc",
+     2
+    ],
+    [
+     "hcm trung",
+     2
+    ],
+    [
+     "tp hcm",
+     2
+    ],
+    [
+     "trung lương",
+     2
+    ],
+    [
+     "tốc tp",
+     2
+    ]
+   ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (1 tin)."
+    "Trong 24 giờ qua có 4 tin, tăng 300% so với hôm qua (1 tin).",
+    "Cụm từ xuất hiện nhiều: cao tốc (2), hcm trung (2), tp hcm (2), trung lương (2)."
    ],
    "stories": [
+    {
+     "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
+     "summary": "Xe tải và ô tô 5 chỗ liên tục tạt đầu và lấn làn khẩn cấp trên cao tốc TP HCM - Trung Lương.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "f4bfc778a775",
+       "t": "2026-12-29T02:24:23+00:00",
+       "title": "6 ôtô tông liên hoàn trên cao tốc TP HCM - Trung Lương, ba người bị thương",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/6-oto-va-cham-lien-hoan-cao-toc-tp-hcm-trung-luong-5161300.html"
+      },
+      {
+       "id": "20bf23cf37b4",
+       "t": "2026-12-29T10:14:09+00:00",
+       "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
+     "summary": "Hơn 60% doanh nghiệp cho biết kỳ vọng lương của ứng viên vượt khả năng chi trả, trong khi một phần ba người chuyển việc bị giảm lương.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1e1cb3e2a946",
+       "t": "2026-12-29T07:53:58+00:00",
+       "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/ky-vong-luong-cua-nguoi-lao-dong-vuot-suc-doanh-nghiep-5161419.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Tổng Bí thư, Chủ tịch nước: Nghiên cứu cải cách tiền lương theo vị trí, năng lực",
      "summary": "Tổng Bí thư, Chủ tịch nước yêu cầu nghiên cứu cải cách tiền lương và chế độ đãi ngộ khu vực công theo vị trí, năng lực và kết quả công việc.",
@@ -1380,6 +1562,25 @@
      "important": false
     },
     {
+     "title": "Cơ sở đăng kiểm tự quyết giá đo khí thải xe máy",
+     "summary": "Các cơ sở đăng kiểm được tự quyết định giá dịch vụ kiểm định khí thải xe máy nhưng không vượt mức trần do Bộ trưởng Xây dựng ban hành.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "c3364dae895e",
+       "t": "2026-12-29T03:07:02+00:00",
+       "title": "Cơ sở đăng kiểm tự quyết giá đo khí thải xe máy",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/co-so-dang-kiem-tu-quyet-gia-do-khi-thai-xe-may-5161253.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Hoàn thành hơn 500 m tường vây ga ngầm đầu tiên metro Bến Thành - Tham Lương",
      "summary": "Ga ngầm Phạm Văn Bạch thuộc tuyến metro Bến Thành - Tham Lương đã hoàn thành hơn 500 m tường vây sau hơn 5 tháng thi công.",
      "impact": "Tham khảo",
@@ -1399,7 +1600,7 @@
      "important": false
     }
    ],
-   "sig": "3|1|2026-12-28T09:21:18+00:00",
+   "sig": "7|4|2026-12-29T10:14:09+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -1419,8 +1620,8 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 4,
-   "prev": 2,
+   "count": 0,
+   "prev": 6,
    "week": 16,
    "days": [
     1,
@@ -1431,7 +1632,7 @@
     6,
     0
    ],
-   "outlets": 2,
+   "outlets": 0,
    "important": 0,
    "action": 0,
    "keywords": [
@@ -1457,9 +1658,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (2 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Cụm từ xuất hiện nhiều: cử tổng (2), phong trào (2), sinh viên (2), tổng thống (2)."
+    "Hôm nay chưa có tin nào thuộc mảng này."
    ],
    "stories": [
     {
@@ -1575,45 +1774,26 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Emma Watson lấy bằng thạc sĩ đại học Oxford",
-     "summary": "Emma Watson đã nhận bằng thạc sĩ ngành Viết Sáng tạo tại đại học Oxford sau quãng thời gian rời xa Hollywood.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "90bf9cb7d86d",
-       "t": "2026-12-26T08:40:05+00:00",
-       "title": "Emma Watson lấy bằng thạc sĩ đại học Oxford",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/emma-watson-lay-bang-thac-si-dai-hoc-oxford-5160439.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "7|4|2026-12-28T09:23:41+00:00",
+   "sig": "6|0|2026-12-28T09:23:41+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 29,
-   "prev": 21,
-   "week": 163,
+   "count": 20,
+   "prev": 24,
+   "week": 171,
    "days": [
     22,
     25,
     28,
     28,
     27,
-    26,
-    7
+    25,
+    16
    ],
    "outlets": 1,
    "important": 0,
@@ -1621,34 +1801,60 @@
    "keywords": [
     [
      "tp hcm",
-     8
+     7
+    ],
+    [
+     "hai khối",
+     3
     ],
     [
      "hà nội",
-     4
+     3
+    ],
+    [
+     "khối sắt",
+     3
+    ],
+    [
+     "nha trang",
+     3
     ],
     [
      "năm 2026",
      3
-    ],
-    [
-     "12 hôn",
-     2
-    ],
-    [
-     "an đến",
-     2
-    ],
-    [
-     "bhutan bình",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 29 tin, tăng 38% so với hôm qua (21 tin).",
-    "Cụm từ xuất hiện nhiều: tp hcm (8), hà nội (4), năm 2026 (3), 12 hôn (2)."
+    "Trong 24 giờ qua có 20 tin, tương đương hôm qua (24 tin).",
+    "Cụm từ xuất hiện nhiều: tp hcm (7), hai khối (3), hà nội (3), khối sắt (3)."
    ],
    "stories": [
+    {
+     "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ",
+     "summary": "Lãnh đạo nhà nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ và bảo vệ người tích cực làm việc.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "1b9d5c7fded7",
+       "t": "2026-12-29T08:13:05+00:00",
+       "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-kiem-tra-can-bo-ne-tranh-nhiem-vu-5161436.html"
+      },
+      {
+       "id": "38c3faf6888e",
+       "t": "2026-12-29T09:59:16+00:00",
+       "title": "Đà Nẵng điều động, bổ nhiệm 56 cán bộ",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/da-nang-dieu-dong-bo-nhiem-56-can-bo-5161515.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Miền Bắc sẽ rét đậm dịp Tết Dương lịch",
      "summary": "Miền Bắc có khả năng đón không khí lạnh mạnh từ ngày 1/1/2027 gây rét đậm diện rộng, Hà Nội có thể có mưa trong đêm giao thừa.",
@@ -1658,20 +1864,6 @@
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "113eba76467a",
-       "t": "2026-12-26T03:48:27+00:00",
-       "title": "Hai lần phát hiện cá sấu trên sông Soài Rạp ở Đồng Nai",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/hai-lan-phat-hien-ca-sau-tren-song-soai-rap-o-dong-nai-5160444.html"
-      },
-      {
-       "id": "b2056b1d9ed5",
-       "t": "2026-12-26T04:21:49+00:00",
-       "title": "Cần cẩu đổ ra đường, đè người đi xe máy ở TP HCM",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/can-cau-sap-de-bep-xe-may-nguoi-dan-ong-bi-thuong-nang-5160472.html"
-      },
       {
        "id": "3c34b1337211",
        "t": "2026-12-26T14:23:03+00:00",
@@ -1722,7 +1914,7 @@
        "url": "https://vnexpress.net/kho-phe-lieu-chay-ngun-ngut-trong-khu-dan-cu-o-tp-hcm-5161215.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Phim kinh điển 'Oshin' tái xuất khán giả",
@@ -1741,11 +1933,11 @@
        "url": "https://vnexpress.net/phim-kinh-dien-oshin-tai-xuat-khan-gia-5160979.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
-     "title": "Lấy ý kiến xét tặng danh hiệu Anh hùng LLVT cho nguyên Thủ tướng Nguyễn Tấn Dũng",
-     "summary": "UBND tỉnh An Giang lấy ý kiến người dân về việc đề nghị phong tặng danh hiệu Anh hùng LLVT nhân dân cho nguyên Thủ tướng Nguyễn Tấn Dũng.",
+     "title": "Hàng không Việt Nam vượt mốc điều hành một triệu chuyến bay",
+     "summary": "Ngành hàng không Việt Nam lần đầu đạt sản lượng điều hành vượt mốc một triệu chuyến bay trong năm 2026.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1753,18 +1945,18 @@
      ],
      "items": [
       {
-       "id": "f9790d5ccf24",
-       "t": "2026-12-28T08:32:32+00:00",
-       "title": "Lấy ý kiến xét tặng danh hiệu Anh hùng LLVT cho nguyên Thủ tướng Nguyễn Tấn Dũng",
+       "id": "f240ff4eb7d9",
+       "t": "2026-12-29T09:58:00+00:00",
+       "title": "Hàng không Việt Nam vượt mốc điều hành một triệu chuyến bay",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/lay-y-kien-xet-tang-danh-hieu-anh-hung-llvt-cho-nguyen-thu-tuong-nguyen-tan-dung-5161081.html"
+       "url": "https://vnexpress.net/hang-khong-viet-nam-vuot-moc-dieu-hanh-mot-trieu-chuyen-bay-5161517.html"
       }
      ],
      "important": false
     },
     {
-     "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
-     "summary": "Phó bí thư Thành ủy Hà Nội khẳng định địa phương sẵn sàng đón nhận và thử nghiệm các ý tưởng mới từ cơ quan nghiên cứu và doanh nghiệp.",
+     "title": "'Sẽ công khai thông tin nghệ sĩ vi phạm, lệch chuẩn văn hóa'",
+     "summary": "Đại diện Sở Văn hóa, Thể thao TP HCM cho biết sẽ công khai các trang thông tin, tài khoản mạng xã hội liên quan nghệ sĩ, KOL lệch chuẩn văn hóa, xem xét \"khóa sóng\".",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1772,18 +1964,18 @@
      ],
      "items": [
       {
-       "id": "1cf22b971c2b",
-       "t": "2026-12-28T06:49:13+00:00",
-       "title": "'Hà Nội sẵn sàng thử nghiệm ý tưởng mới'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/ha-noi-san-sang-thu-nghiem-y-tuong-moi-5160987.html"
+       "id": "b9f22245aed7",
+       "t": "2026-12-29T08:52:59+00:00",
+       "title": "'Sẽ công khai thông tin nghệ sĩ vi phạm, lệch chuẩn văn hóa'",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/se-cong-khai-thong-tin-nghe-si-vi-pham-lech-chuan-van-hoa-5161481.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Thủ tướng yêu cầu giảm chi phí logistics, tăng tốc giải ngân đầu tư công",
-     "summary": "Thủ tướng yêu cầu giảm chi phí logistics và tăng tốc giải ngân đầu tư công nhằm tăng sức cạnh tranh kinh tế.",
+     "title": "'Emily in Paris' hụt hơi mùa cuối",
+     "summary": "Mùa cuối \"Emily in Paris\" khiến nhiều người thất vọng vì chuyện tình lặp lại, nhân vật \"không chịu lớn\", dù lượt xem dẫn đầu Netflix ở hàng chục quốc gia.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1791,18 +1983,18 @@
      ],
      "items": [
       {
-       "id": "da0055a0828b",
-       "t": "2026-12-26T09:07:33+00:00",
-       "title": "Thủ tướng yêu cầu giảm chi phí logistics, tăng tốc giải ngân đầu tư công",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/thu-tuong-yeu-cau-giam-chi-phi-logistics-tang-toc-giai-ngan-dau-tu-cong-5160499.html"
+       "id": "95515c7d0ea5",
+       "t": "2026-12-29T07:01:08+00:00",
+       "title": "'Emily in Paris' hụt hơi mùa cuối",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/emily-in-paris-hut-hoi-mua-cuoi-5161219.html"
       }
      ],
      "important": false
     },
     {
-     "title": "50 cầu Hy Vọng được xây mới năm 2026",
-     "summary": "Trong năm 2026, 50 cầu Hy Vọng sẽ được xây mới, trong đó có nhiều công trình lần đầu xuất hiện tại Vĩnh Long, Tây Ninh và Lào Cai.",
+     "title": "Nhà thơ Nguyễn Đức Mậu được vinh danh Thành tựu trọn đời",
+     "summary": "Hội Nhà văn Hà Nội tặng thưởng Thành tựu văn học trọn đời cho cố nhà thơ Nguyễn Đức Mậu, tác giả bài \"Màu hoa đỏ\".",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1810,62 +2002,43 @@
      ],
      "items": [
       {
-       "id": "560455b48218",
-       "t": "2026-12-28T09:37:00+00:00",
-       "title": "Quỹ Hy vọng nâng cấp điều kiện học cho hơn 100.000 trẻ em vùng khó khăn",
+       "id": "8073d68f93a6",
+       "t": "2026-12-29T05:31:24+00:00",
+       "title": "Nhà thơ Nguyễn Đức Mậu được vinh danh Thành tựu trọn đời",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/nha-tho-nguyen-duc-mau-duoc-vinh-danh-thanh-tuu-tron-doi-5161415.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Bộ Chính trị: Giảm 10% biên chế chưa phải giới hạn cuối cùng",
+     "summary": "Bộ Chính trị đặt mục tiêu giảm khoảng 10% biên chế toàn hệ thống chính trị đến năm 2031 và yêu cầu những nơi còn dư địa tiếp tục giảm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "b7157f476725",
+       "t": "2026-12-27T19:00:00+00:00",
+       "title": "Bộ Chính trị: Giảm 10% biên chế chưa phải giới hạn cuối cùng",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/quy-hy-vong-nang-cap-dieu-kien-hoc-cho-hon-100-000-tre-em-vung-kho-khan-5161026.html"
+       "url": "https://vnexpress.net/bo-chinh-tri-giam-10-bien-che-chua-phai-gioi-han-cuoi-cung-5160809.html"
       },
       {
-       "id": "6d33b54a7864",
-       "t": "2026-12-29T00:36:58+00:00",
-       "title": "50 cầu Hy Vọng được xây mới năm 2026",
+       "id": "6890a5521c04",
+       "t": "2026-12-28T22:00:00+00:00",
+       "title": "18 tuyến metro TP HCM sẽ đi qua những đâu?",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/50-cau-hy-vong-duoc-xay-moi-nam-2026-5161245.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "'Thiên long bát bộ' bản mới đổi kết cục Đoàn Dự, Vương Ngữ Yên",
-     "summary": "Trong ấn bản tiếng Việt mới, Vương Ngữ Yên không nên duyên với Đoàn Dự mà vẫn một lòng say mê Mộ Dung Phục, theo bản sửa cuối cùng của Kim Dung.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "76585b1bdab2",
-       "t": "2026-12-28T23:56:00+00:00",
-       "title": "'Thiên long bát bộ' bản mới đổi kết cục Đoàn Dự, Vương Ngữ Yên",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/thien-long-bat-bo-ban-moi-doi-ket-cuc-doan-du-vuong-ngu-yen-5161173.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "'Cuộc đua' giành công nhân và thợ kỹ thuật năm 2027",
-     "summary": "Nhu cầu lao động trong hai ngành Xây dựng và Sản xuất dự báo sẽ tăng vào năm 2027, khiến doanh nghiệp khó tuyển và giữ người.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "9529b0e29cf3",
-       "t": "2026-12-28T23:00:00+00:00",
-       "title": "'Cuộc đua' giành công nhân và thợ kỹ thuật năm 2027",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/cuoc-dua-gianh-cong-nhan-va-tho-ky-thuat-nam-2027-5161090.html"
+       "url": "https://vnexpress.net/18-tuyen-metro-tp-hcm-se-di-qua-nhung-dau-5159655.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "79|29|2026-12-29T00:36:58+00:00",
+   "sig": "76|20|2026-12-29T09:59:16+00:00",
    "ai": null
   }
  ]
