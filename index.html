@@ -2566,5 +2566,19 @@ function switchDeskCat(idx) {
   });
 })();
 </script>
+<script>
+/* Luôn có đường về Hôm nay: nút ở đầu trang Chuyên mục và mục "Ngoại Các" trên thanh điều hướng */
+(function () {
+  document.querySelectorAll('.view[data-view="bang"] main').forEach(main => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.role = 'back-today'; b.textContent = '← Về Hôm nay (nghe tin)';
+    b.className = 'col-span-full self-start px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg';
+    b.onclick = () => { location.hash = '#sanh'; }; main.prepend(b);
+  });
+  document.addEventListener('click', e => {
+    const t = e.target.closest('a,button');
+    if (t && t.closest('nav,aside') && /Ngoại Các/.test(t.textContent) && t.textContent.length < 60) { e.preventDefault(); location.hash = '#sanh'; }
+  });
+})();
+</script>
 </body>
 </html>
