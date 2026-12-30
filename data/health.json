@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:45:02.333284+00:00",
+ "updated": "2026-12-30T00:26:56.566400+00:00",
  "run_ok": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00"
+   "last_ok": "2026-12-30T00:26:56.566400+00:00"
   },
   {
    "id": "vnexpress-thegioi",
@@ -16,7 +16,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00"
+   "last_ok": "2026-12-30T00:26:56.566400+00:00"
   },
   {
    "id": "vnexpress-sohoa",
@@ -24,7 +24,7 @@
    "status": "ok",
    "items": 19,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00",
+   "last_ok": "2026-12-30T00:26:56.566400+00:00",
    "filtered": 11
   },
   {
@@ -33,7 +33,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00"
+   "last_ok": "2026-12-30T00:26:56.566400+00:00"
   },
   {
    "id": "tuoitre-thegioi",
@@ -41,15 +41,15 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00"
+   "last_ok": "2026-12-30T00:26:56.566400+00:00"
   },
   {
    "id": "bbc-world",
    "name": "BBC - World",
    "status": "ok",
-   "items": 11,
+   "items": 12,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00",
+   "last_ok": "2026-12-30T00:26:56.566400+00:00",
    "filtered": 16
   },
   {
@@ -58,7 +58,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00",
+   "last_ok": "2026-12-30T00:26:56.566400+00:00",
    "filtered": 30
   },
   {
@@ -67,7 +67,7 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00"
+   "last_ok": "2026-12-30T00:26:56.566400+00:00"
   },
   {
    "id": "vnexpress-giaitri",
@@ -75,7 +75,7 @@
    "status": "ok",
    "items": 30,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00"
+   "last_ok": "2026-12-30T00:26:56.566400+00:00"
   },
   {
    "id": "tuoitre-giaitri",
@@ -83,13 +83,13 @@
    "status": "ok",
    "items": 0,
    "error": null,
-   "last_ok": "2026-12-29T18:45:02.333284+00:00"
+   "last_ok": "2026-12-30T00:26:56.566400+00:00"
   }
  ],
  "counts": {
-  "1": 365,
+  "1": 363,
   "2": 3,
-  "3": 92
+  "3": 91
  },
  "warnings": [],
  "ai": {
@@ -97,22 +97,22 @@
   "key": true,
   "model": "gemini-3.5-flash-lite",
   "requests": 3,
-  "done": 24,
-  "failed": 0,
+  "done": 23,
+  "failed": 1,
   "note": "",
   "long": {
    "enabled": true,
-   "done": 16,
+   "done": 14,
    "failed": 0,
-   "pending": 24,
-   "requests": 14,
+   "pending": 14,
+   "requests": 7,
    "model": "gemini-3.5-flash-lite",
    "note": ""
   },
   "bantin": {
    "status": "ok",
-   "stories": 37,
-   "n_items": 58,
+   "stories": 35,
+   "n_items": 54,
    "note": ""
   },
   "sectors": {
@@ -125,7 +125,7 @@
    "done": 2,
    "failed": 0,
    "note": "",
-   "requests": 3,
+   "requests": 2,
    "model": "gemini-3.5-flash-lite"
   }
  }
