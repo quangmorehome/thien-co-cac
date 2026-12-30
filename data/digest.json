@@ -42,11 +42,11 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2026-12-30T07:31:14.317222+00:00",
+ "updated": "2026-12-30T17:04:01.731957+00:00",
  "window_hours": 24,
- "n_items": 59,
- "est_words": 3411,
- "headline": "37 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: 10 dấu ấn chính trị - xã hội năm 2026; TP HCM đưa thêm 211 xe buýt điện vào hoạt động; Hàn Quốc nói gần 400.000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ.",
+ "n_items": 65,
+ "est_words": 3226,
+ "headline": "38 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: 10 dấu ấn chính trị - xã hội năm 2026; Google bị đánh cắp mã nguồn hai mô hình AI Gemini; Ông Lê Hải Bình kiêm Hiệu trưởng Đại học Hành chính và Chính sách công.",
  "stories": [
   {
    "title": "10 dấu ấn chính trị - xã hội năm 2026",
@@ -70,29 +70,133 @@
    ],
    "items": [
     {
-     "id": "caf799185fd7",
-     "t": "2026-12-29T09:13:31+00:00",
-     "title": "Nữ nghị viên Nhật chụp ảnh nội y kêu gọi giới trẻ quan tâm chính trị",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nu-nghi-vien-nhat-chup-anh-noi-y-keu-goi-gioi-tre-quan-tam-chinh-tri-5161494.html"
-    },
-    {
      "id": "3a5e186ce904",
      "t": "2026-12-29T23:08:00+00:00",
      "title": "10 dấu ấn chính trị - xã hội năm 2026",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/10-dau-an-chinh-tri-xa-hoi-nam-2026-5161225.html"
-    },
-    {
-     "id": "8e43e5d6b7f2",
-     "t": "2026-12-30T05:10:07+00:00",
-     "title": "Nữ nghị viên Nhật Bản gây khuynh đảo mạng xã hội",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nu-nghi-vien-nhat-ban-gay-khuynh-dao-mang-xa-hoi-5161773.html"
     }
    ],
    "important": true,
    "aid": "e0a243e388af",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Google bị đánh cắp mã nguồn hai mô hình AI Gemini",
+   "summary": "Google thông báo hacker đã đánh cắp bản sao mã nguồn của hai mô hình AI Gemini 4 Hydrogen và Gemini 4 Carbon thông qua lỗ hổng thông tin đăng nhập.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "lines": [
+    "Hacker đã xâm nhập hệ thống của Google để lấy mã nguồn.",
+    "Sự việc diễn ra vào cuối tháng 12 tại hạ tầng của công ty.",
+    "Kẻ tấn công chưa rõ danh tính đã lợi dụng kẽ hở thông tin định danh.",
+    "Mã nguồn bị lấy đi thuộc về hai sản phẩm trí tuệ nhân tạo.",
+    "Nhóm an ninh đã ngăn chặn kịp thời sự thâm nhập vào khu vực thử nghiệm.",
+    "Không có thông tin cá nhân của khách hàng hay dữ liệu huấn luyện bị xâm phạm.",
+    "Cổ phiếu của doanh nghiệp đã sụt giảm nhẹ sau khi tin tức lan ra.",
+    "Tổ chức đang phối hợp cùng các cơ quan chức năng để điều tra vụ việc."
+   ],
+   "say": "Google bị đánh cắp mã nguồn hai mô hình ây ai Gemini. Hacker đã xâm nhập hệ thống của Google để lấy mã nguồn. Sự việc diễn ra vào cuối tháng 12 tại hạ tầng của công ty. Kẻ tấn công chưa rõ danh tính đã lợi dụng kẽ hở thông tin định danh. Mã nguồn bị lấy đi thuộc về hai sản phẩm trí tuệ nhân tạo. Nhóm an ninh đã ngăn chặn kịp thời sự thâm nhập vào khu vực thử nghiệm. Không có thông tin cá nhân của khách hàng hay dữ liệu huấn luyện bị xâm phạm. Cổ phiếu của doanh nghiệp đã sụt giảm nhẹ sau khi tin tức lan ra. Tổ chức đang phối hợp cùng các cơ quan chức năng để điều tra vụ việc.",
+   "words": 132,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+   "outlets": [
+    "BBC",
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1fa59b1af3cf-3",
+     "t": "2026-12-29T01:00:00+00:00",
+     "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/hacker-khuay-dao-the-gioi-nhung-ngay-cuoi-nam-5160890.html"
+    },
+    {
+     "id": "1fa59b1af3cf-1",
+     "t": "2026-12-29T12:10:55+00:00",
+     "title": "Bị phạt 12,5 triệu đồng vì tung tin Sa Pa có tuyết",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/bi-phat-12-5-trieu-dong-vi-tung-tin-sa-pa-co-tuyet-5161571.html"
+    },
+    {
+     "id": "1fa59b1af3cf-5",
+     "t": "2026-12-29T12:11:33+00:00",
+     "title": "Hàn Quốc nói gần 400.000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/han-quoc-noi-gan-400-000-ho-so-chua-thong-tin-cua-nguoi-nuoc-ngoai-bi-ro-ri-5161564.html"
+    },
+    {
+     "id": "1fa59b1af3cf",
+     "t": "2026-12-30T03:57:31+00:00",
+     "title": "Google bị đánh cắp mã nguồn hai mô hình AI Gemini",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/google-bi-danh-cap-ma-nguon-hai-mo-hinh-ai-gemini-5161743.html"
+    },
+    {
+     "id": "1fa59b1af3cf-2",
+     "t": "2026-12-30T06:51:45+00:00",
+     "title": "Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/xay-dung-to-hop-cong-nghiep-cong-nghe-so-dau-tien-o-mien-tay-5161780.html"
+    },
+    {
+     "id": "1fa59b1af3cf-4",
+     "t": "2026-12-30T07:09:20+00:00",
+     "title": "Cáo buộc AI đối với nhà văn đoạt giải người Úc khiến tạp chí gỡ bỏ các câu chuyện",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "1fa59b1af3cf-6",
+     "t": "2026-12-30T10:47:35+00:00",
+     "title": "Google cho biết mã nguồn AI tiên tiến bị đánh cắp trong vụ tấn công mạng dịp Giáng sinh",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": true,
+   "aid": "0a2b23115b54",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Ông Lê Hải Bình kiêm Hiệu trưởng Đại học Hành chính và Chính sách công",
+   "summary": "Ông Lê Hải Bình được bổ nhiệm kiêm nhiệm chức vụ Hiệu trưởng Trường Đại học Hành chính và Chính sách công.",
+   "section": 1,
+   "sector": "phap-luat",
+   "lines": [
+    "Nhân sự lãnh đạo cấp cao có sự điều động và bổ nhiệm mới tại cơ quan đào tạo.",
+    "Quyết định công bố vào buổi chiều cuối tháng tại một học viện chính trị lớn.",
+    "Nhân vật chính nhận nhiệm vụ kiêm nhiệm chức vụ hiệu trưởng một trường đại học trực thuộc.",
+    "Tên gọi mới của cơ quan đào tạo chính thức áp dụng từ ngày đầu năm tới.",
+    "Nhiều cán bộ lãnh đạo khác cũng được điều động giữ các chức vụ quản lý đơn vị.",
+    "Quá trình sắp xếp lại bộ máy giúp giảm số lượng các đơn vị trực thuộc từ trước.",
+    "Các quyết định phân công công tác nằm trong kế hoạch cải tổ bộ máy tổ chức."
+   ],
+   "say": "Ông Lê Hải Bình kiêm Hiệu trưởng Đại học Hành chính và Chính sách công. Nhân sự lãnh đạo cấp cao có sự điều động và bổ nhiệm mới tại cơ quan đào tạo. Quyết định công bố vào buổi chiều cuối tháng tại một học viện chính trị lớn. Nhân vật chính nhận nhiệm vụ kiêm nhiệm chức vụ hiệu trưởng một trường đại học trực thuộc. Tên gọi mới của cơ quan đào tạo chính thức áp dụng từ ngày đầu năm tới. Nhiều cán bộ lãnh đạo khác cũng được điều động giữ các chức vụ quản lý đơn vị. Quá trình sắp xếp lại bộ máy giúp giảm số lượng các đơn vị trực thuộc từ trước. Các quyết định phân công công tác nằm trong kế hoạch cải tổ bộ máy tổ chức.",
+   "words": 138,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "134e364f4015",
+     "t": "2026-12-30T15:13:51+00:00",
+     "title": "Ông Lê Hải Bình kiêm Hiệu trưởng Đại học Hành chính và Chính sách công",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/ong-le-hai-binh-kiem-hieu-truong-dai-hoc-hanh-chinh-va-chinh-sach-cong-5162030.html"
+    }
+   ],
+   "important": true,
+   "aid": "0f655f1a2228",
    "audio": [
     "nu",
     "nam"
@@ -138,23 +242,13 @@
    ]
   },
   {
-   "title": "Hàn Quốc nói gần 400.000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ",
-   "summary": "Seoul cho biết gần 400.000 hồ sơ chứa thông tin cá nhân của người nước ngoài đã bị rò rỉ sau các vụ tấn công mạng. Theo BBC: Google thông báo mã nguồn AI tiên tiến đã bị đánh cắp trong một vụ tấn công mạng xảy ra vào dịp Giáng sinh.",
+   "title": "Alexandr Wang xin lỗi vì nói con người 'ngu ngốc'",
+   "summary": "Giám đốc AI Meta, Alexandr Wang, đã lên tiếng xin lỗi về phát ngôn gây tranh cãi liên quan đến trí tuệ nhân tạo và con người.",
    "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Hàn Quốc phát hiện rò rỉ dữ liệu người nước ngoài.",
-    "Sự cố xảy ra tại ba trang web chính phủ.",
-    "Gần bốn trăm nghìn hồ sơ bị đánh cắp thông tin.",
-    "Dữ liệu bao gồm tên, quốc tịch và số hộ chiếu.",
-    "Nguyên nhân do các cuộc tấn công mạng liên tiếp.",
-    "Bộ Tư pháp Hàn Quốc đã gửi lời xin lỗi.",
-    "Cơ quan chức năng thông báo cho người bị ảnh hưởng.",
-    "Các dịch vụ trực tuyến bị tạm dừng để khắc phục.",
-    "Cảnh sát đang tiến hành điều tra vụ việc này."
-   ],
-   "say": "Hàn Quốc nói gần 400000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ. Hàn Quốc phát hiện rò rỉ dữ liệu người nước ngoài. Sự cố xảy ra tại ba trang web chính phủ. Gần bốn trăm nghìn hồ sơ bị đánh cắp thông tin. Dữ liệu bao gồm tên, quốc tịch và số hộ chiếu. Nguyên nhân do các cuộc tấn công mạng liên tiếp. Bộ Tư pháp Hàn Quốc đã gửi lời xin lỗi. Cơ quan chức năng thông báo cho người bị ảnh hưởng. Các dịch vụ trực tuyến bị tạm dừng để khắc phục. Cảnh sát đang tiến hành điều tra vụ việc này.",
-   "words": 112,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Alexandr Wang xin lỗi vì nói con người 'ngu ngốc'. Giám đốc ây ai Meta, Alexandr Wang, đã lên tiếng xin lỗi về phát ngôn gây tranh cãi liên quan đến trí tuệ nhân tạo và con người.",
+   "words": 38,
    "impact": "Nên biết",
    "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
    "outlets": [
@@ -163,29 +257,255 @@
    ],
    "items": [
     {
-     "id": "015dddd61fa0",
-     "t": "2026-12-29T12:11:33+00:00",
-     "title": "Hàn Quốc nói gần 400.000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/han-quoc-noi-gan-400-000-ho-so-chua-thong-tin-cua-nguoi-nuoc-ngoai-bi-ro-ri-5161564.html"
-    },
-    {
-     "id": "7b91e58084be",
-     "t": "2026-12-30T03:43:45+00:00",
-     "title": "Google cho biết mã nguồn AI tiên tiến bị đánh cắp trong vụ tấn công mạng dịp Giáng sinh",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "1fa59b1af3cf",
-     "t": "2026-12-30T03:57:31+00:00",
-     "title": "Google bị đánh cắp mã nguồn hai mô hình AI Gemini",
+     "id": "26bb14d75ab0",
+     "t": "2026-12-30T12:00:00+00:00",
+     "title": "Alexandr Wang xin lỗi vì nói con người 'ngu ngốc'",
      "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/google-bi-danh-cap-ma-nguon-hai-mo-hinh-ai-gemini-5161743.html"
+     "url": "https://vnexpress.net/alexandr-wang-xin-loi-vi-noi-con-nguoi-ngu-ngoc-5161910.html"
+    },
+    {
+     "id": "b994a2d4b3c9",
+     "t": "2026-12-30T15:32:19+00:00",
+     "title": "Sếp Meta AI xin lỗi vì dùng từ ngữ xúc phạm và gọi con người là 'ngu ngốc' trong đoạn ghi âm bị rò rỉ",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false,
+   "aid": "429978840337",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Cục trưởng A08: Việt Nam hiếu khách, mong du khách tôn trọng luật",
+   "summary": "Cục trưởng A08 khẳng định Việt Nam hiếu khách và yêu cầu du khách nước ngoài cần chấp hành nghiêm pháp luật khi đến Việt Nam.",
+   "section": 2,
+   "sector": "phap-luat",
+   "lines": [
+    "Cục Quản lý xuất nhập cảnh tổ chức đối thoại trực tiếp giải quyết thủ tục hành chính.",
+    "Sự kiện diễn ra tại Hà Nội vào sáng 30/12 với sự tham gia nhiều đại sứ quán.",
+    "Cục trưởng A08 Cao Minh Huyền và các lãnh đạo trực tiếp trả lời câu hỏi.",
+    "Đại diện các nước nêu vướng mắc về giữ hộ chiếu và thời hạn visa.",
+    "Phía công an cam kết hỗ trợ chỗ ở cho khách nước ngoài gặp khó khăn.",
+    "Cục trưởng đề nghị du khách quốc tế chấp hành nghiêm pháp luật Việt Nam.",
+    "Cơ quan chức năng cung cấp thông tin về quy định e-visa và thẻ doanh nhân APEC."
+   ],
+   "say": "Cục trưởng A08: Việt Nam hiếu khách, mong du khách tôn trọng luật. Cục Quản lý xuất nhập cảnh tổ chức đối thoại trực tiếp giải quyết thủ tục hành chính. Sự kiện diễn ra tại Hà Nội vào sáng 30/12 với sự tham gia nhiều đại sứ quán. Cục trưởng A08 Cao Minh Huyền và các lãnh đạo trực tiếp trả lời câu hỏi. Đại diện các nước nêu vướng mắc về giữ hộ chiếu và thời hạn visa. Phía công an cam kết hỗ trợ chỗ ở cho khách nước ngoài gặp khó khăn. Cục trưởng đề nghị du khách quốc tế chấp hành nghiêm pháp luật Việt Nam. Cơ quan chức năng cung cấp thông tin về quy định e-visa và thẻ doanh nhân APEC.",
+   "words": 130,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "96e97cdf01ad",
+     "t": "2026-12-30T08:06:45+00:00",
+     "title": "Cục trưởng A08: Việt Nam hiếu khách, mong du khách tôn trọng luật",
+     "source": "VnExpress - Pháp luật",
+     "url": "https://vnexpress.net/cuc-truong-a08-viet-nam-hieu-khach-mong-du-khach-ton-trong-luat-5161822.html"
+    },
+    {
+     "id": "50d92590a294",
+     "t": "2026-12-30T13:00:00+00:00",
+     "title": "Người nước ngoài choáng ngợp với các đại siêu thị Mỹ",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nguoi-nuoc-ngoai-choang-ngop-voi-cac-dai-sieu-thi-my-5161493.html"
+    }
+   ],
+   "important": false,
+   "aid": "4c3c4197fbaf",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Phe Dân chủ vạch lại 'hành động 100 giờ' sau vụ Mỹ tập kích Cuba",
+   "summary": "Đảng Dân chủ thay đổi kế hoạch hành động trong 100 giờ đầu kiểm soát quốc hội để tập trung kiềm chế quyền lực quân sự sau vụ Mỹ tập kích Cuba. Theo BBC: Chủ tịch Cuba khẳng định tinh thần không khuất phục sau khi quân đội Mỹ tấn công một xưởng đóng tàu tại Havana.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Đảng Dân chủ thay đổi kế hoạch trong một trăm giờ đầu nắm quyền quốc hội.",
+    "Vụ Mỹ tập kích Cuba ngày 28 tháng 12 làm thay đổi hoàn toàn kịch bản ban đầu.",
+    "Trọng tâm chuyển sang việc hạn chế quyền phát động tấn công của Tổng thống Trump.",
+    "Lãnh đạo phe Dân chủ dự định dùng quyền kiểm soát ngân sách và điều trần.",
+    "Hạ nghị sĩ Hakeem Jeffries thông báo kế hoạch thúc đẩy nghị quyết quyền chiến tranh về Cuba.",
+    "Nghị sĩ Gregory Meeks cho biết Hạ viện sẽ phối hợp với Thượng viện thông qua nghị quyết chung.",
+    "Vụ tập kích khiến việc giằng co ngân sách chính phủ và quốc phòng thêm phần phức tạp.",
+    "Nhiều nghị sĩ lo ngại mức cược quá lớn và chính quyền thiếu góc nhìn hợp tác.",
+    "Nhiều nghị sĩ Cộng hòa yêu cầu chính quyền giải trình cơ sở pháp lý và mục tiêu."
+   ],
+   "say": "Phe Dân chủ vạch lại 'hành động 100 giờ' sau vụ Mỹ tập kích Cuba. Đảng Dân chủ thay đổi kế hoạch trong một trăm giờ đầu nắm quyền quốc hội. Vụ Mỹ tập kích Cuba ngày 28 tháng 12 làm thay đổi hoàn toàn kịch bản ban đầu. Trọng tâm chuyển sang việc hạn chế quyền phát động tấn công của Tổng thống Trump. Lãnh đạo phe Dân chủ dự định dùng quyền kiểm soát ngân sách và điều trần. Hạ nghị sĩ Hakeem Jeffries thông báo kế hoạch thúc đẩy nghị quyết quyền chiến tranh về Cuba. Nghị sĩ Gregory Meeks cho biết Hạ viện sẽ phối hợp với Thượng viện thông qua nghị quyết chung. Vụ tập kích khiến việc giằng co ngân sách chính phủ và quốc phòng thêm phần phức tạp. Nhiều nghị sĩ lo ngại mức cược quá lớn và chính quyền thiếu góc nhìn hợp tác. Nhiều nghị sĩ Cộng hòa yêu cầu chính quyền giải trình cơ sở pháp lý và mục tiêu.",
+   "words": 171,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+   "outlets": [
+    "BBC",
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d93e851ff8b9-1",
+     "t": "2026-12-29T01:41:10+00:00",
+     "title": "Đảng Dân chủ thúc đẩy biện pháp quyền lực chiến tranh sau các cuộc không kích của ông Trump vào Cuba",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "5ec6ed423b08",
+     "t": "2026-12-29T17:13:46+00:00",
+     "title": "Tổng thống Nga điện đàm với Chủ tịch Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tong-thong-nga-dien-dam-voi-chu-tich-cuba-5161605.html"
+    },
+    {
+     "id": "05b0f6139b05",
+     "t": "2026-12-29T23:49:16+00:00",
+     "title": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html"
+    },
+    {
+     "id": "cf648ea03c11",
+     "t": "2026-12-30T02:27:45+00:00",
+     "title": "Việt Nam kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự vào Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-moi-cuoc-tan-cong-quan-su-vao-cuba-5161675.html"
+    },
+    {
+     "id": "c833ce027e43",
+     "t": "2026-12-30T06:10:02+00:00",
+     "title": "Cuba nên có 'dân chủ bằng mọi giá', con gái lưu vong của Fidel Castro nói với BBC",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "c3124a565093",
+     "t": "2026-12-30T07:23:35+00:00",
+     "title": "Ông Zelensky thừa nhận Ukraine 'không kiểm soát được bầu trời'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-zelensky-thua-nhan-ukraine-khong-kiem-soat-duoc-bau-troi-5161774.html"
+    },
+    {
+     "id": "c88b02491860",
+     "t": "2026-12-30T10:11:28+00:00",
+     "title": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/hon-100-chuyen-gia-luat-ky-thu-len-an-cuoc-tan-cong-vao-cuba-5161935.html"
+    },
+    {
+     "id": "4a29f4e016f5",
+     "t": "2026-12-30T11:43:44+00:00",
+     "title": "Các nhà lãnh đạo Mỹ đưa ra lý do gì cho các cuộc tấn công vào Cuba?",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "d93e851ff8b9",
+     "t": "2026-12-30T12:00:00+00:00",
+     "title": "Phe Dân chủ vạch lại 'hành động 100 giờ' sau vụ Mỹ tập kích Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/phe-dan-chu-vach-lai-hanh-dong-100-gio-sau-vu-my-tap-kich-cuba-5161654.html"
+    },
+    {
+     "id": "8f5a86bb22e7",
+     "t": "2026-12-30T13:06:54+00:00",
+     "title": "Ông Kim tuyên bố củng cố năng lực hạt nhân sau khi Mỹ tập kích Cuba",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-kim-tuyen-bo-cung-co-nang-luc-hat-nhan-sau-khi-my-tap-kich-cuba-5161993.html"
+    },
+    {
+     "id": "b76cafcc6847",
+     "t": "2026-12-30T14:54:18+00:00",
+     "title": "Chủ tịch Cuba: Chúng tôi không bao giờ đầu hàng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/chu-tich-cuba-chung-toi-khong-bao-gio-dau-hang-5162018.html"
+    },
+    {
+     "id": "29f7d0f631e7",
+     "t": "2026-12-30T16:12:12+00:00",
+     "title": "Cuba 'sẽ không quỳ gối trước đế quốc', Chủ tịch Díaz-Canel nói",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
     }
    ],
    "important": true,
-   "aid": "dd0684fe8170",
+   "aid": "0f69fae1a0f7",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Cựu Ủy viên HĐQT Vinafood II bị khai trừ Đảng",
+   "summary": "Ông Trương Văn Ảnh, nguyên Ủy viên HĐQT Vinafood II, bị Ủy ban Kiểm tra Trung ương khai trừ Đảng do vi phạm nghiêm trọng.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": [
+    "Ủy ban Kiểm tra Trung ương ra quyết định kỷ luật đảng đối với cựu quan chức.",
+    "Thông cáo được phát đi trong chiều cuối tháng 12.",
+    "Cựu Ủy viên Hội đồng quản trị Vinafood II nhận mức án kỷ luật cao nhất.",
+    "Nguyên nhân do suy thoái tư tưởng và vi phạm pháp luật nghiêm trọng.",
+    "Cá nhân này từng vướng vòng lao lý liên quan đến chuyển giao đất công.",
+    "Tòa án từng tuyên phạt tù nhưng cho hưởng án treo trước đó.",
+    "Một cựu lãnh đạo khác tại Đồng Nai cũng bị cách hết chức vụ trong Đảng."
+   ],
+   "say": "Cựu Ủy viên HĐQT Vinafood II bị khai trừ Đảng. Ủy ban Kiểm tra Trung ương ra quyết định kỷ luật đảng đối với cựu quan chức. Thông cáo được phát đi trong chiều cuối tháng 12. Cựu Ủy viên Hội đồng quản trị Vinafood II nhận mức án kỷ luật cao nhất. Nguyên nhân do suy thoái tư tưởng và vi phạm pháp luật nghiêm trọng. Cá nhân này từng vướng vòng lao lý liên quan đến chuyển giao đất công. Tòa án từng tuyên phạt tù nhưng cho hưởng án treo trước đó. Một cựu lãnh đạo khác tại Đồng Nai cũng bị cách hết chức vụ trong Đảng.",
+   "words": 111,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "bd14ff55235f",
+     "t": "2026-12-30T10:45:56+00:00",
+     "title": "Cựu Ủy viên HĐQT Vinafood II bị khai trừ Đảng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/cuu-uy-vien-hdqt-vinafood-ii-bi-khai-tru-dang-5161965.html"
+    }
+   ],
+   "important": false,
+   "aid": "1849c15d14c4",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "TP HCM được giao vốn đầu tư công kỷ lục",
+   "summary": "TP HCM được giao hơn 244.200 tỷ đồng vốn đầu tư công năm 2027, cao nhất từ trước đến nay, tập trung tạo nguồn lực cho hạ tầng chiến lược và mục tiêu tăng trưởng hai con số.",
+   "section": 1,
+   "sector": "tai-chinh",
+   "lines": [
+    "TP HCM được giao vốn đầu tư công năm 2027 lớn nhất từ trước tới nay.",
+    "Mức vốn này được công bố tại hội nghị tổng kết của UBND TP HCM sáng 30/12.",
+    "Khoản vốn này tăng gần 64% so với năm 2026 sau khi sáp nhập.",
+    "Nhu cầu hạ tầng lớn và giải quyết điểm nghẽn là nguyên nhân tăng vốn.",
+    "Thành phố đặt mục tiêu tăng trưởng GRDP từ 10,5 đến 11% trong năm 2027."
+   ],
+   "say": "Thành phố Hồ Chí Minh được giao vốn đầu tư công kỷ lục. Thành phố Hồ Chí Minh được giao vốn đầu tư công năm 2027 lớn nhất từ trước tới nay. Mức vốn này được công bố tại hội nghị tổng kết của Ủy ban nhân dân Thành phố Hồ Chí Minh sáng 30/12. Khoản vốn này tăng gần 64 phần trăm so với năm 2026 sau khi sáp nhập. Nhu cầu hạ tầng lớn và giải quyết điểm nghẽn là nguyên nhân tăng vốn. Thành phố đặt mục tiêu tăng trưởng GRDP từ 10,5 đến 11 phần trăm trong năm 2027.",
+   "words": 105,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "cfbaa8654356",
+     "t": "2026-12-30T09:46:36+00:00",
+     "title": "TP HCM được giao vốn đầu tư công kỷ lục",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tp-hcm-duoc-giao-von-dau-tu-cong-ky-luc-5161932.html"
+    }
+   ],
+   "important": false,
+   "aid": "76ab532efb48",
    "audio": [
     "nu",
     "nam"
@@ -222,7 +542,7 @@
      "url": "https://vnexpress.net/vinmotion-nhan-giai-thuong-nho-cong-nghe-dieu-khien-robot-xuyen-luc-dia-5161578.html"
     }
    ],
-   "important": true,
+   "important": false,
    "aid": "f23dd978a05d",
    "audio": [
     "nu",
@@ -260,113 +580,8 @@
      "url": "https://vnexpress.net/lay-hieu-qua-ung-dung-lam-thuoc-do-cac-nghien-cuu-nang-luong-hat-nhan-5161587.html"
     }
    ],
-   "important": true,
-   "aid": "075166b533c8",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Bị phạt 12,5 triệu đồng vì tung tin Sa Pa có tuyết",
-   "summary": "Một người đàn ông 29 tuổi bị xử phạt 12,5 triệu đồng do đăng tải hình ảnh dùng trí tuệ nhân tạo chỉnh sửa sai sự thật về việc Sa Pa có tuyết. Theo BBC: Tạp chí đã gỡ bỏ các câu chuyện của Kailum Graves do những tuyên bố đáng lo ngại rằng chúng được tạo ra bằng trí tuệ nhân tạo.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Bị phạt 12,5 triệu đồng vì tung tin Sa Pa có tuyết. Một người đàn ông 29 tuổi bị xử phạt 12,5 triệu đồng do đăng tải hình ảnh dùng trí tuệ nhân tạo chỉnh sửa sai sự thật về việc Sa Pa có tuyết.",
-   "words": 47,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-   "outlets": [
-    "BBC",
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "5c2b98bf5c2b",
-     "t": "2026-12-29T12:10:55+00:00",
-     "title": "Bị phạt 12,5 triệu đồng vì tung tin Sa Pa có tuyết",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/bi-phat-12-5-trieu-dong-vi-tung-tin-sa-pa-co-tuyet-5161571.html"
-    },
-    {
-     "id": "6b92582ec66a",
-     "t": "2026-12-30T06:51:45+00:00",
-     "title": "Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/xay-dung-to-hop-cong-nghiep-cong-nghe-so-dau-tien-o-mien-tay-5161780.html"
-    },
-    {
-     "id": "573f1d7ea42d",
-     "t": "2026-12-30T07:09:20+00:00",
-     "title": "Cáo buộc AI đối với nhà văn đoạt giải người Úc khiến tạp chí gỡ bỏ các câu chuyện",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
    "important": false,
-   "aid": "d97926ba0ca9",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Việt Nam kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự vào Cuba",
-   "summary": "Việt Nam bày tỏ quan ngại sâu sắc và kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự vào Cuba tại cuộc họp của Hội đồng Bảo an LHQ.",
-   "section": 1,
-   "sector": "chien-su",
-   "lines": [
-    "Hội đồng Bảo an Liên Hợp Quốc đã mở phiên họp khẩn cấp.",
-    "Cuộc họp diễn ra nhằm bàn về chiến dịch quân sự nhắm vào Cuba.",
-    "Đại diện Việt Nam tại Liên Hợp Quốc tham dự và phát biểu ý kiến.",
-    "Việt Nam bày tỏ sự quan ngại sâu sắc về sự việc này.",
-    "Đại diện Việt Nam phản đối việc dùng vũ lực xâm phạm chủ quyền.",
-    "Phía Việt Nam yêu cầu ngừng ngay các cuộc tấn công quân sự.",
-    "Mọi tranh chấp cần giải quyết bằng biện pháp hòa bình.",
-    "Cơ quan này cần phát huy vai trò thúc đẩy đối thoại.",
-    "Tổng Thư ký Liên Hợp Quốc cũng lên án cuộc tấn công trên."
-   ],
-   "say": "Việt Nam kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự vào Cuba. Hội đồng Bảo an Liên Hợp Quốc đã mở phiên họp khẩn cấp. Cuộc họp diễn ra nhằm bàn về chiến dịch quân sự nhắm vào Cuba. Đại diện Việt Nam tại Liên Hợp Quốc tham dự và phát biểu ý kiến. Việt Nam bày tỏ sự quan ngại sâu sắc về sự việc này. Đại diện Việt Nam phản đối việc dùng vũ lực xâm phạm chủ quyền. Phía Việt Nam yêu cầu ngừng ngay các cuộc tấn công quân sự. Mọi tranh chấp cần giải quyết bằng biện pháp hòa bình. Cơ quan này cần phát huy vai trò thúc đẩy đối thoại. Tổng Thư ký Liên Hợp Quốc cũng lên án cuộc tấn công trên.",
-   "words": 133,
-   "impact": "Nên biết",
-   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-   "outlets": [
-    "BBC",
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "cf648ea03c11-1",
-     "t": "2026-12-29T01:01:47+00:00",
-     "title": "Bom đạn và quan hệ bị cắt đứt: Điều gì tiếp theo sau các cuộc tấn công của Mỹ vào Cuba?",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "id": "05b0f6139b05",
-     "t": "2026-12-29T23:49:16+00:00",
-     "title": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html"
-    },
-    {
-     "id": "cf648ea03c11",
-     "t": "2026-12-30T02:27:45+00:00",
-     "title": "Việt Nam kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự vào Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-moi-cuoc-tan-cong-quan-su-vao-cuba-5161675.html"
-    },
-    {
-     "id": "cf648ea03c11-2",
-     "t": "2026-12-30T06:20:15+00:00",
-     "title": "Mỹ bảo vệ cuộc tấn công Cuba sau chỉ trích gay gắt từ Trung Quốc và Nga tại cuộc họp khẩn của Liên Hợp Quốc",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": true,
-   "aid": "b9d188d27f66",
+   "aid": "075166b533c8",
    "audio": [
     "nu",
     "nam"
@@ -412,66 +627,22 @@
    ]
   },
   {
-   "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
-   "summary": "Xe tải và ô tô 5 chỗ liên tục tạt đầu và lấn làn khẩn cấp trên cao tốc TP HCM - Trung Lương.",
-   "section": 1,
-   "sector": "xay-dung",
-   "lines": [
-    "Hai xe tải và ôtô liên tục tạt đầu nhau trên đường cao tốc.",
-    "Sự việc diễn ra trên tuyến đường đi từ Tây Ninh về thành phố lớn.",
-    "Cảnh sát giao thông đang tiến hành xác minh và củng cố hồ sơ xử lý.",
-    "Hành vi nguy hiểm kéo dài trong khoảng thời gian hơn hai phút.",
-    "Nhiều phương tiện khác lưu thông phía sau buộc phải giảm tốc độ để né tránh.",
-    "Đoạn video ghi lại sự việc từ camera hành trình đã được chuyển đến cơ quan chức năng."
-   ],
-   "say": "Xe tải chèn ôtô 5 chỗ trên cao tốc Thành phố Hồ Chí Minh, Trung Lương. Hai xe tải và ôtô liên tục tạt đầu nhau trên đường cao tốc. Sự việc diễn ra trên tuyến đường đi từ Tây Ninh về thành phố lớn. Cảnh sát giao thông đang tiến hành xác minh và củng cố hồ sơ xử lý. Hành vi nguy hiểm kéo dài trong khoảng thời gian hơn hai phút. Nhiều phương tiện khác lưu thông phía sau buộc phải giảm tốc độ để né tránh. Đoạn video ghi lại sự việc từ camera hành trình đã được chuyển đến cơ quan chức năng.",
-   "words": 108,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "20bf23cf37b4",
-     "t": "2026-12-29T10:14:09+00:00",
-     "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html"
-    },
-    {
-     "id": "1f94b1b80ff9",
-     "t": "2026-12-29T10:14:09+00:00",
-     "title": "Xe tải chèn ôtô 7 chỗ trên cao tốc TP HCM - Trung Lương",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/xe-tai-chen-oto-7-cho-tren-cao-toc-tp-hcm-trung-luong-5161550.html"
-    }
-   ],
-   "important": false,
-   "aid": "70a2a1e6ec47",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ",
-   "summary": "Lãnh đạo nhà nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ và bảo vệ người tích cực làm việc.",
-   "section": 1,
+   "title": "8 kiểu mặc tạo sức hút cho đêm countdown",
+   "summary": "Váy len trễ vai, đầm ren xuyên thấu là những món dễ mặc, tạo vẻ lôi cuốn khi đi chơi đón năm mới.",
+   "section": 3,
    "sector": "tin-khac",
    "lines": [
-    "Tổng Bí thư, Chủ tịch nước chỉ đạo công tác kiểm tra.",
-    "Hội nghị diễn ra tại Hà Nội cuối năm nay.",
-    "Người đứng đầu Đảng yêu cầu xử lý cán bộ né tránh.",
-    "Cần bảo vệ những người dám đổi mới, sáng tạo.",
-    "Mọi vi phạm phải được xử lý nghiêm, không ngoại lệ.",
-    "Kiểm tra cần thực chất, tránh hình thức, giảm báo cáo.",
-    "Đảng phải tự phát hiện và sửa chữa khuyết điểm.",
-    "Cán bộ kiểm tra cần bản lĩnh và liêm chính.",
-    "Công tác giám sát chuyển hướng sang phòng ngừa sai phạm."
+    "Nhiều phong cách trang phục được gợi ý để mặc vào dịp đón chào năm mới.",
+    "Trang phục từ chất liệu ren mang lại nét nữ tính và thanh lịch.",
+    "Mẫu đầm liền kiểu cape giúp người mặc thêm phần sang trọng mà không mất thời gian phối.",
+    "Chất liệu sequin lấp lánh thu hút ánh nhìn trong các buổi tiệc tối.",
+    "Áo khoác lông là xu hướng thời trang nổi bật trong mùa lạnh.",
+    "Lối phối đồ rực rỡ màu sắc phù hợp với những ai thích sự nổi bật.",
+    "Áo khoác dáng ngắn kết hợp cùng quần ngắn và bốt cao giúp tôn dáng.",
+    "Kiểu váy len hở vai mang lại vẻ ngoài trẻ trung và thoải mái khi di chuyển."
    ],
-   "say": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ. Tổng Bí thư, Chủ tịch nước chỉ đạo công tác kiểm tra. Hội nghị diễn ra tại Hà Nội cuối năm nay. Người đứng đầu Đảng yêu cầu xử lý cán bộ né tránh. Cần bảo vệ những người dám đổi mới, sáng tạo. Mọi vi phạm phải được xử lý nghiêm, không ngoại lệ. Kiểm tra cần thực chất, tránh hình thức, giảm báo cáo. Đảng phải tự phát hiện và sửa chữa khuyết điểm. Cán bộ kiểm tra cần bản lĩnh và liêm chính. Công tác giám sát chuyển hướng sang phòng ngừa sai phạm.",
-   "words": 113,
+   "say": "8 kiểu mặc tạo sức hút cho đêm countdown. Nhiều phong cách trang phục được gợi ý để mặc vào dịp đón chào năm mới. Trang phục từ chất liệu ren mang lại nét nữ tính và thanh lịch. Mẫu đầm liền kiểu cape giúp người mặc thêm phần sang trọng mà không mất thời gian phối. Chất liệu sequin lấp lánh thu hút ánh nhìn trong các buổi tiệc tối. Áo khoác lông là xu hướng thời trang nổi bật trong mùa lạnh. Lối phối đồ rực rỡ màu sắc phù hợp với những ai thích sự nổi bật. Áo khoác dáng ngắn kết hợp cùng quần ngắn và bốt cao giúp tôn dáng. Kiểu váy len hở vai mang lại vẻ ngoài trẻ trung và thoải mái khi di chuyển.",
+   "words": 132,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -479,44 +650,36 @@
    ],
    "items": [
     {
-     "id": "1b9d5c7fded7",
-     "t": "2026-12-29T08:13:05+00:00",
-     "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-kiem-tra-can-bo-ne-tranh-nhiem-vu-5161436.html"
-    },
-    {
-     "id": "38c3faf6888e",
-     "t": "2026-12-29T09:59:16+00:00",
-     "title": "Đà Nẵng điều động, bổ nhiệm 56 cán bộ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/da-nang-dieu-dong-bo-nhiem-56-can-bo-5161515.html"
+     "id": "4440e6367082",
+     "t": "2026-12-30T14:00:00+00:00",
+     "title": "8 kiểu mặc tạo sức hút cho đêm countdown",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/8-kieu-mac-tao-suc-hut-cho-dem-countdown-5161800.html"
     }
    ],
    "important": false,
-   "aid": "bb877cdbbc2a",
+   "aid": "67b212e4ea3d",
    "audio": [
     "nu",
     "nam"
    ]
   },
   {
-   "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
-   "summary": "Hơn 60% doanh nghiệp cho biết kỳ vọng lương của ứng viên vượt khả năng chi trả, trong khi một phần ba người chuyển việc bị giảm lương.",
+   "title": "Ông Netanyahu 'trì hoãn rời nhà công vụ' của Thủ tướng",
+   "summary": "Thủ tướng Eisenkot chưa thể chuyển vào dinh thự chính thức do người tiền nhiệm Netanyahu chưa rời đi vì lý do an ninh.",
    "section": 1,
-   "sector": "doi-song",
+   "sector": "quoc-te",
    "lines": [
-    "Hơn sáu mươi phần trăm nhà tuyển dụng gặp tình trạng ứng viên đòi lương cao hơn ngân sách.",
-    "Thông tin này xuất hiện trong báo cáo thị trường lao động mới công bố.",
-    "Doanh nghiệp quy mô từ năm mươi đến dưới hai trăm rưỡi nhân viên chịu áp lực lớn nhất.",
-    "Ngược lại, gần bốn mươi phần trăm nhân sự nghỉ việc vì thu nhập chưa đạt kỳ vọng.",
-    "Hơn một phần ba người chuyển việc thực tế lại bị giảm lương từ ba phần trăm trở lên.",
-    "Nhóm thu nhập dưới mười triệu đồng hằng tháng đối mặt rủi ro giảm lương cao nhất.",
-    "Mạng xã hội tạo ra ảo tưởng về thu nhập khiến nhiều lao động trẻ đặt kỳ vọng quá cao.",
-    "Nhiều công ty xu hướng trả lương dựa vào năng lực thực tế thay vì tăng dàn trải."
+    "Ông Netanyahu chậm trễ rời khu nhà công vụ của thủ tướng.",
+    "Sự việc diễn ra tại Jerusalem và được truyền thông loan tin.",
+    "Thủ tướng mới Gadi Eisenkot và cựu thủ tướng liên quan vụ việc.",
+    "Thỏa thuận ban đầu hẹn thời hạn rời đi vào đầu năm sau.",
+    "Nguyên nhân do tư dinh cần cải tạo theo tiêu chuẩn an ninh.",
+    "Phía cựu thủ tướng cam kết tự trả tiền thuê nhà tạm thời.",
+    "Tân thủ tướng tạm thời phải ở khách sạn trong thời gian chờ đợi."
    ],
-   "say": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp. Hơn sáu mươi phần trăm nhà tuyển dụng gặp tình trạng ứng viên đòi lương cao hơn ngân sách. Thông tin này xuất hiện trong báo cáo thị trường lao động mới công bố. Doanh nghiệp quy mô từ năm mươi đến dưới hai trăm rưỡi nhân viên chịu áp lực lớn nhất. Ngược lại, gần bốn mươi phần trăm nhân sự nghỉ việc vì thu nhập chưa đạt kỳ vọng. Hơn một phần ba người chuyển việc thực tế lại bị giảm lương từ ba phần trăm trở lên. Nhóm thu nhập dưới mười triệu đồng hằng tháng đối mặt rủi ro giảm lương cao nhất. Mạng xã hội tạo ra ảo tưởng về thu nhập khiến nhiều lao động trẻ đặt kỳ vọng quá cao. Nhiều công ty xu hướng trả lương dựa vào năng lực thực tế thay vì tăng dàn trải.",
-   "words": 156,
+   "say": "Ông Netanyahu 'trì hoãn rời nhà công vụ' của Thủ tướng. Ông Netanyahu chậm trễ rời khu nhà công vụ của thủ tướng. Sự việc diễn ra tại Jerusalem và được truyền thông loan tin. Thủ tướng mới Gadi Eisenkot và cựu thủ tướng liên quan vụ việc. Thỏa thuận ban đầu hẹn thời hạn rời đi vào đầu năm sau. Nguyên nhân do tư dinh cần cải tạo theo tiêu chuẩn an ninh. Phía cựu thủ tướng cam kết tự trả tiền thuê nhà tạm thời. Tân thủ tướng tạm thời phải ở khách sạn trong thời gian chờ đợi.",
+   "words": 101,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -524,15 +687,342 @@
    ],
    "items": [
     {
-     "id": "1e1cb3e2a946",
-     "t": "2026-12-29T07:53:58+00:00",
-     "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/ky-vong-luong-cua-nguoi-lao-dong-vuot-suc-doanh-nghiep-5161419.html"
+     "id": "501967a203af",
+     "t": "2026-12-30T14:24:43+00:00",
+     "title": "Ông Netanyahu 'trì hoãn rời nhà công vụ' của Thủ tướng",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/ong-netanyahu-tri-hoan-roi-nha-cong-vu-cua-thu-tuong-5162011.html"
     }
    ],
    "important": false,
-   "aid": "74a69182f09c",
+   "aid": "dfefb8114a22",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Xe tải vào vùng phát thải thấp ở Hà Nội phải được cấp phép lưu thông",
+   "summary": "CSGT Hà Nội bắt đầu tiếp nhận hồ sơ cấp phép lưu thông cho xe tải đủ điều kiện để hoạt động trong vùng phát thải thấp.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Xe tải vào vùng phát thải thấp ở Hà Nội phải được cấp phép lưu thông. cảnh sát giao thông Hà Nội bắt đầu tiếp nhận hồ sơ cấp phép lưu thông cho xe tải đủ điều kiện để hoạt động trong vùng phát thải thấp.",
+   "words": 46,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "56cf0c6a9fc8",
+     "t": "2026-12-30T12:49:48+00:00",
+     "title": "Xe tải vào vùng phát thải thấp ở Hà Nội phải được cấp phép lưu thông",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/xe-tai-vao-vung-phat-thai-thap-o-ha-noi-phai-duoc-cap-phep-luu-thong-5161994.html"
+    }
+   ],
+   "important": false,
+   "aid": "e45db3ec2426",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Phim Việt năm 2027: Thể loại nào lên ngôi?",
+   "summary": "Dòng lịch sử, chiến tranh được dự báo chiếm lĩnh điện ảnh Việt 2027, còn thể loại kinh dị là ẩn số của cuộc đua \"trăm tỷ\" ở phòng vé.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Phim Việt năm 2027: Thể loại nào lên ngôi?. Dòng lịch sử, chiến tranh được dự báo chiếm lĩnh điện ảnh Việt 2027, còn thể loại kinh dị là ẩn số của cuộc đua trăm tỷ ở phòng vé.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "5a5b96bfda65",
+     "t": "2026-12-30T11:55:12+00:00",
+     "title": "Phim Việt năm 2027: Thể loại nào lên ngôi?",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/phim-viet-nam-2027-the-loai-nao-len-ngoi-5161422.html"
+    }
+   ],
+   "important": false,
+   "aid": "3475913c0f5a",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "'Trận địa tư tưởng nằm ngay trên chiếc điện thoại'",
+   "summary": "Trưởng ban Tuyên giáo Trung ương nhấn mạnh tầm quan trọng của việc cung cấp thông tin chính thống kịp thời để ngăn chặn tin giả và xuyên tạc.",
+   "section": 1,
+   "sector": "xang-dau",
+   "lines": null,
+   "say": "'Trận địa tư tưởng nằm ngay trên chiếc điện thoại'. Trưởng ban Tuyên giáo Trung ương nhấn mạnh tầm quan trọng của việc cung cấp thông tin chính thống kịp thời để ngăn chặn tin giả và xuyên tạc.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "55c447924a9b",
+     "t": "2026-12-30T11:41:00+00:00",
+     "title": "'Trận địa tư tưởng nằm ngay trên chiếc điện thoại'",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/tran-dia-tu-tuong-nam-ngay-tren-chiec-dien-thoai-5161976.html"
+    }
+   ],
+   "important": false,
+   "aid": "787271be08b3",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Trang phục Tết lấy cảm hứng từ hội họa Claude Monet",
+   "summary": "Nhà thiết kế Đỗ Long chọn vẻ đẹp của những khu vườn xuân trong tranh danh họa Claude Monet để sáng tạo bộ sưu tập Tết Đinh Mùi.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Trang phục Tết lấy cảm hứng từ hội họa Claude Monet. Nhà thiết kế Đỗ Long chọn vẻ đẹp của những khu vườn xuân trong tranh danh họa Claude Monet để sáng tạo bộ sưu tập Tết Đinh Mùi.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "ed14d4cd63cd",
+     "t": "2026-12-30T11:30:00+00:00",
+     "title": "Trang phục Tết lấy cảm hứng từ hội họa Claude Monet",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/trang-phuc-tet-lay-cam-hung-tu-hoi-hoa-claude-monet-5161394.html"
+    }
+   ],
+   "important": false,
+   "aid": "56109e9f9548",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Nghiên cứu cơ chế bảo vệ bản quyền báo chí trước AI",
+   "summary": "Bộ Văn hóa, Thể thao và Du lịch sẽ nghiên cứu cơ chế thí điểm đàm phán bản quyền tập thể để cấp phép khai thác nội dung báo chí.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Nghiên cứu cơ chế bảo vệ bản quyền báo chí trước ây ai. Bộ Văn hóa, Thể thao và Du lịch sẽ nghiên cứu cơ chế thí điểm đàm phán bản quyền tập thể để cấp phép khai thác nội dung báo chí.",
+   "words": 43,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "9a2bb37fe1e7",
+     "t": "2026-12-30T10:09:31+00:00",
+     "title": "Nghiên cứu cơ chế bảo vệ bản quyền báo chí trước AI",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/nghien-cuu-co-che-bao-ve-ban-quyen-bao-chi-truoc-ai-5161922.html"
+    }
+   ],
+   "important": false,
+   "aid": "a106acea4e46",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Samsung muốn thay đổi trải nghiệm TV với Agentic AI",
+   "summary": "Samsung nhận định AI tác nhân có thể giúp TV vượt qua vai trò giải trí thông thường để cá nhân hóa trải nghiệm.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "lines": null,
+   "say": "Samsung muốn thay đổi trải nghiệm TV với Agentic ây ai. Samsung nhận định ây ai tác nhân có thể giúp TV vượt qua vai trò giải trí thông thường để cá nhân hóa trải nghiệm.",
+   "words": 36,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f73e4251fa24",
+     "t": "2026-12-30T10:00:00+00:00",
+     "title": "Samsung muốn thay đổi trải nghiệm TV với Agentic AI",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/samsung-muon-thay-doi-trai-nghiem-tv-voi-agentic-ai-5161942.html"
+    }
+   ],
+   "important": false,
+   "aid": "f4af6a0e3788",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Tình báo Israel 'lo ngại biểu tình biến thành nổi dậy toàn diện'",
+   "summary": "Giới chức tình báo Israel lo ngại các cuộc biểu tình chống chính phủ biến thành bất tuân bạo lực và nổi dậy toàn diện.",
+   "section": 1,
+   "sector": "chien-su",
+   "lines": [
+    "Giới chức tình báo nội địa lo ngại biểu tình có thể biến thành nổi dậy.",
+    "Cơ quan an ninh muốn can thiệp vì mức độ bạo lực đã tăng cao.",
+    "Tài liệu nội bộ chia tình trạng bất ổn dân sự thành năm giai đoạn.",
+    "Nhóm tình báo nhận định tình hình hiện tại đã sang giai đoạn thứ tư.",
+    "Phe cánh hữu liên tục biểu tình phản đối chính phủ và gây ra bạo loạn.",
+    "Tổng chưởng lý phản đối việc cơ quan tình báo tham gia trấn áp đám đông.",
+    "Thủ tướng lên tiếng bày tỏ sự tin tưởng đối với người đứng đầu ngành."
+   ],
+   "say": "Tình báo Israel 'lo ngại biểu tình biến thành nổi dậy toàn diện'. Giới chức tình báo nội địa lo ngại biểu tình có thể biến thành nổi dậy. Cơ quan an ninh muốn can thiệp vì mức độ bạo lực đã tăng cao. Tài liệu nội bộ chia tình trạng bất ổn dân sự thành năm giai đoạn. Nhóm tình báo nhận định tình hình hiện tại đã sang giai đoạn thứ tư. Phe cánh hữu liên tục biểu tình phản đối chính phủ và gây ra bạo loạn. Tổng chưởng lý phản đối việc cơ quan tình báo tham gia trấn áp đám đông. Thủ tướng lên tiếng bày tỏ sự tin tưởng đối với người đứng đầu ngành.",
+   "words": 121,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "5df497274379",
+     "t": "2026-12-30T07:54:34+00:00",
+     "title": "Tình báo Israel 'lo ngại biểu tình biến thành nổi dậy toàn diện'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/tinh-bao-israel-lo-ngai-bieu-tinh-bien-thanh-noi-day-toan-dien-5161794.html"
+    }
+   ],
+   "important": false,
+   "aid": "494da473d300",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Hoa hậu Kỳ Duyên đóng phim 18+ cùng mỹ nhân Thái Lan",
+   "summary": "Hoa hậu Kỳ Duyên góp mặt trong \"Inherit\" (Độc phụ), phim 18+ của Thái Lan, diễn viên Mai Davika đóng chính.",
+   "section": 3,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Hoa hậu Kỳ Duyên đóng phim 18+ cùng mỹ nhân Thái Lan. Hoa hậu Kỳ Duyên góp mặt trong Inherit, Độc phụ, phim 18+ của Thái Lan, diễn viên Mai Davika đóng chính.",
+   "words": 33,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "d7c07befffad",
+     "t": "2026-12-30T09:55:36+00:00",
+     "title": "Hoa hậu Kỳ Duyên đóng phim 18+ cùng mỹ nhân Thái Lan",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/hoa-hau-ky-duyen-dong-phim-18-cung-my-nhan-thai-lan-5161751.html"
+    }
+   ],
+   "important": false,
+   "aid": "875cb795cbca",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "SpaceX muốn triển khai 605 vệ tinh phủ sóng Mặt Trăng",
+   "summary": "SpaceX muốn triển khai mạng lưới vệ tinh Lunarlink trên quỹ đạo Mặt Trăng để hỗ trợ liên lạc và thám hiểm.",
+   "section": 1,
+   "sector": "cong-nghe",
+   "lines": null,
+   "say": "SpaceX muốn triển khai 605 vệ tinh phủ sóng Mặt Trăng. SpaceX muốn triển khai mạng lưới vệ tinh Lunarlink trên quỹ đạo Mặt Trăng để hỗ trợ liên lạc và thám hiểm.",
+   "words": 33,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "5e6d76de6a53",
+     "t": "2026-12-30T08:00:00+00:00",
+     "title": "SpaceX muốn triển khai 605 vệ tinh phủ sóng Mặt Trăng",
+     "source": "VnExpress - Số hóa",
+     "url": "https://vnexpress.net/spacex-muon-trien-khai-605-ve-tinh-phu-song-mat-trang-5161798.html"
+    }
+   ],
+   "important": false,
+   "aid": "f4dec55aa283",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Hà Nội mờ đục giữa trời nắng, ô nhiễm lan rộng",
+   "summary": "Nhiều điểm quan trắc tại Hà Nội ghi nhận chỉ số chất lượng không khí vượt 200, ở mức rất xấu, trong khi Hưng Yên và Hải Phòng cũng chịu ô nhiễm nghiêm trọng.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Hà Nội mờ đục giữa trời nắng, ô nhiễm lan rộng. Nhiều điểm quan trắc tại Hà Nội ghi nhận chỉ số chất lượng không khí vượt 200, ở mức rất xấu, trong khi Hưng Yên và Hải Phòng cũng chịu ô nhiễm nghiêm trọng.",
+   "words": 45,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f71e573f2a25",
+     "t": "2026-12-30T07:45:23+00:00",
+     "title": "Hà Nội mờ đục giữa trời nắng, ô nhiễm lan rộng",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/ha-noi-mo-duc-giua-troi-nang-o-nhiem-lan-rong-5161837.html"
+    }
+   ],
+   "important": false,
+   "aid": "61a13e42b003",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Tên lửa, pháo sẽ xuất hiện ở festival 'Sao nhập ngũ'",
+   "summary": "Dàn khí tài quân sự sẽ được trưng bày tại festival \"Sao nhập ngũ\" tại Sân vận động Thể Công Viettel (Mỹ Đình cũ), ngày 1-2/1/2027.",
+   "section": 3,
+   "sector": "chien-su",
+   "lines": null,
+   "say": "Tên lửa, pháo sẽ xuất hiện ở festival 'Sao nhập ngũ'. Dàn khí tài quân sự sẽ được trưng bày tại festival Sao nhập ngũ tại Sân vận động Thể Công Viettel, Mỹ Đình cũ, ngày 1-ngày 2 tháng 1 năm 2027.",
+   "words": 43,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "b286b967733d",
+     "t": "2026-12-30T07:36:41+00:00",
+     "title": "Tên lửa, pháo sẽ xuất hiện ở festival 'Sao nhập ngũ'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/ten-lua-phao-se-xuat-hien-o-festival-sao-nhap-ngu-5161699.html"
+    }
+   ],
+   "important": false,
+   "aid": "14a0eb1a7d06",
    "audio": [
     "nu",
     "nam"
@@ -597,37 +1087,38 @@
    ]
   },
   {
-   "title": "Cuba nên có 'dân chủ bằng mọi giá', con gái lưu vong của Fidel Castro nói với BBC",
-   "summary": "Alina Fernández hy vọng hành động quân sự chống lại Cuba sẽ giúp mang lại sự thay đổi chính trị tại quê hương.",
+   "title": "Nữ nghị viên Nhật Bản gây khuynh đảo mạng xã hội",
+   "summary": "Kana Shindo, nghị viên Hội đồng quận Minato ở Tokyo, gây xôn xao khi tung ra bộ ảnh nội y với tư cách là chính trị gia.",
    "section": 1,
    "sector": "quoc-te",
    "lines": [
-    "Con gái lưu vong của lãnh tụ Fidel Castro bày tỏ quan điểm về quê hương.",
-    "Nhân vật này hiện đang sinh sống tại Hoa Kỳ và phản đối chính quyền quê nhà.",
-    "Cô lên tiếng ủng hộ việc Mỹ tiến hành hành động quân sự tại quốc gia này.",
-    "Cảm xúc ban đầu khi hay tin là niềm hy vọng đan xen sự thổn thức.",
-    "Cô cho rằng cần phải có hành động cụ thể và quê nhà đã gây ra nhiều tổn thất.",
-    "Phát biểu này diễn ra trong bối cảnh Mỹ chịu nhiều chỉ trích từ các cường quốc.",
-    "Những ý kiến trên được chia sẻ trong một cuộc phỏng vấn với hãng tin BBC."
+    "Một nữ chính trị gia tại Tokyo gây xôn xao mạng xã hội.",
+    "Sự việc diễn ra khi cô phát hành bộ ảnh cá nhân.",
+    "Nhân vật chính là nữ nghị viên hội đồng một quận ở Nhật Bản.",
+    "Cô xuất hiện trên tạp chí với hình ảnh mặc trang phục nội y.",
+    "Mục đích hành động này là lôi kéo sự quan tâm tới chính trị.",
+    "Nhiều cơ quan truyền thông quốc tế đã gửi lời mời phỏng vấn.",
+    "Trước khi làm chính trị cô từng là người mẫu không chuyên.",
+    "Nhà chức trách trẻ tuổi này đang theo đuổi nhiều mục tiêu xã hội."
    ],
-   "say": "Cuba nên có 'dân chủ bằng mọi giá', con gái lưu vong của Fidel Castro nói với BBC. Con gái lưu vong của lãnh tụ Fidel Castro bày tỏ quan điểm về quê hương. Nhân vật này hiện đang sinh sống tại Hoa Kỳ và phản đối chính quyền quê nhà. Cô lên tiếng ủng hộ việc Mỹ tiến hành hành động quân sự tại quốc gia này. Cảm xúc ban đầu khi hay tin là niềm hy vọng đan xen sự thổn thức. Cô cho rằng cần phải có hành động cụ thể và quê nhà đã gây ra nhiều tổn thất. Phát biểu này diễn ra trong bối cảnh Mỹ chịu nhiều chỉ trích từ các cường quốc. Những ý kiến trên được chia sẻ trong một cuộc phỏng vấn với hãng tin BBC.",
-   "words": 136,
+   "say": "Nữ nghị viên Nhật Bản gây khuynh đảo mạng xã hội. Một nữ chính trị gia tại Tokyo gây xôn xao mạng xã hội. Sự việc diễn ra khi cô phát hành bộ ảnh cá nhân. Nhân vật chính là nữ nghị viên hội đồng một quận ở Nhật Bản. Cô xuất hiện trên tạp chí với hình ảnh mặc trang phục nội y. Mục đích hành động này là lôi kéo sự quan tâm tới chính trị. Nhiều cơ quan truyền thông quốc tế đã gửi lời mời phỏng vấn. Trước khi làm chính trị cô từng là người mẫu không chuyên. Nhà chức trách trẻ tuổi này đang theo đuổi nhiều mục tiêu xã hội.",
+   "words": 117,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
-    "BBC"
+    "VnExpress"
    ],
    "items": [
     {
-     "id": "c833ce027e43",
-     "t": "2026-12-30T06:10:02+00:00",
-     "title": "Cuba nên có 'dân chủ bằng mọi giá', con gái lưu vong của Fidel Castro nói với BBC",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
+     "id": "8e43e5d6b7f2",
+     "t": "2026-12-30T05:10:07+00:00",
+     "title": "Nữ nghị viên Nhật Bản gây khuynh đảo mạng xã hội",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nu-nghi-vien-nhat-ban-gay-khuynh-dao-mang-xa-hoi-5161773.html"
     }
    ],
    "important": false,
-   "aid": "72d288ae9748",
+   "aid": "1f2574751f8b",
    "audio": [
     "nu",
     "nam"
@@ -663,6 +1154,13 @@
      "title": "Một năm AI 'khuấy đảo' làng sách quốc tế",
      "source": "VnExpress - Giải trí",
      "url": "https://vnexpress.net/mot-nam-ai-khuay-dao-lang-sach-quoc-te-5161288.html"
+    },
+    {
+     "id": "b8c3342a1022",
+     "t": "2026-12-30T04:48:08+00:00",
+     "title": "AI 'khuấy đảo' làng sách quốc tế 2026",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/ai-khuay-dao-lang-sach-quoc-te-2026-5161288.html"
     }
    ],
    "important": false,
@@ -702,6 +1200,13 @@
      "title": "'Harry Potter' nỗ lực làm mới thế giới phù thủy",
      "source": "VnExpress - Giải trí",
      "url": "https://vnexpress.net/harry-potter-no-luc-lam-moi-the-gioi-phu-thuy-5161663.html"
+    },
+    {
+     "id": "891d335e3209",
+     "t": "2026-12-30T04:30:37+00:00",
+     "title": "'Harry Potter' bản mới: Cậu bé cô độc",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/harry-potter-ban-moi-cau-be-co-doc-5161663.html"
     }
    ],
    "important": false,
@@ -955,459 +1460,6 @@
    ],
    "important": false,
    "aid": "6eb51b5e1382",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Amancio Ortega, cậu bé bỏ học thành tỷ phú thời trang giàu nhất thế giới",
-   "summary": "Amancio Ortega từng bỏ học và giao hàng, sau đó xây dựng đế chế Zara để trở thành tỷ phú thời trang hàng đầu thế giới.",
-   "section": 3,
-   "sector": "quoc-te",
-   "lines": [
-    "Amancio Ortega nghỉ học từ sớm để đi làm phụ giúp gia đình nghèo khó.",
-    "Ông từng làm công việc giao hàng và phụ việc tại các tiệm may khác nhau.",
-    "Ortega cùng người thân bắt đầu tự kinh doanh sản xuất trang phục giá rẻ.",
-    "Họ sử dụng nguyên liệu tiết kiệm để cạnh tranh mạnh mẽ trên thị trường.",
-    "Biến cố xảy ra khi đối tác hủy đơn hàng lớn đẩy xưởng vào nguy cơ phá sản.",
-    "Họ quyết định mở cửa hàng bán trực tiếp số hàng tồn để thu hồi vốn.",
-    "Cửa hàng đầu tiên mang tên Zara chính thức khai trương tại thành phố.",
-    "Tập đoàn thời trang này sau đó phát triển mạnh mẽ vươn tầm thế giới."
-   ],
-   "say": "Amancio Ortega, cậu bé bỏ học thành tỷ phú thời trang giàu nhất thế giới. Amancio Ortega nghỉ học từ sớm để đi làm phụ giúp gia đình nghèo khó. Ông từng làm công việc giao hàng và phụ việc tại các tiệm may khác nhau. Ortega cùng người thân bắt đầu tự kinh doanh sản xuất trang phục giá rẻ. Họ sử dụng nguyên liệu tiết kiệm để cạnh tranh mạnh mẽ trên thị trường. Biến cố xảy ra khi đối tác hủy đơn hàng lớn đẩy xưởng vào nguy cơ phá sản. Họ quyết định mở cửa hàng bán trực tiếp số hàng tồn để thu hồi vốn. Cửa hàng đầu tiên mang tên Zara chính thức khai trương tại thành phố. Tập đoàn thời trang này sau đó phát triển mạnh mẽ vươn tầm thế giới.",
-   "words": 139,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "80a1e71e5cc3",
-     "t": "2026-12-29T17:00:00+00:00",
-     "title": "Amancio Ortega, cậu bé bỏ học thành tỷ phú thời trang giàu nhất thế giới",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/amancio-ortega-cau-be-bo-hoc-thanh-ty-phu-thoi-trang-giau-nhat-the-gioi-5161175.html"
-    },
-    {
-     "id": "4cf77a4d9cb4",
-     "t": "2026-12-29T17:00:00+00:00",
-     "title": "Cậu bé bỏ học thành ông chủ đế chế Zara",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/cau-be-bo-hoc-thanh-ong-chu-de-che-zara-5161175.html"
-    }
-   ],
-   "important": false,
-   "aid": "7f696d0a6caf",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Học sinh Mường Than có máy tính, sân chơi sau lũ quét",
-   "summary": "Hai điểm trường ở xã Mường Than vừa nhận được 30 máy tính và khu vui chơi mới trị giá gần 400 triệu đồng sau lũ quét.",
-   "section": 1,
-   "sector": "xang-dau",
-   "lines": null,
-   "say": "Học sinh Mường Than có máy tính, sân chơi sau lũ quét. Hai điểm trường ở xã Mường Than vừa nhận được 30 máy tính và khu vui chơi mới trị giá gần 400 triệu đồng sau lũ quét.",
-   "words": 39,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "4bd53a49adb1",
-     "t": "2026-12-29T16:41:41+00:00",
-     "title": "Học sinh Mường Than có máy tính, sân chơi sau lũ quét",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/hoc-sinh-muong-than-co-may-tinh-san-choi-sau-lu-quet-5161558.html"
-    }
-   ],
-   "important": false,
-   "aid": "1ee30478bda2",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Phong cách gợi cảm của bạn gái Mbappé",
-   "summary": "Diễn viên Ester Expósito, bạn gái của cầu thủ Mbappé, thu hút chú ý nhờ phong cách gợi cảm và trang phục tôn đường cong.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Diễn viên Ester Expósito thu hút chú ý nhờ phong cách gợi cảm.",
-    "Tin đồn hẹn hò cầu thủ Mbappé xuất hiện từ mùa xuân.",
-    "Cặp đôi nhiều lần bị bắt gặp đi du lịch cùng nhau.",
-    "Người đẹp sinh tại Tây Ban Nha và hiện 26 tuổi.",
-    "Cô sở hữu tài khoản mạng xã hội với gần 25 triệu người theo dõi.",
-    "Nữ diễn viên chuộng trang phục cắt xẻ táo bạo và ôm sát cơ thể.",
-    "Cô thường phối đồ bình dân cùng các phụ kiện hàng hiệu xa xỉ.",
-    "Giới chuyên môn đánh giá cao sự biến hóa đa dạng của cô tại sự kiện."
-   ],
-   "say": "Phong cách gợi cảm của bạn gái Mbappé. Diễn viên Ester Expósito thu hút chú ý nhờ phong cách gợi cảm. Tin đồn hẹn hò cầu thủ Mbappé xuất hiện từ mùa xuân. Cặp đôi nhiều lần bị bắt gặp đi du lịch cùng nhau. Người đẹp sinh tại Tây Ban Nha và hiện 26 tuổi. Cô sở hữu tài khoản mạng xã hội với gần 25 triệu người theo dõi. Nữ diễn viên chuộng trang phục cắt xẻ táo bạo và ôm sát cơ thể. Cô thường phối đồ bình dân cùng các phụ kiện hàng hiệu xa xỉ. Giới chuyên môn đánh giá cao sự biến hóa đa dạng của cô tại sự kiện.",
-   "words": 116,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "00d558d9472f",
-     "t": "2026-12-29T14:24:41+00:00",
-     "title": "Phong cách gợi cảm của bạn gái Mbappé",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/phong-cach-goi-cam-cua-ban-gai-mbappe-5161370.html"
-    }
-   ],
-   "important": false,
-   "aid": "6a97698ef391",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Lỗ hổng trong lập luận của Mỹ khi tấn công Cuba",
-   "summary": "Lập luận của ông Trump về mối đe dọa từ vũ khí Cuba để ra lệnh tập kích đang vấp phải nhiều hoài nghi về pháp lý và tình báo.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Tổng thống Mỹ ra lệnh tấn công quân sự Cuba.",
-    "Sự việc diễn ra vào cuối tháng mười hai.",
-    "Ông Trump cáo buộc Cuba phát triển vũ khí nguy hiểm.",
-    "Lập luận này bị nhiều chính trị gia Mỹ hoài nghi.",
-    "Giới chức quốc tế chỉ trích hành động vi phạm chủ quyền.",
-    "Không có bằng chứng về mối đe dọa cận kề.",
-    "Chính quyền không thực hiện biện pháp phòng vệ cần thiết.",
-    "Phía Cuba bác bỏ mọi cáo buộc từ phía Mỹ.",
-    "Dư luận lo ngại về tính pháp lý của chiến dịch."
-   ],
-   "say": "Lỗ hổng trong lập luận của Mỹ khi tấn công Cuba. Tổng thống Mỹ ra lệnh tấn công quân sự Cuba. Sự việc diễn ra vào cuối tháng mười hai. Ông Trump cáo buộc Cuba phát triển vũ khí nguy hiểm. Lập luận này bị nhiều chính trị gia Mỹ hoài nghi. Giới chức quốc tế chỉ trích hành động vi phạm chủ quyền. Không có bằng chứng về mối đe dọa cận kề. Chính quyền không thực hiện biện pháp phòng vệ cần thiết. Phía Cuba bác bỏ mọi cáo buộc từ phía Mỹ. Dư luận lo ngại về tính pháp lý của chiến dịch.",
-   "words": 106,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "0b7ff47e429b",
-     "t": "2026-12-29T12:00:00+00:00",
-     "title": "Lỗ hổng trong lập luận của Mỹ khi tấn công Cuba",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/lo-hong-trong-lap-luan-cua-my-khi-tan-cong-cuba-5161271.html"
-    },
-    {
-     "id": "966fd697f661",
-     "t": "2026-12-30T03:54:49+00:00",
-     "title": "Hoài nghi về chiếc UAV màu cam mà ông Trump gọi là 'mối đe dọa từ Cuba'",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/hoai-nghi-ve-chiec-uav-mau-cam-ma-ong-trump-goi-la-moi-de-doa-tu-cuba-5161665.html"
-    }
-   ],
-   "important": false,
-   "aid": "e8df6c332a7b",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại",
-   "summary": "Đoàn tàu hơi nước Revolution Express 66 tuổi dự kiến đón khách trở lại vào đầu năm 2027 sau khi chạy thử qua đèo Hải Vân.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại. Đoàn tàu hơi nước Revolution Express 66 tuổi dự kiến đón khách trở lại vào đầu năm 2027 sau khi chạy thử qua đèo Hải Vân.",
-   "words": 37,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "30aa569a4a48",
-     "t": "2026-12-29T13:00:00+00:00",
-     "title": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/tau-hoi-nuoc-66-tuoi-truoc-ngay-don-khach-tro-lai-5161396.html"
-    }
-   ],
-   "important": false,
-   "aid": "448221aea98d",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Series 'Harry Potter' gây sốt",
-   "summary": "Tập đầu tiên của series \"Harry Potter\" đạt kỷ lục với 46,8 triệu lượt xem toàn cầu trong ba ngày trên HBO và HBO Max.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Tập mở đầu series truyền hình mới thu hút hàng chục triệu lượt xem.",
-    "Tác phẩm lập kỷ lục người xem trên nền tảng phát trực tuyến.",
-    "Thành tích này vượt xa các bộ phim nổi tiếng trước đó của kênh.",
-    "Giới phê bình đưa ra nhiều ý kiến trái chiều về chất lượng nội dung.",
-    "Dự án vấp phải sự phản đối do liên quan đến tác giả nguyên tác.",
-    "Nội dung xoay quanh hành trình khám phá thế giới phép thuật của nhân vật chính.",
-    "Êkíp dự kiến sản xuất nhiều mùa để chuyển thể trọn vẹn bộ truyện."
-   ],
-   "say": "Series 'Harry Potter' gây sốt. Tập mở đầu series truyền hình mới thu hút hàng chục triệu lượt xem. Tác phẩm lập kỷ lục người xem trên nền tảng phát trực tuyến. Thành tích này vượt xa các bộ phim nổi tiếng trước đó của kênh. Giới phê bình đưa ra nhiều ý kiến trái chiều về chất lượng nội dung. Dự án vấp phải sự phản đối do liên quan đến tác giả nguyên tác. Nội dung xoay quanh hành trình khám phá thế giới phép thuật của nhân vật chính. Êkíp dự kiến sản xuất nhiều mùa để chuyển thể trọn vẹn bộ truyện.",
-   "words": 106,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "16d4db8fad0c",
-     "t": "2026-12-29T12:30:00+00:00",
-     "title": "Series 'Harry Potter' gây sốt",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/series-harry-potter-gay-sot-5161372.html"
-    }
-   ],
-   "important": false,
-   "aid": "4cd5aff562af",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Phát hiện 178 viên đạn trong hố chôn liệt sĩ",
-   "summary": "Lực lượng quy tập phát hiện 6 hài cốt liệt sĩ cùng nhiều di vật và 178 viên đạn khi khai quật hố chôn ở xã Thu Bồn.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Phát hiện 178 viên đạn trong hố chôn liệt sĩ. Lực lượng quy tập phát hiện 6 hài cốt liệt sĩ cùng nhiều di vật và 178 viên đạn khi khai quật hố chôn ở xã Thu Bồn.",
-   "words": 38,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "e7ed13773c8d",
-     "t": "2026-12-29T12:26:54+00:00",
-     "title": "Phát hiện 178 viên đạn trong hố chôn liệt sĩ",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/phat-hien-178-vien-dan-trong-ho-chon-liet-si-5161573.html"
-    }
-   ],
-   "important": false,
-   "aid": "d19670112fd4",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Hai sinh viên hack thành công ăng-ten Starlink",
-   "summary": "Hai sinh viên Áo đã tìm ra lỗ hổng bảo mật và giành quyền kiểm soát ăng-ten tín hiệu vệ tinh Starlink của SpaceX mà không cần tiếp cận trực tiếp.",
-   "section": 1,
-   "sector": "suc-khoe-giao-duc",
-   "lines": null,
-   "say": "Hai sinh viên hack thành công ăng-ten Starlink. Hai sinh viên Áo đã tìm ra lỗ hổng bảo mật và giành quyền kiểm soát ăng-ten tín hiệu vệ tinh Starlink của SpaceX mà không cần tiếp cận trực tiếp.",
-   "words": 41,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "73cd1085813d",
-     "t": "2026-12-29T12:00:00+00:00",
-     "title": "Hai sinh viên hack thành công ăng-ten Starlink",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/hai-sinh-vien-hack-thanh-cong-ang-ten-starlink-5161534.html"
-    }
-   ],
-   "important": false,
-   "aid": "a2228a601a6f",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Diễn viên Vương Đại Vệ làm shipper",
-   "summary": "Diễn viên Trung Quốc Vương Đại Vệ chia sẻ hiện đang làm nhân viên giao hàng với thời gian làm việc 10 tiếng mỗi ngày.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Diễn viên Vương Đại Vệ chuyển sang làm nhân viên giao hàng.",
-    "Công việc này diễn ra tại Thượng Hải trong nửa năm qua.",
-    "Nam diễn viên sinh năm 1989 từng đóng nhiều vai phụ.",
-    "Thu nhập giao hàng của anh khoảng 7.000 đến 8.000 nhân dân tệ.",
-    "Nguyên nhân do anh ít cơ hội đóng phim và thu nhập bấp bênh.",
-    "Nhiều diễn viên Trung Quốc gặp khó khăn vì số lượng phim bấm máy giảm.",
-    "Phim ngắn hiện cũng bị ảnh hưởng lớn do sự lên ngôi của trí tuệ nhân tạo."
-   ],
-   "say": "Diễn viên Vương Đại Vệ làm shipper. Diễn viên Vương Đại Vệ chuyển sang làm nhân viên giao hàng. Công việc này diễn ra tại Thượng Hải trong nửa năm qua. Nam diễn viên sinh năm 1989 từng đóng nhiều vai phụ. Thu nhập giao hàng của anh khoảng 7000 đến 8000 nhân dân tệ. Nguyên nhân do anh ít cơ hội đóng phim và thu nhập bấp bênh. Nhiều diễn viên Trung Quốc gặp khó khăn vì số lượng phim bấm máy giảm. Phim ngắn hiện cũng bị ảnh hưởng lớn do sự lên ngôi của trí tuệ nhân tạo.",
-   "words": 101,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "56e04461a15a",
-     "t": "2026-12-29T11:00:00+00:00",
-     "title": "Diễn viên Vương Đại Vệ làm shipper",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/dien-vien-vuong-dai-ve-lam-shipper-5161482.html"
-    }
-   ],
-   "important": false,
-   "aid": "3e109989c4d1",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Hàng không Việt Nam vượt mốc điều hành một triệu chuyến bay",
-   "summary": "Ngành hàng không Việt Nam lần đầu đạt sản lượng điều hành vượt mốc một triệu chuyến bay trong năm 2026.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Hàng không Việt Nam vượt mốc điều hành một triệu chuyến bay. Ngành hàng không Việt Nam lần đầu đạt sản lượng điều hành vượt mốc một triệu chuyến bay trong năm 2026.",
-   "words": 33,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "f240ff4eb7d9",
-     "t": "2026-12-29T09:58:00+00:00",
-     "title": "Hàng không Việt Nam vượt mốc điều hành một triệu chuyến bay",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/hang-khong-viet-nam-vuot-moc-dieu-hanh-mot-trieu-chuyen-bay-5161517.html"
-    }
-   ],
-   "important": false,
-   "aid": "2f9c8c6abcce",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Vùng Vịnh trả giá vì đặt cược vào ông Trump",
-   "summary": "Các nước vùng Vịnh đối mặt với bất ổn an ninh từ Iran và các cuộc điều tra tại Mỹ sau khi đặt cược vào ông Trump.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Các quốc gia vùng Vịnh từng đón tiếp Tổng thống Mỹ đương nhiệm vô cùng nồng nhiệt.",
-    "Họ cam kết rót hàng nghìn tỷ USD đầu tư và tặng cả chuyên cơ hạng sang.",
-    "Quyết định tấn công Iran của Washington đã châm ngòi cho xung đột lớn trong khu vực.",
-    "Hàng loạt tên lửa và máy bay không người lái dội xuống các thành phố đồng minh.",
-    "Sự việc đẩy các nước Arab vào mối đe dọa an ninh nghiêm trọng chưa từng có.",
-    "Đảng Dân chủ tại Mỹ sắp tiến hành điều tra các thương vụ làm ăn riêng của tổng thống.",
-    "Một số đối tác khu vực bắt đầu có động thái thoái vốn khỏi các dự án liên quan.",
-    "Giới chuyên gia nhận định khu vực này cần sớm tự chủ quốc phòng và đa dạng hóa đối tác."
-   ],
-   "say": "Vùng Vịnh trả giá vì đặt cược vào ông Trump. Các quốc gia vùng Vịnh từng đón tiếp Tổng thống Mỹ đương nhiệm vô cùng nồng nhiệt. Họ cam kết rót hàng nghìn tỷ đô la Mỹ đầu tư và tặng cả chuyên cơ hạng sang. Quyết định tấn công Iran của Washington đã châm ngòi cho xung đột lớn trong khu vực. Hàng loạt tên lửa và máy bay không người lái dội xuống các thành phố đồng minh. Sự việc đẩy các nước Arab vào mối đe dọa an ninh nghiêm trọng chưa từng có. Đảng Dân chủ tại Mỹ sắp tiến hành điều tra các thương vụ làm ăn riêng của tổng thống. Một số đối tác khu vực bắt đầu có động thái thoái vốn khỏi các dự án liên quan. Giới chuyên gia nhận định khu vực này cần sớm tự chủ quốc phòng và đa dạng hóa đối tác.",
-   "words": 155,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "c4a19698113c",
-     "t": "2026-12-30T01:04:48+00:00",
-     "title": "Vùng Vịnh trả giá vì đặt cược vào ông Trump",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/vung-vinh-tra-gia-vi-dat-cuoc-vao-ong-trump-5161033.html"
-    }
-   ],
-   "important": false,
-   "aid": "90a4280908c9",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Mỗi cán bộ, công chức có một hồ sơ điện tử",
-   "summary": "Mỗi cán bộ, công chức, viên chức sẽ có một hồ sơ điện tử gắn với số định danh cá nhân.",
-   "section": 1,
-   "sector": "xang-dau",
-   "lines": null,
-   "say": "Mỗi cán bộ, công chức có một hồ sơ điện tử. Mỗi cán bộ, công chức, viên chức sẽ có một hồ sơ điện tử gắn với số định danh cá nhân.",
-   "words": 32,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "640c8e0a4472",
-     "t": "2026-12-29T08:56:07+00:00",
-     "title": "Mỗi cán bộ, công chức có một hồ sơ điện tử",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/moi-can-bo-cong-chuc-co-mot-ho-so-dien-tu-5161459.html"
-    }
-   ],
-   "important": false,
-   "aid": "787da2d23fb1",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "'Sẽ công khai thông tin nghệ sĩ vi phạm, lệch chuẩn văn hóa'",
-   "summary": "Sở Văn hóa, Thể thao TP HCM dự kiến đề xuất công khai thông tin và xem xét khóa sóng nghệ sĩ, KOL lệch chuẩn văn hóa.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Cơ quan quản lý văn hóa địa phương lên tiếng về giám sát sản phẩm giải trí.",
-    "Thông tin được đưa ra vào chiều ngày 29 tháng 12.",
-    "Đại diện Sở Văn hóa, Thể thao cùng công an thành phố phối hợp xử lý.",
-    "Tám người bị bắt tạm giam liên quan đến sản phẩm mạng xã hội.",
-    "Nhiều nghệ sĩ nổi tiếng bị điều tra theo quy định pháp luật.",
-    "Nhiều nhà sản xuất chủ động gỡ bỏ các chương trình đề tài giang hồ.",
-    "Cơ quan chức năng đề xuất công khai tài khoản vi phạm và khóa sóng.",
-    "Nghệ sĩ và người nổi tiếng được khuyến nghị nâng cao trách nhiệm xã hội."
-   ],
-   "say": "'Sẽ công khai thông tin nghệ sĩ vi phạm, lệch chuẩn văn hóa'. Cơ quan quản lý văn hóa địa phương lên tiếng về giám sát sản phẩm giải trí. Thông tin được đưa ra vào chiều ngày 29 tháng 12. Đại diện Sở Văn hóa, Thể thao cùng công an thành phố phối hợp xử lý. Tám người bị bắt tạm giam liên quan đến sản phẩm mạng xã hội. Nhiều nghệ sĩ nổi tiếng bị điều tra theo quy định pháp luật. Nhiều nhà sản xuất chủ động gỡ bỏ các chương trình đề tài giang hồ. Cơ quan chức năng đề xuất công khai tài khoản vi phạm và khóa sóng. Nghệ sĩ và người nổi tiếng được khuyến nghị nâng cao trách nhiệm xã hội.",
-   "words": 129,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "b9f22245aed7",
-     "t": "2026-12-29T08:52:59+00:00",
-     "title": "'Sẽ công khai thông tin nghệ sĩ vi phạm, lệch chuẩn văn hóa'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/se-cong-khai-thong-tin-nghe-si-vi-pham-lech-chuan-van-hoa-5161481.html"
-    }
-   ],
-   "important": false,
-   "aid": "dd9ba0c6b02f",
    "audio": [
     "nu",
     "nam"
