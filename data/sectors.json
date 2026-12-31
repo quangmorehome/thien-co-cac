@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T02:30:50.074555+00:00",
+ "updated": "2026-12-31T08:52:35.478065+00:00",
  "sectors": [
   {
    "id": "tai-chinh",
    "name": "Tài chính",
    "icon": "account_balance",
    "count": 1,
-   "prev": 2,
+   "prev": 1,
    "week": 14,
    "days": [
     4,
@@ -22,37 +22,9 @@
    "action": 0,
    "keywords": [],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (2 tin).",
-    "Chuyện được nhiều báo đưa nhất: Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI (2 báo)."
+    "Trong 24 giờ qua có 1 tin, tương đương hôm qua (1 tin)."
    ],
    "stories": [
-    {
-     "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-     "summary": "Donald Trump cho biết dự luật giới hạn xuất khẩu chip AI sẽ làm hỏng quan hệ với Trung Quốc nhưng ông vẫn để nó tiến triển mà không cần chữ ký.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "5fb0a309ed8f-1",
-       "t": "2026-12-28T00:33:07+00:00",
-       "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html"
-      },
-      {
-       "id": "5fb0a309ed8f",
-       "t": "2026-12-28T08:29:23+00:00",
-       "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": true
-    },
     {
      "title": "10 dấu ấn chính trị - xã hội năm 2026",
      "summary": "Bài viết điểm lại 10 dấu ấn chính trị - xã hội năm 2026 khi kinh tế tiến sát tăng trưởng hai chữ số và giao thương vượt nghìn tỷ USD.",
@@ -92,39 +64,6 @@
      "important": false
     },
     {
-     "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
-     "summary": "Phó thủ tướng Hồ Quốc Dũng yêu cầu tháo gỡ vướng mắc để nhà nước đặt hàng đầu tiên cho sản phẩm công nghệ nội địa tại Diễn đàn kinh tế số Việt Nam 2026.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "feafce7fb93b",
-       "t": "2026-12-28T02:38:34+00:00",
-       "title": "Kinh tế số Việt Nam chuyển dịch từ 'cài đặt' sang 'tạo giá trị thực'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/kinh-te-so-viet-nam-chuyen-dich-tu-cai-dat-sang-tao-gia-tri-thuc-5160863.html"
-      },
-      {
-       "id": "d937e99a2778",
-       "t": "2026-12-28T05:42:57+00:00",
-       "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/pho-thu-tuong-khong-the-de-cong-nghe-viet-lam-ra-lai-di-nhap-khau-5160995.html"
-      },
-      {
-       "id": "4951124c1d2a",
-       "t": "2026-12-28T09:59:12+00:00",
-       "title": "Đà Nẵng thí điểm giao hàng bằng UAV",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/da-nang-thi-diem-giao-hang-bang-uav-5161147.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
      "summary": "Hơn 60% doanh nghiệp cho biết kỳ vọng lương của ứng viên vượt khả năng chi trả, trong khi một phần ba người chuyển việc bị giảm lương.",
      "impact": "Tham khảo",
@@ -142,26 +81,45 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Đà Nẵng thí điểm giao hàng bằng UAV",
+     "summary": "Đà Nẵng phối hợp với các doanh nghiệp thử nghiệm giao hàng bằng UAV và phát triển kinh tế tầm thấp.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4951124c1d2a",
+       "t": "2026-12-28T09:59:12+00:00",
+       "title": "Đà Nẵng thí điểm giao hàng bằng UAV",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/da-nang-thi-diem-giao-hang-bang-uav-5161147.html"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "7|1|2026-12-30T09:46:36+00:00",
+   "sig": "4|1|2026-12-30T09:46:36+00:00",
    "ai": null
   },
   {
    "id": "quoc-te",
    "name": "Quốc tế",
    "icon": "public",
-   "count": 41,
-   "prev": 23,
-   "week": 190,
+   "count": 37,
+   "prev": 28,
+   "week": 198,
    "days": [
     38,
     22,
     18,
     37,
     23,
-    36,
-    16
+    34,
+    26
    ],
    "outlets": 2,
    "important": 5,
@@ -173,10 +131,10 @@
     ],
     [
      "tập kích",
-     9
+     10
     ],
     [
-     "kích cuba",
+     "trung quốc",
      7
     ],
     [
@@ -184,107 +142,31 @@
      7
     ],
     [
-     "mỹ tập",
-     6
+     "kích cuba",
+     5
     ],
     [
-     "trung quốc",
-     6
+     "tên lửa",
+     5
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 41 tin, tăng 78% so với hôm qua (23 tin).",
+    "Trong 24 giờ qua có 37 tin, tăng 32% so với hôm qua (28 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Người Ukraine hy vọng được nghỉ ngơi trước lệnh ngừng bắn năm mới (2 báo).",
-    "Cụm từ xuất hiện nhiều: tấn công (10), tập kích (9), kích cuba (7), ông trump (7)."
+    "Chuyện được nhiều báo đưa nhất: Nga tập kích lớn vào Ukraine ngay trước lệnh ngừng bắn năm mới (2 báo).",
+    "Cụm từ xuất hiện nhiều: tấn công (10), tập kích (10), trung quốc (7), ông trump (7)."
    ],
    "stories": [
     {
-     "title": "Người Ukraine hy vọng được nghỉ ngơi trước lệnh ngừng bắn năm mới",
-     "summary": "Nga và Ukraine đã trao đổi các cuộc tấn công chết người trước khi lệnh ngừng bắn kéo dài hai ngày có hiệu lực để đánh dấu năm mới. Theo VnExpress: Xung đột Ukraine bước sang năm 2026 với các cuộc tấn công bằng phương tiện không người lái quy mô lớn.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "Nga tập kích lớn vào Ukraine ngay trước lệnh ngừng bắn năm mới",
+     "summary": "Ukraine cho biết Nga phóng hàng trăm tên lửa, UAV tập kích quy mô lớn vào nước này, vài giờ trước khi lệnh ngừng bắn năm mới có hiệu lực.",
+     "impact": "Cần hành động",
+     "impact_reason": "Có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể (2 báo)",
      "outlets": [
       "BBC",
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "f85bb04d5371",
-       "t": "2026-12-29T01:00:00+00:00",
-       "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/hacker-khuay-dao-the-gioi-nhung-ngay-cuoi-nam-5160890.html"
-      },
-      {
-       "id": "3347062398b1-1",
-       "t": "2026-12-30T11:35:10+00:00",
-       "title": "Nga tập kích lớn vào Ukraine ngay trước lệnh ngừng bắn năm mới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-tap-kich-lon-vao-ukraine-ngay-truoc-lenh-ngung-ban-nam-moi-5161983.html"
-      },
-      {
-       "id": "afc08a7ef38f",
-       "t": "2026-12-30T16:25:19+00:00",
-       "title": "Nga và Ukraine thực hiện các cuộc tấn công chết người trước lệnh ngừng bắn năm mới",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "3347062398b1",
-       "t": "2026-12-30T18:33:47+00:00",
-       "title": "Người Ukraine hy vọng được nghỉ ngơi trước lệnh ngừng bắn năm mới",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "201de138a446",
-       "t": "2026-12-30T21:03:27+00:00",
-       "title": "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga có hiệu lực",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "8fdcb016c003",
-       "t": "2026-12-30T23:00:00+00:00",
-       "title": "Chiến sự Nga - Ukraine năm 2026 qua 6 điểm chính",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/chien-su-nga-ukraine-nam-2026-qua-6-diem-chinh-5161604.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Phe Dân chủ vạch lại 'hành động 100 giờ' sau vụ Mỹ tập kích Cuba",
-     "summary": "Đảng Dân chủ thay đổi kế hoạch hành động trong 100 giờ đầu kiểm soát quốc hội để tập trung kiềm chế quyền lực quân sự sau vụ Mỹ tập kích Cuba. Theo BBC: Tổng thống Cuba đưa ra tuyên bố cứng rắn hai ngày sau khi quân đội Mỹ tấn công một xưởng đóng tàu ở Havana.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "a00bea78f1a4",
-       "t": "2026-12-28T03:49:24+00:00",
-       "title": "Khoảnh khắc con gái ông Kim Jong-un trượt tuyết gây ấn tượng",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/khoanh-khac-con-gai-ong-kim-jong-un-truot-tuyet-gay-an-tuong-5160898.html"
-      },
-      {
-       "id": "69951c59108e",
-       "t": "2026-12-28T04:04:05+00:00",
-       "title": "Ông Putin từ chối tiết lộ lời thì thầm của ông Trump",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-putin-tu-choi-tiet-lo-loi-thi-tham-cua-ong-trump-5160871.html"
-      },
-      {
-       "id": "555c39123b0d",
-       "t": "2026-12-28T04:06:33+00:00",
-       "title": "Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html"
-      },
       {
        "id": "e5cf54e46dd2",
        "t": "2026-12-28T08:55:54+00:00",
@@ -305,13 +187,6 @@
        "title": "Trận địa S-400 bảo vệ Moskva lộ diện trên ảnh vệ tinh",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/tran-dia-s-400-bao-ve-moskva-lo-dien-tren-anh-ve-tinh-5160950.html"
-      },
-      {
-       "id": "d277ec38fe34",
-       "t": "2026-12-28T09:40:34+00:00",
-       "title": "6.000 binh sĩ xếp hàng vuông vắn chụp ảnh với ông Kim Jong-un",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/6-000-binh-si-xep-hang-vuong-van-chup-anh-voi-ong-kim-jong-un-5161124.html"
       },
       {
        "id": "0729f2396456",
@@ -412,13 +287,6 @@
        "url": "https://vnexpress.net/lo-hong-trong-lap-luan-cua-my-khi-tan-cong-cuba-5161271.html"
       },
       {
-       "id": "c88b02491860-5",
-       "t": "2026-12-29T12:11:33+00:00",
-       "title": "Hàn Quốc nói gần 400.000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/han-quoc-noi-gan-400-000-ho-so-chua-thong-tin-cua-nguoi-nuoc-ngoai-bi-ro-ri-5161564.html"
-      },
-      {
        "id": "4c58d708c951-15",
        "t": "2026-12-29T13:34:52+00:00",
        "title": "Vụ tập kích của Mỹ vào Havana qua bản đồ và hình ảnh",
@@ -440,6 +308,13 @@
        "url": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html"
       },
       {
+       "id": "28447dce943e",
+       "t": "2026-12-30T02:11:42+00:00",
+       "title": "Nga 'lần đầu tập kích Ukraine bằng tên lửa Kinzhal' sau hơn nửa năm",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-lan-dau-tap-kich-ukraine-bang-ten-lua-kinzhal-sau-hon-nua-nam-5161626.html"
+      },
+      {
        "id": "cf648ea03c11",
        "t": "2026-12-30T02:27:45+00:00",
        "title": "Việt Nam kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự vào Cuba",
@@ -454,13 +329,6 @@
        "url": "https://vnexpress.net/hoai-nghi-ve-chiec-uav-mau-cam-ma-ong-trump-goi-la-moi-de-doa-tu-cuba-5161665.html"
       },
       {
-       "id": "c833ce027e43",
-       "t": "2026-12-30T06:10:02+00:00",
-       "title": "Con gái lưu vong của Fidel Castro nói với BBC rằng Cuba phải có 'dân chủ bằng mọi giá'",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
-      },
-      {
        "id": "c88b02491860",
        "t": "2026-12-30T10:11:28+00:00",
        "title": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
@@ -468,25 +336,18 @@
        "url": "https://vnexpress.net/hon-100-chuyen-gia-luat-ky-thu-len-an-cuoc-tan-cong-vao-cuba-5161935.html"
       },
       {
-       "id": "c88b02491860-6",
-       "t": "2026-12-30T10:47:35+00:00",
-       "title": "Google cho biết mã AI tiên tiến bị đánh cắp trong vụ tấn công mạng ngày Giáng sinh",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+       "id": "3f42be1e2134",
+       "t": "2026-12-30T11:35:10+00:00",
+       "title": "Nga tập kích lớn vào Ukraine ngay trước lệnh ngừng bắn năm mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-tap-kich-lon-vao-ukraine-ngay-truoc-lenh-ngung-ban-nam-moi-5161983.html"
       },
       {
-       "id": "4a29f4e016f5",
+       "id": "0b7ff47e429b-10",
        "t": "2026-12-30T11:43:44+00:00",
-       "title": "Lãnh đạo Mỹ đưa ra những lý do gì cho các cuộc không kích Cuba?",
+       "title": "Các nhà lãnh đạo Mỹ đưa ra lý do gì cho các cuộc tấn công vào Cuba?",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "d93e851ff8b9",
-       "t": "2026-12-30T12:00:00+00:00",
-       "title": "Phe Dân chủ vạch lại 'hành động 100 giờ' sau vụ Mỹ tập kích Cuba",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/phe-dan-chu-vach-lai-hanh-dong-100-gio-sau-vu-my-tap-kich-cuba-5161654.html"
       },
       {
        "id": "7f23d9b20902",
@@ -496,13 +357,6 @@
        "url": "https://vnexpress.net/phe-dan-chu-vach-lai-ke-hoach-hanh-dong-sau-vu-my-tap-kich-cuba-5161654.html"
       },
       {
-       "id": "8f5a86bb22e7",
-       "t": "2026-12-30T13:06:54+00:00",
-       "title": "Ông Kim tuyên bố củng cố năng lực hạt nhân sau khi Mỹ tập kích Cuba",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-kim-tuyen-bo-cung-co-nang-luc-hat-nhan-sau-khi-my-tap-kich-cuba-5161993.html"
-      },
-      {
        "id": "b76cafcc6847",
        "t": "2026-12-30T14:54:18+00:00",
        "title": "Chủ tịch Cuba: Chúng tôi không bao giờ đầu hàng",
@@ -510,18 +364,25 @@
        "url": "https://vnexpress.net/chu-tich-cuba-chung-toi-khong-bao-gio-dau-hang-5162018.html"
       },
       {
-       "id": "29f7d0f631e7",
-       "t": "2026-12-30T16:12:12+00:00",
-       "title": "Cuba 'sẽ không quỳ gối trước đế quốc', Tổng thống Díaz-Canel tuyên bố",
+       "id": "3f42be1e2134-2",
+       "t": "2026-12-30T16:25:19+00:00",
+       "title": "Nga và Ukraine thực hiện các cuộc tấn công chết người trước lệnh ngừng bắn năm mới",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "1c25f683d72c",
-       "t": "2026-12-30T19:59:03+00:00",
-       "title": "Xem: Thực địa tại Cuba sau các cuộc không kích của Mỹ",
+       "id": "3f42be1e2134-1",
+       "t": "2026-12-30T18:33:47+00:00",
+       "title": "Người Ukraine hy vọng được nghỉ ngơi trước lệnh ngừng bắn năm mới",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "3f42be1e2134-3",
+       "t": "2026-12-30T23:00:00+00:00",
+       "title": "Chiến sự Nga - Ukraine năm 2026 qua 6 điểm chính",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chien-su-nga-ukraine-nam-2026-qua-6-diem-chinh-5161604.html"
       },
       {
        "id": "f5999b06c2b2",
@@ -536,6 +397,115 @@
        "title": "Truyền thông nhà nước Iran phát video dọa ám sát ông Trump",
        "source": "VnExpress - Thế giới",
        "url": "https://vnexpress.net/truyen-thong-nha-nuoc-iran-phat-video-doa-am-sat-ong-trump-5162062.html"
+      },
+      {
+       "id": "14771a0a1233",
+       "t": "2026-12-31T01:06:38+00:00",
+       "title": "Tổng thống Panama sửa lời ông Trump giữa họp thượng đỉnh",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tong-thong-panama-sua-loi-ong-trump-giua-hop-thuong-dinh-5162065.html"
+      },
+      {
+       "id": "bc691acd8b97",
+       "t": "2026-12-31T02:02:58+00:00",
+       "title": "Cuba bác tin 'đang đàm phán với Mỹ'",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/cuba-bac-tin-dang-dam-phan-voi-my-5162081.html"
+      },
+      {
+       "id": "f78f1c218c6a",
+       "t": "2026-12-31T04:16:02+00:00",
+       "title": "Những người Cuba ở nước ngoài sẵn sàng trở về bảo vệ tổ quốc",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nhung-nguoi-cuba-o-nuoc-ngoai-san-sang-tro-ve-bao-ve-to-quoc-5162084.html"
+      },
+      {
+       "id": "b6d3d154f6b4",
+       "t": "2026-12-31T04:18:42+00:00",
+       "title": "Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-xem-xet-nghiem-tuc-kha-nang-tap-kich-lon-vao-iran-5162138.html"
+      },
+      {
+       "id": "b5c07b3c4051",
+       "t": "2026-12-31T07:12:18+00:00",
+       "title": "Doanh nhân gốc Nga đứng sau loại tên lửa giúp Ukraine tập kích cầu Crimea",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/doanh-nhan-goc-nga-dung-sau-loai-ten-lua-giup-ukraine-tap-kich-cau-crimea-5147960.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Cuba 'sẽ không quỳ gối trước đế quốc', Tổng thống Díaz-Canel tuyên bố",
+     "summary": "Tổng thống Cuba đưa ra tuyên bố cứng rắn hai ngày sau khi quân đội Mỹ tấn công một xưởng đóng tàu ở Havana.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "c833ce027e43",
+       "t": "2026-12-30T06:10:02+00:00",
+       "title": "Con gái lưu vong của Fidel Castro nói với BBC rằng Cuba phải có 'dân chủ bằng mọi giá'",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "4a29f4e016f5",
+       "t": "2026-12-30T11:43:44+00:00",
+       "title": "Lãnh đạo Mỹ đưa ra những lý do gì cho các cuộc không kích Cuba?",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "c833ce027e43-3",
+       "t": "2026-12-30T12:00:00+00:00",
+       "title": "Phe Dân chủ vạch lại 'hành động 100 giờ' sau vụ Mỹ tập kích Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/phe-dan-chu-vach-lai-hanh-dong-100-gio-sau-vu-my-tap-kich-cuba-5161654.html"
+      },
+      {
+       "id": "29f7d0f631e7-1",
+       "t": "2026-12-30T13:06:54+00:00",
+       "title": "Ông Kim tuyên bố củng cố năng lực hạt nhân sau khi Mỹ tập kích Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-kim-tuyen-bo-cung-co-nang-luc-hat-nhan-sau-khi-my-tap-kich-cuba-5161993.html"
+      },
+      {
+       "id": "29f7d0f631e7",
+       "t": "2026-12-30T16:12:12+00:00",
+       "title": "Cuba 'sẽ không quỳ gối trước đế quốc', Tổng thống Díaz-Canel tuyên bố",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "1c25f683d72c",
+       "t": "2026-12-30T19:59:03+00:00",
+       "title": "Xem: Thực địa tại Cuba sau các cuộc không kích của Mỹ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga có hiệu lực",
+     "summary": "Lệnh hưu chiến nhân dịp năm mới kéo dài đến tối ngày 1 tháng 1 diễn ra sau các cuộc tấn công gây chết người từ cả hai phía.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "201de138a446",
+       "t": "2026-12-31T06:49:42+00:00",
+       "title": "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga có hiệu lực",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -557,7 +527,7 @@
        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Ông Netanyahu 'trì hoãn rời nhà công vụ' của Thủ tướng",
@@ -579,8 +549,8 @@
      "important": false
     },
     {
-     "title": "Tình báo Israel 'lo ngại biểu tình biến thành nổi dậy toàn diện'",
-     "summary": "Giới chức tình báo Israel lo ngại các cuộc biểu tình chống chính phủ biến thành bất tuân bạo lực và nổi dậy toàn diện.",
+     "title": "Bước chuyển tạo vị thế 'vượt kỳ vọng' của ngoại giao Việt Nam năm 2026",
+     "summary": "Ngoại giao Việt Nam năm 2026 tạo bước chuyển vượt kỳ vọng nhờ mở rộng đối tác và chủ động kết nối, định hình nghị sự quốc tế.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -588,64 +558,32 @@
      ],
      "items": [
       {
-       "id": "5df497274379",
-       "t": "2026-12-30T07:54:34+00:00",
-       "title": "Tình báo Israel 'lo ngại biểu tình biến thành nổi dậy toàn diện'",
+       "id": "7c5044124504",
+       "t": "2026-12-28T23:00:00+00:00",
+       "title": "6 sự kiện định hình thế giới năm 2026",
        "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tinh-bao-israel-lo-ngai-bieu-tinh-bien-thanh-noi-day-toan-dien-5161794.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Ông Zelensky thừa nhận Ukraine 'không kiểm soát được bầu trời'",
-     "summary": "Tổng thống Zelensky thừa nhận Ukraine có ưu thế trên mặt đất nhưng chưa kiểm soát được bầu trời và chưa bảo vệ được không phận trước Nga.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "c3124a565093",
-       "t": "2026-12-30T07:23:35+00:00",
-       "title": "Ông Zelensky thừa nhận Ukraine 'không kiểm soát được bầu trời'",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-zelensky-thua-nhan-ukraine-khong-kiem-soat-duoc-bau-troi-5161774.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-     "summary": "Donald Trump cho biết dự luật giới hạn xuất khẩu chip AI sẽ làm hỏng quan hệ với Trung Quốc nhưng ông vẫn để nó tiến triển mà không cần chữ ký.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "5fb0a309ed8f-1",
-       "t": "2026-12-28T00:33:07+00:00",
-       "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html"
+       "url": "https://vnexpress.net/6-su-kien-dinh-hinh-the-gioi-nam-2026-5159420.html"
       },
       {
-       "id": "5fb0a309ed8f",
-       "t": "2026-12-28T08:29:23+00:00",
-       "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+       "id": "93455c4f9119",
+       "t": "2026-12-30T22:00:00+00:00",
+       "title": "AI Mỹ, Trung Quốc trong cuộc đua thu hút người dùng Việt",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/ai-my-trung-quoc-trong-cuoc-dua-thu-hut-nguoi-dung-viet-5161131.html"
+      },
+      {
+       "id": "da8f8526da0f",
+       "t": "2026-12-31T07:25:38+00:00",
+       "title": "Bước chuyển tạo vị thế 'vượt kỳ vọng' của ngoại giao Việt Nam năm 2026",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/buoc-chuyen-tao-vi-the-vuot-ky-vong-cua-ngoai-giao-viet-nam-nam-2026-5161865.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Siêu thị lớn của Australia Woolworths cho biết vụ tấn công mạng khiến họ tổn thất 647 triệu USD",
-     "summary": "Nhà bán lẻ Woolworths của Australia phải đóng cửa trang web sau khi bị hacker tấn công hệ thống, gây thiệt hại 647 triệu USD.",
+     "title": "Trump ký đạo luật cấm xe hơi Trung Quốc khỏi thị trường Mỹ",
+     "summary": "Ông Trump đã ký đạo luật cấm xe hơi Trung Quốc khỏi thị trường Mỹ do lo ngại về an ninh quốc gia và việc làm.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -653,28 +591,47 @@
      ],
      "items": [
       {
-       "id": "b8248b618db0",
-       "t": "2026-12-31T01:52:39+00:00",
-       "title": "Siêu thị lớn của Australia Woolworths cho biết vụ tấn công mạng khiến họ tổn thất 647 triệu USD",
+       "id": "4cde75a1bd59",
+       "t": "2026-12-31T07:20:23+00:00",
+       "title": "Trump ký đạo luật cấm xe hơi Trung Quốc khỏi thị trường Mỹ",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Nhân viên quay phim của Al Jazeera thiệt mạng trong vụ tấn công bằng máyσ bay không người lái vào khách sạn ở Sudan",
+     "summary": "Nhân viên quay phim Al-Tayeb Hassan thiệt mạng trong vụ tấn công vào một khách sạn ở Sudan.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "1e6b3f29fffb",
+       "t": "2026-12-31T06:32:41+00:00",
+       "title": "Nhân viên quay phim của Al Jazeera thiệt mạng trong vụ tấn công bằng máyσ bay không người lái vào khách sạn ở Sudan",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": false
     }
    ],
-   "sig": "100|41|2026-12-31T01:52:39+00:00",
+   "sig": "92|37|2026-12-31T07:25:38+00:00",
    "ai": {
-    "overview": "Tình hình quốc tế ghi nhận nhiều căng thẳng xoay quanh các điểm nóng như chiến sự Nga - Ukraine, vụ Mỹ tập kích Cuba và các diễn biến chính trị nội bộ tại một số quốc gia. Lệnh ngừng bắn ngắn hạn đã được triển khai giữa Nga và Ukraine, trong khi vụ việc ở Cuba tiếp tục vấp phải nhiều phản ứng pháp lý và chính trị quốc tế.",
+    "overview": "Tình hình quốc tế ghi nhận nhiều diễn biến căng thẳng xoay quanh các điểm nóng xung đột và quan hệ ngoại giao. Nga và Ukraine thực hiện lệnh ngừng bắn 48 giờ sau các đợt tập kích quy mô lớn, trong khi căng thẳng giữa Mỹ và Cuba cùng Iran gia tăng đáng kể.",
     "points": [
-     "Lệnh ngừng bắn 48 giờ giữa Nga và Ukraine chính thức có hiệu lực nhân dịp năm mới sau các cuộc tấn công chết người từ hai phía.",
-     "Đảng Dân chủ tại Mỹ vạch ra kế hoạch hành động trong 100 giờ đầu kiểm soát quốc hội nhằm kiềm chế quyền lực quân sự sau vụ Mỹ tập kích Cuba.",
-     "Hơn 100 chuyên gia luật quốc tế tại Mỹ đã ký thư ngỏ lên án cuộc tập kích của Mỹ vào Cuba là vi phạm luật pháp quốc tế.",
-     "Nhà bán lẻ Woolworths của Australia thông báo phải chịu tổn thất 647 triệu USD sau khi hệ thống bị hacker tấn công."
+     "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga chính thức có hiệu lực sau các cuộc tấn công gây chết người từ cả hai phía.",
+     "Tổng thống Mỹ Trump đang xem xét nghiêm túc khả năng tập kích lớn vào Iran, trong khi truyền thông nhà nước Iran phát video dọa ám sát ông Trump.",
+     "Tổng thống Cuba tuyên bố không quỳ gối trước đế quốc sau khi quân đội Mỹ tấn công một xưởng đóng tàu ở Havana.",
+     "Ông Trump ký đạo luật cấm xe hơi Trung Quốc khỏi thị trường Mỹ do lo ngại về an ninh quốc gia và việc làm."
     ],
     "watch": [],
-    "updated": "2026-12-31T02:30:50.074555+00:00",
-    "sig": "100|41|2026-12-31T01:52:39+00:00",
+    "updated": "2026-12-31T08:52:35.478065+00:00",
+    "sig": "92|37|2026-12-31T07:25:38+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -682,122 +639,67 @@
    "id": "chien-su",
    "name": "Chiến sự - an ninh",
    "icon": "shield",
-   "count": 19,
-   "prev": 11,
-   "week": 73,
+   "count": 18,
+   "prev": 10,
+   "week": 75,
    "days": [
     15,
     10,
     7,
     9,
     8,
-    13,
-    11
+    12,
+    14
    ],
    "outlets": 2,
-   "important": 4,
+   "important": 5,
    "action": 0,
    "keywords": [
     [
      "tấn công",
-     10
+     11
     ],
     [
      "tên lửa",
-     5
+     6
     ],
     [
-     "cuộc tấn",
-     4
+     "ông trump",
+     5
     ],
     [
      "công cuba",
      4
     ],
     [
-     "ông trump",
+     "tập kích",
      4
     ],
     [
-     "cuộc kích",
-     3
+     "vụ tấn",
+     4
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 19 tin, tăng 73% so với hôm qua (11 tin).",
+    "Trong 24 giờ qua có 18 tin, tăng 80% so với hôm qua (10 tin).",
     "Cao hơn bình thường: trung bình 6 ngày trước là 10 tin mỗi ngày.",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Người Ukraine hy vọng được nghỉ ngơi trước lệnh ngừng bắn năm mới (2 báo).",
-    "Cụm từ xuất hiện nhiều: tấn công (10), tên lửa (5), cuộc tấn (4), công cuba (4)."
+    "Chuyện được nhiều báo đưa nhất: Nga tập kích lớn vào Ukraine ngay trước lệnh ngừng bắn năm mới (2 báo).",
+    "Cụm từ xuất hiện nhiều: tấn công (11), tên lửa (6), ông trump (5), công cuba (4)."
    ],
    "stories": [
     {
-     "title": "Người Ukraine hy vọng được nghỉ ngơi trước lệnh ngừng bắn năm mới",
-     "summary": "Nga và Ukraine đã trao đổi các cuộc tấn công chết người trước khi lệnh ngừng bắn kéo dài hai ngày có hiệu lực để đánh dấu năm mới. Theo VnExpress: Xung đột Ukraine bước sang năm 2026 với các cuộc tấn công bằng phương tiện không người lái quy mô lớn.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "Nga tập kích lớn vào Ukraine ngay trước lệnh ngừng bắn năm mới",
+     "summary": "Ukraine cho biết Nga phóng hàng trăm tên lửa, UAV tập kích quy mô lớn vào nước này, vài giờ trước khi lệnh ngừng bắn năm mới có hiệu lực.",
+     "impact": "Cần hành động",
+     "impact_reason": "Có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể (2 báo)",
      "outlets": [
       "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "3347062398b1-1",
-       "t": "2026-12-30T11:35:10+00:00",
-       "title": "Nga tập kích lớn vào Ukraine ngay trước lệnh ngừng bắn năm mới",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/nga-tap-kich-lon-vao-ukraine-ngay-truoc-lenh-ngung-ban-nam-moi-5161983.html"
-      },
-      {
-       "id": "afc08a7ef38f",
-       "t": "2026-12-30T16:25:19+00:00",
-       "title": "Nga và Ukraine thực hiện các cuộc tấn công chết người trước lệnh ngừng bắn năm mới",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "3347062398b1",
-       "t": "2026-12-30T18:33:47+00:00",
-       "title": "Người Ukraine hy vọng được nghỉ ngơi trước lệnh ngừng bắn năm mới",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "201de138a446",
-       "t": "2026-12-30T21:03:27+00:00",
-       "title": "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga có hiệu lực",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "8fdcb016c003",
-       "t": "2026-12-30T23:00:00+00:00",
-       "title": "Chiến sự Nga - Ukraine năm 2026 qua 6 điểm chính",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/chien-su-nga-ukraine-nam-2026-qua-6-diem-chinh-5161604.html"
-      }
-     ],
-     "important": true
-    },
-    {
-     "title": "Tổng thống Trump - Putin điện đàm về Cuba, Ukraine",
-     "summary": "Điện Kremlin cho biết ông Putin đã chuyển tới ông Trump những lập trường của Chủ tịch Cuba Miguel Diaz-Canel. Theo BBC: Tổng thống Cuba đưa ra tuyên bố cứng rắn hai ngày sau khi quân đội Mỹ tấn công một xưởng đóng tàu ở Havana.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "555c39123b0d",
-       "t": "2026-12-28T04:06:33+00:00",
-       "title": "Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html"
-      },
-      {
-       "id": "4c58d708c951-11",
+       "id": "4c58d708c951-13",
        "t": "2026-12-28T08:57:02+00:00",
        "title": "Trận địa S-400 bảo vệ Moskva lộ diện trên ảnh vệ tinh",
        "source": "VnExpress - Thế giới",
@@ -825,7 +727,7 @@
        "url": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-hoat-dong-quan-su-nham-vao-cuba-5161211.html"
       },
       {
-       "id": "4c58d708c951-9",
+       "id": "4c58d708c951-11",
        "t": "2026-12-28T14:04:33+00:00",
        "title": "Đại sứ Cuba tại Việt Nam lên án cuộc tập kích của Mỹ vào Havana",
        "source": "VnExpress - Thế giới",
@@ -846,18 +748,18 @@
        "url": "https://vnexpress.net/lo-hong-trong-lap-luan-cua-my-khi-tan-cong-cuba-5161271.html"
       },
       {
-       "id": "c88b02491860-3",
-       "t": "2026-12-29T12:11:33+00:00",
-       "title": "Hàn Quốc nói gần 400.000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/han-quoc-noi-gan-400-000-ho-so-chua-thong-tin-cua-nguoi-nuoc-ngoai-bi-ro-ri-5161564.html"
-      },
-      {
-       "id": "4c58d708c951-10",
+       "id": "4c58d708c951-12",
        "t": "2026-12-29T13:34:52+00:00",
        "title": "Vụ tập kích của Mỹ vào Havana qua bản đồ và hình ảnh",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "28447dce943e",
+       "t": "2026-12-30T02:11:42+00:00",
+       "title": "Nga 'lần đầu tập kích Ukraine bằng tên lửa Kinzhal' sau hơn nửa năm",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-lan-dau-tap-kich-ukraine-bang-ten-lua-kinzhal-sau-hon-nua-nam-5161626.html"
       },
       {
        "id": "cf648ea03c11",
@@ -874,12 +776,81 @@
        "url": "https://vnexpress.net/hon-100-chuyen-gia-luat-ky-thu-len-an-cuoc-tan-cong-vao-cuba-5161935.html"
       },
       {
-       "id": "c88b02491860-4",
-       "t": "2026-12-30T10:47:35+00:00",
-       "title": "Google cho biết mã AI tiên tiến bị đánh cắp trong vụ tấn công mạng ngày Giáng sinh",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+       "id": "3f42be1e2134",
+       "t": "2026-12-30T11:35:10+00:00",
+       "title": "Nga tập kích lớn vào Ukraine ngay trước lệnh ngừng bắn năm mới",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/nga-tap-kich-lon-vao-ukraine-ngay-truoc-lenh-ngung-ban-nam-moi-5161983.html"
       },
+      {
+       "id": "0b7ff47e429b-9",
+       "t": "2026-12-30T11:43:44+00:00",
+       "title": "Các nhà lãnh đạo Mỹ đưa ra lý do gì cho các cuộc tấn công vào Cuba?",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "3f42be1e2134-2",
+       "t": "2026-12-30T16:25:19+00:00",
+       "title": "Nga và Ukraine thực hiện các cuộc tấn công chết người trước lệnh ngừng bắn năm mới",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "3f42be1e2134-1",
+       "t": "2026-12-30T18:33:47+00:00",
+       "title": "Người Ukraine hy vọng được nghỉ ngơi trước lệnh ngừng bắn năm mới",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "id": "3f42be1e2134-3",
+       "t": "2026-12-30T23:00:00+00:00",
+       "title": "Chiến sự Nga - Ukraine năm 2026 qua 6 điểm chính",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/chien-su-nga-ukraine-nam-2026-qua-6-diem-chinh-5161604.html"
+      },
+      {
+       "id": "f5999b06c2b2",
+       "t": "2026-12-30T23:46:00+00:00",
+       "title": "Tổng thống Trump - Putin điện đàm về Cuba, Ukraine",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/tong-thong-trump-putin-dien-dam-ve-cuba-ukraine-5162058.html"
+      },
+      {
+       "id": "72c2ef75bcca",
+       "t": "2026-12-31T00:06:31+00:00",
+       "title": "Truyền thông nhà nước Iran phát video dọa ám sát ông Trump",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/truyen-thong-nha-nuoc-iran-phat-video-doa-am-sat-ong-trump-5162062.html"
+      },
+      {
+       "id": "b6d3d154f6b4",
+       "t": "2026-12-31T04:18:42+00:00",
+       "title": "Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/ong-trump-xem-xet-nghiem-tuc-kha-nang-tap-kich-lon-vao-iran-5162138.html"
+      },
+      {
+       "id": "b5c07b3c4051",
+       "t": "2026-12-31T07:12:18+00:00",
+       "title": "Doanh nhân gốc Nga đứng sau loại tên lửa giúp Ukraine tập kích cầu Crimea",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/doanh-nhan-goc-nga-dung-sau-loai-ten-lua-giup-ukraine-tap-kich-cau-crimea-5147960.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Cuba 'sẽ không quỳ gối trước đế quốc', Tổng thống Díaz-Canel tuyên bố",
+     "summary": "Tổng thống Cuba đưa ra tuyên bố cứng rắn hai ngày sau khi quân đội Mỹ tấn công một xưởng đóng tàu ở Havana.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
       {
        "id": "4a29f4e016f5",
        "t": "2026-12-30T11:43:44+00:00",
@@ -888,7 +859,7 @@
        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
       },
       {
-       "id": "8f5a86bb22e7",
+       "id": "29f7d0f631e7-1",
        "t": "2026-12-30T13:06:54+00:00",
        "title": "Ông Kim tuyên bố củng cố năng lực hạt nhân sau khi Mỹ tập kích Cuba",
        "source": "VnExpress - Thế giới",
@@ -907,20 +878,25 @@
        "title": "Xem: Thực địa tại Cuba sau các cuộc không kích của Mỹ",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
-      },
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga có hiệu lực",
+     "summary": "Lệnh hưu chiến nhân dịp năm mới kéo dài đến tối ngày 1 tháng 1 diễn ra sau các cuộc tấn công gây chết người từ cả hai phía.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
       {
-       "id": "f5999b06c2b2",
-       "t": "2026-12-30T23:46:00+00:00",
-       "title": "Tổng thống Trump - Putin điện đàm về Cuba, Ukraine",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/tong-thong-trump-putin-dien-dam-ve-cuba-ukraine-5162058.html"
-      },
-      {
-       "id": "72c2ef75bcca",
-       "t": "2026-12-31T00:06:31+00:00",
-       "title": "Truyền thông nhà nước Iran phát video dọa ám sát ông Trump",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/truyen-thong-nha-nuoc-iran-phat-video-doa-am-sat-ong-trump-5162062.html"
+       "id": "201de138a446",
+       "t": "2026-12-31T06:49:42+00:00",
+       "title": "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga có hiệu lực",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -942,7 +918,45 @@
        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "important": true
+     "important": false
+    },
+    {
+     "title": "Nhân viên quay phim của Al Jazeera thiệt mạng trong vụ tấn công bằng máyσ bay không người lái vào khách sạn ở Sudan",
+     "summary": "Nhân viên quay phim Al-Tayeb Hassan thiệt mạng trong vụ tấn công vào một khách sạn ở Sudan.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "BBC"
+     ],
+     "items": [
+      {
+       "id": "1e6b3f29fffb",
+       "t": "2026-12-31T06:32:41+00:00",
+       "title": "Nhân viên quay phim của Al Jazeera thiệt mạng trong vụ tấn công bằng máyσ bay không người lái vào khách sạn ở Sudan",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Công cụ AI đứng sau loạt vụ tấn công mạng toàn cầu",
+     "summary": "Phần mềm Artex vốn dùng cho hệ thống mạng an toàn đang đứng sau loạt vụ tấn công mạng toàn cầu.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "4474d0efe6f2",
+       "t": "2026-12-31T05:00:00+00:00",
+       "title": "Công cụ AI đứng sau loạt vụ tấn công mạng toàn cầu",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/cong-cu-ai-dung-sau-loat-vu-tan-cong-mang-toan-cau-5161985.html"
+      }
+     ],
+     "important": false
     },
     {
      "title": "Tình báo Israel 'lo ngại biểu tình biến thành nổi dậy toàn diện'",
@@ -981,78 +995,23 @@
       }
      ],
      "important": false
-    },
-    {
-     "title": "Siêu thị lớn của Australia Woolworths cho biết vụ tấn công mạng khiến họ tổn thất 647 triệu USD",
-     "summary": "Nhà bán lẻ Woolworths của Australia phải đóng cửa trang web sau khi bị hacker tấn công hệ thống, gây thiệt hại 647 triệu USD.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "b8248b618db0",
-       "t": "2026-12-31T01:52:39+00:00",
-       "title": "Siêu thị lớn của Australia Woolworths cho biết vụ tấn công mạng khiến họ tổn thất 647 triệu USD",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Máy bay quân sự lao vào nhà dân, bốc cháy dữ dội",
-     "summary": "Một máy bay quân sự đã lao khỏi đường băng tại thành phố Cuenca, đâm vào nhà dân và bốc cháy dữ dội.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "0a94e638f23d",
-       "t": "2026-12-31T01:20:31+00:00",
-       "title": "Máy bay quân sự lao vào nhà dân, bốc cháy dữ dội",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/may-bay-quan-su-lao-vao-nha-dan-boc-chay-du-doi-5162069.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Quyền lực ngầm của Elon Musk trong chiến sự Ukraine",
-     "summary": "Elon Musk có sức tác động mạnh mẽ tới chiến sự Ukraine nhờ kiểm soát hệ thống Starlink.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "8d6c9550f338",
-       "t": "2026-12-30T22:00:00+00:00",
-       "title": "Quyền lực ngầm của Elon Musk trong chiến sự Ukraine",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/quyen-luc-ngam-cua-elon-musk-trong-chien-su-ukraine-5161716.html"
-      }
-     ],
-     "important": false
     }
    ],
-   "sig": "38|19|2026-12-31T01:52:39+00:00",
+   "sig": "37|18|2026-12-31T07:12:18+00:00",
    "ai": {
-    "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều diễn biến căng thẳng liên quan đến các cuộc xung đột và tập kích quân sự tại nhiều khu vực. Nga và Ukraine bước vào lệnh ngừng bắn tạm thời trong dịp năm mới sau các đợt giao tranh đẫm máu.",
+    "overview": "Tình hình chiến sự và an ninh toàn cầu ghi nhận nhiều diễn biến căng thẳng với các cuộc tập kích quy mô lớn tại điểm nóng Ukraine và các hành động quân sự từ phía Mỹ nhằm vào Cuba. Bên cạnh đó, các mối đe dọa an ninh mạng và căng thẳng tại Trung Đông tiếp tục thu hút sự quan tâm lớn.",
     "points": [
-     "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Nga và Ukraine chính thức có hiệu lực nhân dịp năm mới sau các cuộc tấn công gây thương vong từ cả hai phía.",
-     "Tổng thống Cuba Miguel Diaz-Canel tuyên bố cứng rắn sau khi quân đội Mỹ tiến hành các cuộc không kích và tập kích vào xưởng đóng tàu tại Havana.",
-     "Hơn 100 học giả luật quốc tế tại Mỹ đã ký thư ngỏ tuyên bố cuộc tập kích của Mỹ nhằm vào Cuba vi phạm luật pháp quốc tế.",
-     "Truyền thông nhà nước Iran phát sóng video mô phỏng cảnh ám sát Tổng thống Trump nhằm đưa ra những lời đe dọa căng thẳng.",
-     "Giới chức tình báo Israel lo ngại các cuộc biểu tình chống chính phủ có nguy cơ biến thành bất tuân bạo lực và nổi dậy toàn diện."
+     "Nga thực hiện tập kích lớn bằng hàng trăm tên lửa và UAV vào Ukraine ngay trước khi lệnh ngừng bắn năm mới có hiệu lực.",
+     "Mỹ tiến hành không kích nhằm vào một xưởng đóng tàu và cơ sở tại Havana, vấp phải sự lên án mạnh mẽ từ phía Cuba và nhiều chuyên gia luật.",
+     "Tổng thống Mỹ Trump đang xem xét khả năng thực hiện chiến dịch tập kích lớn vào Iran, trong khi truyền thông nhà nước Iran phát video dọa ám sát ông.",
+     "Nhà bán lẻ Woolworths tại Australia chịu thiệt hại lớn 647 triệu USD sau một vụ tấn công mạng khiến hệ thống bị đình trệ."
     ],
-    "watch": [],
-    "updated": "2026-12-31T02:30:50.074555+00:00",
-    "sig": "38|19|2026-12-31T01:52:39+00:00",
+    "watch": [
+     "Theo dõi diễn biến thực thi của lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga kéo dài đến tối ngày 1 tháng 1.",
+     "Theo dõi các bước đi tiếp theo của Tổng thống Mỹ Trump liên quan đến khả năng tập kích lớn vào Iran."
+    ],
+    "updated": "2026-12-31T08:52:35.478065+00:00",
+    "sig": "37|18|2026-12-31T07:12:18+00:00",
     "model": "gemini-3.5-flash-lite"
    }
   },
@@ -1060,8 +1019,8 @@
    "id": "xang-dau",
    "name": "Xăng dầu - năng lượng",
    "icon": "local_gas_station",
-   "count": 4,
-   "prev": 4,
+   "count": 2,
+   "prev": 6,
    "week": 11,
    "days": [
     2,
@@ -1073,7 +1032,7 @@
     1
    ],
    "outlets": 1,
-   "important": 1,
+   "important": 0,
    "action": 0,
    "keywords": [
     [
@@ -1086,7 +1045,7 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 4 tin, tương đương hôm qua (4 tin).",
+    "Trong 24 giờ qua có 2 tin, giảm 67% so với hôm qua (6 tin).",
     "Cụm từ xuất hiện nhiều: tổng thống (2), điện đàm (2)."
    ],
    "stories": [
@@ -1133,7 +1092,7 @@
        "url": "https://vnexpress.net/tp-hcm-dua-them-211-xe-buyt-dien-vao-hoat-dong-5161766.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Trung Quốc có thể đã mua máy bay tiếp dầu Nga",
@@ -1231,15 +1190,15 @@
      "important": false
     }
    ],
-   "sig": "8|4|2026-12-30T23:46:00+00:00",
+   "sig": "8|2|2026-12-30T23:46:00+00:00",
    "ai": null
   },
   {
    "id": "xay-dung",
    "name": "Xây dựng - bất động sản",
    "icon": "apartment",
-   "count": 2,
-   "prev": 6,
+   "count": 0,
+   "prev": 8,
    "week": 20,
    "days": [
     4,
@@ -1250,7 +1209,7 @@
     6,
     0
    ],
-   "outlets": 2,
+   "outlets": 0,
    "important": 0,
    "action": 0,
    "keywords": [
@@ -1280,53 +1239,9 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 2 tin, giảm 67% so với hôm qua (6 tin).",
-    "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây (2 báo).",
-    "Cụm từ xuất hiện nhiều: cao tốc (4), tp hcm (4), hcm trung (3), sân bay (3)."
+    "Hôm nay chưa có tin nào thuộc mảng này."
    ],
    "stories": [
-    {
-     "title": "Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây",
-     "summary": "Miền Tây xây dựng tổ hợp công nghiệp công nghệ số đầu tiên với vốn đầu tư hơn 2.100 tỷ đồng, tập trung vào trí tuệ nhân tạo, robot, chip bán dẫn và trung tâm dữ liệu.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
-     "outlets": [
-      "BBC",
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "6b92582ec66a-2",
-       "t": "2026-12-29T12:10:55+00:00",
-       "title": "Bị phạt 12,5 triệu đồng vì tung tin Sa Pa có tuyết",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/bi-phat-12-5-trieu-dong-vi-tung-tin-sa-pa-co-tuyet-5161571.html"
-      },
-      {
-       "id": "6b92582ec66a",
-       "t": "2026-12-30T06:51:45+00:00",
-       "title": "Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/xay-dung-to-hop-cong-nghiep-cong-nghe-so-dau-tien-o-mien-tay-5161780.html"
-      },
-      {
-       "id": "6b92582ec66a-3",
-       "t": "2026-12-30T07:09:20+00:00",
-       "title": "Cáo buộc AI chống lại nhà văn Úc đoạt giải khiến tạp chí gỡ bỏ các câu chuyện",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "6b92582ec66a-1",
-       "t": "2026-12-30T12:00:00+00:00",
-       "title": "Alexandr Wang xin lỗi vì nói con người 'ngu ngốc'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/alexandr-wang-xin-loi-vi-noi-con-nguoi-ngu-ngoc-5161910.html"
-      }
-     ],
-     "important": true
-    },
     {
      "title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
      "summary": "Xe tải và ô tô 5 chỗ liên tục tạt đầu và lấn làn khẩn cấp trên cao tốc TP HCM - Trung Lương.",
@@ -1356,6 +1271,25 @@
        "title": "Xe tải chèn ôtô 7 chỗ trên cao tốc TP HCM - Trung Lương",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/xe-tai-chen-oto-7-cho-tren-cao-toc-tp-hcm-trung-luong-5161550.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây",
+     "summary": "Miền Tây xây dựng tổ hợp công nghiệp công nghệ số đầu tiên với vốn đầu tư hơn 2.100 tỷ đồng, tập trung vào trí tuệ nhân tạo, robot, chip bán dẫn và trung tâm dữ liệu.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "6b92582ec66a",
+       "t": "2026-12-30T06:51:45+00:00",
+       "title": "Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/xay-dung-to-hop-cong-nghiep-cong-nghe-so-dau-tien-o-mien-tay-5161780.html"
       }
      ],
      "important": false
@@ -1470,24 +1404,24 @@
      "important": false
     }
    ],
-   "sig": "11|2|2026-12-30T06:51:45+00:00",
+   "sig": "11|0|2026-12-30T06:51:45+00:00",
    "ai": null
   },
   {
    "id": "cong-nghe",
    "name": "Công nghệ",
    "icon": "memory",
-   "count": 9,
-   "prev": 2,
-   "week": 35,
+   "count": 7,
+   "prev": 7,
+   "week": 39,
    "days": [
     9,
     5,
     3,
     6,
     2,
-    9,
-    1
+    10,
+    4
    ],
    "outlets": 2,
    "important": 0,
@@ -1498,96 +1432,53 @@
      4
     ],
     [
-     "đầu tiên",
-     2
-    ],
-    [
      "ứng dụng",
      2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 9 tin, tăng 350% so với hôm qua (2 tin).",
-    "Cao hơn bình thường: trung bình 6 ngày trước là 6 tin mỗi ngày.",
+    "Trong 24 giờ qua có 7 tin, tương đương hôm qua (7 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây (2 báo).",
-    "Cụm từ xuất hiện nhiều: công nghệ (4), đầu tiên (2), ứng dụng (2)."
+    "Cụm từ xuất hiện nhiều: công nghệ (4), ứng dụng (2)."
    ],
    "stories": [
     {
-     "title": "Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây",
-     "summary": "Miền Tây xây dựng tổ hợp công nghiệp công nghệ số đầu tiên với vốn đầu tư hơn 2.100 tỷ đồng, tập trung vào trí tuệ nhân tạo, robot, chip bán dẫn và trung tâm dữ liệu.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "Năm biến động giá của thị trường smartphone Việt Nam",
+     "summary": "Thị trường smartphone Việt Nam có nhiều biến động về giá và cấu hình, trong đó dòng máy giá rẻ vắng bóng.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "6b92582ec66a-2",
-       "t": "2026-12-29T12:10:55+00:00",
-       "title": "Bị phạt 12,5 triệu đồng vì tung tin Sa Pa có tuyết",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/bi-phat-12-5-trieu-dong-vi-tung-tin-sa-pa-co-tuyet-5161571.html"
-      },
-      {
-       "id": "b8c3342a1022",
-       "t": "2026-12-30T04:48:08+00:00",
-       "title": "AI 'khuấy đảo' làng sách quốc tế 2026",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/ai-khuay-dao-lang-sach-quoc-te-2026-5161288.html"
-      },
-      {
-       "id": "6b92582ec66a",
-       "t": "2026-12-30T06:51:45+00:00",
-       "title": "Xây dựng tổ hợp công nghiệp công nghệ số đầu tiên ở miền Tây",
+       "id": "2f6d25ab2604",
+       "t": "2026-12-31T04:00:00+00:00",
+       "title": "Năm biến động giá của thị trường smartphone Việt Nam",
        "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/xay-dung-to-hop-cong-nghiep-cong-nghe-so-dau-tien-o-mien-tay-5161780.html"
-      },
-      {
-       "id": "6b92582ec66a-3",
-       "t": "2026-12-30T07:09:20+00:00",
-       "title": "Cáo buộc AI chống lại nhà văn Úc đoạt giải khiến tạp chí gỡ bỏ các câu chuyện",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "id": "6b92582ec66a-1",
-       "t": "2026-12-30T12:00:00+00:00",
-       "title": "Alexandr Wang xin lỗi vì nói con người 'ngu ngốc'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/alexandr-wang-xin-loi-vi-noi-con-nguoi-ngu-ngoc-5161910.html"
+       "url": "https://vnexpress.net/nam-bien-dong-gia-cua-thi-truong-smartphone-viet-nam-5155130.html"
       }
      ],
      "important": true
     },
     {
-     "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-     "summary": "Donald Trump cho biết dự luật giới hạn xuất khẩu chip AI sẽ làm hỏng quan hệ với Trung Quốc nhưng ông vẫn để nó tiến triển mà không cần chữ ký.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "Samsung giới thiệu ba thiết bị gia dụng Bespoke AI tại CES 2027",
+     "summary": "Samsung giới thiệu tủ lạnh Bespoke AI SpaceMax, máy giặt sấy và lò nướng tích hợp camera AI tại CES 2027.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC",
       "VnExpress"
      ],
      "items": [
       {
-       "id": "5fb0a309ed8f-1",
-       "t": "2026-12-28T00:33:07+00:00",
-       "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html"
-      },
-      {
-       "id": "5fb0a309ed8f",
-       "t": "2026-12-28T08:29:23+00:00",
-       "title": "Trump nói ông sẽ không ký dự luật đặt giới hạn chặt chẽ đối với xuất khẩu chip AI",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+       "id": "e67201279c44",
+       "t": "2026-12-31T06:00:00+00:00",
+       "title": "Samsung giới thiệu ba thiết bị gia dụng Bespoke AI tại CES 2027",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/samsung-gioi-thieu-ba-thiet-bi-gia-dung-bespoke-ai-tai-ces-2027-5162228.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "VinMotion nhận giải thưởng nhờ công nghệ điều khiển robot xuyên lục địa",
@@ -1616,21 +1507,14 @@
      "important": false
     },
     {
-     "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
-     "summary": "Phó thủ tướng Hồ Quốc Dũng yêu cầu tháo gỡ vướng mắc để nhà nước đặt hàng đầu tiên cho sản phẩm công nghệ nội địa tại Diễn đàn kinh tế số Việt Nam 2026.",
+     "title": "'Lấy hiệu quả ứng dụng làm thước đo các nghiên cứu năng lượng hạt nhân'",
+     "summary": "Thứ trưởng Khoa học và Công nghệ Lê Xuân Định đề nghị Viện Năng lượng nguyên tử Việt Nam lấy sản phẩm và hiệu quả ứng dụng làm thước đo nghiên cứu.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
       "VnExpress"
      ],
      "items": [
-      {
-       "id": "d937e99a2778",
-       "t": "2026-12-28T05:42:57+00:00",
-       "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/pho-thu-tuong-khong-the-de-cong-nghe-viet-lam-ra-lai-di-nhap-khau-5160995.html"
-      },
       {
        "id": "34cdb44eccbb",
        "t": "2026-12-30T02:00:06+00:00",
@@ -1642,8 +1526,8 @@
      "important": false
     },
     {
-     "title": "Hãng chip nhớ CXMT thoát 'danh sách đen' của Lầu Năm Góc",
-     "summary": "Mỹ đã loại nhà sản xuất chip nhớ CXMT ra khỏi danh sách đen của Lầu Năm Góc.",
+     "title": "Thế giới công nghệ 2026 qua những thuật ngữ gây sốt",
+     "summary": "Đốt token, quá tải não hay mất việc vì AI nằm trong số những vấn đề được phản ánh qua loạt thuật ngữ công nghệ nổi lên trong năm nay.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1651,11 +1535,11 @@
      ],
      "items": [
       {
-       "id": "df29fc4e9dc6",
-       "t": "2026-12-29T04:38:49+00:00",
-       "title": "Hãng chip nhớ CXMT thoát 'danh sách đen' của Lầu Năm Góc",
+       "id": "159d92efd23c",
+       "t": "2026-12-31T02:00:00+00:00",
+       "title": "Thế giới công nghệ 2026 qua những thuật ngữ gây sốt",
        "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/hang-chip-nho-cxmt-thoat-danh-sach-den-cua-lau-nam-goc-5161358.html"
+       "url": "https://vnexpress.net/the-gioi-cong-nghe-2026-qua-nhung-thuat-ngu-gay-sot-5161610.html"
       }
      ],
      "important": false
@@ -1718,7 +1602,7 @@
      "important": false
     }
    ],
-   "sig": "16|9|2026-12-30T17:00:00+00:00",
+   "sig": "16|7|2026-12-31T06:00:00+00:00",
    "ai": {
     "overview": "Mảng công nghệ ghi nhận nhiều biến động trong các ngày gần đây với 41 tin, trong đó có các bước tiến lớn về trí tuệ nhân tạo, sự dịch chuyển nhân sự và các thách thức từ thị trường phần cứng. Các thông tin nổi bật xoay quanh các thành tựu của OpenAI, những cảnh báo rủi ro về AI và các dự án đầu tư hạ tầng dữ liệu.",
     "points": [
@@ -1739,7 +1623,7 @@
    "icon": "gavel",
    "count": 4,
    "prev": 1,
-   "week": 9,
+   "week": 10,
    "days": [
     0,
     1,
@@ -1747,7 +1631,7 @@
     1,
     2,
     3,
-    1
+    2
    ],
    "outlets": 2,
    "important": 1,
@@ -1761,7 +1645,6 @@
    "assessment": [
     "Trong 24 giờ qua có 4 tin, tăng 300% so với hôm qua (1 tin).",
     "2 báo cùng đưa tin về mảng này.",
-    "Chuyện được nhiều báo đưa nhất: Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba (2 báo).",
     "Cụm từ xuất hiện nhiều: chính sách (2)."
    ],
    "stories": [
@@ -1776,7 +1659,7 @@
      "items": [
       {
        "id": "201de138a446",
-       "t": "2026-12-30T21:03:27+00:00",
+       "t": "2026-12-31T06:49:42+00:00",
        "title": "Lệnh ngừng bắn 48 giờ lần thứ hai giữa Ukraine và Nga có hiệu lực",
        "source": "BBC - World",
        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
@@ -1785,35 +1668,20 @@
      "important": true
     },
     {
-     "title": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
-     "summary": "Hơn 100 học giả luật quốc tế tại Mỹ đã ký thư ngỏ tuyên bố cuộc tập kích của Mỹ nhằm vào Cuba vi phạm luật pháp quốc tế.",
-     "impact": "Nên biết",
-     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "title": "Trump ký đạo luật cấm xe hơi Trung Quốc khỏi thị trường Mỹ",
+     "summary": "Ông Trump đã ký đạo luật cấm xe hơi Trung Quốc khỏi thị trường Mỹ do lo ngại về an ninh quốc gia và việc làm.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
      "outlets": [
-      "BBC",
-      "VnExpress"
+      "BBC"
      ],
      "items": [
       {
-       "id": "c88b02491860-1",
-       "t": "2026-12-29T12:11:33+00:00",
-       "title": "Hàn Quốc nói gần 400.000 hồ sơ chứa thông tin của người nước ngoài bị rò rỉ",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/han-quoc-noi-gan-400-000-ho-so-chua-thong-tin-cua-nguoi-nuoc-ngoai-bi-ro-ri-5161564.html"
-      },
-      {
-       "id": "c88b02491860",
-       "t": "2026-12-30T10:11:28+00:00",
-       "title": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/hon-100-chuyen-gia-luat-ky-thu-len-an-cuoc-tan-cong-vao-cuba-5161935.html"
-      },
-      {
-       "id": "c88b02491860-2",
-       "t": "2026-12-30T10:47:35+00:00",
-       "title": "Google cho biết mã AI tiên tiến bị đánh cắp trong vụ tấn công mạng ngày Giáng sinh",
+       "id": "4cde75a1bd59",
+       "t": "2026-12-31T07:20:23+00:00",
+       "title": "Trump ký đạo luật cấm xe hơi Trung Quốc khỏi thị trường Mỹ",
        "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "important": true
@@ -1833,6 +1701,25 @@
        "title": "Ông Lê Hải Bình kiêm Hiệu trưởng Đại học Hành chính và Chính sách công",
        "source": "VnExpress - Thời sự",
        "url": "https://vnexpress.net/ong-le-hai-binh-kiem-hieu-truong-dai-hoc-hanh-chinh-va-chinh-sach-cong-5162030.html"
+      }
+     ],
+     "important": false
+    },
+    {
+     "title": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
+     "summary": "Hơn 100 học giả luật quốc tế tại Mỹ đã ký thư ngỏ tuyên bố cuộc tập kích của Mỹ nhằm vào Cuba vi phạm luật pháp quốc tế.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "c88b02491860",
+       "t": "2026-12-30T10:11:28+00:00",
+       "title": "Hơn 100 chuyên gia luật ký thư lên án cuộc tấn công vào Cuba",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/hon-100-chuyen-gia-luat-ky-thu-len-an-cuoc-tan-cong-vao-cuba-5161935.html"
       }
      ],
      "important": false
@@ -1895,7 +1782,7 @@
      "important": false
     }
    ],
-   "sig": "6|4|2026-12-30T21:03:27+00:00",
+   "sig": "7|4|2026-12-31T07:20:23+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng Pháp luật - chính sách ghi nhận các tin tức đáng chú ý về tình hình chính trị quốc tế, quy định pháp luật mới và các vấn đề tuân thủ chính sách tại nhiều nơi. Các sự kiện xoay quanh diễn biến lập pháp, hoạt động của chính phủ các nước và các vướng mắc thực tiễn trong nước.",
     "points": [
@@ -1917,9 +1804,9 @@
    "id": "doi-song",
    "name": "Đời sống",
    "icon": "diversity_3",
-   "count": 1,
-   "prev": 5,
-   "week": 14,
+   "count": 2,
+   "prev": 3,
+   "week": 15,
    "days": [
     3,
     2,
@@ -1927,7 +1814,7 @@
     1,
     5,
     1,
-    1
+    2
    ],
    "outlets": 1,
    "important": 0,
@@ -1942,6 +1829,10 @@
      3
     ],
     [
+     "lao động",
+     3
+    ],
+    [
      "tp hcm",
      3
     ],
@@ -1952,15 +1843,11 @@
     [
      "tốc tp",
      3
-    ],
-    [
-     "chèn ôtô",
-     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 1 tin, giảm 80% so với hôm qua (5 tin).",
-    "Cụm từ xuất hiện nhiều: cao tốc (3), hcm trung (3), tp hcm (3), trung lương (3)."
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (3 tin).",
+    "Cụm từ xuất hiện nhiều: cao tốc (3), hcm trung (3), lao động (3), tp hcm (3)."
    ],
    "stories": [
     {
@@ -1983,8 +1870,8 @@
      "important": false
     },
     {
-     "title": "Trường học Mỹ chật vật vì chi phí bảo hiểm y tế",
-     "summary": "Áp lực chi phí chăm sóc sức khỏe khiến nhiều học khu Mỹ thâm hụt ngân sách, buộc giáo viên phải chọn giữa bảo hiểm y tế và sinh hoạt phí.",
+     "title": "Công trường APEC Phú Quốc cần thêm 11.000 lao động",
+     "summary": "Công trường APEC Phú Quốc cần bổ sung khoảng 11.000 lao động, với mức hỗ trợ một triệu đồng mỗi ngày cho người làm xuyên Tết Nguyên đán.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -1992,11 +1879,11 @@
      ],
      "items": [
       {
-       "id": "92143b2689b5",
-       "t": "2026-12-31T01:00:00+00:00",
-       "title": "Trường học Mỹ chật vật vì chi phí bảo hiểm y tế",
-       "source": "VnExpress - Thế giới",
-       "url": "https://vnexpress.net/truong-hoc-my-chat-vat-vi-chi-phi-bao-hiem-y-te-5161279.html"
+       "id": "32aaf66847f7",
+       "t": "2026-12-31T08:16:15+00:00",
+       "title": "Công trường APEC Phú Quốc cần thêm 11.000 lao động",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/cong-truong-apec-phu-quoc-can-them-11-000-lao-dong-5162329.html"
       }
      ],
      "important": false
@@ -2054,6 +1941,25 @@
      "important": false
     },
     {
+     "title": "Trường học Mỹ chật vật vì chi phí bảo hiểm y tế",
+     "summary": "Áp lực chi phí chăm sóc sức khỏe khiến nhiều học khu Mỹ thâm hụt ngân sách, buộc giáo viên phải chọn giữa bảo hiểm y tế và sinh hoạt phí.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "92143b2689b5",
+       "t": "2026-12-31T01:00:00+00:00",
+       "title": "Trường học Mỹ chật vật vì chi phí bảo hiểm y tế",
+       "source": "VnExpress - Thế giới",
+       "url": "https://vnexpress.net/truong-hoc-my-chat-vat-vi-chi-phi-bao-hiem-y-te-5161279.html"
+      }
+     ],
+     "important": false
+    },
+    {
      "title": "Kỳ vọng lương của người lao động vượt sức doanh nghiệp",
      "summary": "Hơn 60% doanh nghiệp cho biết kỳ vọng lương của ứng viên vượt khả năng chi trả, trong khi một phần ba người chuyển việc bị giảm lương.",
      "impact": "Tham khảo",
@@ -2092,7 +1998,7 @@
      "important": false
     }
    ],
-   "sig": "8|1|2026-12-31T01:00:00+00:00",
+   "sig": "9|2|2026-12-31T08:16:15+00:00",
    "ai": {
     "overview": "Trong những ngày gần đây, mảng đời sống ghi nhận nhiều thông tin quan trọng về chính sách quản lý công chức, trợ cấp người có công, cùng các đề xuất mới liên quan đến xử lý vi phạm giao thông. Bên cạnh đó, tình hình giao thông trong nước và quốc tế cũng có những sự kiện đáng chú ý.",
     "points": [
@@ -2112,8 +2018,8 @@
    "id": "suc-khoe-giao-duc",
    "name": "Sức khỏe - giáo dục",
    "icon": "school",
-   "count": 3,
-   "prev": 3,
+   "count": 2,
+   "prev": 4,
    "week": 20,
    "days": [
     6,
@@ -2130,12 +2036,12 @@
    "keywords": [
     [
      "sinh viên",
-     3
+     2
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 3 tin, tương đương hôm qua (3 tin).",
-    "Cụm từ xuất hiện nhiều: sinh viên (3)."
+    "Trong 24 giờ qua có 2 tin, tương đương hôm qua (4 tin).",
+    "Cụm từ xuất hiện nhiều: sinh viên (2)."
    ],
    "stories": [
     {
@@ -2196,44 +2102,6 @@
      "important": false
     },
     {
-     "title": "Phong trào do sinh viên lãnh đạo tại Serbia tuyên bố giành chiến thắng trong cuộc bầu cử tổng thống",
-     "summary": "Ứng cử viên Radomir Saičić của danh sách sinh viên đã giành được 83,7% số phiếu theo dữ liệu sơ bộ từ CRTA.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "BBC"
-     ],
-     "items": [
-      {
-       "id": "1829b34c4596",
-       "t": "2026-12-28T03:10:33+00:00",
-       "title": "Phong trào do sinh viên lãnh đạo tại Serbia tuyên bố giành chiến thắng trong cuộc bầu cử tổng thống",
-       "source": "BBC - World",
-       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Kinh tế số Việt Nam chuyển dịch từ 'cài đặt' sang 'tạo giá trị thực'",
-     "summary": "Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng tập trung tháo gỡ rào cản và đo lường hiệu quả thực chất cho doanh nghiệp nhỏ.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "feafce7fb93b",
-       "t": "2026-12-28T02:38:34+00:00",
-       "title": "Kinh tế số Việt Nam chuyển dịch từ 'cài đặt' sang 'tạo giá trị thực'",
-       "source": "VnExpress - Số hóa",
-       "url": "https://vnexpress.net/kinh-te-so-viet-nam-chuyen-dich-tu-cai-dat-sang-tao-gia-tri-thuc-5160863.html"
-      }
-     ],
-     "important": false
-    },
-    {
      "title": "Bác sĩ dùng AI mổ nội soi, lấy u não qua đường mũi",
      "summary": "Bệnh viện Tâm Anh ứng dụng hệ thống nội soi có AI dẫn đường để lấy trọn khối u não qua đường mũi cho bệnh nhân.",
      "impact": "Tham khảo",
@@ -2289,45 +2157,64 @@
       }
      ],
      "important": false
+    },
+    {
+     "title": "Hơn 1.000 bệnh nhân khó khăn được hỗ trợ điều trị",
+     "summary": "Quỹ Hy vọng đã phê duyệt tài trợ hơn 29 tỷ đồng để hỗ trợ điều trị cho hơn 1.000 bệnh nhân có hoàn cảnh khó khăn trong năm 2026.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "d7ff754baf68",
+       "t": "2026-12-28T09:23:41+00:00",
+       "title": "Hơn 1.000 bệnh nhân khó khăn được hỗ trợ điều trị",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/hon-1-000-benh-nhan-kho-khan-duoc-ho-tro-dieu-tri-5161029.html"
+      }
+     ],
+     "important": false
     }
    ],
-   "sig": "10|3|2026-12-31T01:00:00+00:00",
+   "sig": "7|2|2026-12-31T01:00:00+00:00",
    "ai": null
   },
   {
    "id": "tin-khac",
    "name": "Tin khác",
    "icon": "inbox",
-   "count": 12,
-   "prev": 18,
-   "week": 146,
+   "count": 25,
+   "prev": 16,
+   "week": 163,
    "days": [
     28,
     28,
     27,
     25,
-    22,
-    13,
-    3
+    23,
+    14,
+    18
    ],
-   "outlets": 1,
+   "outlets": 2,
    "important": 0,
-   "action": 1,
+   "action": 2,
    "keywords": [
+    [
+     "hà nội",
+     4
+    ],
     [
      "tp hcm",
      4
     ],
     [
-     "hai khối",
+     "cán bộ",
      3
     ],
     [
-     "khối sắt",
-     3
-    ],
-    [
-     "nha trang",
+     "dịp tết",
      3
     ],
     [
@@ -2340,11 +2227,113 @@
     ]
    ],
    "assessment": [
-    "Trong 24 giờ qua có 12 tin, giảm 33% so với hôm qua (18 tin).",
-    "1 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
-    "Cụm từ xuất hiện nhiều: tp hcm (4), hai khối (3), khối sắt (3), nha trang (3)."
+    "Trong 24 giờ qua có 25 tin, tăng 56% so với hôm qua (16 tin).",
+    "2 báo cùng đưa tin về mảng này.",
+    "Chuyện được nhiều báo đưa nhất: Alexandr Wang xin lỗi vì nói con người 'ngu ngốc' (2 báo).",
+    "2 tin có ngày hiệu lực, mức phạt hoặc nghĩa vụ cụ thể, nên đọc kỹ.",
+    "Cụm từ xuất hiện nhiều: hà nội (4), tp hcm (4), cán bộ (3), dịp tết (3)."
    ],
    "stories": [
+    {
+     "title": "Xe nào bị cấm vào vùng phát thải thấp Hà Nội từ 1/1/2027?",
+     "summary": "Từ 1/1/2027, Hà Nội mở rộng vùng phát thải thấp lên 3,6 km2 và cấm một số loại xe không đạt chuẩn hoặc xe chạy xăng kinh doanh vận tải.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "8b1bc3eb7bbf",
+       "t": "2026-12-28T10:44:39+00:00",
+       "title": "Miền Bắc sẽ rét đậm dịp Tết Dương lịch",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/mien-bac-se-ret-dam-dip-tet-duong-lich-5161170.html"
+      },
+      {
+       "id": "ba8cd0821428",
+       "t": "2026-12-28T13:25:50+00:00",
+       "title": "Kho phế liệu cháy ngùn ngụt trong khu dân cư ở TP HCM",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/kho-phe-lieu-chay-ngun-ngut-trong-khu-dan-cu-o-tp-hcm-5161215.html"
+      },
+      {
+       "id": "e01c031c2669",
+       "t": "2026-12-30T01:50:10+00:00",
+       "title": "Metro ở TP HCM miễn vé dịp Tết Dương lịch",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/metro-o-tp-hcm-mien-ve-dip-tet-duong-lich-5161673.html"
+      },
+      {
+       "id": "56cf0c6a9fc8",
+       "t": "2026-12-30T12:49:48+00:00",
+       "title": "Xe tải vào vùng phát thải thấp ở Hà Nội phải được cấp phép lưu thông",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/xe-tai-vao-vung-phat-thai-thap-o-ha-noi-phai-duoc-cap-phep-luu-thong-5161994.html"
+      },
+      {
+       "id": "ed644a99943f",
+       "t": "2026-12-31T03:35:55+00:00",
+       "title": "Đêm nay không khí lạnh tràn xuống miền Bắc",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/dem-nay-khong-khi-lanh-tran-xuong-mien-bac-5162158.html"
+      },
+      {
+       "id": "269840845f62",
+       "t": "2026-12-31T06:00:00+00:00",
+       "title": "Xe nào bị cấm vào vùng phát thải thấp Hà Nội từ 1/1/2027?",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/xe-nao-bi-cam-vao-vung-phat-thai-thap-ha-noi-tu-1-1-2027-5162280.html"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Alexandr Wang xin lỗi vì nói con người 'ngu ngốc'",
+     "summary": "Alexandr Wang, Giám đốc AI Meta, thừa nhận phát ngôn AI vượt trội hơn con người của mình là sai lầm, đồng thời bị hiểu sai ngữ cảnh.",
+     "impact": "Nên biết",
+     "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+     "outlets": [
+      "BBC",
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "26bb14d75ab0",
+       "t": "2026-12-30T12:00:00+00:00",
+       "title": "Alexandr Wang xin lỗi vì nói con người 'ngu ngốc'",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/alexandr-wang-xin-loi-vi-noi-con-nguoi-ngu-ngoc-5161910.html"
+      },
+      {
+       "id": "26bb14d75ab0-1",
+       "t": "2026-12-30T15:32:19+00:00",
+       "title": "Sếp Meta AI xin lỗi vì dùng từ ngữ xúc phạm và gọi con người là 'ngu ngốc' trong đoạn ghi âm bị rò rỉ",
+       "source": "BBC - World",
+       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "important": true
+    },
+    {
+     "title": "Thứ trưởng Đào Xuân Cơ kiêm Chủ tịch Hội đồng Y khoa Quốc gia",
+     "summary": "Thứ trưởng Y tế Đào Xuân Cơ được bổ nhiệm kiêm giữ chức Chủ tịch Hội đồng Y khoa Quốc gia theo quyết định ngày 30/12.",
+     "impact": "Tham khảo",
+     "impact_reason": "Tin tham khảo",
+     "outlets": [
+      "VnExpress"
+     ],
+     "items": [
+      {
+       "id": "b35d41e50451",
+       "t": "2026-12-31T05:23:47+00:00",
+       "title": "Thứ trưởng Đào Xuân Cơ kiêm Chủ tịch Hội đồng Y khoa Quốc gia",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/thu-truong-dao-xuan-co-kiem-chu-tich-hoi-dong-y-khoa-quoc-gia-5162251.html"
+      }
+     ],
+     "important": true
+    },
     {
      "title": "Loạt công trình trọng điểm lỡ hẹn về đích năm 2026",
      "summary": "Nhiều công trình trọng điểm như đường Vành đai 1 và 3,5 Hà Nội, sân bay Long Thành, nút giao An Phú và kênh Tham Lương bị chậm tiến độ.",
@@ -2362,7 +2351,7 @@
        "url": "https://vnexpress.net/loat-cong-trinh-trong-diem-lo-hen-ve-dich-nam-2026-5162010.html"
       }
      ],
-     "important": true
+     "important": false
     },
     {
      "title": "Cựu Ủy viên HĐQT Vinafood II bị khai trừ Đảng",
@@ -2384,8 +2373,8 @@
      "important": false
     },
     {
-     "title": "Người anh làm đủ nghề nuôi em thành thủ khoa được khen thưởng",
-     "summary": "Người anh làm đủ nghề trong hơn 10 năm để nuôi em trai ăn học đã được Chủ tịch UBND tỉnh tặng bằng khen cùng người em vừa tốt nghiệp thủ khoa.",
+     "title": "Đề xuất kiểm điểm ba cán bộ liên quan biệt thự trái phép ở Cà Mau",
+     "summary": "Sở Nội vụ đề xuất kiểm điểm ba cán bộ liên quan đến việc chậm xử lý vụ biệt thự xây trái phép ở Cà Mau.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2393,18 +2382,18 @@
      ],
      "items": [
       {
-       "id": "9557961c90bc",
-       "t": "2026-12-31T02:15:30+00:00",
-       "title": "Người anh làm đủ nghề nuôi em thành thủ khoa được khen thưởng",
+       "id": "3c009eff5f03",
+       "t": "2026-12-31T08:03:00+00:00",
+       "title": "Đề xuất kiểm điểm ba cán bộ liên quan biệt thự trái phép ở Cà Mau",
        "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/nguoi-anh-lam-du-nghe-nuoi-em-thanh-thu-khoa-duoc-khen-thuong-5162089.html"
+       "url": "https://vnexpress.net/de-xuat-kiem-diem-ba-can-bo-lien-quan-biet-thu-trai-phep-o-ca-mau-5162313.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Miền Bắc sẽ rét đậm dịp Tết Dương lịch",
-     "summary": "Miền Bắc có khả năng đón không khí lạnh mạnh từ ngày 1/1/2027 gây rét đậm diện rộng, Hà Nội có thể có mưa trong đêm giao thừa.",
+     "title": "Năm bội thu của SpaceX",
+     "summary": "Năm 2026 ghi nhận nhiều dấu ấn rực rỡ về tài chính và công nghệ của SpaceX, giúp công ty vươn lên thành thế lực trong kỷ nguyên AI.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2412,84 +2401,32 @@
      ],
      "items": [
       {
-       "id": "3286375bc507",
-       "t": "2026-12-28T02:39:51+00:00",
-       "title": "Miền Bắc rét sâu, nhiều nơi xuống dưới 5 độ C",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/mien-bac-ret-sau-nhieu-noi-xuong-duoi-5-do-c-5160864.html"
-      },
-      {
-       "id": "8b1bc3eb7bbf",
-       "t": "2026-12-28T10:44:39+00:00",
-       "title": "Miền Bắc sẽ rét đậm dịp Tết Dương lịch",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/mien-bac-se-ret-dam-dip-tet-duong-lich-5161170.html"
-      },
-      {
-       "id": "ba8cd0821428",
-       "t": "2026-12-28T13:25:50+00:00",
-       "title": "Kho phế liệu cháy ngùn ngụt trong khu dân cư ở TP HCM",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/kho-phe-lieu-chay-ngun-ngut-trong-khu-dan-cu-o-tp-hcm-5161215.html"
-      },
-      {
-       "id": "e01c031c2669",
-       "t": "2026-12-30T01:50:10+00:00",
-       "title": "Metro ở TP HCM miễn vé dịp Tết Dương lịch",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/metro-o-tp-hcm-mien-ve-dip-tet-duong-lich-5161673.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ",
-     "summary": "Lãnh đạo nhà nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ và bảo vệ người tích cực làm việc.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "1b9d5c7fded7",
-       "t": "2026-12-29T08:13:05+00:00",
-       "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-kiem-tra-can-bo-ne-tranh-nhiem-vu-5161436.html"
-      },
-      {
-       "id": "38c3faf6888e",
-       "t": "2026-12-29T09:59:16+00:00",
-       "title": "Đà Nẵng điều động, bổ nhiệm 56 cán bộ",
-       "source": "VnExpress - Thời sự",
-       "url": "https://vnexpress.net/da-nang-dieu-dong-bo-nhiem-56-can-bo-5161515.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "Phim kinh điển 'Oshin' tái xuất khán giả",
-     "summary": "\"Oshin\" - phim truyền hình kinh điển Nhật Bản - sẽ ra mắt trọn bộ trên Netflix từ ngày 7/1/2027, sau 43 năm lần đầu phát sóng.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "4a4b8c00b5a1",
-       "t": "2026-12-28T05:05:03+00:00",
-       "title": "Phim kinh điển 'Oshin' tái xuất khán giả",
+       "id": "4c4e7d97f87d",
+       "t": "2026-12-28T12:00:00+00:00",
+       "title": "12 hôn lễ gây chú ý của sao Việt năm 2026",
        "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/phim-kinh-dien-oshin-tai-xuat-khan-gia-5160979.html"
+       "url": "https://vnexpress.net/12-hon-le-gay-chu-y-cua-sao-viet-nam-2026-5160986.html"
+      },
+      {
+       "id": "28185b3ea7e7",
+       "t": "2026-12-28T12:00:00+00:00",
+       "title": "12 hôn lễ gây chú ý của sao Việt năm nay",
+       "source": "VnExpress - Giải trí",
+       "url": "https://vnexpress.net/12-hon-le-gay-chu-y-cua-sao-viet-nam-nay-5160986.html"
+      },
+      {
+       "id": "01de6a58f78f",
+       "t": "2026-12-31T07:13:35+00:00",
+       "title": "Năm bội thu của SpaceX",
+       "source": "VnExpress - Số hóa",
+       "url": "https://vnexpress.net/nam-boi-thu-cua-spacex-5162271.html"
       }
      ],
      "important": false
     },
     {
-     "title": "Làn Sóng Xanh - 'những lá thư tình' gửi nhạc Việt",
-     "summary": "Làn Sóng Xanh xuất phát từ những lá thư tay cuối thập niên 1990 đã góp phần gắn kết khán giả với nhạc Việt và nâng bước nhiều thế hệ nghệ sĩ.",
+     "title": "Vingroup đăng ký thêm 36.252 tỷ đồng tri ân người có công",
+     "summary": "Vingroup đăng ký thêm 36.252 tỷ đồng để hỗ trợ hơn 545.000 người có công và thân nhân liệt sĩ, dự kiến hoàn thành trước ngày 27/7/2027.",
      "impact": "Tham khảo",
      "impact_reason": "Tin tham khảo",
      "outlets": [
@@ -2497,36 +2434,17 @@
      ],
      "items": [
       {
-       "id": "6b3afee80829",
-       "t": "2026-12-30T17:00:00+00:00",
-       "title": "Làn Sóng Xanh - 'những lá thư tình' gửi nhạc Việt",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/lan-song-xanh-nhung-la-thu-tinh-gui-nhac-viet-5159426.html"
-      }
-     ],
-     "important": false
-    },
-    {
-     "title": "8 kiểu mặc tạo sức hút cho đêm countdown",
-     "summary": "Các gợi ý trang phục như váy len trễ vai và đầm ren xuyên thấu giúp tạo sức hút khi đi chơi đêm countdown.",
-     "impact": "Tham khảo",
-     "impact_reason": "Tin tham khảo",
-     "outlets": [
-      "VnExpress"
-     ],
-     "items": [
-      {
-       "id": "4440e6367082",
-       "t": "2026-12-30T14:00:00+00:00",
-       "title": "8 kiểu mặc tạo sức hút cho đêm countdown",
-       "source": "VnExpress - Giải trí",
-       "url": "https://vnexpress.net/8-kieu-mac-tao-suc-hut-cho-dem-countdown-5161800.html"
+       "id": "050668b60dd1",
+       "t": "2026-12-31T06:20:01+00:00",
+       "title": "Vingroup đăng ký thêm 36.252 tỷ đồng tri ân người có công",
+       "source": "VnExpress - Thời sự",
+       "url": "https://vnexpress.net/vingroup-dang-ky-them-36-252-ty-dong-tri-an-nguoi-co-cong-5159005.html"
       }
      ],
      "important": false
     }
    ],
-   "sig": "58|12|2026-12-31T02:15:30+00:00",
+   "sig": "63|25|2026-12-31T08:03:00+00:00",
    "ai": null
   }
  ]
