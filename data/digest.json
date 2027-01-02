@@ -42,11 +42,11 @@
    "name": "Tin khác"
   }
  ],
- "updated": "2027-01-02T03:21:11.500247+00:00",
+ "updated": "2027-01-02T11:20:06.953600+00:00",
  "window_hours": 24,
- "n_items": 66,
- "est_words": 3587,
- "headline": "49 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Tiền lương làm căn cứ đóng BHXH thay đổi thế nào từ 1/1/2027?; Trung Quốc phá kỷ lục quốc gia về số vụ phóng vũ trụ trong năm 2026; Chuẩn đô đốc Nguyễn Văn Quán làm Phó tư lệnh, Tham mưu trưởng Quân chủng Hải quân.",
+ "n_items": 62,
+ "est_words": 2393,
+ "headline": "33 diễn biến chính trong 24 giờ qua, đáng chú ý nhất: Tiền lương làm căn cứ đóng BHXH thay đổi thế nào từ 1/1/2027?; Trung Quốc phá kỷ lục quốc gia về số vụ phóng vũ trụ trong năm 2026; Chuẩn đô đốc Nguyễn Văn Quán làm Phó tư lệnh, Tham mưu trưởng Quân chủng Hải quân.",
  "stories": [
   {
    "title": "Tiền lương làm căn cứ đóng BHXH thay đổi thế nào từ 1/1/2027?",
@@ -116,7 +116,7 @@
      "url": "https://vnexpress.net/trung-quoc-pha-ky-luc-quoc-gia-ve-so-vu-phong-vu-tru-trong-nam-2026-5162383.html"
     }
    ],
-   "important": true,
+   "important": false,
    "aid": "f86e4d7c5236",
    "audio": [
     "nu",
@@ -198,20 +198,13 @@
    ]
   },
   {
-   "title": "Ảnh vệ tinh Trái Đất trong những phút đầu tiên của năm 2027",
-   "summary": "Cơ quan vũ trụ Nga công bố ảnh vệ tinh Arktika-M chụp toàn bộ Bắc bán cầu từ độ cao 37.000 km vào đầu năm 2027.",
+   "title": "Đại nhạc hội đón năm mới toàn nhân vật AI trên truyền hình Trung Quốc",
+   "summary": "Chương trình đón năm mới do đài An Huy và iQIYI phối hợp sản xuất hoàn toàn bằng AI từ MC đến khán giả đã gây tranh cãi trên mạng xã hội.",
    "section": 1,
-   "sector": "cong-nghe",
-   "lines": [
-    "Cơ quan vũ trụ công bố hình ảnh mới của hành tinh.",
-    "Bức ảnh được chia sẻ vào ngày đầu tiên của năm mới.",
-    "Tác phẩm ghi lại toàn bộ khung cảnh Bắc bán cầu từ không gian.",
-    "Khoảng cách chụp từ thiết bị là hàng chục nghìn kilômét.",
-    "Thiết bị thực hiện việc này là một vệ tinh chuyên dụng.",
-    "Dự án liên quan nhằm phục vụ quan trắc và cung cấp dữ liệu."
-   ],
-   "say": "Ảnh vệ tinh Trái Đất trong những phút đầu tiên của năm 2027. Cơ quan vũ trụ công bố hình ảnh mới của hành tinh. Bức ảnh được chia sẻ vào ngày đầu tiên của năm mới. Tác phẩm ghi lại toàn bộ khung cảnh Bắc bán cầu từ không gian. Khoảng cách chụp từ thiết bị là hàng chục nghìn kilômét. Thiết bị thực hiện việc này là một vệ tinh chuyên dụng. Dự án liên quan nhằm phục vụ quan trắc và cung cấp dữ liệu.",
-   "words": 88,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Đại nhạc hội đón năm mới toàn nhân vật ây ai trên truyền hình Trung Quốc. Chương trình đón năm mới do đài An Huy và iQIYI phối hợp sản xuất hoàn toàn bằng ây ai từ MC đến khán giả đã gây tranh cãi trên mạng xã hội.",
+   "words": 49,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -219,34 +212,42 @@
    ],
    "items": [
     {
-     "id": "8ca797475125",
-     "t": "2027-01-01T09:47:00+00:00",
-     "title": "Ảnh vệ tinh Trái Đất trong những phút đầu tiên của năm 2027",
+     "id": "06af4508cfde",
+     "t": "2027-01-01T16:12:47+00:00",
+     "title": "Người Trung Quốc chuộng kết hôn ngày đầu năm mới",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/nguoi-trung-quoc-chuong-ket-hon-ngay-dau-nam-moi-5162703.html"
+    },
+    {
+     "id": "b059aa14fa1e",
+     "t": "2027-01-02T05:16:08+00:00",
+     "title": "Thời trang đón năm mới của sao Việt",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/thoi-trang-don-nam-moi-cua-sao-viet-5162803.html"
+    },
+    {
+     "id": "2854c121c66a",
+     "t": "2027-01-02T10:22:33+00:00",
+     "title": "Đại nhạc hội đón năm mới toàn nhân vật AI trên truyền hình Trung Quốc",
      "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/anh-ve-tinh-trai-dat-trong-nhung-phut-dau-tien-cua-nam-2027-5162649.html"
+     "url": "https://vnexpress.net/dai-nhac-hoi-don-nam-moi-toan-nhan-vat-ai-tren-truyen-hinh-trung-quoc-5162855.html"
     }
    ],
    "important": false,
-   "aid": "6da004d091e9",
+   "aid": "e0bddd928ccd",
    "audio": [
     "nu",
     "nam"
    ]
   },
   {
-   "title": "Thủ tướng muốn quản lý nguyên liệu đến từng bữa ăn người dân",
-   "summary": "Thủ tướng yêu cầu quản lý an toàn thực phẩm và chất độc hại từ nguồn nguyên liệu đến từng bữa ăn người dân.",
-   "section": 1,
+   "title": "Khách hàng quay lưng với Gucci sau phát ngôn 'vắt sữa bò'",
+   "summary": "Nhiều khách hàng lâu năm tuyên bố ngừng mua sắm dù lãnh đạo Gucci đã xin lỗi vì ví việc khai thác khách VIP như vắt sữa bò.",
+   "section": 3,
    "sector": "tin-khac",
-   "lines": [
-    "Thủ tướng ban hành chỉ thị mới về quản lý an toàn thực phẩm.",
-    "Mục tiêu là kiểm soát chặt chẽ từ nguồn nguyên liệu đến bữa ăn.",
-    "Cơ sở dữ liệu lớn và AI sẽ được ứng dụng để cảnh báo sớm vào năm 2027.",
-    "Ba bộ phối hợp thiết lập cơ chế truy ngược chuỗi cung ứng khi phát hiện chất cấm.",
-    "Người đứng đầu địa phương chịu trách nhiệm nếu xảy ra sự cố nghiêm trọng."
-   ],
-   "say": "Thủ tướng muốn quản lý nguyên liệu đến từng bữa ăn người dân. Thủ tướng ban hành chỉ thị mới về quản lý an toàn thực phẩm. Mục tiêu là kiểm soát chặt chẽ từ nguồn nguyên liệu đến bữa ăn. Cơ sở dữ liệu lớn và ây ai sẽ được ứng dụng để cảnh báo sớm vào năm 2027. Ba bộ phối hợp thiết lập cơ chế truy ngược chuỗi cung ứng khi phát hiện chất cấm. Người đứng đầu địa phương chịu trách nhiệm nếu xảy ra sự cố nghiêm trọng.",
-   "words": 93,
+   "lines": null,
+   "say": "Khách hàng quay lưng với Gucci sau phát ngôn 'vắt sữa bò'. Nhiều khách hàng lâu năm tuyên bố ngừng mua sắm dù lãnh đạo Gucci đã xin lỗi vì ví việc khai thác khách VIP như vắt sữa bò.",
+   "words": 40,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -254,74 +255,74 @@
    ],
    "items": [
     {
-     "id": "fd6e55e3594e",
-     "t": "2027-01-01T07:48:42+00:00",
-     "title": "Thủ tướng muốn quản lý nguyên liệu đến từng bữa ăn người dân",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/thu-tuong-muon-quan-ly-nguyen-lieu-den-tung-bua-an-nguoi-dan-5162630.html"
+     "id": "f26fb1ff9bb0",
+     "t": "2027-01-02T10:09:54+00:00",
+     "title": "Khách hàng quay lưng với Gucci sau phát ngôn 'vắt sữa bò'",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/khach-hang-quay-lung-voi-gucci-sau-phat-ngon-vat-sua-bo-5162314.html"
     }
    ],
    "important": false,
-   "aid": "7528d7f0df97",
+   "aid": "f07c2922e124",
    "audio": [
     "nu",
     "nam"
    ]
   },
   {
-   "title": "Trump tăng thuế ô tô Mỹ đốiกับ Canada trong bối cảnh leo thang chiến tranh thương mại",
-   "summary": "Mỹ tăng thuế đối với ô tô từ Canada, điều mà các chuyên gia cho rằng có thể gây gián đoạn ngành ô tô Bắc Mỹ.",
+   "title": "Cuba nói cơ sở bị Mỹ không kích 'chỉ có UAV phòng thủ'",
+   "summary": "Quan chức quân đội Cuba cho biết các thiết bị không người lái tại cơ sở bị Mỹ tập kích ở Havana chỉ có mục đích phòng thủ.",
    "section": 1,
    "sector": "quoc-te",
    "lines": [
-    "Chính quyền Mỹ tăng thêm thuế đối với xe hơi xứ Canada.",
-    "Mức thuế mới nâng từ 25% lên thành 35%.",
-    "Quyết định đưa ra giữa bối cảnh chiến tranh thương mại leo thang.",
-    "Phía Nhà Trắng cho biết hành động này bảo vệ an ninh quốc gia.",
-    "Thủ tướng nước láng giềng chỉ trích sắc thuế hoàn toàn vô lý.",
-    "Động thái này đe dọa chuỗi cung ứng ô tô khu vực.",
-    "Nhiều doanh nghiệp lo ngại việc kinh doanh gặp khó khăn lớn.",
-    "Tương lai thỏa thuận thương mại giữa các nước trở nên bất định."
+    "Quân đội Cuba khẳng định thiết bị bay sản xuất tại cơ sở bị đánh chỉ dùng cho tự vệ.",
+    "Sự việc diễn ra tại cảng thuộc thủ đô quốc gia này sau cuộc oanh kích.",
+    "Giám đốc nhà máy xác nhận Mỹ đã dội tổng cộng mười sáu quả bom vào đây.",
+    "Vụ tấn công làm sập hoàn toàn hai tòa nhà và làm tổn hại thêm hai công trình khác.",
+    "Giới chức đã trưng bày các phương tiện không người lái trên bàn để báo chí quan sát.",
+    "Người đứng đầu cơ sở cho biết nơi đây chế tạo ba mươi thiết bị bay và năm chục phương tiện biển.",
+    "Lãnh đạo Mỹ tuyên bố các mục tiêu này cấu thành mối đe dọa trực tiếp cho quốc gia họ.",
+    "Nhà lãnh đạo Cuba lập tức lên án hành động quân sự trên là hèn hạ và không có căn cứ."
    ],
-   "say": "Trump tăng thuế ô tô Mỹ đốiกับ Canada trong bối cảnh leo thang chiến tranh thương mại. Chính quyền Mỹ tăng thêm thuế đối với xe hơi xứ Canada. Mức thuế mới nâng từ 25 phần trăm lên thành 35 phần trăm. Quyết định đưa ra giữa bối cảnh chiến tranh thương mại leo thang. Phía Nhà Trắng cho biết hành động này bảo vệ an ninh quốc gia. Thủ tướng nước láng giềng chỉ trích sắc thuế hoàn toàn vô lý. Động thái này đe dọa chuỗi cung ứng ô tô khu vực. Nhiều doanh nghiệp lo ngại việc kinh doanh gặp khó khăn lớn. Tương lai thỏa thuận thương mại giữa các nước trở nên bất định.",
-   "words": 119,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
+   "say": "Cuba nói cơ sở bị Mỹ không kích 'chỉ có UAV phòng thủ'. Quân đội Cuba khẳng định thiết bị bay sản xuất tại cơ sở bị đánh chỉ dùng cho tự vệ. Sự việc diễn ra tại cảng thuộc thủ đô quốc gia này sau cuộc oanh kích. Giám đốc nhà máy xác nhận Mỹ đã dội tổng cộng mười sáu quả bom vào đây. Vụ tấn công làm sập hoàn toàn hai tòa nhà và làm tổn hại thêm hai công trình khác. Giới chức đã trưng bày các phương tiện không người lái trên bàn để báo chí quan sát. Người đứng đầu cơ sở cho biết nơi đây chế tạo ba mươi thiết bị bay và năm chục phương tiện biển. Lãnh đạo Mỹ tuyên bố các mục tiêu này cấu thành mối đe dọa trực tiếp cho quốc gia họ. Nhà lãnh đạo Cuba lập tức lên án hành động quân sự trên là hèn hạ và không có căn cứ.",
+   "words": 166,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
    "outlets": [
-    "BBC"
+    "BBC",
+    "VnExpress"
    ],
    "items": [
     {
-     "id": "f98e7f950aef",
-     "t": "2027-01-01T04:10:27+00:00",
-     "title": "Trump tăng thuế ô tô Mỹ đốiกับ Canada trong bối cảnh leo thang chiến tranh thương mại",
+     "id": "86c739f598a7-1",
+     "t": "2027-01-01T18:18:02+00:00",
+     "title": "Cuba nói các máy bay không người lái bị nhắm mục đích trong các cuộc tấn công của Mỹ là để sử dụng 'phòng thủ'",
      "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "86c739f598a7",
+     "t": "2027-01-02T02:40:31+00:00",
+     "title": "Cuba nói cơ sở bị Mỹ không kích 'chỉ có UAV phòng thủ'",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/cuba-noi-co-so-bi-my-khong-kich-chi-co-uav-phong-thu-5162721.html"
     }
    ],
    "important": true,
-   "aid": "ba0b617ca848",
+   "aid": "35d9a01d544b",
    "audio": [
     "nu",
     "nam"
    ]
   },
   {
-   "title": "Hơn 1.000 người Phú Thọ trở thành công dân Thủ đô",
-   "summary": "Hà Nội thành lập các tổ chức tại hai thôn thuộc Phú Thọ, chính thức đón hơn 1.000 nhân khẩu trở thành công dân Thủ đô.",
+   "title": "Người kể chuyện dưới đáy biển bằng ảnh",
+   "summary": "Nhiếp ảnh gia Đào Đặng Công Trung thực hiện các bức ảnh dưới đáy biển với mong muốn nâng cao ý thức bảo vệ môi trường của con người.",
    "section": 1,
    "sector": "tin-khac",
-   "lines": [
-    "Hơn một ngàn nhân khẩu chính thức trở thành công dân Thủ đô.",
-    "Sự kiện diễn ra tại xã Ba Vì vào sáng ngày đầu năm mới.",
-    "Hai thôn Mom và Bu Chằm sáp nhập sau khi điều chỉnh địa giới hành chính.",
-    "Hơn hai trăm hộ dân chuyển từ tỉnh Phú Thọ về thành phố Hà Nội.",
-    "Chính quyền bố trí trung tâm hành chính lưu động để hỗ trợ người dân.",
-    "Thành phố cam kết bảo đảm quyền lợi, sinh kế và an sinh xã hội.",
-    "Việc mở rộng không gian đòi hỏi nâng cao chất lượng phục vụ cộng đồng."
-   ],
-   "say": "Hơn 1000 người Phú Thọ trở thành công dân Thủ đô. Hơn một ngàn nhân khẩu chính thức trở thành công dân Thủ đô. Sự kiện diễn ra tại xã Ba Vì vào sáng ngày đầu năm mới. Hai thôn Mom và Bu Chằm sáp nhập sau khi điều chỉnh địa giới hành chính. Hơn hai trăm hộ dân chuyển từ tỉnh Phú Thọ về thành phố Hà Nội. Chính quyền bố trí trung tâm hành chính lưu động để hỗ trợ người dân. Thành phố cam kết bảo đảm quyền lợi, sinh kế và an sinh xã hội. Việc mở rộng không gian đòi hỏi nâng cao chất lượng phục vụ cộng đồng.",
-   "words": 114,
+   "lines": null,
+   "say": "Người kể chuyện dưới đáy biển bằng ảnh. Nhiếp ảnh gia Đào Đặng Công Trung thực hiện các bức ảnh dưới đáy biển với mong muốn nâng cao ý thức bảo vệ môi trường của con người.",
+   "words": 37,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
@@ -329,15 +330,212 @@
    ],
    "items": [
     {
-     "id": "f1f73aa0d5b9",
-     "t": "2027-01-01T07:34:48+00:00",
-     "title": "Hơn 1.000 người Phú Thọ trở thành công dân Thủ đô",
+     "id": "d239d65a591c",
+     "t": "2027-01-02T10:00:00+00:00",
+     "title": "Người kể chuyện dưới đáy biển bằng ảnh",
      "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/hon-1-000-nguoi-phu-tho-tro-thanh-cong-dan-thu-do-5162637.html"
+     "url": "https://vnexpress.net/nguoi-ke-chuyen-duoi-day-bien-bang-anh-5162604.html"
     }
    ],
    "important": false,
-   "aid": "40cb6b332c2c",
+   "aid": "75707774d847",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Tranh 'Đêm đầy sao' của Van Gogh bị tạt sơn",
+   "summary": "Một người đàn ông 27 tuổi tạt sơn đỏ lên kiệt tác \"Đêm đầy sao\" của danh họa Van Gogh tại Bảo tàng Hiện đại (MoMA) ở New York.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Tranh 'Đêm đầy sao' của Van Gogh bị tạt sơn. Một người đàn ông 27 tuổi tạt sơn đỏ lên kiệt tác Đêm đầy sao của danh họa Van Gogh tại Bảo tàng Hiện đại, MoMA, ở New York.",
+   "words": 39,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "a3902d6d5412",
+     "t": "2027-01-02T08:28:40+00:00",
+     "title": "Tranh 'Đêm đầy sao' của Van Gogh bị tạt sơn",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/tranh-dem-day-sao-cua-van-gogh-bi-tat-son-5162828.html"
+    }
+   ],
+   "important": false,
+   "aid": "23bb8aea159b",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Hai người tử vong nghi do ngạt khí tại xưởng nhuộm ở TP HCM",
+   "summary": "Vụ tai nạn tại xưởng nhuộm ở xã Bình Lợi khiến hai người tử vong sau khi ngã xuống hầm chứa nước thải và đi xuống cứu.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Hai người tử vong nghi do ngạt khí tại xưởng nhuộm ở Thành phố Hồ Chí Minh. Vụ tai nạn tại xưởng nhuộm ở xã Bình Lợi khiến hai người tử vong sau khi ngã xuống hầm chứa nước thải và đi xuống cứu.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "c89997d97879",
+     "t": "2027-01-02T08:00:11+00:00",
+     "title": "Hai người tử vong nghi do ngạt khí tại xưởng nhuộm ở TP HCM",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/hai-nguoi-tu-vong-nghi-do-ngat-khi-tai-xuong-nhuom-o-tp-hcm-5162832.html"
+    }
+   ],
+   "important": false,
+   "aid": "bdca2c7aa5aa",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Lục bình bủa vây sông rạch miền Tây",
+   "summary": "Hàng nghìn km sông rạch miền Tây bị lục bình bao phủ, gây cản trở giao thông và ảnh hưởng sinh kế người dân.",
+   "section": 1,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Lục bình bủa vây sông rạch miền Tây. Hàng nghìn ki lô mét sông rạch miền Tây bị lục bình bao phủ, gây cản trở giao thông và ảnh hưởng sinh kế người dân.",
+   "words": 34,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "f4bdd88ad575",
+     "t": "2027-01-02T07:00:00+00:00",
+     "title": "Lục bình bủa vây sông rạch miền Tây",
+     "source": "VnExpress - Thời sự",
+     "url": "https://vnexpress.net/luc-binh-bua-vay-song-rach-mien-tay-5158655.html"
+    }
+   ],
+   "important": false,
+   "aid": "5ddfdef5b72c",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Chồng cũ Jessica Alba hưởng một phần lương hưu của cô trọn đời",
+   "summary": "Diễn viên Jessica Alba sẽ chia 50% lương hưu tích lũy trong thời gian kết hôn cho chồng cũ - nhà sản xuất Cash Warren - đến khi anh qua đời.",
+   "section": 3,
+   "sector": "doi-song",
+   "lines": null,
+   "say": "Chồng cũ Jessica Alba hưởng một phần lương hưu của cô trọn đời. Diễn viên Jessica Alba sẽ chia 50 phần trăm lương hưu tích lũy trong thời gian kết hôn cho chồng cũ, nhà sản xuất Cash Warren, đến khi anh qua đời.",
+   "words": 44,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "aea112ae48e0",
+     "t": "2027-01-02T06:29:10+00:00",
+     "title": "Chồng cũ Jessica Alba hưởng một phần lương hưu của cô trọn đời",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/chong-cu-jessica-alba-huong-mot-phan-luong-huu-cua-co-tron-doi-5162758.html"
+    }
+   ],
+   "important": false,
+   "aid": "eafaf0194751",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Dàn diễn viên đóng 'Thám tử Kiên 2' của Victor Vũ",
+   "summary": "Quốc Huy, Đinh Ngọc Diệp tái xuất trong \"Thám tử Kiên\" phần 2 - phim Tết Đinh Mùi của Victor Vũ, bên cạnh dàn diễn viên Gen Z.",
+   "section": 3,
+   "sector": "tin-khac",
+   "lines": null,
+   "say": "Dàn diễn viên đóng 'Thám tử Kiên 2' của Victor Vũ. Quốc Huy, Đinh Ngọc Diệp tái xuất trong Thám tử Kiên phần 2, phim Tết Đinh Mùi của Victor Vũ, bên cạnh dàn diễn viên Gen Z.",
+   "words": 38,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "dc6dfe4e538d",
+     "t": "2027-01-02T06:13:36+00:00",
+     "title": "Dàn diễn viên đóng 'Thám tử Kiên 2' của Victor Vũ",
+     "source": "VnExpress - Giải trí",
+     "url": "https://vnexpress.net/dan-dien-vien-dong-tham-tu-kien-2-cua-victor-vu-5162816.html"
+    }
+   ],
+   "important": false,
+   "aid": "7c8a92ffd9db",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Khoảnh khắc 'Mẹ của các loại bom' kích nổ trên đảo tiền tiêu Iran",
+   "summary": "Mỹ công bố video vận tải cơ thả bom nhiệt áp GBU-43/B MOAB xuống đảo tiền tiêu nghi do Vệ binh Iran sử dụng. Theo BBC: Mỹ thông báo đã thả bom 'Mẹ của các loại bom' xuống Iran, được cho là loại vũ khí phi hạt nhân mạnh nhất của họ.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Quân đội Mỹ vừa công bố đoạn video thả bom cỡ lớn xuống đảo.",
+    "Sự kiện diễn ra tại một hòn đảo tiền tiêu của Iran.",
+    "Bộ tư lệnh Trung tâm Mỹ và lực lượng Vệ binh Iran liên quan trực tiếp.",
+    "Vũ khí sử dụng là bom nhiệt áp GBU-43/B nặng khoảng mười tấn.",
+    "Mục tiêu là căn cứ đe dọa hàng hải và các nước láng giềng.",
+    "Hành động này nằm trong chiến dịch tấn công hiệp đồng giữa Mỹ và Israel.",
+    "Phía Iran đã lên án mạnh mẽ và phóng tên lửa đáp trả ngay sau đó."
+   ],
+   "say": "Khoảnh khắc 'Mẹ của các loại bom' kích nổ trên đảo tiền tiêu Iran. Quân đội Mỹ vừa công bố đoạn video thả bom cỡ lớn xuống đảo. Sự kiện diễn ra tại một hòn đảo tiền tiêu của Iran. Bộ tư lệnh Trung tâm Mỹ và lực lượng Vệ binh Iran liên quan trực tiếp. Vũ khí sử dụng là bom nhiệt áp GBU-43/B nặng khoảng mười tấn. Mục tiêu là căn cứ đe dọa hàng hải và các nước láng giềng. Hành động này nằm trong chiến dịch tấn công hiệp đồng giữa Mỹ và Israel. Phía Iran đã lên án mạnh mẽ và phóng tên lửa đáp trả ngay sau đó.",
+   "words": 116,
+   "impact": "Nên biết",
+   "impact_reason": "Liên quan quy định, đời sống hoặc nhiều báo cùng đưa (2 báo)",
+   "outlets": [
+    "BBC",
+    "VnExpress"
+   ],
+   "items": [
+    {
+     "id": "1162815f7e8c",
+     "t": "2027-01-02T05:43:51+00:00",
+     "title": "Khoảnh khắc 'Mẹ của các loại bom' kích nổ trên đảo tiền tiêu Iran",
+     "source": "VnExpress - Thế giới",
+     "url": "https://vnexpress.net/khoanh-khac-me-cua-cac-loai-bom-kich-no-tren-dao-tien-tieu-iran-5162794.html"
+    },
+    {
+     "id": "2ddba383f444",
+     "t": "2027-01-02T11:13:58+00:00",
+     "title": "Những điều chúng ta biết về các cuộc không kích mới nhất của Mỹ và Israel nhằm vào Iran",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "id": "74c69e453201",
+     "t": "2027-01-02T11:15:04+00:00",
+     "title": "Tại sao Mỹ và Israel phát động các cuộc không kích mới nhằm vào Iran?",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false,
+   "aid": "5a5183c66b95",
    "audio": [
     "nu",
     "nam"
@@ -439,12 +637,12 @@
    ]
   },
   {
-   "title": "Đường vào cảng Cát Lái lột xác sau mở rộng gấp ba",
+   "title": "Đường vào cảng Cát Lái 'lột xác' sau mở rộng gấp ba",
    "summary": "Đoạn đường Nguyễn Thị Định dẫn vào cảng Cát Lái đã được mở rộng gấp ba lên 30 m với vốn đầu tư hơn 2.000 tỷ đồng và chuẩn bị khánh thành.",
    "section": 1,
    "sector": "tin-khac",
    "lines": null,
-   "say": "Đường vào cảng Cát Lái lột xác sau mở rộng gấp ba. Đoạn đường Nguyễn Thị Định dẫn vào cảng Cát Lái đã được mở rộng gấp ba lên 30 m với vốn đầu tư hơn 2000 tỷ đồng và chuẩn bị khánh thành.",
+   "say": "Đường vào cảng Cát Lái 'lột xác' sau mở rộng gấp ba. Đoạn đường Nguyễn Thị Định dẫn vào cảng Cát Lái đã được mở rộng gấp ba lên 30 m với vốn đầu tư hơn 2000 tỷ đồng và chuẩn bị khánh thành.",
    "words": 44,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
@@ -455,13 +653,13 @@
     {
      "id": "b1e19e8ca78c",
      "t": "2027-01-02T02:00:00+00:00",
-     "title": "Đường vào cảng Cát Lái lột xác sau mở rộng gấp ba",
+     "title": "Đường vào cảng Cát Lái 'lột xác' sau mở rộng gấp ba",
      "source": "VnExpress - Thời sự",
      "url": "https://vnexpress.net/duong-vao-cang-cat-lai-lot-xac-sau-mo-rong-gap-ba-5161846.html"
     }
    ],
    "important": false,
-   "aid": "17ad0f4579f5",
+   "aid": "b16c0ae51415",
    "audio": [
     "nu",
     "nam"
@@ -491,43 +689,6 @@
    ],
    "important": false,
    "aid": "c03afefbe0cd",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Nhân viên tạm thời rút khỏi đại sứ quán Anh tại Iran, Bộ Ngoại giao cho biết",
-   "summary": "Bộ Ngoại giao Anh cho biết nhân viên đã được tạm thời rút khỏi đại sứ quán tại Iran.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Cơ quan ngoại giao Anh rút bớt nhân sự khỏi quốc gia Trung Đông.",
-    "Quyết định được đưa ra nhằm đảm bảo an toàn cho nhân viên.",
-    "Đại sứ quán sẽ tiếp tục duy trì hoạt động từ xa.",
-    "Cảnh báo không đi đến nước này tiếp tục được duy trì.",
-    "Tình hình khu vực được đánh giá là khó lường và rủi ro cao.",
-    "Phía sở tại tuyên bố lực lượng vũ trang đã sẵn sàng đối phó.",
-    "Các bên liên quan tiếp tục có những động thái quân sự qua lại."
-   ],
-   "say": "Nhân viên tạm thời rút khỏi đại sứ quán Anh tại Iran, Bộ Ngoại giao cho biết. Cơ quan ngoại giao Anh rút bớt nhân sự khỏi quốc gia Trung Đông. Quyết định được đưa ra nhằm đảm bảo an toàn cho nhân viên. Đại sứ quán sẽ tiếp tục duy trì hoạt động từ xa. Cảnh báo không đi đến nước này tiếp tục được duy trì. Tình hình khu vực được đánh giá là khó lường và rủi ro cao. Phía sở tại tuyên bố lực lượng vũ trang đã sẵn sàng đối phó. Các bên liên quan tiếp tục có những động thái quân sự qua lại.",
-   "words": 110,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "c61786dbb891",
-     "t": "2027-01-01T23:42:46+00:00",
-     "title": "Nhân viên tạm thời rút khỏi đại sứ quán Anh tại Iran, Bộ Ngoại giao cho biết",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": false,
-   "aid": "99e686c12cdf",
    "audio": [
     "nu",
     "nam"
@@ -572,26 +733,56 @@
    ]
   },
   {
-   "title": "Cầu vượt đầu tiên trên vành đai 1 Hà Nội thông xe",
-   "summary": "Cầu vượt Láng Hạ - Giảng Võ trên vành đai 1 Hà Nội chính thức thông xe, cầu vượt Nguyễn Chí Thanh dự kiến xong trước Tết.",
+   "title": "Nhân viên tạm thời rút khỏi đại sứ quán Anh tại Iran, Bộ Ngoại giao cho biết",
+   "summary": "Bộ Ngoại giao Anh cho biết nhân viên đã được tạm thời rút khỏi đại sứ quán tại Iran.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": [
+    "Cơ quan ngoại giao Anh rút bớt nhân sự khỏi quốc gia Trung Đông.",
+    "Quyết định được đưa ra nhằm đảm bảo an toàn cho nhân viên.",
+    "Đại sứ quán sẽ tiếp tục duy trì hoạt động từ xa.",
+    "Cảnh báo không đi đến nước này tiếp tục được duy trì.",
+    "Tình hình khu vực được đánh giá là khó lường và rủi ro cao.",
+    "Phía sở tại tuyên bố lực lượng vũ trang đã sẵn sàng đối phó.",
+    "Các bên liên quan tiếp tục có những động thái quân sự qua lại."
+   ],
+   "say": "Nhân viên tạm thời rút khỏi đại sứ quán Anh tại Iran, Bộ Ngoại giao cho biết. Cơ quan ngoại giao Anh rút bớt nhân sự khỏi quốc gia Trung Đông. Quyết định được đưa ra nhằm đảm bảo an toàn cho nhân viên. Đại sứ quán sẽ tiếp tục duy trì hoạt động từ xa. Cảnh báo không đi đến nước này tiếp tục được duy trì. Tình hình khu vực được đánh giá là khó lường và rủi ro cao. Phía sở tại tuyên bố lực lượng vũ trang đã sẵn sàng đối phó. Các bên liên quan tiếp tục có những động thái quân sự qua lại.",
+   "words": 110,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "c61786dbb891",
+     "t": "2027-01-01T23:42:46+00:00",
+     "title": "Nhân viên tạm thời rút khỏi đại sứ quán Anh tại Iran, Bộ Ngoại giao cho biết",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false,
+   "aid": "99e686c12cdf",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Tiến độ hai cầu vượt trên vành đai 1 Hà Nội",
+   "summary": "Cầu vượt Giảng Võ - Láng Hạ đã thông xe kỹ thuật, trong khi cầu vượt Nguyễn Chí Thanh dự kiến khai thác trước Tết 2027.",
    "section": 1,
    "sector": "tin-khac",
    "lines": null,
-   "say": "Cầu vượt đầu tiên trên vành đai 1 Hà Nội thông xe. Cầu vượt Láng Hạ, Giảng Võ trên vành đai 1 Hà Nội chính thức thông xe, cầu vượt Nguyễn Chí Thanh dự kiến xong trước Tết.",
-   "words": 38,
+   "say": "Tiến độ hai cầu vượt trên vành đai 1 Hà Nội. Cầu vượt Giảng Võ, Láng Hạ đã thông xe kỹ thuật, trong khi cầu vượt Nguyễn Chí Thanh dự kiến khai thác trước Tết 2027.",
+   "words": 36,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
    "items": [
-    {
-     "id": "b8d3037505d9",
-     "t": "2027-01-01T10:31:07+00:00",
-     "title": "Cầu vượt đầu tiên trên vành đai 1 Hà Nội thông xe",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/cau-vuot-dau-tien-tren-vanh-dai-1-ha-noi-thong-xe-5162665.html"
-    },
     {
      "id": "e26cac02005c",
      "t": "2027-01-01T17:00:00+00:00",
@@ -601,33 +792,26 @@
     }
    ],
    "important": false,
-   "aid": "8d730cd8d1a8",
+   "aid": "736370b38650",
    "audio": [
     "nu",
     "nam"
    ]
   },
   {
-   "title": "Chặn điều hướng xe xăng vào vùng phát thải thấp",
-   "summary": "Các nền tảng gọi xe và giao hàng phải tắt tính năng nhận chuyến, điều hướng xe xăng và ô tô không đạt chuẩn tránh vùng phát thải thấp ở Hà Nội.",
+   "title": "Tài xế công nghệ tính đường mưu sinh khi phố cổ cấm xe xăng",
+   "summary": "Tài xế công nghệ tìm cách thích ứng với lệnh cấm xe xăng tại vùng phát thải thấp ở Hà Nội bằng cách thu hẹp địa bàn hoặc mua xe điện.",
    "section": 1,
    "sector": "xang-dau",
    "lines": null,
-   "say": "Chặn điều hướng xe xăng vào vùng phát thải thấp. Các nền tảng gọi xe và giao hàng phải tắt tính năng nhận chuyến, điều hướng xe xăng và ô tô không đạt chuẩn tránh vùng phát thải thấp ở Hà Nội.",
-   "words": 42,
+   "say": "Tài xế công nghệ tính đường mưu sinh khi phố cổ cấm xe xăng. Tài xế công nghệ tìm cách thích ứng với lệnh cấm xe xăng tại vùng phát thải thấp ở Hà Nội bằng cách thu hẹp địa bàn hoặc mua xe điện.",
+   "words": 45,
    "impact": "Tham khảo",
    "impact_reason": "Tin tham khảo",
    "outlets": [
     "VnExpress"
    ],
    "items": [
-    {
-     "id": "666e7befe6db",
-     "t": "2027-01-01T10:47:20+00:00",
-     "title": "Chặn điều hướng xe xăng vào vùng phát thải thấp",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/chan-dieu-huong-xe-xang-vao-vung-phat-thai-thap-5162671.html"
-    },
     {
      "id": "923027e7bcb8",
      "t": "2027-01-01T17:00:00+00:00",
@@ -637,7 +821,7 @@
     }
    ],
    "important": false,
-   "aid": "be01486140fb",
+   "aid": "289e635688ac",
    "audio": [
     "nu",
     "nam"
@@ -749,42 +933,6 @@
    ]
   },
   {
-   "title": "Loạt vụ nổ ở nhiều thành phố lớn ở Iran",
-   "summary": "Nhiều tiếng nổ lớn đã vang lên ở Tehran, Mashhad và Isfahan trong bối cảnh căng thẳng giữa Iran với Mỹ gia tăng.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Nhiều tiếng nổ lớn vang lên tại Tehran, Mashhad và Isfahan.",
-    "Sự việc xảy ra giữa lúc căng thẳng giữa Iran và Mỹ gia tăng.",
-    "Hãng thông tấn IRNA và đài truyền hình nhà nước đưa tin về các vụ nổ.",
-    "Ít nhất ba vụ nổ làm rung chuyển thành phố lớn thứ hai của Iran.",
-    "Quân đội Mỹ và Israel tiến hành không kích vào nhiều mục tiêu tại đây.",
-    "Phía Iran đe dọa đáp trả bằng sức mạnh chưa từng thấy."
-   ],
-   "say": "Loạt vụ nổ ở nhiều thành phố lớn ở Iran. Nhiều tiếng nổ lớn vang lên tại Tehran, Mashhad và Isfahan. Sự việc xảy ra giữa lúc căng thẳng giữa Iran và Mỹ gia tăng. Hãng thông tấn IRNA và đài truyền hình nhà nước đưa tin về các vụ nổ. Ít nhất ba vụ nổ làm rung chuyển thành phố lớn thứ hai của Iran. Quân đội Mỹ và Israel tiến hành không kích vào nhiều mục tiêu tại đây. Phía Iran đe dọa đáp trả bằng sức mạnh chưa từng thấy.",
-   "words": 93,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "852cdc5ead00",
-     "t": "2027-01-01T23:24:20+00:00",
-     "title": "Loạt vụ nổ ở nhiều thành phố lớn ở Iran",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/loat-vu-no-o-nhieu-thanh-pho-lon-o-iran-5162732.html"
-    }
-   ],
-   "important": false,
-   "aid": "f2ff28075037",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
    "title": "Tái hiện vua Quang Trung lên ngôi, hành quân thần tốc ra Bắc",
    "summary": "Hàng trăm diễn viên đã tái hiện lễ đăng quang của vua Quang Trung và cuộc hành quân thần tốc ra Bắc tại núi Bân vào tối 1/1.",
    "section": 1,
@@ -808,6 +956,35 @@
    ],
    "important": false,
    "aid": "057757891d87",
+   "audio": [
+    "nu",
+    "nam"
+   ]
+  },
+  {
+   "title": "Myanmar đón năm mới với Rain, nghệ sĩ K-pop lớn nhất biểu diễn kể từ sau đảo chính",
+   "summary": "Buổi biểu diễn của nghệ sĩ Rain tại Myanmar đã gây tranh cãi do chính phủ nước này từ lâu bị cô lập.",
+   "section": 1,
+   "sector": "quoc-te",
+   "lines": null,
+   "say": "Myanmar đón năm mới với Rain, nghệ sĩ K-pop lớn nhất biểu diễn kể từ sau đảo chính. Buổi biểu diễn của nghệ sĩ Rain tại Myanmar đã gây tranh cãi do chính phủ nước này từ lâu bị cô lập.",
+   "words": 42,
+   "impact": "Tham khảo",
+   "impact_reason": "Tin tham khảo",
+   "outlets": [
+    "BBC"
+   ],
+   "items": [
+    {
+     "id": "584dd51faa47",
+     "t": "2027-01-02T02:33:52+00:00",
+     "title": "Myanmar đón năm mới với Rain, nghệ sĩ K-pop lớn nhất biểu diễn kể từ sau đảo chính",
+     "source": "BBC - World",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "important": false,
+   "aid": "c6577b095541",
    "audio": [
     "nu",
     "nam"
@@ -962,721 +1139,6 @@
    ],
    "important": false,
    "aid": "8e9d225cd992",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Cuba nói các máy bay không người lái bị nhắm mục đích trong các cuộc tấn công của Mỹ là để sử dụng 'phòng thủ'",
-   "summary": "Lãnh đạo khu phức hợp quân sự Cuba cho biết các máy bay không người lái và xuồng không người lái chỉ dùng cho mục đích phòng thủ.",
-   "section": 1,
-   "sector": "chien-su",
-   "lines": [
-    "Cuba lên tiếng bảo vệ chương trình chế tạo máy bay không người lái.",
-    "Các hoạt động diễn ra tại tổ hợp quân sự Granma ở Havana.",
-    "Đại úy Lazaro Hernandez Gomez khẳng định thiết bị chỉ dùng phòng thủ.",
-    "Mỹ cáo buộc địa điểm này phát triển vũ khí tấn công nguy hiểm.",
-    "Tình báo Mỹ cho biết Cuba phát triển hệ thống không người lái từ 2019.",
-    "Nhiều lãnh đạo thế giới chỉ trích các cuộc không kích của Mỹ.",
-    "Cựu Tổng thống Raúl Castro tuyên bố Cuba sẽ vượt qua mọi trở ngại."
-   ],
-   "say": "Cuba nói các máy bay không người lái bị nhắm mục đích trong các cuộc tấn công của Mỹ là để sử dụng 'phòng thủ'. Cuba lên tiếng bảo vệ chương trình chế tạo máy bay không người lái. Các hoạt động diễn ra tại tổ hợp quân sự Granma ở Havana. Đại úy Lazaro Hernandez Gomez khẳng định thiết bị chỉ dùng phòng thủ. Mỹ cáo buộc địa điểm này phát triển vũ khí tấn công nguy hiểm. Tình báo Mỹ cho biết Cuba phát triển hệ thống không người lái từ 2019. Nhiều lãnh đạo thế giới chỉ trích các cuộc không kích của Mỹ. Cựu Tổng thống Raúl Castro tuyên bố Cuba sẽ vượt qua mọi trở ngại.",
-   "words": 121,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "85e3859ab4d1",
-     "t": "2027-01-01T18:18:02+00:00",
-     "title": "Cuba nói các máy bay không người lái bị nhắm mục đích trong các cuộc tấn công của Mỹ là để sử dụng 'phòng thủ'",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": false,
-   "aid": "eff308aca001",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Ông Thân Nhơn tặng quà người nghèo đầu năm",
-   "summary": "Ông Thân Nhơn, người từng được trao Huân chương Dũng cảm, đã trích tiền thưởng để tặng quà cho bà con khó khăn.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Ông Thân Nhơn tặng quà người nghèo đầu năm. Ông Thân Nhơn, người từng được trao Huân chương Dũng cảm, đã trích tiền thưởng để tặng quà cho bà con khó khăn.",
-   "words": 32,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a4a3682d44d4",
-     "t": "2027-01-01T11:09:41+00:00",
-     "title": "Ông Thân Nhơn tặng quà người nghèo đầu năm",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/ong-than-nhon-tang-qua-nguoi-ngheo-dau-nam-5162679.html"
-    }
-   ],
-   "important": false,
-   "aid": "748292e31e28",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Hàng chục chó nghiệp vụ trình diễn tại festival 'Sao nhập ngũ'",
-   "summary": "Màn trình diễn quân khuyển thuộc Trường Trung cấp 24 Biên phòng thu hút đông đảo khách tham quan tại festival \"Sao nhập ngũ\", chiều 1/1.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Trường Trung cấp 24 Biên phòng biểu diễn quân khuyển.",
-    "Sự kiện diễn ra tại Hà Nội vào buổi chiều.",
-    "Đông đảo khách tham quan đến theo dõi."
-   ],
-   "say": "Hàng chục chó nghiệp vụ trình diễn tại festival 'Sao nhập ngũ'. Trường Trung cấp 24 Biên phòng biểu diễn quân khuyển. Sự kiện diễn ra tại Hà Nội vào buổi chiều. Đông đảo khách tham quan đến theo dõi.",
-   "words": 40,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "967c25c125d7",
-     "t": "2027-01-01T10:15:18+00:00",
-     "title": "Hàng chục chó nghiệp vụ trình diễn tại festival 'Sao nhập ngũ'",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/hang-chuc-cho-nghiep-vu-trinh-dien-tai-festival-sao-nhap-ngu-5162660.html"
-    }
-   ],
-   "important": false,
-   "aid": "e713752dc2f2",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Loạt ôtô bị ném đá trên cao tốc Cần Thơ - Cà Mau",
-   "summary": "Nhiều ôtô di chuyển trên cao tốc Cần Thơ - Cà Mau bị ném đá và chai làm vỡ kính, xước xe và khiến một tài xế bị thương.",
-   "section": 1,
-   "sector": "xay-dung",
-   "lines": null,
-   "say": "Loạt ôtô bị ném đá trên cao tốc Cần Thơ, Cà Mau. Nhiều ôtô di chuyển trên cao tốc Cần Thơ, Cà Mau bị ném đá và chai làm vỡ kính, xước xe và khiến một tài xế bị thương.",
-   "words": 40,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "9258ff81e5d1",
-     "t": "2027-01-01T09:24:39+00:00",
-     "title": "Loạt ôtô bị ném đá trên cao tốc Cần Thơ - Cà Mau",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/loat-oto-bi-nem-da-tren-cao-toc-can-tho-ca-mau-5162653.html"
-    }
-   ],
-   "important": false,
-   "aid": "ffdf100d7707",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Huỳnh Hiểu Minh hát 'Bến Thượng Hải' đón 2027",
-   "summary": "Tài tử Trung Quốc Huỳnh Hiểu Minh làm mới \"Bến Thượng Hải\", ca khúc chủ đề phim do anh đóng chính, trong đêm nhạc tạm biệt 2026.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Huỳnh Hiểu Minh hát 'Bến Thượng Hải' đón 2027. Tài tử Trung Quốc Huỳnh Hiểu Minh làm mới Bến Thượng Hải, ca khúc chủ đề phim do anh đóng chính, trong đêm nhạc tạm biệt 2026.",
-   "words": 36,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "5f5cdb0c0cda",
-     "t": "2027-01-01T08:42:48+00:00",
-     "title": "Huỳnh Hiểu Minh hát 'Bến Thượng Hải' đón 2027",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/huynh-hieu-minh-hat-ben-thuong-hai-don-2027-5162627.html"
-    }
-   ],
-   "important": false,
-   "aid": "eb459f031ef6",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Công ty Trung Quốc ra mắt thần tượng robot hình người",
-   "summary": "Công ty Agibot giới thiệu robot hình người nữ mang tên Nora có khả năng biểu diễn, giải trí và quảng bá trên sân khấu.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": null,
-   "say": "Công ty Trung Quốc ra mắt thần tượng robot hình người. Công ty Agibot giới thiệu robot hình người nữ mang tên Nora có khả năng biểu diễn, giải trí và quảng bá trên sân khấu.",
-   "words": 36,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "3ae7d4bdbb9a",
-     "t": "2027-01-01T08:00:00+00:00",
-     "title": "Công ty Trung Quốc ra mắt thần tượng robot hình người",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/cong-ty-trung-quoc-ra-mat-than-tuong-robot-hinh-nguoi-5162508.html"
-    },
-    {
-     "id": "1eebd1fd6a84",
-     "t": "2027-01-01T08:00:00+00:00",
-     "title": "Công ty Trung Quốc ra mắt robot thần tượng",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/cong-ty-trung-quoc-ra-mat-robot-than-tuong-5162508.html"
-    }
-   ],
-   "important": false,
-   "aid": "95dd8a67d24a",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Màn hình Samsung đoạt giải công nghệ hiển thị tương tác ấn tượng",
-   "summary": "Màn hình Samsung Interactive Display WAFX-P Android OS đã giành chiến thắng giải thưởng Sản phẩm tôi yêu 2026 nhờ thiết kế và hiệu năng.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": null,
-   "say": "Màn hình Samsung đoạt giải công nghệ hiển thị tương tác ấn tượng. Màn hình Samsung Interactive Display WAFX-P Android OS đã giành chiến thắng giải thưởng Sản phẩm tôi yêu 2026 nhờ thiết kế và hiệu năng.",
-   "words": 39,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "f8d4fcbf793f",
-     "t": "2027-01-01T08:00:00+00:00",
-     "title": "Màn hình Samsung đoạt giải công nghệ hiển thị tương tác ấn tượng",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/man-hinh-samsung-doat-giai-cong-nghe-hien-thi-tuong-tac-an-tuong-5159507.html"
-    }
-   ],
-   "important": false,
-   "aid": "615fdd739198",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Bên trong xưởng đóng tàu Havana bị Mỹ không kích",
-   "summary": "Phóng viên BBC ghi nhận hiện trạng bên trong cơ sở quân sự và xưởng đóng tàu hải quân Cuba sau cuộc không kích của Mỹ.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Phóng viên quốc tế đã đến khảo sát khu vực xưởng quân sự.",
-    "Địa điểm này vừa gánh chịu một cuộc tập kích đường không.",
-    "Nhà lãnh đạo Mỹ tuyên bố tiêu diệt các khí tài nguy hiểm.",
-    "Chính quyền sở tại lập tức bác bỏ cáo buộc trên từ phía đối phương."
-   ],
-   "say": "Bên trong xưởng đóng tàu Havana bị Mỹ không kích. Phóng viên quốc tế đã đến khảo sát khu vực xưởng quân sự. Địa điểm này vừa gánh chịu một cuộc tập kích đường không. Nhà lãnh đạo Mỹ tuyên bố tiêu diệt các khí tài nguy hiểm. Chính quyền sở tại lập tức bác bỏ cáo buộc trên từ phía đối phương.",
-   "words": 63,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "707866bd5227",
-     "t": "2027-01-01T17:12:38+00:00",
-     "title": "Bên trong xưởng đóng tàu Havana bị Mỹ không kích",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": false,
-   "aid": "79962e825074",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Năm bội thu của SpaceX",
-   "summary": "Năm 2026 ghi nhận nhiều dấu ấn rực rỡ về tài chính và công nghệ của SpaceX, giúp công ty vươn lên thành thế lực trong kỷ nguyên AI.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Năm bội thu của SpaceX. Năm 2026 ghi nhận nhiều dấu ấn rực rỡ về tài chính và công nghệ của SpaceX, giúp công ty vươn lên thành thế lực trong kỷ nguyên ây ai.",
-   "words": 35,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "01de6a58f78f",
-     "t": "2027-01-01T07:13:35+00:00",
-     "title": "Năm bội thu của SpaceX",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/nam-boi-thu-cua-spacex-5162271.html"
-    }
-   ],
-   "important": false,
-   "aid": "3e2808a1356d",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Phú Quốc được xếp loại đặc khu cao nhất",
-   "summary": "Bộ Nội vụ đã xếp Phú Quốc vào nhóm đặc khu loại đặc biệt, là mức cao nhất trong hệ thống phân loại đơn vị hành chính cấp xã.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Phú Quốc được xếp loại đặc khu cao nhất. Bộ Nội vụ đã xếp Phú Quốc vào nhóm đặc khu loại đặc biệt, là mức cao nhất trong hệ thống phân loại đơn vị hành chính cấp xã.",
-   "words": 38,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "e7d0385923dd",
-     "t": "2027-01-01T07:12:27+00:00",
-     "title": "Phú Quốc được xếp loại đặc khu cao nhất",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/phu-quoc-duoc-xep-loai-dac-khu-cao-nhat-5162632.html"
-    }
-   ],
-   "important": false,
-   "aid": "67e0949b789b",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Cốc Cốc ra mắt ứng dụng bản đồ, cạnh tranh Google Maps",
-   "summary": "Cốc Cốc ra mắt ứng dụng bản đồ miễn phí hỗ trợ tìm kiếm địa điểm, dẫn đường và cảnh báo giao thông cho người dùng trong nước.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": null,
-   "say": "Cốc Cốc ra mắt ứng dụng bản đồ, cạnh tranh Google Maps. Cốc Cốc ra mắt ứng dụng bản đồ miễn phí hỗ trợ tìm kiếm địa điểm, dẫn đường và cảnh báo giao thông cho người dùng trong nước.",
-   "words": 40,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "5b49cff7c833",
-     "t": "2027-01-01T07:00:00+00:00",
-     "title": "Cốc Cốc ra mắt ứng dụng bản đồ, cạnh tranh Google Maps",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/coc-coc-ra-mat-ung-dung-ban-do-canh-tranh-google-maps-5162620.html"
-    }
-   ],
-   "important": false,
-   "aid": "e05b48fdaab6",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Tú Hảo nhận lời cầu hôn của Quỳnh Lý",
-   "summary": "Người mẫu Tú Hảo, 31 tuổi, nhận lời cầu hôn của diễn viên Quỳnh Lý, 32 tuổi, dưới chân núi Phú Sĩ, Nhật Bản, trong chuyến du lịch đầu 2027.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Nam nữ nghệ sĩ thông báo tin vui đầu năm.",
-    "Sự kiện diễn ra tại Nhật Bản dịp đầu năm.",
-    "Nhân vật chính là đôi uyên ương trong giới giải trí.",
-    "Món quà đính ước có giá trị cao.",
-    "Đàng trai chuẩn bị kỹ lưỡng để ngỏ lời.",
-    "Đôi trẻ đã lên kế hoạch tổ chức ngày trọng đại.",
-    "Họ từng là bạn học cũ thời đại học.",
-    "Cặp đôi công khai quan hệ từ năm trước.",
-    "Họ nhận được sự chúc phúc từ gia đình."
-   ],
-   "say": "Tú Hảo nhận lời cầu hôn của Quỳnh Lý. Nam nữ nghệ sĩ thông báo tin vui đầu năm. Sự kiện diễn ra tại Nhật Bản dịp đầu năm. Nhân vật chính là đôi uyên ương trong giới giải trí. Món quà đính ước có giá trị cao. Đàng trai chuẩn bị kỹ lưỡng để ngỏ lời. Đôi trẻ đã lên kế hoạch tổ chức ngày trọng đại. Họ từng là bạn học cũ thời đại học. Cặp đôi công khai quan hệ từ năm trước. Họ nhận được sự chúc phúc từ gia đình.",
-   "words": 95,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "5e108cf35288",
-     "t": "2027-01-01T06:52:40+00:00",
-     "title": "Tú Hảo nhận lời cầu hôn của Quỳnh Lý",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/tu-hao-nhan-loi-cau-hon-cua-quynh-ly-5162616.html"
-    }
-   ],
-   "important": false,
-   "aid": "db84793dc7bd",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Cán bộ đổi mới gặp rủi ro có thể được miễn kỷ luật",
-   "summary": "Cán bộ tham gia đổi mới sáng tạo, chuyển đổi số gặp rủi ro và thiệt hại có thể được miễn trách nhiệm kỷ luật.",
-   "section": 1,
-   "sector": "phap-luat",
-   "lines": null,
-   "say": "Cán bộ đổi mới gặp rủi ro có thể được miễn kỷ luật. Cán bộ tham gia đổi mới sáng tạo, chuyển đổi số gặp rủi ro và thiệt hại có thể được miễn trách nhiệm kỷ luật.",
-   "words": 38,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "1202958d56c0",
-     "t": "2027-01-01T06:47:24+00:00",
-     "title": "Cán bộ đổi mới gặp rủi ro có thể được miễn kỷ luật",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/can-bo-doi-moi-gap-rui-ro-co-the-duoc-mien-ky-luat-5162617.html"
-    }
-   ],
-   "important": false,
-   "aid": "1b0b0159953f",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Phim 18+ của Trần Bảo Sơn dời lịch chiếu",
-   "summary": "\"Trên con đường mới\" - phim hành động 18+ Trần Bảo Sơn sản xuất - dời lịch phát hành để chọn thời điểm phù hợp hơn.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Tác phẩm điện ảnh hành động hoãn ngày ra rạp.",
-    "Êkíp quyết định dời lịch chiếu sau kỳ nghỉ.",
-    "Nhà sản xuất muốn tác phẩm tiếp cận tốt hơn.",
-    "Bộ phim đánh dấu sự trở lại của nam tài tử.",
-    "Bối cảnh quay thực hiện tại nước ngoài và trong nước.",
-    "Nhiều dự án khác đang cạnh tranh gay gắt tại rạp.",
-    "Phòng vé ghi nhận sự bứt phá của các tác phẩm nội địa.",
-    "Nhiều bộ phim ngoại cũng thu hút lượng lớn người xem.",
-    "Đội ngũ kỳ vọng khán giả sẽ đón nhận tác phẩm."
-   ],
-   "say": "Phim 18+ của Trần Bảo Sơn dời lịch chiếu. Tác phẩm điện ảnh hành động hoãn ngày ra rạp. Êkíp quyết định dời lịch chiếu sau kỳ nghỉ. Nhà sản xuất muốn tác phẩm tiếp cận tốt hơn. Bộ phim đánh dấu sự trở lại của nam tài tử. Bối cảnh quay thực hiện tại nước ngoài và trong nước. Nhiều dự án khác đang cạnh tranh gay gắt tại rạp. Phòng vé ghi nhận sự bứt phá của các tác phẩm nội địa. Nhiều bộ phim ngoại cũng thu hút lượng lớn người xem. Đội ngũ kỳ vọng khán giả sẽ đón nhận tác phẩm.",
-   "words": 106,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "7ac18bd53999",
-     "t": "2027-01-01T06:03:20+00:00",
-     "title": "Phim 18+ của Trần Bảo Sơn dời lịch chiếu",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/phim-18-cua-tran-bao-son-doi-lich-chieu-5161769.html"
-    }
-   ],
-   "important": false,
-   "aid": "3f28dbcbf782",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Nhật Bản đề xuất người nhập cư học 620 giờ tiếng và văn hóa",
-   "summary": "Nhóm công tác chính phủ Nhật Bản đề xuất người nước ngoài muốn định cư lâu dài phải hoàn thành tối đa 620 giờ học tiếng và văn hóa.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Nhật Bản đề xuất quy định mới cho người định cư lâu dài.",
-    "Người nước ngoài phải hoàn thành khóa học tiếng và văn hóa.",
-    "Chương trình dự kiến triển khai trong năm tài khóa 2028.",
-    "Mục tiêu giúp người nhập cư hòa nhập và giảm xung đột.",
-    "Nhóm công tác muốn kiểm soát tốc độ gia tăng dân số ngoại quốc.",
-    "Giới doanh nghiệp đề xuất các khóa học nên mang tính tự nguyện.",
-    "Nhiều ý kiến lo ngại chi phí và lịch học gây áp lực lớn.",
-    "Quy định mới có thể làm giảm sức hút lao động trẻ quốc tế."
-   ],
-   "say": "Nhật Bản đề xuất người nhập cư học 620 giờ tiếng và văn hóa. Nhật Bản đề xuất quy định mới cho người định cư lâu dài. Người nước ngoài phải hoàn thành khóa học tiếng và văn hóa. Chương trình dự kiến triển khai trong năm tài khóa 2028. Mục tiêu giúp người nhập cư hòa nhập và giảm xung đột. Nhóm công tác muốn kiểm soát tốc độ gia tăng dân số ngoại quốc. Giới doanh nghiệp đề xuất các khóa học nên mang tính tự nguyện. Nhiều ý kiến lo ngại chi phí và lịch học gây áp lực lớn. Quy định mới có thể làm giảm sức hút lao động trẻ quốc tế.",
-   "words": 117,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "c050e989adba",
-     "t": "2027-01-01T15:20:25+00:00",
-     "title": "Nhật Bản đề xuất người nhập cư học 620 giờ tiếng và văn hóa",
-     "source": "VnExpress - Thế giới",
-     "url": "https://vnexpress.net/nhat-ban-de-xuat-nguoi-nhap-cu-hoc-620-gio-tieng-va-van-hoa-5162360.html"
-    }
-   ],
-   "important": false,
-   "aid": "998b56ae4329",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Mạng lưới chuyên gia AI Việt Nam toàn cầu mở đăng ký hoạt động đầu tiên",
-   "summary": "Bộ Khoa học và Công nghệ tiếp nhận đề xuất tham gia nghiên cứu, giảng dạy và hướng dẫn về AI từ các chuyên gia Việt Nam.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": null,
-   "say": "Mạng lưới chuyên gia ây ai Việt Nam toàn cầu mở đăng ký hoạt động đầu tiên. Bộ Khoa học và Công nghệ tiếp nhận đề xuất tham gia nghiên cứu, giảng dạy và hướng dẫn về ây ai từ các chuyên gia Việt Nam.",
-   "words": 45,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "bef542ea59d6",
-     "t": "2027-01-01T05:18:41+00:00",
-     "title": "Mạng lưới chuyên gia AI Việt Nam toàn cầu mở đăng ký hoạt động đầu tiên",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-mo-dang-ky-hoat-dong-dau-tien-5162597.html"
-    }
-   ],
-   "important": false,
-   "aid": "abf16280f301",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Việt Nam có thể đối mặt cả hạn hán và mưa lũ trong năm 2027",
-   "summary": "Việt Nam có nguy cơ đối mặt với hạn hán, xâm nhập mặn vào đầu năm 2027 và bão, mưa lũ, sạt lở vào cuối năm do El Nino mạnh.",
-   "section": 1,
-   "sector": "tin-khac",
-   "lines": null,
-   "say": "Việt Nam có thể đối mặt cả hạn hán và mưa lũ trong năm 2027. Việt Nam có nguy cơ đối mặt với hạn hán, xâm nhập mặn vào đầu năm 2027 và bão, mưa lũ, sạt lở vào cuối năm do El Nino mạnh.",
-   "words": 45,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "a64bfd3135cc",
-     "t": "2027-01-01T05:00:00+00:00",
-     "title": "Việt Nam có thể đối mặt cả hạn hán và mưa lũ trong năm 2027",
-     "source": "VnExpress - Thời sự",
-     "url": "https://vnexpress.net/viet-nam-co-the-doi-mat-ca-han-han-va-mua-lu-trong-nam-2027-5162032.html"
-    }
-   ],
-   "important": false,
-   "aid": "34bd8d1c17d4",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Giới công nghệ chạy đua đưa trung tâm dữ liệu ra biển",
-   "summary": "Nhiều công ty trên thế giới đang phát triển và thử nghiệm trung tâm dữ liệu ngoài khơi để tận dụng nước biển làm mát và năng lượng tái tạo.",
-   "section": 1,
-   "sector": "cong-nghe",
-   "lines": null,
-   "say": "Giới công nghệ chạy đua đưa trung tâm dữ liệu ra biển. Nhiều công ty trên thế giới đang phát triển và thử nghiệm trung tâm dữ liệu ngoài khơi để tận dụng nước biển làm mát và năng lượng tái tạo.",
-   "words": 42,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "e54736279b65",
-     "t": "2027-01-01T05:00:00+00:00",
-     "title": "Giới công nghệ chạy đua đưa trung tâm dữ liệu ra biển",
-     "source": "VnExpress - Số hóa",
-     "url": "https://vnexpress.net/gioi-cong-nghe-chay-dua-dua-trung-tam-du-lieu-ra-bien-5161533.html"
-    }
-   ],
-   "important": false,
-   "aid": "ee97542b3ed4",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Ca sĩ Đức Phúc, đạo diễn Huỳnh Lập là công dân trẻ tiêu biểu TP HCM",
-   "summary": "Ca sĩ Đức Phúc, đạo diễn Huỳnh Lập cùng 19 cá nhân trong lĩnh vực khoa học, giáo dục, quốc phòng, thể thao được vinh danh Công dân trẻ tiêu biểu TP HCM năm 2026, sáng 1/1.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Thành đoàn TP HCM vinh danh 21 cá nhân làm Công dân trẻ tiêu biểu.",
-    "Lễ tuyên dương diễn ra vào sáng ngày một tháng một năm 2026.",
-    "Ca sĩ Đức Phúc và đạo diễn Huỳnh Lập nằm trong số được vinh danh.",
-    "Họ được chọn lọc kỹ càng từ một trăm sáu mươi bảy hồ sơ gửi về.",
-    "Nhiều lĩnh vực khác nhau gồm khoa học, y tế, an ninh và thể thao.",
-    "Chương trình này đã qua hai mươi năm triển khai và phát triển."
-   ],
-   "say": "Ca sĩ Đức Phúc, đạo diễn Huỳnh Lập là công dân trẻ tiêu biểu Thành phố Hồ Chí Minh. Thành đoàn Thành phố Hồ Chí Minh vinh danh 21 cá nhân làm Công dân trẻ tiêu biểu. Lễ tuyên dương diễn ra vào sáng ngày một tháng một năm 2026. Ca sĩ Đức Phúc và đạo diễn Huỳnh Lập nằm trong số được vinh danh. Họ được chọn lọc kỹ càng từ một trăm sáu mươi bảy hồ sơ gửi về. Nhiều lĩnh vực khác nhau gồm khoa học, y tế, an ninh và thể thao. Chương trình này đã qua hai mươi năm triển khai và phát triển.",
-   "words": 109,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "afba25d7f125",
-     "t": "2027-01-01T04:43:12+00:00",
-     "title": "Ca sĩ Đức Phúc, đạo diễn Huỳnh Lập là công dân trẻ tiêu biểu TP HCM",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/ca-si-duc-phuc-dao-dien-huynh-lap-la-cong-dan-tre-tieu-bieu-tp-hcm-5162574.html"
-    }
-   ],
-   "important": false,
-   "aid": "97619999f9bb",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Lưu Diệc Phi dạo chơi trong khu vườn bươm bướm",
-   "summary": "Diễn viên Trung Quốc Lưu Diệc Phi chụp hình chào năm cũ, hướng tới 2027 tại \"khu vườn trong mơ\" ở Abu Dhabi.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Diễn viên Lưu Diệc Phi chụp ảnh chào năm mới tại Abu Dhabi.",
-    "Cô diện trang phục đính cánh hoa mang phong cách cổ tích độc đáo.",
-    "Người đẹp thích thú ngắm nhìn đàn bướm bay lượn xung quanh mình.",
-    "Nữ diễn viên hiện giữ vai trò đại sứ du lịch của khu vực này.",
-    "Trong năm ngoái, cô không tham gia đóng phim mà tập trung quảng cáo.",
-    "Cô tận hưởng cuộc sống độc thân bằng việc đi du lịch và đọc sách.",
-    "Ngoài ra, cô còn nhận nuôi rất nhiều chó mèo bị bỏ rơi."
-   ],
-   "say": "Lưu Diệc Phi dạo chơi trong khu vườn bươm bướm. Diễn viên Lưu Diệc Phi chụp ảnh chào năm mới tại Abu Dhabi. Cô diện trang phục đính cánh hoa mang phong cách cổ tích độc đáo. Người đẹp thích thú ngắm nhìn đàn bướm bay lượn xung quanh mình. Nữ diễn viên hiện giữ vai trò đại sứ du lịch của khu vực này. Trong năm ngoái, cô không tham gia đóng phim mà tập trung quảng cáo. Cô tận hưởng cuộc sống độc thân bằng việc đi du lịch và đọc sách. Ngoài ra, cô còn nhận nuôi rất nhiều chó mèo bị bỏ rơi.",
-   "words": 107,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "813eaa47aeac",
-     "t": "2027-01-01T04:18:20+00:00",
-     "title": "Lưu Diệc Phi dạo chơi trong khu vườn bươm bướm",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/luu-diec-phi-dao-choi-trong-khu-vuon-buom-buom-5162593.html"
-    }
-   ],
-   "important": false,
-   "aid": "bedbc90de965",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Quân A.P chụp ảnh cưới ở Italy",
-   "summary": "Ca sĩ Quân A.P cùng bạn gái Lê Khanh chụp bộ ảnh cưới tại Italy với những khung cảnh lãng mạn.",
-   "section": 3,
-   "sector": "tin-khac",
-   "lines": [
-    "Hoạt động này diễn ra tại nước ngoài trước thềm hôn lễ.",
-    "Cặp đôi đã gắn bó bên nhau suốt khoảng thời gian dài.",
-    "Họ tổ chức lễ cưới ở thủ đô và thành phố lớn.",
-    "Chàng ca sĩ công khai chuyện tình cảm với người yêu cùng tuổi."
-   ],
-   "say": "Quân A.P chụp ảnh cưới ở Italy. Hoạt động này diễn ra tại nước ngoài trước thềm hôn lễ. Cặp đôi đã gắn bó bên nhau suốt khoảng thời gian dài. Họ tổ chức lễ cưới ở thủ đô và thành phố lớn. Chàng ca sĩ công khai chuyện tình cảm với người yêu cùng tuổi.",
-   "words": 57,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "VnExpress"
-   ],
-   "items": [
-    {
-     "id": "fad8937ec7c2",
-     "t": "2027-01-01T03:46:57+00:00",
-     "title": "Quân A.P chụp ảnh cưới ở Italy",
-     "source": "VnExpress - Giải trí",
-     "url": "https://vnexpress.net/quan-a-p-chup-anh-cuoi-o-italy-5162563.html"
-    }
-   ],
-   "important": false,
-   "aid": "491a40d5cd30",
-   "audio": [
-    "nu",
-    "nam"
-   ]
-  },
-  {
-   "title": "Khi chiến tranh kéo dài, hy vọng và nỗi sợ của người Nga cho năm 2027 là gì?",
-   "summary": "Phóng viên BBC trao đổi với người dân Moscow để tìm hiểu suy nghĩ của họ về năm 2027 trong bối cảnh chiến tranh kéo dài.",
-   "section": 1,
-   "sector": "quoc-te",
-   "lines": [
-    "Đây là cái tết đầu năm thứ năm kể từ lúc chiến sự bùng nổ.",
-    "Xung đột vũ trang vẫn chưa thấy dấu hiệu dừng lại.",
-    "Phóng viên BBC thực hiện các cuộc phỏng vấn tại thủ đô."
-   ],
-   "say": "Khi chiến tranh kéo dài, hy vọng và nỗi sợ của người Nga cho năm 2027 là gì?. Đây là cái tết đầu năm thứ năm kể từ lúc chiến sự bùng nổ. Xung đột vũ trang vẫn chưa thấy dấu hiệu dừng lại. Phóng viên BBC thực hiện các cuộc phỏng vấn tại thủ đô.",
-   "words": 56,
-   "impact": "Tham khảo",
-   "impact_reason": "Tin tham khảo",
-   "outlets": [
-    "BBC"
-   ],
-   "items": [
-    {
-     "id": "02bb7b1c3f73",
-     "t": "2027-01-01T14:39:55+00:00",
-     "title": "Khi chiến tranh kéo dài, hy vọng và nỗi sợ của người Nga cho năm 2027 là gì?",
-     "source": "BBC - World",
-     "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "important": false,
-   "aid": "cf3ffa6684e2",
    "audio": [
     "nu",
     "nam"
